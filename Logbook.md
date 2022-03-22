@@ -34,7 +34,7 @@ We talked about the project organization with Roy:
   * Let's work with agile sprints and ceremonies (duration 2 weeks)
   * Ceremonies: 30 min for the demo (together with Galois for the Test Lab), 1h for the backlog grooming and sprint planning (on Thursday)
   * First sprint would start on Thursday, March 24
-  * First demo would be on Thursday, April 07 
+  * First demo would be on Thursday, April 07
 
 * Target features for the MVP would be:
   * Create a snapshot from the Cardano node
@@ -43,6 +43,43 @@ We talked about the project organization with Roy:
   * Verify a certificate and download a snapshot
   * Bootstrap a Cardano node from a downloaded & verified snapshot
 
+#### Mithril architecture meeting
+
+Questions:
+1. what is the thing we want to certify? => that's the thing a node would need to bootstrap
+   * point on the chain + corresponding ledger state at some epoch boundary
+   * node.db does contain stuff we don't need -> volatile db
+   * it contains the blocks up to some point + ledger state
+
+Right now node assumes it has all blocks => can't run without previous blocks
+* In principle, it could "forget" past of the chain
+
+Need to select parts of the node.db:
+* Node can already take a snapshot whenever we like -> current policy is snapshot 10K blocks, could be adapted
+  Takes in memory state in a non-blocking way and serialises it to disk: contains only the ledger state
+  `ledger-state` directory in the node.db
+* ledger state is internal format but _block format_ is not
+  block format is guaranteed to be portable
+
+SPOs could post their signatures on the chain -> follow the chain to produce the
+
+TODO:
+* look at consensus code (LedgerDB) for the snapshot policy, need to understand what are the data structures stored on need
+* details on how to make sure what does the node need to set up faster
+* use Mithril certificate to sign just segment from the previous certificate -> could download/verify segments in parallel
+
+* Sign point = (slot nr, hash)  -> enough to ensure we have the valid chain
+* include list of hashes for all epoch files?
+
+* Index files can be reconstructed from the epoch files -> needed for fast bootstrap
+* tradeoff between speed and robustness
+* sign db immutable files independently from the ledger state
+
+Q: epoch files?
+* Praos => large chunks (X nr of slots) per file
+* Need to check alignment on the epoch boundary -> https://hydra.iohk.io/build/13272534/download/1/report.pdf
+  We could use a 10K or whatever limit as long as it includes the epoch boundary -> it's ok to have more blocks
+  worst case = epoch boundary + 10k ?
 
 ## 2022-03-21
 
