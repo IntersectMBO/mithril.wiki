@@ -15,6 +15,35 @@ try to fix all links in the wiki at least
 
 # March 2022
 
+## 2022-03-22
+
+#### Mithril Session
+
+We talked about the project organization with Roy:
+
+* We need to work on an estimated roadmap for the Mithril project:
+  * This will help check if we are on track with the goals
+  * For now let's focus on the MVP, from the end goal: **allow people who use Cardano to bootstrap a node fast and securely**
+  * The MVP is expected at +6 months on the real testnet (+3 months on the development testnet)
+  * Let's focus on priorities instead of deadlines
+  * We can work as for Hydra with a matrix of Features vs Priorities (must have, should have, could have, nice to have)
+  * Short term goal: have something working for people to start using (even though it is not full features yet)
+  * We will focus on the layout of the plan during the next session on Thursday
+
+* Agile organization:
+  * Let's work with agile sprints and ceremonies (duration 2 weeks)
+  * Ceremonies: 30 min for the demo (together with Galois for the Test Lab), 1h for the backlog grooming and sprint planning (on Thursday)
+  * First sprint would start on Thursday, March 24
+  * First demo would be on Thursday, April 07 
+
+* Target features for the MVP would be:
+  * Create a snapshot from the Cardano node
+  * Create a certificate for a snapshot
+  * Store a certificate and a snapshot (centralized on a server)
+  * Verify a certificate and download a snapshot
+  * Bootstrap a Cardano node from a downloaded & verified snapshot
+
+
 ## 2022-03-21
 
 First Session with JP, some Q&A:
