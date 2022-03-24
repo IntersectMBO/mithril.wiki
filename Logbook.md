@@ -13,6 +13,9 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages (TBD).
 
+* [March 2022](#march-2022)
+* [2021](#2021)
+
 # March 2022
 
 ## 2022-03-24
@@ -131,7 +134,7 @@ What if nodes come and go?
   * We noted it's perfectly fine to "extend" the node's API in order to make testing easier, esp. as there aren't any node right now, as long as we take care of not breaking the "black box" abstraction: The test lab should talk to the node through an API that regular clients could make sense of
 * We decided to postpone next meeting till 2022-03-28 in order for everyone to have time to regroup, and think about what the next steps would look like
 
-## 2021-03-10
+## 2022-03-10
 
 #### On-boarding JP on Mithril
 
@@ -175,6 +178,7 @@ What if nodes come and go?
 
 Should not be too hard to certify Mithril signing keys https://docs.cardano.org/core-concepts/cardano-keys
 
+# 2021
 
 ## 2021-12-01 - Weekly
 
