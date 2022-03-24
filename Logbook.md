@@ -15,6 +15,21 @@ try to fix all links in the wiki at least
 
 # March 2022
 
+## 2022-03-24
+
+#### Mithril Session
+
+Discussions/thoughts about MVP and +:
+
+* In order to simplify the registration process, each signer must (re)register its keys at epoch n-1 in order to be able to sign at epoch n
+* The aggregator server could later keep track of the operations taking place and thus be able to produce reports & statistics
+* How can we verify the genesis state? The genesis state (first certificate in chain) must be signed by a genesis key. It will be verified by the associated public key delivered on the Cardano node (TBV)
+* Signers could store their single signatures on-chain 
+* Aggregator could store the protocol parameters on-chain
+* Certificates (or hash of them) could be stored on-chain
+* Verification could use the on-chain storage (after restoring it on a node) to proceed to full verification (all the previous certificates chain)
+* The drawback of using on-chain transactions, is that it has a cost. We could maybe think of a "cashback" mechanism where the aggregator could refund (+reward) these transactions later by using the treasury
+
 ## 2022-03-22
 
 #### Mithril Session
