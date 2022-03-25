@@ -32,6 +32,8 @@ Discussions/thoughts about MVP and +:
 * Certificates (or hash of them) could be stored on-chain
 * Verification could use the on-chain storage (after restoring it on a node) to proceed to full verification (all the previous certificates chain)
 * The drawback of using on-chain transactions, is that it has a cost. We could maybe think of a "cashback" mechanism where the aggregator could refund (+reward) these transactions later by using the treasury
+* Question: should we hard code the protocol parameters or allow them to be modified, and thus include them into the certificate?
+* Question: do we need to prepare different snapshots for each targeted OS ?
 
 ## 2022-03-22
 
