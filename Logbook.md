@@ -24,7 +24,7 @@ try to fix all links in the wiki at least
 
 Morning session:
 
-* We updated the Story Mapping (added details for 1st, 2nd and 6th increments) 
+* We updated the Story Mapping (added details for 1st, 2nd and 6th increments)
 * First investigation on the Cardano node database snapshots structure: Snapshots are located at `mainnet/node.db/ledger/{block_no}`. Need to review code to be able to produce snapshots at epoch boundary or at regular block number (this afternoon)
 * We need to get access to a project on a public cloud (GCP preferred or AWS). Arnaud asks Charles for credentials
 * We need 2 separate credentials on the public repository: Read/Write for producing snapshots and Read for restoring them
@@ -60,6 +60,23 @@ Afternoon pairing session, dedicated at investigating the production of Mithril 
 * New snapshot policy selected is to take snapshot at regular block intervals (e.g. every 10,000 blocks): `(tip - security_parameter) % block_interval == 0`
 * We will need some support from the consensus team to validate the new snapshot policy
 
+[In-memory LedgerDB](https://github.com/input-output-hk/ouroboros-network/blob/master/ouroboros-consensus/src/Ouroboros/Consensus/Storage/LedgerDB/InMemory.hs#L91) works like a sliding window of k ledger states so that it can be rolled-back at most k blocks in the past.
+* Snapshots written is the _oldest_ (aka. _anchor_) state of a given in-mem ledger state
+* Snapshotting on epoch boundary might prove difficult because it's not an easy information to compute in the snapshot policy
+* We might want to produce snapshots at some fixed block number
+
+#### Mithril Galois discussion
+
+* Talked about new API for monitors which allow to express properties in a more succinct and legible way
+* `everywhere` combinator is reminiscnet of [cooked-validators](https://www.tweag.io/blog/2022-01-26-property-based-testing-of-monadic-code/) approach, but that's perhaps only by analogy?
+* All in all, everything that improves the expressiveness of properties goes in the right direction
+
+##### what's next
+
+* We want to define a first or a handful of interesting properties and test them
+* We need to make sure the formalism makes sense even in the context of drastically simplified network layer whereby mithril signers would communicate with a single "certifier" or through on-chain transactions posting
+* at an abstract level, the information a node sends and receives from the certifier or the chain could be modelled as _broadcast_ channel because we expect all nodes to see the same information. Then we can model and test interesting behaviour where signers have different world views
+
 ## 2022-03-24
 
 #### Mithril Session
@@ -69,7 +86,7 @@ Discussions/thoughts about MVP and +:
 * In order to simplify the registration process, each signer must (re)register its keys at epoch n-1 in order to be able to sign at epoch n
 * The aggregator server could later keep track of the operations taking place and thus be able to produce reports & statistics
 * How can we verify the genesis state? The genesis state (first certificate in chain) must be signed by a genesis key. It will be verified by the associated public key delivered on the Cardano node (TBV)
-* Signers could store their single signatures on-chain 
+* Signers could store their single signatures on-chain
 * Aggregator could store the protocol parameters on-chain
 * Certificates (or hash of them) could be stored on-chain
 * Verification could use the on-chain storage (after restoring it on a node) to proceed to full verification (all the previous certificates chain)
