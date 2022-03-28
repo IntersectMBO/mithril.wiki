@@ -24,12 +24,13 @@ try to fix all links in the wiki at least
 
 Morning session:
 
-* We updated the Story Mapping (added details for 2nd and 6th increments) 
+* We updated the Story Mapping (added details for 1st, 2nd and 6th increments) 
 * First investigation on the Cardano node database snapshots structure: Snapshots are located at `mainnet/node.db/ledger/{block_no}`. Need to review code to be able to produce snapshots at epoch boundary or at regular block number (this afternoon)
 * We need to get access to a project on a public cloud (GCP preferred or AWS). Arnaud asks Charles for credentials
 * We need 2 separate credentials on the public repository: Read/Write for producing snapshots and Read for restoring them
 * Later, we will also host a Mithril Aggregator on the project (Compute resources will be needed). Containers could be orchestrated by Nomad/Hashicorp (preferred) or Kubernetes. We will also need Devops resources at this time
-* In order to get a clear project organization, a specific "Project Charter" page will be created on the Wiki. It will list all the resources (rituals, links, ...).
+* In order to get a clear project organization, a specific "Project Charter" page will be created on the Wiki. It will list all the resources (rituals, links, ...)
+* In order to get the genesis state verification (first certificate in the Mithril chain), we will need to get it signed by someone who has access to the private key (the public key is packaged with the Cardano Node)
 * First step in repository reorganization has been completed: the `go-node` has been moved to `mithril-proto/mithril-node-poc`
 * Target repository structure is :
   * .github
