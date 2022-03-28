@@ -32,18 +32,18 @@ Morning session:
 * In order to get a clear project organization, a specific "Project Charter" page will be created on the Wiki. It will list all the resources (rituals, links, ...).
 * First step in repository reorganization has been completed: the `go-node` has been moved to `mithril-proto/mithril-node-poc`
 * Target repository structure is :
-  * - .github
-  * - demo
-  * -- protocol-demo
-  * - mithril-core < rust (TBD by JP)
-  * - mithril-network (TB Created during MVP)
-  * -- mithril-aggregator
-  * -- mithril-client
-  * -- mithril-signer
-  * - mithril-proto
-  * -- mithril-poc-node
-  * -- test-node < rust-node (TBD by James)
-  * - mithril-test-lab < monitor (TBD by James)
+  * .github
+  * demo
+  * - protocol-demo
+  * mithril-core < rust (TBD by JP)
+  * mithril-network (TB Created during MVP)
+  * - mithril-aggregator
+  * - mithril-client
+  * - mithril-signer
+  * mithril-proto
+  * - mithril-poc-node
+  * - test-node < rust-node (TBD by James)
+  * mithril-test-lab < monitor (TBD by James)
 
 ## 2022-03-24
 
