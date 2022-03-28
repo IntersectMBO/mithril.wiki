@@ -46,6 +46,20 @@ Morning session:
   * - test-node < rust-node (TBD by James)
   * mithril-test-lab < monitor (TBD by James)
 
+Afternoon pairing session, dedicated at investigating the production of Mithril compatible snapshots from a modified Cardano Node:
+
+* [LedgerDB Disk Policy](https://github.com/input-output-hk/ouroboros-network/blob/master/ouroboros-consensus-test/test-storage/Test/Ouroboros/Storage/LedgerDB/DiskPolicy.hs#L6)
+* [Committed Code: Start hacking on disk snapshot](https://github.com/abailly-iohk/ouroboros-network/commit/ae552ccfc18445e6791bed70a58031c51cd41296)
+* When we will produce the digest of the snapshot, we need to make sure that the file will have deterministic names or rely on the binary content
+* The minimum information required to bootstrap a Cardano Node is the `immutable` folder
+  * We have tried to bootstrap with the ledger snapshot only (no immutable data) and it did not work. The node started from the first block
+  * A faster bootstrap is possible with the ledger snapshot in the `ledger` folder. (If not, the node needs to recompute the ledger state first)
+  * A rapid test showed that it took ~20 minutes to recompute ~12,000,000 slots
+  * The blocks in the `volatile` folder are uncommitted to the immutable state (commit will occur after 21,60 blocks, the **security parameter**)
+* Currently, the snapshot policy of the node is to take snapshots at regular time intervals (take `block_number < chain_tip - security_parameter`)
+* New snapshot policy selected is to take snapshot at regular block intervals (e.g. every 10,000 blocks): `(tip - security_parameter) % block_interval == 0`
+* We will need some support from the consensus team to validate the new snapshot policy
+
 ## 2022-03-24
 
 #### Mithril Session
