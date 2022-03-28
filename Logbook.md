@@ -55,7 +55,7 @@ Afternoon pairing session, dedicated at investigating the production of Mithril 
   * We have tried to bootstrap with the ledger snapshot only (no immutable data) and it did not work. The node started from the first block
   * A faster bootstrap is possible with the ledger snapshot in the `ledger` folder. (If not, the node needs to recompute the ledger state first)
   * A rapid test showed that it took ~20 minutes to recompute ~12,000,000 slots
-  * The blocks in the `volatile` folder are uncommitted to the immutable state (commit will occur after 21,60 blocks, the **security parameter**)
+  * The blocks in the `volatile` folder are uncommitted to the immutable state (commit will occur after 2,160 blocks, the **security parameter**)
 * Currently, the snapshot policy of the node is to take snapshots at regular time intervals (take `block_number < chain_tip - security_parameter`)
 * New snapshot policy selected is to take snapshot at regular block intervals (e.g. every 10,000 blocks): `(tip - security_parameter) % block_interval == 0`
 * We will need some support from the consensus team to validate the new snapshot policy
