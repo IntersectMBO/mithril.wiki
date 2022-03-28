@@ -18,6 +18,32 @@ try to fix all links in the wiki at least
 
 # March 2022
 
+## 2022-03-28
+
+#### Mithril Sessions
+
+Morning session:
+
+* First investigation on the Cardano node database snapshots structure: Snapshots are located at `mainnet/node.db/ledger/{block_no}`. Need to review code to be able to produce snapshots at epoch boundary or at regular block number
+* We need to get access to a project on a public cloud (GCP preferred or AWS). Arnaud asks Charles for credentials
+* We need 2 separate credentials on the public repository: Read/Write for producing snapshots and Read for restoring them
+* Later, we will also host a Mithril Aggregator on the project (Compute resources will be needed). Containers could be orchestrated by Nomad/Hashicorp (preferred) or Kubernetes. We will also need Devops resources at this time
+* In order to get a clear project organization, a specific "Project Charter" page will be created on the Wiki. It will list all the resources (rituals, links, ...).
+* First step in repository reorganization has been completed: the `go-node` has been moved to `mithril-proto/mithril-node-poc`
+* Target repository structure is :
+  * - .github
+  * - demo
+  * -- protocol-demo
+  * - mithril-core < rust (TBD by JP)
+  * - mithril-network (TB Created during MVP)
+  * -- mithril-aggregator
+  * -- mithril-client
+  * -- mithril-signer
+  * - mithril-proto
+  * -- mithril-poc-node
+  * -- test-node < rust-node (TBD by James)
+  * - mithril-test-lab < monitor (TBD by James)
+
 ## 2022-03-24
 
 #### Mithril Session
