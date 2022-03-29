@@ -18,6 +18,97 @@ try to fix all links in the wiki at least
 
 # March 2022
 
+## 2022-03-29
+
+Worked on CEO update presentation: https://drive.google.com/file/d/19_Lrr5sYAhVatxdiMws6OGwvsVRn8p0Q/view?usp=sharing
+
+Mainnet machine is still synchronizing the network, currently at slot 53M while tip's slot is 57M, hopefully should be done by noon.
+* Mainnet node crashed when it ran out of disk space...
+  Current disk space usage:
+  ```
+  3.2M    cardano-configurations
+  4.0K    configure-mainnet.sh
+  4.0K    docker-compose-mainnet.yaml
+  4.0K    install-nix-2.3.10
+  4.0K    install-nix-2.3.10.asc
+  4.0K    ipc
+  4.0K    ledger.gpg
+  30G     mainnet
+  8.4G    mainnet.bak
+  4.8G    mainnet.tar.bz2
+  ```
+* Compression is about 60% with bzip2 which is onpar with pkzip, and mainnet directory is now at 30G with nearly completed sync up.
+  Going to remove the backup to regain some space
+
+```
+cardano-node_1  | [d77879a4:cardano.node.ChainDB:Error:5] [2022-03-29 08:21:59.82 UTC] Invalid snapshot DiskSnapshot {dsNumber = 54107040, dsSuffix = Nothing}InitFailureRead (ReadFailed (DeserialiseFailure 400482271 "end of input"))
+```
+This error is annoying: This means the snapshot needs to be reconstructed :(
+The error does not say which file failed to be deserialised though
+
+It's reconstructing the ledger but from the latest snapshot file:
+```
+cardano-node_1  | [d77879a4:cardano.node.ChainDB:Info:5] [2022-03-29 08:25:44.52 UTC] Replaying ledger from snapshot at 2e90104a43cd8ecfbd8d16f03ce17ac3e46ffdff0546f93079e4b3a9e298f8ed at slot 53558101
+cardano-node_1  | [d77879a4:cardano.node.ChainDB:Info:5] [2022-03-29 08:25:44.72 UTC] Replayed block: slot 53558151 out of 54107040. Progress: 0.01%
+cardano-node_1  | [d77879a4:cardano.node.ChainDB:Info:5] [2022-03-29 08:26:15.85 UTC] Replayed block: slot 53567929 out of 54107040. Progress: 1.79%
+cardano-node_1  | [d77879a4:cardano.node.ChainDB:Info:5] [2022-03-29 08:27:27.14 UTC] Replayed block: slot 53589561 out of 54107040. Progress: 5.73%
+```
+Seems like this should happen relatively fast as the gap is not huge?
+
+Interestingly there's no concurrency in the ledger replay logic: Everything happens sequentially hence CPU is at 100%, eg. 1 core is occupied
+
+So node starts up by:
+* checking immutable DB and extracting the last known blocks from there
+* opening volatile DB at the point where immutable DB is
+* opening ledger DB and restoring it from snapshot
+  * in case there's a Δ between the ledger state and the immutable DB, replay the blocks to udpate ledger's state -> That's the part that takes a while (about 29 minutes for 548889 slots)
+* updating ledger DB with "new" blocks
+  * when node crashed it was at slot 54162434, so ledger is also updated from volatile DB's stuff passed the immutable one
+* then it connects to relays and start pulling new blocks and extend its state
+
+current rate of slot validations is 95 slots/second, would be interesting to provide that information in the logs? => That could be extracted from parsing the logs obviously, or as a dashboard
+* Seems I will still need about 7 hours to catch up with tip, which is not exactly true because tip keeps growing :grimacing:
+
+Closer to the tip here are the current disk size:
+```
+~$ du -sh mainnet/node.db/*
+33G     mainnet/node.db/immutable
+2.8G    mainnet/node.db/ledger
+0       mainnet/node.db/lock
+4.0K    mainnet/node.db/protocolMagicId
+175M    mainnet/node.db/volatile
+```
+#### Mithril session
+
+Options:
+* Work on the "restore" side using testnet archive
+* Work on the consensus code to be able to generate snapshot reliably at some block X
+* how about epoch boundaries? Can we know when change epoch in the consensus DB?
+
+* modify cardano-node to emit snapshot at fixed intervals
+* run cardano-node on a private testnet
+
+**Acceptance test**:
+* run a cardano-node on a private testnet or a cluster of cardano-nodes using `withCardanoCluster` from Hydra
+  * the cardano-node is forked and depends on a forked ouroboros-consensus containing snapshot policy
+  * we need  to add some CLI arguments there: https://github.com/input-output-hk/cardano-node/blob/master/cardano-node/src/Cardano/Node/Parsers.hs#L300
+* we feed the private testnet a bunch of transactions
+  * generate n arbitrary transactions in a sequence, possibly not depending on each other
+* we should end up with identical snapshots on every node of the cluster
+
+##### Discussion w/ Galois
+
+* What properties can we express and test?
+* We could start w/ high-level property stating that:
+
+  > given signatures of a snapshot then aggregation produces a valid certificate of the expected snapshot
+
+  > Once an aggregator receives valid signatures, it should produce valid certificate ultimately
+
+Decentralised vision:
+* several aggregators
+* signers produce signatures in a decentralised manner
+
 ## 2022-03-28
 
 #### Mithril Sessions
