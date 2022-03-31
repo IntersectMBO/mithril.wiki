@@ -18,6 +18,14 @@ try to fix all links in the wiki at least
 
 # March 2022
 
+## 2022-03-31
+
+#### OpenAPI specification:
+
+* A first version of the [OpenAPI specification](https://github.com/input-output-hk/mithril/blob/main/openapi.yaml) has been created
+* An [OpenAPI UI](https://input-output-hk.github.io/mithril/openapi-ui/) allowing us to interact with the routes is accessible and updated by the CI 
+* We will work on a basic REST server in Rust that implements this specification
+
 ## 2022-03-30
 
 #### How to produce snapshots:
