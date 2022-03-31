@@ -35,8 +35,8 @@ try to fix all links in the wiki at least
 
 | Data         | Node     | Full | Archive | Snapshot | Upload | Download | Restore | Startup
 |--------------|-----------|------------|------------|------------|------------|------------|------------|------------|
-| Immutable Only | standard      | **41GB**        |  **25GB**  | ~40m |  ~45m  | ~25m |  ~11m |  ~65m
-| With Ledger State     | modified  | **43GB**        |  **26GB**  | ~40m |  ~45m  | ~25m |  ~11m |  ~420m
+| Immutable Only | standard      | **41GB**        |  **25GB**  | ~40m |  ~45m  | ~25m |  ~11m |  ~420m
+| With Ledger State     | modified  | **43GB**        |  **26GB**  | ~40m |  ~45m  | ~25m |  ~11m |  ~65m
 
 > **Host**: x86 / +2 cores / +8GB RAM / +100GB HD 
 > **Network**: Download 150Mbps / Upload 75Mbps 
