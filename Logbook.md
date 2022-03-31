@@ -18,6 +18,33 @@ try to fix all links in the wiki at least
 
 # March 2022
 
+## 2022-03-30
+
+#### How to produce snapshots:
+
+* Finished tests to create a snapshot from **mainnet** Cardano Node and restoring the snapshot. Currently running same tests on **testnet**:
+**Mainnet**
+
+| Data         | Node     | Full | Archive | Snapshot | Upload | Download | Restore | Startup
+|--------------|-----------|------------|------------|------------|------------|------------|------------|------------|
+| Immutable Only | standard      | **41GB**        |  **25GB**  | ~40m |  ~45m  | ~25m |  ~11m |  ~65m
+| With Ledger State     | modified  | **43GB**        |  **26GB**  | ~40m |  ~45m  | ~25m |  ~11m |  ~420m
+
+> **Host**: x86 / +2 cores / +8GB RAM / +100GB HD 
+> **Network**: Download 150Mbps / Upload 75Mbps 
+> **Compression**: gzip
+
+* A [simple cli](https://github.com/input-output-hk/mithril/tree/main/mithril-proto/mithril-snapshotter-poc) has been developped in order to conduct the tests
+
+* Here are the informations needed to create a working snapshot:
+  * the whole `immutable` folder of the database (required)
+  * the `protocolMagicId` file (required)
+  * the latest ledger state snapshot file in the `ledger` folder (optional)
+
+* Question: Do we need to stop the node when the snapshot is done? (the test cli currently makes a copy of the files to snapshot in a separate folder)
+
+* In order to create a deterministic digest, it appears that we will need to rely on the binary content of the snapshotted files (digest calculation from snapshot archive file is not enough)
+
 ## 2022-03-29
 
 Worked on CEO update presentation: https://drive.google.com/file/d/19_Lrr5sYAhVatxdiMws6OGwvsVRn8p0Q/view?usp=sharing
