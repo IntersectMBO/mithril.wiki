@@ -26,13 +26,18 @@ try to fix all links in the wiki at least
 * An [OpenAPI UI](https://input-output-hk.github.io/mithril/openapi-ui/) allowing us to interact with the routes is accessible and updated by the CI 
 * We will work on a basic REST server in Rust that implements this specification
 
+#### Repository reorganization:
+
+* The `rust` folder containing the cryptographic library has been moved to `mithril-core`
+* The repository is now getting ready to being open sourced. Few verifications/update must be completed before going public [#92](https://github.com/input-output-hk/mithril/issues/92)
+
 ## 2022-03-30
 
-#### How to produce snapshots:
+#### How to produce snapshots
 
 * Finished tests to create a snapshot from **mainnet** Cardano Node and restoring the snapshot. Currently running same tests on **testnet**:
-**Mainnet**
 
+**Mainnet**
 | Data         | Node     | Full | Archive | Snapshot | Upload | Download | Restore | Startup
 |--------------|-----------|------------|------------|------------|------------|------------|------------|------------|
 | Immutable Only | standard      | **41GB**        |  **25GB**  | ~40m |  ~45m  | ~25m |  ~11m |  ~420m
@@ -53,7 +58,7 @@ try to fix all links in the wiki at least
 
 * In order to create a deterministic digest, it appears that we will need to rely on the binary content of the snapshotted files (digest calculation from snapshot archive file is not enough)
 
-#### Repository reorganization:
+#### Repository reorganization
 
 * The `rust-node` folder has been moved to `mithril-prototype/test-node`
 * The `monitor` folder has been renamed `mithril-test-lab`
