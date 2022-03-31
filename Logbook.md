@@ -53,6 +53,11 @@ try to fix all links in the wiki at least
 
 * In order to create a deterministic digest, it appears that we will need to rely on the binary content of the snapshotted files (digest calculation from snapshot archive file is not enough)
 
+#### Repository reorganization:
+
+* The `rust-node` folder has been moved to `mithril-prototype/test-node`
+* The `monitor` folder has been renamed `mithril-test-lab`
+
 ## 2022-03-29
 
 Worked on CEO update presentation: https://drive.google.com/file/d/19_Lrr5sYAhVatxdiMws6OGwvsVRn8p0Q/view?usp=sharing
