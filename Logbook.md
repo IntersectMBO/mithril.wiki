@@ -20,16 +20,26 @@ try to fix all links in the wiki at least
 
 ## 2022-03-31
 
-#### OpenAPI specification:
+#### OpenAPI specification
 
 * A first version of the [OpenAPI specification](https://github.com/input-output-hk/mithril/blob/main/openapi.yaml) has been created
 * An [OpenAPI UI](https://input-output-hk.github.io/mithril/openapi-ui/) allowing us to interact with the routes is accessible and updated by the CI 
 * We will work on a basic REST server in Rust that implements this specification
 
-#### Repository reorganization:
+#### Repository reorganization
 
 * The `rust` folder containing the cryptographic library has been moved to `mithril-core`
 * The repository is now getting ready to being open sourced. Few verifications/update must be completed before going public [#92](https://github.com/input-output-hk/mithril/issues/92)
+
+#### Mithril session
+
+##### How to produce snapshots
+
+* We don't need to copy the files somewhere when we create a snapshot (or when a signer needs to compute the digest of the snapshot)
+* We will make some tests with an uncompressed archive (and/or slice the archive in smaller chunks) in order to see if this can make the restoration faster
+* We will make a test to see what's happening when we restore a snapshot with only ledger state (last time it worked 1 out of 2 times)
+* Here is breakdown of the timing for the snapshots creation/restoration on the mainnet:
+
 
 ## 2022-03-30
 
@@ -40,8 +50,8 @@ try to fix all links in the wiki at least
 **Mainnet**
 | Data         | Node     | Full | Archive | Snapshot | Upload | Download | Restore | Startup
 |--------------|-----------|------------|------------|------------|------------|------------|------------|------------|
-| Immutable Only | standard      | **41GB**        |  **25GB**  | ~40m |  ~45m  | ~25m |  ~11m |  ~420m
-| With Ledger State     | modified  | **43GB**        |  **26GB**  | ~40m |  ~45m  | ~25m |  ~11m |  ~65m
+| Immutable Only | standard      | **41GB**        |  **25GB**  | ~47m |  ~45m  | ~25m |  ~18m |  ~420m
+| With Ledger State     | modified  | **43GB**        |  **26GB**  | ~47m |  ~45m  | ~25m |  ~18m |  ~65m
 
 > **Host**: x86 / +2 cores / +8GB RAM / +100GB HD 
 > **Network**: Download 150Mbps / Upload 75Mbps 
