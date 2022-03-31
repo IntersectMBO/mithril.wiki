@@ -29,7 +29,6 @@ try to fix all links in the wiki at least
 #### Repository reorganization
 
 * The `rust` folder containing the cryptographic library has been moved to `mithril-core`
-* The repository is now getting ready to being open sourced. Few verifications/update must be completed before going public [#92](https://github.com/input-output-hk/mithril/issues/92)
 
 #### Mithril session
 
@@ -38,8 +37,23 @@ try to fix all links in the wiki at least
 * We don't need to copy the files somewhere when we create a snapshot (or when a signer needs to compute the digest of the snapshot)
 * We will make some tests with an uncompressed archive (and/or slice the archive in smaller chunks) in order to see if this can make the restoration faster
 * We will make a test to see what's happening when we restore a snapshot with only ledger state (last time it worked 1 out of 2 times)
-* Here is breakdown of the timing for the snapshots creation/restoration on the mainnet:
+* The following diagram shows a breakdown of the timing for the snapshots creation/restoration on the mainnet:
+![snapshot-timing-breakdown-mainnet](https://user-images.githubusercontent.com/5566665/161109782-cf884a3b-d841-446d-a295-9fbd26e27e00.jpg)
 
+##### Cryptography
+
+* We need to conduct an external audit of the crypto library (it should take ~3 months)
+* The library will be published on [crates.io](https://crates.io) once it is open sourced
+* How to sign genesis Mithril certificate: 
+  * we will use Cardano genesis private key to sign it for the mainnet (manually)
+  * we will use test genesis keys published on the repository for the testnet
+
+#### Next steps
+
+* The repository is now getting ready to being open sourced. Few verifications/update must be completed before going public [#92](https://github.com/input-output-hk/mithril/issues/92)
+* We can start working on a fake aggregator server that follows the OpenAPI specification
+* We have talked about the Project Charter page content (that will be completed soon)
+* The CI should be optimized/reorganized in order to better reflect the new structure of the repository and maybe operate faster
 
 ## 2022-03-30
 
