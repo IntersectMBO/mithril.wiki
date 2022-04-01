@@ -23,11 +23,36 @@ try to fix all links in the wiki at least
 
 #### Mithril's fool day 😆
 
-* The network is now live on the mainnet 🚀  
+* The network is now live on the mainnet 🚀
 
 #### Wiki
 
-* The Project Charter page is now available [here](https://github.com/input-output-hk/mithril/wiki/Project-Charter) and opened to comments
+* The Project Charter page is now available [here](https://github.com/input-output-hk/mithril/wiki/Project-Charter) and open to comments
+
+#### AB on ETE Tests
+
+Added basic ETE test to spin up a cardano-node cluster of 3 nodes, now adding the test to CI probably in another parallel job as it will take a while to build...
+
+Having trouble building on CI
+```
+trace: WARNING: No sha256 found for source-repository-package https://github.com/input-output-hk/hydra-poc 60d1e3217a9f2ae557c5abf7c8c3c2001f7c2887 download may fail in restricted mode (hydra)
+fatal: couldn't find remote ref refs/heads/60d1e3217a9f2ae557c5abf7c8c3c2001f7c2887
+```
+Probably should try adding the `sha256` field:
+* the nar executable in https://github.com/input-output-hk/nix-archive/ will do it
+  ```
+  nar  git-nar-sha --git-dir ../whatever --hash XXXXXX
+  ```
+* Alternative command to compute sha256 for nix:
+  ```
+  nix-prefetch-git <repo> <git-hash>
+  ```
+* When ran nix just tells you the missing sha256's value :facepalm:
+
+Got a weird error when building: Cabal cannot find commit 60d1e3217a9f2ae557c5abf7c8c3c2001f7c2887 for hydra-poc which is weird as it's definitely available on github. Removing dependency and rerunning cabal again works :thinking:  :shrug:
+
+Created an archive for testnet and uploaded it to google storage bucket
+* Not sure how to handle authentication properly, I had to upload a service account key file to impersonate the hydra-poc-builder service account, I should have been able to do it using the credentials/auths attached to the VM which is a resource
 
 # March 2022
 
