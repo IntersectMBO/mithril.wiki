@@ -23,7 +23,7 @@ try to fix all links in the wiki at least
 #### OpenAPI specification
 
 * A first version of the [OpenAPI specification](https://github.com/input-output-hk/mithril/blob/main/openapi.yaml) has been created
-* An [OpenAPI UI](https://input-output-hk.github.io/mithril/openapi-ui/) allowing us to interact with the routes is accessible and updated by the CI 
+* An [OpenAPI UI](https://input-output-hk.github.io/mithril/openapi-ui/) allowing us to interact with the routes is accessible and updated by the CI
 * We will work on a basic REST server in Rust that implements this specification
 
 #### Repository reorganization
@@ -44,7 +44,7 @@ try to fix all links in the wiki at least
 
 * We need to conduct an external audit of the crypto library (it should take ~3 months)
 * The library will be published on [crates.io](https://crates.io) once it is open sourced
-* How to sign genesis Mithril certificate: 
+* How to sign genesis Mithril certificate:
   * we will use Cardano genesis private key to sign it for the mainnet (manually)
   * we will use test genesis keys published on the repository for the testnet
 
@@ -54,6 +54,14 @@ try to fix all links in the wiki at least
 * We can start working on a fake aggregator server that follows the OpenAPI specification
 * We have talked about the Project Charter page content (that will be completed soon)
 * The CI should be optimized/reorganized in order to better reflect the new structure of the repository and maybe operate faster
+
+#### End-to-End Test
+
+Starting to build an ETE test infrastructure based on the work we did for Hydra project
+* Moving `mithril-test-lab` to `mithril-monitor` package and adding a new `mithril-end-to-end` package to host the needed code for managing ETE test infra. Compilation of `zlib` dependency is failing due to missing `zlib-dev` deps -> adding it to `shell.nix`
+* Toplevel `mithril-test-lab` is now a `cabal.project` containing 2 packages: One for the monitor and one for the end-to-end test that will depend on cardano nodes et al.
+* Trying to get the dependencies right reusing Hydra's nix files so that we can benefit from iohk's nix caching too, which implies using `haskell.nix` :shrug:
+* Tried to remove use of hydra-cardano-api but getting the types right now becomes way too complicated, so I just added hydra-poc as a dependency for the moment
 
 ## 2022-03-30
 
@@ -67,8 +75,8 @@ try to fix all links in the wiki at least
 | Immutable Only | standard      | **41GB**        |  **25GB**  | ~47m |  ~45m  | ~25m |  ~18m |  ~420m
 | With Ledger State     | modified  | **43GB**        |  **26GB**  | ~47m |  ~45m  | ~25m |  ~18m |  ~65m
 
-> **Host**: x86 / +2 cores / +8GB RAM / +100GB HD 
-> **Network**: Download 150Mbps / Upload 75Mbps 
+> **Host**: x86 / +2 cores / +8GB RAM / +100GB HD
+> **Network**: Download 150Mbps / Upload 75Mbps
 > **Compression**: gzip
 
 * A [simple cli](https://github.com/input-output-hk/mithril/tree/main/mithril-proto/mithril-snapshotter-poc) has been developped in order to conduct the tests
