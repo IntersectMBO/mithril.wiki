@@ -79,6 +79,8 @@ Starting to build an ETE test infrastructure based on the work we did for Hydra 
 > **Network**: Download 150Mbps / Upload 75Mbps
 > **Compression**: gzip
 
+![Mithril Snapshot timings](./mithril-snapshot-timings.jpg)
+
 * A [simple cli](https://github.com/input-output-hk/mithril/tree/main/mithril-proto/mithril-snapshotter-poc) has been developped in order to conduct the tests
 
 * Here are the informations needed to create a working snapshot:
