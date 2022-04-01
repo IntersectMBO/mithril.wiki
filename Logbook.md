@@ -13,8 +13,21 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages (TBD).
 
+* [April 2022](#april-2022)
 * [March 2022](#march-2022)
 * [2021](#2021)
+
+# April 2022
+
+## 2022-04-01
+
+#### Mithril's fool day 😆
+
+* The network is now live on the mainnet 🚀  
+
+#### Wiki
+
+* The Project Charter page is now available [here](https://github.com/input-output-hk/mithril/wiki/Project-Charter) and opened to comments
 
 # March 2022
 
