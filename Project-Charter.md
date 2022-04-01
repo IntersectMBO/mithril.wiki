@@ -14,6 +14,10 @@ This file contains the **Mithril Project Charter**, including but not limited to
 >
 > It helps the team keep a clean and neat codebase and straightforward commits diffs
 
+## Haskell
+
+TBD
+
 # Git
 
 ## Commit message format
@@ -54,9 +58,20 @@ Here are the rules we tend to apply when using PR:
 
 5. Make sure the CI is all green 🟢 
 
-6. Ask for reviewers (caution, they may depend on the modified directories): 1 approval is the general rule, wait for 2 or more if the impact is high
+6. Ask for reviewers (caution, they may depend on the modified directories): **1** approval is the general rule, wait for **2** or more if the impact is high
 
 > Why
 >
-> Code reviews are important to share knowledge and to deliver better quality software!
+> Code reviews are important to share knowledge and to deliver better software quality!
+
+## List of Reviewers
+
+* `.github`: anyone
+* `demo`: anyone
+* `mithril-core`: @iquerejeta at least
+* `mithril-proto`: anyone
+* `mithril-test-lab`: 
+  * `mithril-monitor`: @m10f at least
+  * `other subfolders`: anyone
+
 
