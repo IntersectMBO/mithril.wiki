@@ -39,3 +39,24 @@ Here are seven rules for great git commit messages:
 > Git commit messages are our only source of why something was changed the way it was changed. So we better make the readable, concise and > detailed (when required).
 
 _Thanks to the Hydra team for these Git guidelines! [Hydra Wiki](https://github.com/input-output-hk/hydra-poc/wiki/Coding-Standards)_
+
+## Pull Request
+
+Here are the rules we tend to apply when using PR:
+
+1. Name your branches properly: for example `username/branch-that-does-something`
+
+2. Prefer PR over main branch commit (they are reserved for very low impact updates and should used with parcimony)
+
+3. Prefer **Rebase and Merge** than **Create a merge commit**
+
+4. Prefer multiple atomic commits (it will facilitate the reviews)
+
+5. Make sure the CI is all green 🟢 
+
+6. Ask for reviewers (caution, they may depend on the modified directories): 1 approval is the general rule, wait for 2 or more if the impact is high
+
+> Why
+>
+> Code reviews are important to share knowledge and to deliver better quality software!
+
