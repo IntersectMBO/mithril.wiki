@@ -38,7 +38,8 @@ try to fix all links in the wiki at least
 * We will make some tests with an uncompressed archive (and/or slice the archive in smaller chunks) in order to see if this can make the restoration faster
 * We will make a test to see what's happening when we restore a snapshot with only ledger state (last time it worked 1 out of 2 times)
 * The following diagram shows a breakdown of the timing for the snapshots creation/restoration on the mainnet:
-![snapshot-timing-breakdown-mainnet](https://user-images.githubusercontent.com/5566665/161109782-cf884a3b-d841-446d-a295-9fbd26e27e00.jpg)
+
+![Mithril Snapshot timings](./mithril-snapshot-timings.jpg)
 
 ##### Cryptography
 
@@ -78,8 +79,6 @@ Starting to build an ETE test infrastructure based on the work we did for Hydra 
 > **Host**: x86 / +2 cores / +8GB RAM / +100GB HD
 > **Network**: Download 150Mbps / Upload 75Mbps
 > **Compression**: gzip
-
-![Mithril Snapshot timings](./mithril-snapshot-timings.jpg)
 
 * A [simple cli](https://github.com/input-output-hk/mithril/tree/main/mithril-proto/mithril-snapshotter-poc) has been developped in order to conduct the tests
 
