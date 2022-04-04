@@ -8,7 +8,7 @@ This file contains the **Mithril Project Charter**, including but not limited to
 
 * Use [rustfmt](https://github.com/rust-lang/rustfmt) to format the code before submitting a commit.
 
-* This can be easily done on saving files in your IDE, such as in Visual Studio with the [Rust Extension](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust).
+* This can be easily done on saving files in your IDE, such as in Visual Studio Code with the [Rust Extension](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust).
 
 > Why
 >
