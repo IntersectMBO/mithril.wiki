@@ -19,6 +19,19 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-04
+
+#### On-boarding Denis on Mithril
+
+* Intros
+* Explanation of Mithril
+* Explanation of the POC and MVP architecture and scope
+* Demonstration of the cryptographic library
+* Plan next days/weeks
+  * Dig into repository codebase and documentation
+  * Development environment setup
+  * Setup of daily stand-up and added Denis to other meetings
+
 ## 2022-04-01
 
 #### Mithril's fool day 😆
