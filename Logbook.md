@@ -44,6 +44,24 @@ try to fix all links in the wiki at least
 
 * Question: Should we develop the ETE tester of the test lab in Rust instead of Haskell (for simplicity and maintainability)?
 
+#### How to produce snapshots
+
+* New tests have been run and it outcomes that they are ~2x faster than the previous ones:
+
+**Mainnet**
+| Data         | Node     | Full | Archive | Snapshot | Upload | Download | Restore | Startup
+|--------------|-----------|------------|------------|------------|------------|------------|------------|------------|
+| Immutable Only | standard      | **43GB**        |  **24GB**  | ~28m |  ~45m  | ~25m |  ~12m |  ~420m
+| With Ledger State     | modified  | **45GB**        |  **25GB**  | ~28m |  ~45m  | ~25m |  ~12m |  ~65m
+
+**Testnet**
+| Data         | Node     | Full | Archive | Snapshot | Upload | Download | Restore | Startup
+|--------------|-----------|------------|------------|------------|------------|------------|------------|------------|
+| Immutable Only | standard      | **9.5 GB**        |  **3.5 GB**  | ~7m |  ~5m  | ~3m |  ~2m |  ~130m
+| With Ledger State     | modified  | **10 GB**        |  **3.5 GB**   | ~7m |  ~5m  | ~3m |  ~2m |  ~6m
+
+> **Host**: x86 / +2 cores / +8GB RAM / +100GB HDD **Network**: Download 150Mbps / Upload 75Mbps **Compression**: gzip
+
 ## 2022-04-01
 
 #### Mithril's fool day 😆
