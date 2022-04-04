@@ -32,6 +32,11 @@ try to fix all links in the wiki at least
   * Development environment setup
   * Setup of daily stand-up and added Denis to other meetings
 
+#### Mithril Aggregator
+* First version of the server is pending review (in its fake version)
+* We need to enhance the tests and make sure the server implements correctly the OpenAPI specification
+* For these tests we are scouting some libraries and utilies: [OpenAPI Fuzzer crate](https://github.com/matusf/openapi-fuzzer) and/or [OpenAPI crate](https://github.com/softprops/openapi)
+
 ## 2022-04-01
 
 #### Mithril's fool day 😆
