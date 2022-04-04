@@ -35,10 +35,20 @@ try to fix all links in the wiki at least
 #### Mithril Aggregator
 
 * First version of the server is pending review (in its fake version)
-
 * We need to enhance the tests and make sure the server implements correctly the OpenAPI specification
-
 * For these tests we are scouting some libraries and utilies: [OpenAPI Fuzzer crate](https://github.com/matusf/openapi-fuzzer) and/or [OpenAPI crate](https://github.com/softprops/openapi)
+* We cannot use `openapi-fuzzer` as a lib so we try to get inspiration from it instead. Package [openapiv3](https://crates.io/crates/openapiv3) seems mature enough to be used to read the specification and use that to write simple tests to check output of various routes, and we can later generate arbitrary data to input.
+
+Created an `APISpec` structure that will help us define what we test and what to expect
+* We are trying to use [jsonschema](https://crates.io/crates/jsonschema) to check conformance of document against schema
+* https://tarquin-the-brave.github.io/blog/posts/rust-serde/ fiddling with serde between Yaml and Json as our spec is written in Yaml but `JSONSchema` requires a JSON `Value`
+
+Struggling with validating our dummy aggregator server against OpenApi specification using rust tooling, seems like jsonschema-rs does not work as easily as expected. Turns out things are more complicated than we would want: The OpenAPI specification is not really a proper JSONSchema, only some fragments of it are (eg. types in requests/responses) so we would need to find the correct part of the schema to check our code against.
+
+Possible options from there:
+* Stick to use openapi-fuzzer as an external binary, running basic integration tests against a running server. Should be fine at first but will quickly break as we flesh out the internals of the server and need to tighten what's valid input
+* Understand how jsonschema-rs library works and make sure we check requests against it
+* Use another tool like https://github.com/Rhosys/openapi-data-validator.js/blob/main/README.md. This one is in node so this would require us to run it as an integration test. Hydra uses a similar approach based on anothoer `jsonschema` executable in node.
 
 #### Test Lab
 
