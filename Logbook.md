@@ -19,6 +19,36 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-05
+
+#### Mithril session
+
+##### Mithril Aggregator
+
+* We have finally found a way to test that the actual implementation of the Mithril Aggregator is conform to the OpenAPI specification
+
+* We have worked in order to make the testing work for a `response` object and with explicit error messages when tests fail in rust tests
+
+* We are currently trying to implement the validation of the `requestBody` according to the specification
+
+* We have also discussed about the several layers of test and how to implement them:
+  * At a upper level, we'd like to have an integration (or several) that would: 
+    * test the global conformity of the aggregator server implementation to the specification
+    * use the specification as the source to generate tests: fuzzy tests and/or stress tests
+    * we still need to investigate and find the best tooling for this and work on a CI implementation
+  * At a lower level, in the Rust server, we will need to test that each route is correctly implemented in unit tests:
+    * use the actual implementation and test it to validate that it matches the specification
+    * each route should be tested for every possible response status code (this will be easier when mocks will be implemented)
+    * each of these tests must also validate the conformity of the request/response to the OpenAPI specification
+    * an other unit test should also check that all the routes implemented in the server match exactly all the routes defined in the specification (we still need to find a way to list all these routes on the server - we will investigate further [**warp**](https://docs.rs/warp/latest/warp/index.html) documentation) 
+
+##### Documentation
+* We have started to review the way the documentation is implemented on Hydra and the integration that is made with **Docusaurus** and the CI worklows
+
+* We will continue this investigation tomorrow
+
+* We will design a tree structure for the website that will be hosted on (https://mithril.network) and work on restructuring the `docs` folder of the repository
+
 ## 2022-04-04
 
 #### On-boarding Denis on Mithril
