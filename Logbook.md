@@ -39,6 +39,14 @@ try to fix all links in the wiki at least
 
 * Question: do we need to move the `openapi.yaml` file to the `mithril-network/mithril-aggregator` folder?
 
+##### Documentation
+
+* We have now a better understanding of how **Docusaurus** works
+
+* As a start, we will try to reproduce the [Hydra](https://hydra.family/) documentation website (when it applies)
+
+* We will update the docs directory structure and create _Under construction_ pages where it makes sense
+
 #### How to produce snapshots
 
 * Here is a new breakdown of the timings to produce/certify/restore snapshots on the mainnet:
