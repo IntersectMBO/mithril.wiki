@@ -19,6 +19,26 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-06
+
+#### Mithril session
+
+##### Mithril Aggregator
+
+* The OpenAPI specification validation unit tests in Rust are almost done
+
+* They allow to validate that the request and the response sent to the aggregator server are compliant with the specification (for the routes we decide to test)
+
+* There are a few modifications/upgrade under development that should be finalized shortly:
+  * Create a separate module for the `APISpec`
+  * Create a Docker image of the aggregator
+  * Create a workflow for the aggregator server in the CI
+  * Make some refinements on the specification (include `400` errors for `POST` method, and handle more precisely the size of the string params)
+
+* Next steps are to create an integration test for the server and optimize the tests code if necessary
+
+* Question: do we need to move the `openapi.yaml` file to the `mithril-network/mithril-aggregator` folder?
+
 ## 2022-04-05
 
 #### Mithril session
