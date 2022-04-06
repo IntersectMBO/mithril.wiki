@@ -39,6 +39,12 @@ try to fix all links in the wiki at least
 
 * Question: do we need to move the `openapi.yaml` file to the `mithril-network/mithril-aggregator` folder?
 
+#### How to produce snapshots
+
+* Here is a new breakdown of the timings to produce/certify/restore snapshots on the mainnet:
+![Mithril](https://user-images.githubusercontent.com/5566665/162020913-1d8a10c3-8392-456f-a6e0-f99395bbcf4a.jpg)
+
+
 ## 2022-04-05
 
 #### Mithril session
