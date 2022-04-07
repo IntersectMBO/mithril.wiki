@@ -53,7 +53,8 @@ try to fix all links in the wiki at least
 #### How to produce snapshots
 
 * Here is a new breakdown of the timings to produce/certify/restore snapshots on the mainnet:
-![Mithril](https://user-images.githubusercontent.com/5566665/162020913-1d8a10c3-8392-456f-a6e0-f99395bbcf4a.jpg)
+
+![Mithril](https://user-images.githubusercontent.com/5566665/162155916-cd14d764-5005-4fc1-9e50-21c79b3f1dc5.jpg)
 
 
 ## 2022-04-05
