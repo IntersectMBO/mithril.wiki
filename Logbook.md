@@ -19,11 +19,22 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-07
+
+#### Mithril session
+
+* We have created the tickets/tasks on the project Kanban board following the sprint planning that took place yesterday
+
+* In order to facilitate the pairing sessions, we will setup _Live Sharing_ on VS Code next week
+
+* Question: Do we move the `openapi.yaml` file from the root to the `mithril-network/mithril-aggregator` folder? 
+
+
 ## 2022-04-06
 
 #### Mithril session
 
-#### Demo
+##### Demo
 
 * We have talked about the sprint demo and reviewed the demo path
 
@@ -34,14 +45,14 @@ try to fix all links in the wiki at least
   * How long does it take to verify the certificate chain? (This could be done in parallel of the snapshot download/uncompress to avoid further delays)
   * How do we handle the discovery of the aggregators? (This could be done on-chain. We will need to investigate this later)
 
-#### How to produce deterministic ledger state
+##### How to produce deterministic ledger state
 
 * It appears that the tool [**db-analyser**](https://github.com/input-output-hk/ouroboros-network/tree/master/ouroboros-consensus-cardano/tools/db-analyser) provides a good way to create deterministic snapshots of the ledger state:
   * It will be much easier to use than modifying the Cardano Node snapshot policy
   * We will investigate further in that direction
   * We need to check if we can rely on the slot number or the block number to produce consistent snapshots
 
-#### Documentation / Open sourcing
+##### Documentation / Open sourcing
 
 * We have worked on the documentation and reviewed the first version of the docusaurus website
 
@@ -49,7 +60,7 @@ try to fix all links in the wiki at least
 
 * A session with the communication department will be setup to review the documentation and prepare open sourcing
 
-#### CI
+##### CI / Docker registry
 
 * A new CI workflow has been released that better separates the steps of the process
 
