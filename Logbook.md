@@ -23,6 +23,17 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We talked about the sprint demo and reviewed the demo path
+
+* It appears that the tool [**db-analyser**](https://github.com/input-output-hk/ouroboros-network/tree/master/ouroboros-consensus-cardano/tools/db-analyser) provides a good way to create deterministic snapshots of the ledger state:
+  * It will be much easier to use than modifying the Cardano Node snapshot policy
+  * We will investigate further in that direction
+  * We need to check if we can rely on the slot number or the block number to produce consistent snapshots
+
+## 2022-04-06
+
+#### Mithril session
+
 ##### Mithril Aggregator
 
 * The OpenAPI specification validation unit tests in Rust are almost done
