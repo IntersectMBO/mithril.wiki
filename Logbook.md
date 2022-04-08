@@ -23,12 +23,27 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+#### Demo preparation
+
 * We talked about the sprint demo and reviewed the demo path
+
+#### How to produce deterministic ledger state
 
 * It appears that the tool [**db-analyser**](https://github.com/input-output-hk/ouroboros-network/tree/master/ouroboros-consensus-cardano/tools/db-analyser) provides a good way to create deterministic snapshots of the ledger state:
   * It will be much easier to use than modifying the Cardano Node snapshot policy
   * We will investigate further in that direction
   * We need to check if we can rely on the slot number or the block number to produce consistent snapshots
+
+#### Documentation / Open sourcing
+
+* We have worked on the documentation and reviewed the first version of the docusaurus website
+
+* We still need to define precisely the final documentation structure
+
+* A session with the communication department will be setup to review the documentation and prepare open sourcing
+
+
+
 
 ## 2022-04-06
 
