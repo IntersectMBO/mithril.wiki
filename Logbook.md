@@ -23,9 +23,16 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-#### Demo preparation
+#### Demo
 
-* We talked about the sprint demo and reviewed the demo path
+* We have talked about the sprint demo and reviewed the demo path
+
+* Questions asked during the demo:
+  * Can we cache the digest computation on the signer side? (Yes, good idea. It will lower the load on the signer side)
+  * Can we pipeline the download and the decompression of the snapshot? (Yes, good idea. We can do that as an optimization later)
+  * What happens with the Genesis certificate when the Genesis keys of the node are updated? (We need to investigate this)
+  * How long does it take to verify the certificate chain? (This could be done in parallel of the snapshot download/uncompress to avoid further delays)
+  * How do we handle the discovery of the aggregators? (This could be done on-chain. We will need to investigate this later)
 
 #### How to produce deterministic ledger state
 
@@ -42,7 +49,13 @@ try to fix all links in the wiki at least
 
 * A session with the communication department will be setup to review the documentation and prepare open sourcing
 
+#### CI
 
+* A new CI workflow has been released that better separates the steps of the process
+
+* We still struggle to get access to the Docker registry. IT department is working on it
+
+* Question: How can we get delete previously created packages? (`mithril` package now and `mithril-node-poc` later)
 
 
 ## 2022-04-06
