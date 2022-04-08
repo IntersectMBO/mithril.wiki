@@ -29,6 +29,8 @@ try to fix all links in the wiki at least
 
 * Question: Do we move the `openapi.yaml` file from the root to the `mithril-network/mithril-aggregator` folder? 
 
+* Question: In order to have as fast as possible CI workflows completion, what are the best parallelization/caching strategies of the jobs?
+
 
 ## 2022-04-06
 
