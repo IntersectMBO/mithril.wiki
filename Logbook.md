@@ -19,6 +19,22 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-12
+
+#### Mithril session
+
+* The aggregator has a few issues and fixes/optimizations that will be done in [#109](https://github.com/input-output-hk/mithril/issues/109)
+
+* We have worked on the CI pipeline architecture in order to get a clear view of it
+
+* Question: Do we need to do the end to end testing on the executable files or the Docker images?
+
+* In any case, we should publish the executable files and make them available on Github (Linux only, except for the Mithril Signer that needs to be on macOS, Linux and Windows)
+
+#### Galois meeting
+
+* The previous certificate hash is missing from the `/certificate-pending` route. We will add it asap.
+
 ## 2022-04-11
 
 #### Mithril session
