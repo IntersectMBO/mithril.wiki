@@ -34,12 +34,13 @@ try to fix all links in the wiki at least
 
 * We have decided to work with the executable files at first, and then with Docker. We may need to change the way the Docker images are built and embed the previously built executable file.
 
-* We have successfully created a first ETE test scenario where we check that a freshly started aggregator effectively produces a snapshot and makes it available at its `/snapshots` route in `assertClientCanVerifySnapshot`. It will not working with the current aggregator implementation until the number of fake snasphots displayed is reduced to **1**
+* We have successfully created a first ETE test scenario where we check that a freshly started aggregator effectively produces a snapshot and makes it available at its `/snapshots` route in `assertClientCanVerifySnapshot`. It will not work with the current aggregator implementation until the number of fake snasphots displayed is reduced to **1**
 
 
 #### Galois meeting
 
 * The previous certificate hash is missing from the `/certificate-pending` route. An issue has been created for this task: [#112](https://github.com/input-output-hk/mithril/issues/112)
+
 
 ## 2022-04-11
 
