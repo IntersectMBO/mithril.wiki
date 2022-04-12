@@ -27,13 +27,19 @@ try to fix all links in the wiki at least
 
 * We have worked on the CI pipeline architecture in order to get a clear view of it
 
+
+* We should publish the executable files and make them available on Github (Linux only, except for the Mithril Client that needs to be on macOS, Linux and Windows)
+
 * Question: Do we need to do the end to end testing on the executable files or the Docker images?
 
-* In any case, we should publish the executable files and make them available on Github (Linux only, except for the Mithril Signer that needs to be on macOS, Linux and Windows)
+* We have decided to work with the executable files at first, and then with Docker. We may need to change the way the Docker images are built and embed the previously built executable file.
+
+* We have successfully created a first ETE test scenario where we check that a freshly started aggregator effectively produces a snapshot and makes it available at its `/snapshots` route in `assertClientCanVerifySnapshot`. It will not working with the current aggregator implementation until the number of fake snasphots displayed is reduced to **1**
+
 
 #### Galois meeting
 
-* The previous certificate hash is missing from the `/certificate-pending` route. We will add it asap.
+* The previous certificate hash is missing from the `/certificate-pending` route. An issue has been created for this task: [#112](https://github.com/input-output-hk/mithril/issues/112)
 
 ## 2022-04-11
 
