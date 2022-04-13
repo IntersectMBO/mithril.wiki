@@ -39,6 +39,12 @@ try to fix all links in the wiki at least
 
 #### Galois meeting
 
+* We had a fruitful discussion detailing the state machine view of the signer's _registration_ process that will be formalised in the monitor framework.
+* The signer should be essentially stateless regarding the certificates, and retrieve all data from the aggregator, eg. pending certificate and certificates chain. If there are multiple aggregators it becomes possible to have multiple chains, which is probably not a big deal but could become quite messy
+* Aggregators are essentially infrastructure provider: They setup some infrastructure to efficiently distribute snapshots and they have an incentive to provide as up-to-date as possible snapshots to their "Customers"
+* In the long run, both signers and aggregators could use the blockchain itself as a communication medium in order to synchronise and ensure consensus over the certificates chain: The tip of the certificate could be part of a UTxO locked by a script enforcing single chain production, possibly with time bounds in order to prevent arbitrary locking of the certificate chain and thus DoS?
+  * The amount of transactions involved is not huge: 1000-2000 signatures + 1 aggregation per epoch (5 days) would be enough but this implies signers and aggregators spend money for posting the txs
+  * The problem of rewarding mithril network is still open
 * The previous certificate hash is missing from the `/certificate-pending` route. An issue has been created for this task: [#112](https://github.com/input-output-hk/mithril/issues/112)
 
 
@@ -72,7 +78,7 @@ try to fix all links in the wiki at least
 
 * In order to facilitate the pairing sessions, we will setup _Live Sharing_ on VS Code next week
 
-* Question: Do we move the `openapi.yaml` file from the root to the `mithril-network/mithril-aggregator` folder? 
+* Question: Do we move the `openapi.yaml` file from the root to the `mithril-network/mithril-aggregator` folder?
 
 * Question: In order to have as fast as possible CI workflows completion, what are the best parallelization/caching strategies of the jobs?
 
