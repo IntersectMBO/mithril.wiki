@@ -34,9 +34,9 @@ try to fix all links in the wiki at least
 
 * We worked on a Feature Map for the increments of the components of the Mithril network
 
-* We have reviewed the graceful shutdown fix for the Mithril Aggregator [PR #116](https://github.com/input-output-hk/mithril/pull/116)
+* We have reviewed the graceful shutdown fix for the Mithril Aggregator [#116](https://github.com/input-output-hk/mithril/pull/116)
 
-* We have also reviewed the code of the Mithril Client [PR #110](https://github.com/input-output-hk/mithril/pull/110)
+* We have also reviewed the code of the Mithril Client [#110](https://github.com/input-output-hk/mithril/pull/110)
 
 * We had some thoughts on how to produce snapshots and use the remote storage as a database at first and have the Mithril Aggregator make this information available through its API
 
