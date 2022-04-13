@@ -133,7 +133,7 @@ try to fix all links in the wiki at least
   * Make some refinements on the specification (include `400` errors for `POST` method, and handle more precisely the size of the string params)
 
 * Next steps are:
-    * create an integration test for the server 
+    * create an integration test for the server
     * implement the server in the ETE test lab
     * optimize the tests code if necessary
 
@@ -167,7 +167,7 @@ try to fix all links in the wiki at least
 * We are currently trying to implement the validation of the `requestBody` according to the specification
 
 * We have also discussed about the several layers of test and how to implement them:
-  * At a upper level, we'd like to have an integration (or several) that would: 
+  * At a upper level, we'd like to have an integration (or several) that would:
     * test the global conformity of the aggregator server implementation to the specification
     * use the specification as the source to generate tests: fuzzy tests and/or stress tests
     * we still need to investigate and find the best tooling for this and work on a CI implementation
@@ -175,14 +175,27 @@ try to fix all links in the wiki at least
     * use the actual implementation and test it to validate that it matches the specification
     * each route should be tested for every possible response status code (this will be easier when mocks will be implemented)
     * each of these tests must also validate the conformity of the request/response to the OpenAPI specification
-    * an other unit test should also check that all the routes implemented in the server match exactly all the routes defined in the specification (we still need to find a way to list all these routes on the server - we will investigate further [**warp**](https://docs.rs/warp/latest/warp/index.html) documentation) 
+    * an other unit test should also check that all the routes implemented in the server match exactly all the routes defined in the specification (we still need to find a way to list all these routes on the server - we will investigate further [**warp**](https://docs.rs/warp/latest/warp/index.html) documentation)
+
+Some more tools that could be useful for testing/checking REST APIs:
+* https://github.com/s-panferov/valico
+* There's a Rust implementation of Pact CDCT tool: https://github.com/pact-foundation/pact-reference/tree/master/rust
+* https://github.com/apiaryio/dredd/ also provides a mechanism for "hooks" implemented in Rust
+* [Pact](https://docs.pact.io/) general approach seems to make sense in the long run but might be cumbersome to setup
 
 ##### Documentation
+
 * We have started to review the way the documentation is implemented on Hydra and the integration that is made with **Docusaurus** and the CI worklows
 
 * We will continue this investigation tomorrow
 
 * We will design a tree structure for the website that will be hosted on (https://mithril.network) and work on restructuring the `docs` folder of the repository
+
+#### Snapshot Generation
+
+Working on snapshot generation in the cardano-node, adding parameter to be able to generate snapshot every X blocks. Not sure how to test this though, as the test infrastructure of consensus is quite hard to grok
+
+I was unable to build cardano-node using `nix-shell -A dev` nor `nix develop` as instructed in build instructions, but managed to build it installing the needed OS dependencies (forked libsodium and libsecp256k essentially). Adding the ouroboros-network packages as local packages in cardano-node's `cabal.project` enables incremental build whereby changes to the former entail rebuild of the later.
 
 ## 2022-04-04
 
