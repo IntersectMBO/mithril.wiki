@@ -38,6 +38,8 @@ try to fix all links in the wiki at least
 
 * We have also reviewed the code of the Mithril Client [PR #110](https://github.com/input-output-hk/mithril/pull/110)
 
+* We had some thoughts on how to produce snapshots and use the remote storage as a database at first and have the Mithril Aggregator make this information available through its API
+
 ## 2022-04-12
 
 #### Mithril session
