@@ -19,6 +19,21 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-13
+
+#### Mithril session
+
+* We talked about the questions raised by Inigo about yesterday's meeting with Galois. A Q&A meeting session will be organized in that matter
+
+* The documentation job needs to be changed. This will be done in [#104](https://github.com/input-output-hk/mithril/issues/114)
+  * The documentation should be produced in the builds jobs (for more efficiency)
+  * Artifacts (such as compressed archive of the generated files) should be uploaded as artifacts
+  * The documentation job should use the previously produced artifacts to prepare the new release of the documentation website
+
+* We decided not to use jobs templates for now in the CI jobs definition
+
+* We worked on a Feature Map for the increments of the components of the Mithril network
+
 ## 2022-04-12
 
 #### Mithril session
