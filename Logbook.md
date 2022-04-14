@@ -19,6 +19,20 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-14
+
+#### Mithril session
+
+* We have paired in order to fix multiple issues:
+  * The branch of the _Init Mithril Client_ was corrupted after a conflict resolution [#110](https://github.com/input-output-hk/mithril/pull/110)
+  * After merging the PR, we found out that the documentation workflow of the CI did not work. It was due to publishing build artifacts from the `cargo doc` processes to the `gh-pages` branch which reached its limit of 50MB. The fix was published in [#118](https://github.com/input-output-hk/mithril/pull/118)
+
+* We had talks about what is the best way to deploy the Mithril Aggregator server to public cloud:
+  * Several solutions were investigated (Kubernetes, Custom deployment Terraform, Google Cloud Run, ...)
+  * As we need to embed a Cardano Node with the Aggregator that has access to its local storage, we decided to start with a Terraform deployment of a Docker Compose setup
+  * This hosting setup will also allow us to produce easily and regularly snapshot archives (scheduled by a cron)
+  * At each merge of the `main` branch a workflow will trigger a deployment of the latest Docker image to the cloud
+
 ## 2022-04-13
 
 #### Mithril session
