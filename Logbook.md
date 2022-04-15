@@ -23,9 +23,11 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* There is an issue with the Docker images build pipelines that are not very reliable. After investigation, it appears that they should be fixed/enhanced. We have created an issue for this [#121](https://github.com/input-output-hk/mithril/issues/121) that we will tackle shortly
+* There is an issue with the Docker images build pipelines that are not very reliable. After investigation, it appears that they should be fixed/enhanced. We have created an issue for this [#121](https://github.com/input-output-hk/mithril/issues/121) that has been fixed. The problem was apparently due to not using the latest version of the github actions.
 
-* As the snapshot creation and storage on Google Cloud is now alive, we have created a task to implement a `SnapshotStore` in the Mithril Aggregator [#120](https://github.com/input-output-hk/mithril/issues/121). A pairing session is scheduled today for this task.
+* As the snapshot creation and storage on Google Cloud is now alive, we have created a task to implement a `SnapshotStore` in the Mithril Aggregator [#120](https://github.com/input-output-hk/mithril/issues/121)
+
+* A pairing session was done to work on this task and we achieved to retrieve the list of remote snapshots from the aggregator :tada:. The corresponding PR is [#123](https://github.com/input-output-hk/mithril/pull/123)
 
 ## 2022-04-14
 
