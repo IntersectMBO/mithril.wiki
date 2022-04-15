@@ -19,6 +19,14 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-15
+
+#### Mithril session
+
+* There is an issue with the Docker images build pipelines that are not very reliable. After investigation, it appears that they should be fixed/enhanced. We have created an issue for this [#121](https://github.com/input-output-hk/mithril/issues/121) that we will tackle shortly
+
+* As the snapshot creation and storage on Google Cloud is now alive, we have created a task to implement a `SnapshotStore` in the Mithril Aggregator [#120](https://github.com/input-output-hk/mithril/issues/121). A pairing session is scheduled today for this task.
+
 ## 2022-04-14
 
 #### Mithril session
