@@ -23,6 +23,13 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We have paired on many PRs in order to be ready for a end to end demo at the end of the sprint:
+  * Reviewing/finalizing the `SnapshotStorer` implementation of the aggregator
+  * Reviewing the `Snapshotter` implementation of the aggregator and the Terraform deployment to Google Cloud
+  * Reviewing/finalizing the `Unpack` snapshot archive implementation of the client
+
+* We have also talked about how to showcase the e2e demo
+
 ## 2022-04-15
 
 #### Mithril session
