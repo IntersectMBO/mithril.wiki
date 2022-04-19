@@ -28,7 +28,14 @@ try to fix all links in the wiki at least
   * Reviewing the `Snapshotter` implementation of the aggregator and the Terraform deployment to Google Cloud
   * Reviewing/finalizing the `Unpack` snapshot archive implementation of the client
 
-* We have also talked about how to showcase the e2e demo
+* We have also talked about how to showcase the e2e demo (given the delays needed to download & restore for the `testnet`)
+
+* During the reviews we talked about architectural question that arose during the latest developments:
+  * Which pattern(s) to adopt to handle best errors?
+  * Which implementation(s) to use for a clean architecture?
+  * How to keep code readable, concise and not too complex?
+
+* In order to keep track of these decisions, we will add an ADR topic to the documentation website that will help us keep track of them [#128](https://github.com/input-output-hk/mithril/issues/128) 
 
 ## 2022-04-15
 
