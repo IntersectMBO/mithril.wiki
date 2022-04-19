@@ -37,7 +37,7 @@ try to fix all links in the wiki at least
 
 * In order to keep track of these decisions, we will add an ADR topic to the documentation website that will help us keep track of them [#128](https://github.com/input-output-hk/mithril/issues/128) 
 
-* As it is not necessary at the moment, and as it adds complexity in the CI pipelines, we will remove the triggering of the CI for PR [#121](https://github.com/input-output-hk/mithril/issues/121)
+* As it is not necessary at the moment, and as it adds complexity in the CI pipelines, we will remove the triggering of the CI for PRs [#121](https://github.com/input-output-hk/mithril/issues/121)
 
 ## 2022-04-15
 
