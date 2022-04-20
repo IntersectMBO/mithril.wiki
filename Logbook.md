@@ -19,6 +19,50 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-20
+
+#### Mithril session
+
+* All the PRs have been merged and we are now able to make a full end to end demo from snapshot creation to restoration of a Cardano Node with a cloud hosted aggregator :nerd_face: 
+
+* Here is the path for the sprint demo:
+```
+## Download source
+git clone https://github.com/input-output-hk/mithril.git
+
+## Go to Mithril Client directory
+cd mithril/mithril-network/mithril-client
+
+## Build Mithril Client
+make build
+
+## Get Latest Snapshot Digest
+LATEST_DIGEST=$(curl -s https://storage.googleapis.com/cardano-testnet/snapshots.json | jq -r '.[0].digest')
+
+## List Snapshots
+./mithril-client -c ./config/testnet.json list
+
+## Show Latest Snapshot
+./mithril-client -c ./config/testnet.json show $LATEST_DIGEST
+
+## Download Latest Snapshot
+./mithril-client -c ./config/testnet.json download $LATEST_DIGEST
+
+## Explore Data Folder
+tree -h ./data
+
+## Restore Latest Snapshot
+./mithril-client -c ./config/testnet.json restore $LATEST_DIGEST
+
+## Explore Data Folder
+tree -h ./data
+
+## Launch a Cardano Node
+docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind,source="$(pwd)/data/testnet/$LATEST_DIGEST/db",target=/data/db/ -e NETWORK=testnet inputoutput/cardano-node
+```
+
+
+
 ## 2022-04-19
 
 #### Mithril session
