@@ -61,6 +61,10 @@ tree -h ./data
 docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind,source="$(pwd)/data/testnet/$LATEST_DIGEST/db",target=/data/db/ -e NETWORK=testnet inputoutput/cardano-node
 ```
 
+* We have a few _cache_ issues with the snapshot manifest file that is stored on Google Cloud which we will try to fix asap
+
+* We have talked about the aggregator REST API optimizations that we could do with a more _resources_ oriented interface 
+
 ## 2022-04-19
 
 #### Mithril session
