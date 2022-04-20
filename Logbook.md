@@ -37,7 +37,7 @@ cd mithril/mithril-network/mithril-client
 make build
 
 ## Get Latest Snapshot Digest
-LATEST_DIGEST=$(curl -s https://storage.googleapis.com/cardano-testnet/snapshots.json | jq -r '.[0].digest')
+LATEST_DIGEST=$(curl -s http://aggregator.api.mithril.network/aggregator/snapshots | jq -r '.[0].digest')
 
 ## List Snapshots
 ./mithril-client -c ./config/testnet.json list
@@ -61,8 +61,6 @@ tree -h ./data
 docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind,source="$(pwd)/data/testnet/$LATEST_DIGEST/db",target=/data/db/ -e NETWORK=testnet inputoutput/cardano-node
 ```
 
-
-
 ## 2022-04-19
 
 #### Mithril session
@@ -82,6 +80,8 @@ docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind
 * In order to keep track of these decisions, we will add an ADR topic to the documentation website that will help us keep track of them [#128](https://github.com/input-output-hk/mithril/issues/128) 
 
 * As it is not necessary at the moment, and as it adds complexity in the CI pipelines, we will remove the triggering of the CI for PRs [#121](https://github.com/input-output-hk/mithril/issues/121)
+
+* We have also talked about separating the `Aggregator` component from the `Snapshotter` component, which would be only responsible of creating the archive of the snapshot and serving/uploading it
 
 ## 2022-04-15
 
