@@ -37,6 +37,7 @@ try to fix all links in the wiki at least
 * A test will be conducted during next sprint in order to understand if the digest could be computed only from the immutables:
   * What happens if the ledger state distributed with the snapshot is tampered (but the immutables are genuine)?
   * Try to restore a Cardano node with a _past_ or _future_ ledger state
+  * Issue created to for this test [#137](https://github.com/input-output-hk/mithril/issues/137)
 
 * Next week Mithril sessions will be used to talk about:
   * Optimization of the aggregator REST API
