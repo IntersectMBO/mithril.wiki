@@ -19,6 +19,14 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-21
+
+#### Mithril session
+
+* We have paired on improving the dependency manager in the aggregator [#131](https://github.com/input-output-hk/mithril/pull/131):
+  * We added the snapshot storer as a new dependency
+  * We improved the API Spec in order to better handle `default` status code
+
 ## 2022-04-20
 
 #### Mithril session
