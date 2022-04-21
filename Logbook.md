@@ -23,7 +23,7 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* All the PRs have been merged and we are now able to make a full end to end demo from snapshot creation to restoration of a Cardano Node with a cloud hosted aggregator :nerd_face: 
+* All the PRs have been merged and we are now able to make a full end to end demo from snapshot creation to restoration of a Cardano Node with a cloud hosted aggregator :nerd_face:
 
 * Here is the path for the sprint demo:
 ```
@@ -63,7 +63,15 @@ docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind
 
 * We have a few _cache_ issues with the snapshot manifest file that is stored on Google Cloud which we will try to fix asap
 
-* We have talked about the aggregator REST API optimizations that we could do with a more _resources_ oriented interface 
+* We have talked about the aggregator REST API optimizations that we could do with a more _resources_ oriented interface
+
+#### Speed-up CI
+
+* CI takes way too much time, eg. > 20 minutes
+* Reduced full execution time to 10-12 minutes by:
+  * Moving mithril-core test execution to a different job so that `docker-mithril-aggregator` and `docker-mithril-client` do not depend on it
+  * Reuse executables produced by `build-mithril-aggregator` and `-client` jobs in the `docker-xxx` steps as they are binary compatible and it's pointless to do a rebuild that takes several minutes
+* Initially made `terraform` step only depend on `docker-xx` jobs but then added a dependency on tests, which might or might not be a good idea
 
 ## 2022-04-19
 
@@ -81,11 +89,64 @@ docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind
   * Which implementation(s) to use for a clean architecture?
   * How to keep code readable, concise and not too complex?
 
-* In order to keep track of these decisions, we will add an ADR topic to the documentation website that will help us keep track of them [#128](https://github.com/input-output-hk/mithril/issues/128) 
+* In order to keep track of these decisions, we will add an ADR topic to the documentation website that will help us keep track of them [#128](https://github.com/input-output-hk/mithril/issues/128)
 
 * As it is not necessary at the moment, and as it adds complexity in the CI pipelines, we will remove the triggering of the CI for PRs [#121](https://github.com/input-output-hk/mithril/issues/121)
 
 * We have also talked about separating the `Aggregator` component from the `Snapshotter` component, which would be only responsible of creating the archive of the snapshot and serving/uploading it
+
+#### Aggregator service
+
+* Provide a Cloud DNS configuration for aggregator service. It can now be accessed at http://aggregator.api.mithril.network/
+* This required setting up a zone managed by cloud DNS and update the NS entries in the `mithril.network` DNS zone definition
+* Had a look at configuring a HTTPS load balancer to "guard" access to the mithril aggregator service
+
+## 2022-04-18
+
+#### Run snapshotter w/in aggregator service
+
+Goal is to automate the snapshotting process, emulating what the aggregator should be doing when it receives enough aggregated signatures, and upload the corresponding archives to a publicly available Gcloud storage bucket that will allow mithril-client to retrieve, verify and use them to bootstrap a cardano-node.
+
+* Initially thought I would use a simple `cron`-based process running the `mithril-snapshotter-poc` scripts. Trying to write some simple code in the `aggregator` that invokes `mithril-snapshot.sh` script to build an archive and then uploads the archive to gcloud storage. This won't work though as the container running the `mithril-aggregator` does not have much installed and thus cannot simply run the script. The simplest solution right now seems to rely on an external (cron driven) script that will do the necessary magic, perhaps based on some magic file that when present triggers the snapshot build and upload?
+* Then decided to rewrite the scripts in Rust and run a dedicated thread alongside the `mithril-aggregator` server
+  * We will need to be able to do it anyway, both for signing and aggregating, so better learn early how this works in Rust
+* `snapshotter.rs` runs in a separate thread alongside the main server, needed to create a `Stopper` structure that can be used to stop the thread passing it a poison pill. Assembling the various pieces in Rust:
+  * There is a crate for interacting with gcloud storage: https://docs.rs/cloud-storage/latest/cloud_storage/. There's a way to stream the file content: https://docs.rs/cloud-storage/latest/cloud_storage/client/struct.ObjectClient.html#method.create_streamed
+  * Rust for compressing a directory to an archive: https://rust-lang-nursery.github.io/rust-cookbook/compression/tar.html#compress-a-directory-into-tarball
+  * This SO answer explains how to compute sha256 of a file in rust: https://stackoverflow.com/a/69790544/137871
+  * Then listing all files in a direcotry: https://natclark.com/tutorials/rust-list-all-files/#listing-files-but-not-folders
+* Archive generation is somewhat tricky, the example above does not highlight the fact one needs to call `finish()` or `into_inner()` on the archive to ensure everything's flushed, which took me quite a while to get right. Also took me a while to compute correctly the size of the file...
+* Uploading the file to gcloud storage was also somewhat involved:
+  * Need to pass an environment variable contianing the credentials correctly formatted
+  * Then struggled to find how to stream a file so that we don't load the full 10+ GB of the archive into RAM before sending it to storage, turns out it relies `tokio::fs` module and `tokio-utils` crate but it's only two lines
+* the whole upload process is fully `async` based but the toplevel thread isn't: I had to pass down a `tokio::Runtime` to be able to `block_on` the result of the async tasks, which does not seem quite right
+
+## 2022-04-16
+
+#### Deploy mithril aggregator service
+
+* Create `mithril-network/mithril-infra` [terraform](https://terraform.io) project to host configuration of mithril aggregator stack
+  * A virtual machine with a static address
+  * Running a docker-compose stack with a cardano-node (testnet) and a mithril-aggregator process
+* Added `terraform` step in CI to automate deployment: `terraform apply` is run when pushing to `main` branch
+* Configure secrets in github for `GOOGLE_APPLICATION_CREDENTIALS_JSON` containing service account's key that will be passed to the mithril-aggregator for uploading snapshots, and `GCLOUD_SECRET_KEY` to be used by the GitHub action running terraform
+  * Struggled to get escaping right both when passing the arguments to the github action's steps and to the terraform process
+  * In github Yaml, enclose the reference to the variable's content in _single quotes_: the variables are interpolated before being passed to the shell and their content is thus not interpreted
+    ```
+    terraform apply -auto-approve  -var "image_id=${{ env.BRANCH_NAME }}-${{ steps.slug.outputs.sha8 }}" \
+       -var 'private_key=${{ env.GCLOUD_PRIVATE_KEY }}' \
+       -var 'google_application_credentials_json=${{ env.GOOGLE_CREDENTIALS }}'
+    ```
+  * Same goes for the terraform configuration file:
+    ```
+    provisioner "remote-exec" {
+      inline = [
+        "IMAGE_ID=${var.image_id} GOOGLE_APPLICATION_CREDENTIALS_JSON='${var.google_application_credentials_json}' docker-compose -f /home/curry/docker-compose.yaml up -d"
+      ]
+    }
+    ```
+  * The `GCLOUD_SECRET_KEY` contains the secret key associated with a public key stored in `ssh_keys` file that can be used by the terraform process to ssh into the VM, it's a RSA private in ascii armor format, _including_ the newlines. I tried to remove or replace the newlines and it did not work, it seems the single quote escaping is just fine with newlines
+  * The `GOOGLE_APPLICATION_CREDENTIALS_JSON` contains JSON key for service account, with newlines _removed_
 
 ## 2022-04-15
 
