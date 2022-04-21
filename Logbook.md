@@ -34,6 +34,15 @@ try to fix all links in the wiki at least
 
 * The aggregator snapshotter has been slightly modified in order to produce snapshots at startup (so that CD redeployment does not cancel  them)
 
+* A test will be conducted during next sprint in order to understand if the digest could be computed only from the immutables:
+  * What happens if the ledger state distributed with the snapshot is tampered (but the immutables are genuine)?
+  * Try to restore a Cardano node with a _past_ or _future_ ledger state
+
+* Next week Mithril sessions will be used to talk about:
+  * Optimization of the aggregator REST API
+  * ADRs definition [#128](https://github.com/input-output-hk/mithril/issues/128)
+  * Error typology to put in place (codes, meaning, ...)
+
 ## 2022-04-20
 
 #### Mithril session
