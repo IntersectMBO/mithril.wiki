@@ -120,6 +120,18 @@ Goal is to automate the snapshotting process, emulating what the aggregator shou
   * Need to pass an environment variable contianing the credentials correctly formatted
   * Then struggled to find how to stream a file so that we don't load the full 10+ GB of the archive into RAM before sending it to storage, turns out it relies `tokio::fs` module and `tokio-utils` crate but it's only two lines
 * the whole upload process is fully `async` based but the toplevel thread isn't: I had to pass down a `tokio::Runtime` to be able to `block_on` the result of the async tasks, which does not seem quite right
+Should probably use tokio spawn to fork the snapshotter thread instead of fiddling with Runtime::new and the likeâ€¦
+* Struggling to get snapshotter to work w/in docker, turnaround time is a PITA to work with as every docker build takes ages. Found [this trick](https://blog.mgattozzi.dev/caching-rust-docker-builds/) to speed things up by caching dependencies.
+* The snapshotter works within the container but fails to write the archive because access is denied. The problem is that the executable runs with a local user appuser which does not have rights to write to its current directory /app. Changing the directory's ownership within the build should be fine though:
+  ```
+  WORKDIR /app/
+  RUN chown -R appuser /app/
+  ```
+
+  Tried to use volumes but it did not work either as volumes are created as the user running the docker container which by default is root
+* Archive creation is now working in the container but it seems the container crashes when it tries to upload the file. Some testing inside the container shows that the executable segfaults when it tries to connect to gcloud which points at issues with system-level dependencies, eg. crypto or tls libraries in alpine.
+* Replaced the based docker images to be `debian:buster-slim`, and same for builder image (`rust:1.60` which is debian-based)
+
 
 ## 2022-04-16
 
