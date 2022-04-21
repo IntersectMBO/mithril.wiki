@@ -26,6 +26,13 @@ try to fix all links in the wiki at least
 * We have paired on improving the dependency manager in the aggregator [#131](https://github.com/input-output-hk/mithril/pull/131):
   * We added a `SnapshotStoreHTTPClient` (an implementation of a `SnapshotStorer`) as a new dependency
   * We improved the API Spec in order to better handle `default` status code
+  * We have implemented a `with_snapshot_storer` used by the handlers of the http server
+  * The configuration implemented relies only on a config file, which is a problem with the test lab for example
+  * In order to fix this issue, we will implement the [config crate](https://crates.io/crates/config) so that we can easily substitute file configuration with env var configuration
+
+* The legacy POC Node has been removed from the CI (the associated Docker registry should be erased)
+
+* The aggregator snapshotter has been slightly modified in order to produce snapshots at startup (so that CD redeployment does not cancel  them)
 
 ## 2022-04-20
 
