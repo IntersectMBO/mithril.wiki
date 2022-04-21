@@ -65,6 +65,8 @@ docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind
 
 * We have talked about the aggregator REST API optimizations that we could do with a more _resources_ oriented interface
 
+* We have paired on implementing a dependency manager in the aggregator [#131](https://github.com/input-output-hk/mithril/pull/131)
+
 #### Speed-up CI
 
 * CI takes way too much time, eg. > 20 minutes
