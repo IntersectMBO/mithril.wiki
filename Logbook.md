@@ -19,6 +19,12 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-22
+
+* We have created the tickets for the next sprint on the Kanban board and we have sliced them into multiple tasks
+
+* On top of the new increment tickets, we have included some optimization/cleanup tasks that we will work on today
+
 ## 2022-04-21
 
 #### Mithril session
