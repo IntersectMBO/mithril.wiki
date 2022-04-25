@@ -19,6 +19,77 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-25
+
+#### Design session
+
+We had a thorough discussion about what the REST API should look like as the current resources and verbs are not very consistent, and not very RESTish. The discussion devolves into investigating what the structure of certificates would look like and how chaining worked.
+
+Stakes:
+
+* `GET /stakes/0`
+  -> signed by genesis key
+
+* `GET /stakes/{epoch number}?limit=&from=&to`
+  -> Retrieve the (signed) stake distribution for some epoch
+  -> link to previous epoch's stakes distribution
+
+Snapshots:
+
+* `GET /snapshots?limit=1&from=123&to=345`
+  -> retrieve a list of snapshots, latest first?
+
+* `GET /snapshots/{mithril round}`
+  -> return snapshots for given round
+  -> contains:
+     * beacon information (what are we signing, at what epoch/block/slot)
+     * pparams
+     * list of signers -> with a link
+     * digest of message for some beacon (mithril round)
+     * multisignature -> link to signatures?
+     * stake distribution hash + link to /stakes/{epoch number}
+
+Signers:
+
+* `PUT /signers/{mithril round}/{party id}`
+  = register some signer's key for next "round"
+  -> needs to be signed! by the skey associated with this party's identification vkey
+  -> body: verification key (mithril specific key) + signature
+
+Signatures:
+
+* (later) `GET /signatures/{mithril round}`
+  * 200: list signatures for given round
+
+* `POST /signatures/{mithril round}`
+  * contain signature(message digest || stake distribution hash)
+  * 400 -> hash exists but you're not allowed to sign now
+  * 404 -> no message with that hash to sign
+
+scenario from signer perspective:
+
+Assumption: We have already registrered for signing epoch 40000
+
+* `PUT /signers/40000/123456789` -> register signer 123456789 to sign certificate at round 40001
+* `GET /snapshots/40000` -> 404 while epoch has not changed
+* threshold => mithril round changes, list of signers is closed
+* `GET /certificates/40000` -> gives me parameters for signing the certificate
+* `POST /signatures/40000`
+* epoch change -> sign new stake distribution
+* `GET /stakes/{epoch}` -> gives me parameters for signing the stake dsitribution
+* `POST /stakes/40000`
+
+
+scenario from client perspective:
+
+* `GET /snapshots`
+* `GET /snapshots/40000`
+  -> verify multisignature
+
+Question:
+* What if signature fails? Esp. problematic for signing the stake distribution
+* Previous model was assuming we would sign a certificate at epoch n + 2, using stake at epoch n, and containing stake at epoch n + 1
+
 ## 2022-04-22
 
 * We have created the tickets for the next sprint on the Kanban board and we have sliced them into multiple tasks
