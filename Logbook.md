@@ -57,6 +57,14 @@ try to fix all links in the wiki at least
   * from one/multiples `SnapshotReplicator` (replicates the archive file to CDN, IPFS and/or BitTorrent)
   * implement a configurable version of the aggregator that would init specific dependencies for these e2e tests
 
+##### Minimal snapshot digest source
+
+* Some tests have been conducted in order to get a first verification that the Cardano node only needs valid `immutables` to bootstrap a node [#137](https://github.com/input-output-hk/mithril/issues/137)
+
+* This will allow us to create snapshot from unmodified Cardano node and providing the fastest bootstrap at the same time
+
+* Further investigations need to be done with the Consensus team to get a final validation (scheduled for next sprint)
+
 ## 2022-04-25
 
 #### Design session
