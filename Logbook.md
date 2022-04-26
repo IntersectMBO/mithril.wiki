@@ -38,6 +38,16 @@ try to fix all links in the wiki at least
   * type aliasing for readability and ease of use
   * import/export of hex values of verification keys, single and multi signatures
 
+##### ADRs
+
+* We have reviewed an implementation attempt of [`anyhow`](https://crates.io/crates/anyhow) in the `SnapshotStore` of the aggregator for clean error propagation (see [#152](https://github.com/input-output-hk/mithril/pull/152))
+
+* We decided to use [`thiserror`](https://crates.io/crates/thiserror) instead as it is better to get typed error. `Anyhow` could be used to take advantage of its `Context` feature that helps tracking the context in which the error occurred
+
+* The structured logging ADR has been adopted unanimously and we will implement it during the Mithril Signer Node bootstraping [#143](https://github.com/input-output-hk/mithril/issues/143)
+
+
+
 ## 2022-04-25
 
 #### Design session
