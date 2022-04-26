@@ -19,6 +19,19 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-26
+
+#### Mithril session
+
+##### Mithril core
+
+* Some dependencies conflicts occurred while importing the core library in the aggregator code base:
+  * We will update the dependencies of the core library and make sure they don't introduce any regression
+  * It could be a good idea to use a Rust Workspace to handle the dependencies smoothly. We'll investigate that option shortly
+
+* Some crates used in the core library are not production ready and need to be replaced:
+  * `arf_ff` should be replaced by [`blst`](https://github.com/supranational/blst) that has been audited and formally verified
+
 ## 2022-04-25
 
 #### Design session
