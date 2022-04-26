@@ -46,7 +46,16 @@ try to fix all links in the wiki at least
 
 * The structured logging ADR has been adopted unanimously and we will implement it during the Mithril Signer Node bootstraping [#143](https://github.com/input-output-hk/mithril/issues/143)
 
+* A `mithril-common` library will be created in the `mithril-network` folder in order to provide a shared source for components that are needed in multiple nodes (such as `Snapshotter`)
 
+##### End to end tests
+
+* The end to end tests that are currently coded in Haskell could be migrated to Rust for easier maintenance. We need to find a way to bootstrap the cryptographic materials needed by the local cardano nodes used during the test.
+
+* The current tests relies on external data hosted on Google Cloud. In order to get clean tests, we will need to decouple the snapshotter:
+  * separate the `SnapshotProducer` (produces the snapshot archive, computes the digest)
+  * from one/multiples `SnapshotReplicator` (replicates the archive file to CDN, IPFS and/or BitTorrent)
+  * implement a configurable version of the aggregator that would init specific dependencies for these e2e tests
 
 ## 2022-04-25
 
