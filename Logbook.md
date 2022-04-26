@@ -31,6 +31,12 @@ try to fix all links in the wiki at least
 
 * Some crates used in the core library are not production ready and need to be replaced:
   * `arf_ff` should be replaced by [`blst`](https://github.com/supranational/blst) that has been audited and formally verified
+  * This will have some impact on the current code that uses the core library
+  * An issue has been created for that matter [#155](https://github.com/input-output-hk/mithril/issues/155)
+
+* Nice features to have in the core library are:
+  * type aliasing for readability and ease of use
+  * import/export of hex values of verification keys, single and multi signatures
 
 ## 2022-04-25
 
