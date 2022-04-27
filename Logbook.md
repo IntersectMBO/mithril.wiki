@@ -19,6 +19,14 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-27
+
+#### Mithril session
+
+* We have reviewed the PR that updated the CI workflows in order to retrieve save/compile the Rust test results. The PR has been merged [#142](https://github.com/input-output-hk/mithril/issues/142)
+
+* We have also paired on bootstrapping the Mithril Signer node [#143](https://github.com/input-output-hk/mithril/issues/143)
+
 ## 2022-04-26
 
 #### Mithril session
