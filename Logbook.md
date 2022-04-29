@@ -13,11 +13,28 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages (TBD).
 
+* [May 2022](#may-2022)
 * [April 2022](#april-2022)
 * [March 2022](#march-2022)
 * [2021](#2021)
 
+# May 2022
+
+## 2022-05-02
+
 # April 2022
+
+## 2022-04-29
+
+#### Mithril session
+
+* We have paired on the structured logs and found a way to filter the log level with a cli argument. We also investigated further multiple drains implementation
+
+* We noticed a bug on the CI that showed green status when a Rust test failed. The bug has been fixed and deployed to the main branch
+
+* We have investigated the security alerts that show up in the repository and we will talk about how to fix/ignore them in a next Mithril Session. As the security fix are generally delivered in more recent versions of the libraries, we think that we should run dependency updates regularly with `cargo update` (once a sprint/month)
+
+* We noticed a flaky test in the Mithril Client and a fix is in progress
 
 ## 2022-04-28
 
