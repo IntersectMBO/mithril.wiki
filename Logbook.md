@@ -39,11 +39,22 @@ try to fix all links in the wiki at least
 
 * We have reviewed the PR in progress for creating multi-signatures in the aggregator [#163](https://github.com/input-output-hk/mithril/pull/163)
 
-* A first demonstration of the REST API in local environment was done:
+* A first live demonstration of the REST API of the aggregator `MultiSigner` in local environment was done:
   * create a multi-signature from two single signatures
   * retrieving it and its certificate 
 
-* We noticed that there is no `Verifier` entity available in the cryptographic library: it needs to use a `Clerk` to verify signatures and thus uses the full stake distribution, whereas a verifier would only need the root of the associated Merkle tree. An issue has been created for this: [#162](https://github.com/input-output-hk/mithril/issues/162)
+* We noticed that there is no `Verifier` entity available in the cryptographic library: it needs to use a `Clerk` to verify signatures and thus uses the full stake distribution, whereas a verifier would only need the root of the associated Merkle tree. An issue has been created for this: [#162](https://github.com/input-output-hk/mithril/issues/162). This will have consequences on the structure of the certificate that we will need to address.
+
+* The current PR [#155](https://github.com/input-output-hk/mithril/issues/155) that implements a production ready backend library will not be merged during this sprint in order to avoid conflicts with the current developments. 
+
+* This PR will be completed with some optimizations in the mean time:
+  * Make the implementation thread-safe
+  * Add native import/export functions for keys and signatures
+
+* When the cryptographic code is done, we will have to make some adaptations to the code of the Mithril Network nodes that use it before merging.
+
+* We have also talked about separating the Mithril Core library from the Mithril Network (by using a versioned crate of the core library). This will be possible as soon as the repository is open sourced.
+
 
 ## 2022-04-27
 
