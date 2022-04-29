@@ -19,6 +19,22 @@ try to fix all links in the wiki at least
 
 # April 2022
 
+## 2022-04-28
+
+#### Mithril session
+
+##### Structured Logs ADR
+
+* We have paired on implementing the [`slog`](https://crates.io/crates/slog) in the Mithril Signer
+
+* We implemented a _drain_ that will asynchronously (with ([`slog-async`](https://crates.io/crates/slog-async))) produce structured json logs (with [`slog-bunyan`](https://crates.io/crates/slog-bunyan)) and implemented custom vars inside them
+
+* We found a way to use a global logger (which would not require referencing a `log` object everywhere in the code). However, this approach is not recommended in case of a library. This means that we should shortly create a `mithril-network/mithril-common` library that would be used by the nodes instead of using the aggregator both as a binary and a lib
+
+* We still need to find a way to use the `VerbosityLevel` cli flag to be able to control the log level that is displayed
+
+* Question: Do we need to add a terminal specific drain?
+
 ## 2022-04-27
 
 #### Mithril session
