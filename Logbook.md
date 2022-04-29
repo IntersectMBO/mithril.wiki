@@ -33,7 +33,17 @@ try to fix all links in the wiki at least
 
 * We still need to find a way to use the `VerbosityLevel` cli flag to be able to control the log level that is displayed
 
-* Question: Do we need to add a terminal specific drain?
+* Question: Do we need to add a terminal specific drain? In that case, do we need to log jsons to a different place that `stdout`? 
+
+##### Mithril Core
+
+* We have reviewed the PR in progress for creating multi-signatures in the aggregator [#163](https://github.com/input-output-hk/mithril/pull/163)
+
+* A first demonstration of the REST API in local environment was done:
+  * create a multi-signature from two single signatures
+  * retrieving it and its certificate 
+
+* We noticed that there is no `Verifier` entity available in the cryptographic library: it needs to use a `Clerk` to verify signatures and thus uses the full stake distribution, whereas a verifier would only need the root of the associated Merkle tree. An issue has been created for this: [#162](https://github.com/input-output-hk/mithril/issues/162)
 
 ## 2022-04-27
 
