@@ -45,6 +45,13 @@ try to fix all links in the wiki at least
 
 * Some issues with dependencies appeared with incompatible versions between the core library and the aggregator. To fix the issue, the `jsonschema` was roll-backed to an earlier compatible version. We think it is a good idea to import the core library as a crate instead of a path, but this will be possible only once the repository is open sourced.
 
+* The code should make a better use of errors and avoid the use of `unwrap`. There is an ADR in progress regarding a standardization of the error handling and propagation that will help achieve this target.
+
+* The `certificate_certificate_hash` handler should make a call on a `CertificateStorer` in order to not need to modify the handler code when updating its implementation.
+
+* The `create_multi_signature` function should be called on the fly when a certificate is requested instead of each time a single signature is registered. This function should return an enum type  (for clarity instead of a `Result<Option>>`). Also the function should be pure.
+
+##### Pairing on Mithril Signer
 
 # April 2022
 
