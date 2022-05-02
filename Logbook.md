@@ -44,12 +44,25 @@ try to fix all links in the wiki at least
 * We have reviewed and merged the PR [#163](https://github.com/input-output-hk/mithril/pull/163)
 
 * Some issues with dependencies appeared with incompatible versions between the core library and the aggregator. To fix the issue, the `jsonschema` was roll-backed to an earlier compatible version. We think it is a good idea to import the core library as a crate instead of a path, but this will be possible only once the repository is open sourced.
+  * It's possible to have a file-based registry to/from which crates can be retrieved but this seems not worth the hassle. It's unfortunate GitHub does not support Cargo registry out of the box
 
 * The code should make a better use of errors and avoid the use of `unwrap`. There is an ADR in progress regarding a standardization of the error handling and propagation that will help achieve this target.
+  * Need to properly type all errors, instead of using `String`
+  * Use `foo?` construct to automatically propagate and wrap errors to pass to caller
+  * Rest layer = Imperative shell where errors are catched and formatted for consumption by client
+  * Business layer = "functional" core where errors are part of return type, either using `Result` or dome more specific type
 
 * The `certificate_certificate_hash` handler should make a call on a `CertificateStorer` in order to not need to modify the handler code when updating its implementation.
 
 * The `create_multi_signature` function should be called on the fly when a certificate is requested instead of each time a single signature is registered. This function should return an enum type  (for clarity instead of a `Result<Option>>`). Also the function should be pure.
+  * Example of specific return type incorporating error: `create_multi_signatures` should return
+    ```
+    enum MultiSig {
+      QuorumNotReached,
+      MultiSig(Multisignature),
+      MultiSigError(..)
+    }
+    ```
 
 ##### Pairing on Mithril Signer
 
@@ -83,7 +96,7 @@ try to fix all links in the wiki at least
 
 * We still need to find a way to use the `VerbosityLevel` cli flag to be able to control the log level that is displayed
 
-* Question: Do we need to add a terminal specific drain? In that case, do we need to log jsons to a different place that `stdout`? 
+* Question: Do we need to add a terminal specific drain? In that case, do we need to log jsons to a different place that `stdout`?
 
 ##### Mithril Core
 
@@ -91,11 +104,11 @@ try to fix all links in the wiki at least
 
 * A first live demonstration of the REST API of the aggregator `MultiSigner` in local environment was done:
   * create a multi-signature from two single signatures
-  * retrieving it and its certificate 
+  * retrieving it and its certificate
 
 * We noticed that there is no `Verifier` entity available in the cryptographic library: it needs to use a `Clerk` to verify signatures and thus uses the full stake distribution, whereas a verifier would only need the root of the associated Merkle tree. An issue has been created for this: [#162](https://github.com/input-output-hk/mithril/issues/162). This will have consequences on the structure of the certificate that we will need to address.
 
-* The current PR [#155](https://github.com/input-output-hk/mithril/issues/155) that implements a production ready backend library will not be merged during this sprint in order to avoid conflicts with the current developments. 
+* The current PR [#155](https://github.com/input-output-hk/mithril/issues/155) that implements a production ready backend library will not be merged during this sprint in order to avoid conflicts with the current developments.
 
 * This PR will be completed with some optimizations in the mean time:
   * Make the implementation thread-safe
