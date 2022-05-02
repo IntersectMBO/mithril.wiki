@@ -31,6 +31,21 @@ try to fix all links in the wiki at least
 * Q&A session
 * Plan next days/weeks
 
+#### Mithril session
+
+##### Rust Workspace setup
+
+* We will setup a Rust workspace for `mithril-core` and all the `mithril-network` nodes as a first step
+
+* We will also move the folders from `mithril-network` to the root of the repository
+
+##### Review Multi Signer Aggregator
+
+* We have reviewed and merged the PR [#163](https://github.com/input-output-hk/mithril/pull/163)
+
+* Some issues with dependencies appeared with incompatible versions between the core library and the aggregator. To fix the issue, the `jsonschema` was roll-backed to an earlier compatible version. We think it is a good idea to import the core library as a crate instead of a path, but this will be possible only once the repository is open sourced.
+
+
 # April 2022
 
 ## 2022-04-29
