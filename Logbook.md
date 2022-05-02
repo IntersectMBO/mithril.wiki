@@ -22,6 +22,15 @@ try to fix all links in the wiki at least
 
 ## 2022-05-02
 
+#### On-boarding Grégoire on Mithril:
+* Intros
+* Explanation of Mithril
+* Explanation of the POC and MVP architecture and scope
+* Discovery of the Github repository
+* Demonstration of the first version of the Mithril Network that has been showcased last sprint
+* Q&A session
+* Plan next days/weeks
+
 # April 2022
 
 ## 2022-04-29
