@@ -53,6 +53,8 @@ try to fix all links in the wiki at least
 
 ##### Pairing on Mithril Signer
 
+* We paired on implementing the _retrieve pending certificate_ and _register signatures_ features and started to write tests. We will continue the pairing during tomorrow session.
+
 # April 2022
 
 ## 2022-04-29
