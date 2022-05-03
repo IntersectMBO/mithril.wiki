@@ -20,6 +20,12 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-03
+
+#### Mithril session
+
+
+
 ## 2022-05-02
 
 #### On-boarding Grégoire on Mithril:
