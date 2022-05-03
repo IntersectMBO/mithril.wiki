@@ -24,7 +24,11 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We have paired on the Mithril Signer and followed up the work started yesterday.
 
+* We have talked about the simplification of the Mithril Verifier without using a `Clerk`. It could work if we embed these information in the `Stake Distribution` certificate as the Merkle Tree root of the stake distribution (`party_id`, `stake`, `verification_key`). There are still many open questions.
+
+* We should open source the repository in mid June in order to be ready for the Cardano Summit
 
 ## 2022-05-02
 
