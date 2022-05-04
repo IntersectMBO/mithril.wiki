@@ -20,11 +20,29 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-04
+
+#### Mithril session
+
+* We have paired on the Mithril Signer single signatures and finished the work; the PR should be merged shortly [#167](https://github.com/input-output-hk/mithril/pull/167)
+
+* We have also reviewed the Mithril Client multi signature verification in the PR [#166](https://github.com/input-output-hk/mithril/pull/166). Some minor fixes are in progress before merging.
+
+* We will have to prepare a demo path tomorrow morning for tomorrow afternoon sprint demo (once all PRs are merged)
+
+* The `mithril-network` folder has been merged into the root of the repository :partying_face: 
+
+* Here are some points that we should address shortly:
+  * Implement typed error with `thiserror` crate in all nodes where it is not done yet, and redact an ADR for error handlig
+  * Implement a common library in a `mithril-common` folder
+  * Use the new version of the `mithril-core` library and handle the breaking changes
+  * Move the deterministic RNGs used in the code and use non deterministic ones
+
 ## 2022-05-03
 
 #### Mithril session
 
-* We have paired on the Mithril Signer and followed up the work started yesterday.
+* We have paired on the Mithril Signer and followed up the work started yesterday
 
 * We have talked about the simplification of the Mithril Verifier without using a `Clerk`. It could work if we embed these information in the `Stake Distribution` certificate as the Merkle Tree root of the stake distribution (`party_id`, `stake`, `verification_key`). There are still many open questions.
 
