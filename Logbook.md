@@ -37,6 +37,7 @@ try to fix all links in the wiki at least
   * Implement a common library in a `mithril-common` folder
   * Use the new version of the `mithril-core` library and handle the breaking changes
   * Move the deterministic RNGs used in the code and use non deterministic ones
+  * Reexport libraries from the `mithril-core` library in order to simplify the dependencies in the `Cargo.toml` files
 
 ## 2022-05-03
 
