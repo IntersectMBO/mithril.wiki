@@ -22,6 +22,66 @@ try to fix all links in the wiki at least
 
 ## 2022-05-04
 
+#### Sprint Demo
+
+* We have created the following demo path for the sprint demo:
+```
+# Mithril Multi Signatures End To End
+
+## Github
+google-chrome https://github.com/input-output-hk/mithril
+
+## Architecture
+google-chrome mithril-mvp-architecture.jpg
+
+## Interact with the aggregator through the OpenAPI UI
+google-chrome  http://mithril.network/openapi-ui/
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Make build (if needed)
+cd mithril/
+cd mithril-aggregator && make debug && cp target/debug/mithril-aggregator ../../mithril-aggregator && cd .. 
+cd mithril-client && make debug && cp target/debug/mithril-client ../../mithril-client && cd .. 
+cd mithril-signer && make debug && cp target/debug/mithril-signer ../../mithril-signer && cd .. 
+cd ..
+
+# Signer #0
+PARTY_ID=0 RUN_INTERVAL=120000 NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-signer -vvvv
+
+# Signer #1
+PARTY_ID=1 RUN_INTERVAL=120000 NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-signer -vvvv
+
+# Aggregator
+NETWORK=testnet URL_SNAPSHOT_MANIFEST=https://storage.googleapis.com/cardano-testnet/snapshots.json ./mithril-aggregator -vvv
+
+# Client
+## Get Latest Snapshot Digest
+LATEST_DIGEST=$(curl -s http://aggregator.api.mithril.network/aggregator/snapshots | jq -r '.[0].digest')
+echo $LATEST_DIGEST
+
+## List Snapshots
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client list -vvv
+
+## Show Latest Snapshot
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client show $LATEST_DIGEST -vvv
+
+## Download Latest Snapshot (Optional)
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client download $LATEST_DIGEST -vvv
+
+## Restore Latest Snapshot
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client restore $LATEST_DIGEST -vvv
+
+## Launch a Cardano Node
+docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind,source="$(pwd)/data/testnet/$LATEST_DIGEST/db",target=/data/db/ -e NETWORK=testnet inputoutput/cardano-node
+
+```
+
+## 2022-05-04
+
 #### Mithril session
 
 * We have paired on the Mithril Signer single signatures and finished the work; the PR should be merged shortly [#167](https://github.com/input-output-hk/mithril/pull/167)
