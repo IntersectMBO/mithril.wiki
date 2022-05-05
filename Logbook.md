@@ -46,9 +46,9 @@ git switch ensemble/fix-client-certificate-hash-encoding
 
 ## Make build (if needed)
 cd mithril/
-cd mithril-aggregator && make debug && cp target/debug/mithril-aggregator ../../mithril-aggregator && cd .. 
-cd mithril-client && make debug && cp target/debug/mithril-client ../../mithril-client && cd .. 
-cd mithril-signer && make debug && cp target/debug/mithril-signer ../../mithril-signer && cd .. 
+cd mithril-aggregator && cargo build && cp target/debug/mithril-aggregator ../../mithril-aggregator && cd .. 
+cd mithril-client && cargo build && cp target/debug/mithril-client ../../mithril-client && cd .. 
+cd mithril-signer && cargo build && cp target/debug/mithril-signer ../../mithril-signer && cd .. 
 cd ..
 
 # Signer #0
