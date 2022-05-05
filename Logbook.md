@@ -90,6 +90,21 @@ docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind
   * We should use these RNG out of the tests (that can still use a seeded one): `OsRng` or `thread_rng()`
   * We should not need to use re exported modules from the core lib as it should fully wrap what's under the hood. If this needs arise, maybe we will have to modify the core library accordingly.
 
+* In order to facilitate E2E tests, we shoud implement a _verify only_ or _dry run_ mode in the Mithril Client
+
+* The newly bootstrapped Mithril Signer node should be included in the `Terraform` deployment of the CI: this will allow top produce `live` multi signatures certificates. We will do it during the next iteration.
+
+* There is a question about how to enforce that values passed to the aggregator are correctly formatted (e.g. base64 certificate hashes):
+  * Add explicit `400` http errors in OpenAPI specification and in the http handlers implementation
+  * Investigate further on how this issue has been elegatly addressed by the Hydra team
+
+* The security alerts thrown by `dependabot` have been screened:
+  * We will run a `cargo update` command at the end of every sprint in to use latest versions of the crates
+  * We could take advantage of the `[cargo-audit]`(https://lib.rs/crates/cargo-audit) tool that is also available as a GitHub action
+  * Maybe the CI could turn red when a Critical level vulnerability is found? We need to see if it is a good option.
+
+* We have made a test showcase of the sprint demo path and everything worked as expected :sweat_smile: 
+
 ## 2022-05-04
 
 #### Mithril session
