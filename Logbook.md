@@ -22,6 +22,29 @@ try to fix all links in the wiki at least
 
 ## 2022-05-05
 
+#### Mithril session
+
+* We talked about the `mithril-core` library:
+  * How to replace `ark_ff` `FromBytes` and `ToBytes` traits implementation. The preferred option is to use `serde` as a backbone for these tasks as it is very convenient to use and will offer possibility to import/export from different formats (json, yaml, ...)
+  * Next step to handle the backend update to `blst`: once all the work has been done on the core library, we will rebase the `main` branch on it and fix the code that uses it
+  * We should use these RNG out of the tests (that can still use a seeded one): `OsRng` or `thread_rng()`
+  * We should not need to use re exported modules from the core lib as it should fully wrap what's under the hood. If this needs arise, maybe we will have to modify the core library accordingly.
+
+* In order to facilitate E2E tests, we shoud implement a _verify only_ or _dry run_ mode in the Mithril Client
+
+* The newly bootstrapped Mithril Signer node should be included in the `Terraform` deployment of the CI: this will allow to produce `live` multi signatures certificates. We will do it during the next iteration.
+
+* There is a question about how to enforce that values passed to the aggregator are correctly formatted (e.g. base64 certificate hashes):
+  * Add explicit `400` http errors in OpenAPI specification and in the http handlers implementation
+  * Investigate further on how this issue has been elegantly addressed by the Hydra team
+
+* The security alerts thrown by `dependabot` have been screened:
+  * We will run a `cargo update` command at the end of every sprint in to use latest versions of the crates
+  * We could take advantage of the `[cargo-audit]`(https://lib.rs/crates/cargo-audit) tool that is also available as a GitHub action
+  * Maybe the CI could turn red when a Critical level vulnerability is found? We need to see if it is a good option.
+
+* We have made a test showcase of the sprint demo path and everything worked as expected :sweat_smile: 
+
 #### Sprint Demo
 
 * We have created the following demo path for the sprint demo:
@@ -81,29 +104,6 @@ NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-c
 docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind,source="$(pwd)/data/testnet/$LATEST_DIGEST/db",target=/data/db/ -e NETWORK=testnet inputoutput/cardano-node
 
 ```
-
-#### Mithril session
-
-* We talked about the `mithril-core` library:
-  * How to replace `ark_ff` `FromBytes` and `ToBytes` traits implementation. The preferred option is to use `serde` as a backbone for these tasks as it is very convenient to use and will offer possibility to import/export from different formats (json, yaml, ...)
-  * Next step to handle the backend update to `blst`: once all the work has been done on the core library, we will rebase the `main` branch on it and fix the code that uses it
-  * We should use these RNG out of the tests (that can still use a seeded one): `OsRng` or `thread_rng()`
-  * We should not need to use re exported modules from the core lib as it should fully wrap what's under the hood. If this needs arise, maybe we will have to modify the core library accordingly.
-
-* In order to facilitate E2E tests, we shoud implement a _verify only_ or _dry run_ mode in the Mithril Client
-
-* The newly bootstrapped Mithril Signer node should be included in the `Terraform` deployment of the CI: this will allow top produce `live` multi signatures certificates. We will do it during the next iteration.
-
-* There is a question about how to enforce that values passed to the aggregator are correctly formatted (e.g. base64 certificate hashes):
-  * Add explicit `400` http errors in OpenAPI specification and in the http handlers implementation
-  * Investigate further on how this issue has been elegatly addressed by the Hydra team
-
-* The security alerts thrown by `dependabot` have been screened:
-  * We will run a `cargo update` command at the end of every sprint in to use latest versions of the crates
-  * We could take advantage of the `[cargo-audit]`(https://lib.rs/crates/cargo-audit) tool that is also available as a GitHub action
-  * Maybe the CI could turn red when a Critical level vulnerability is found? We need to see if it is a good option.
-
-* We have made a test showcase of the sprint demo path and everything worked as expected :sweat_smile: 
 
 ## 2022-05-04
 
