@@ -39,8 +39,10 @@ google-chrome  http://mithril.network/openapi-ui/
 
 ## Download source (if needed)
 git clone https://github.com/input-output-hk/mithril.git
-#or
+# or
 git clone git@github.com:input-output-hk/mithril.git
+# optional
+git switch ensemble/fix-client-certificate-hash-encoding
 
 ## Make build (if needed)
 cd mithril/
