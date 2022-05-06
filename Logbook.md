@@ -32,6 +32,8 @@ try to fix all links in the wiki at least
 
 * In order to facilitate E2E tests, we shoud implement a _verify only_ or _dry run_ mode in the Mithril Client
 
+* An idea would be to add a UI to the client by adding a http server attached to it
+
 * The newly bootstrapped Mithril Signer node should be included in the `Terraform` deployment of the CI: this will allow to produce `live` multi signatures certificates. We will do it during the next iteration.
 
 * There is a question about how to enforce that values passed to the aggregator are correctly formatted (e.g. base64 certificate hashes):
