@@ -27,7 +27,7 @@ try to fix all links in the wiki at least
 * We talked about the `mithril-core` library:
   * How to replace `ark_ff` `FromBytes` and `ToBytes` traits implementation. The preferred option is to use `serde` as a backbone for these tasks as it is very convenient to use and will offer possibility to import/export from different formats (json, yaml, ...)
   * Next step to handle the backend update to `blst`: once all the work has been done on the core library, we will rebase the `main` branch on it and fix the code that uses it
-  * We should use these RNG out of the tests (that can still use a seeded one): `OsRng` or `thread_rng()`
+  * We should use these RNG out of the tests (that can still use a seeded one): `OsRng` or `ThreadRng`
   * We should not need to use re exported modules from the core lib as it should fully wrap what's under the hood. If this needs arise, maybe we will have to modify the core library accordingly.
 
 * In order to facilitate E2E tests, we shoud implement a _verify only_ or _dry run_ mode in the Mithril Client
