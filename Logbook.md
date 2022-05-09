@@ -24,6 +24,14 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We have created the tickets for the next sprint on the Kanban board and we have talked about what tasks they require
+
+* Apart from these tickets, we have included some optimization/cleanup tasks that we will work on during the sprint in order to lower the technical debt
+
+## 2022-05-05
+
+#### Mithril session
+
 * We talked about the `mithril-core` library:
   * How to replace `ark_ff` `FromBytes` and `ToBytes` traits implementation. The preferred option is to use `serde` as a backbone for these tasks as it is very convenient to use and will offer possibility to import/export from different formats (json, yaml, ...)
   * Next step to handle the backend update to `blst`: once all the work has been done on the core library, we will rebase the `main` branch on it and fix the code that uses it
