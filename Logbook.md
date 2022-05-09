@@ -33,7 +33,6 @@ try to fix all links in the wiki at least
   * We will rely on the `StmInitializer` serialization instead of the signer secret key (and thus the `secret_key` accessor will be removed in the core library)
   * Two tests from the protocol demonstrator tool ae not working anymore as is (a protocol parameters modification was necessary, by changing the [`phi_f`](https://github.com/input-output-hk/mithril/blob/79f0c5f48d7f30ef1821782a8777c9302ab7a612/demo/protocol-demo/src/demonstrator.rs#L551) from `0.50` to `0.65`). An investigation is under progress in order to understand what happened (https://github.com/input-output-hk/mithril/blob/79f0c5f48d7f30ef1821782a8777c9302ab7a612/demo/protocol-demo/src/demonstrator.rs#L604 and https://github.com/input-output-hk/mithril/blob/79f0c5f48d7f30ef1821782a8777c9302ab7a612/demo/protocol-demo/src/demonstrator.rs#L634)
 
-
 ## 2022-05-05
 
 #### Mithril session
