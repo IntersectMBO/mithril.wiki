@@ -33,6 +33,10 @@ try to fix all links in the wiki at least
   * We will rely on the `StmInitializer` serialization instead of the signer secret key (and thus the `secret_key` accessor will be removed in the core library)
   * Two tests from the protocol demonstrator tool ae not working anymore as is (a protocol parameters modification was necessary, by changing the [`phi_f`](https://github.com/input-output-hk/mithril/blob/79f0c5f48d7f30ef1821782a8777c9302ab7a612/demo/protocol-demo/src/demonstrator.rs#L551) from `0.50` to `0.65`). An investigation is under progress in order to understand what happened (https://github.com/input-output-hk/mithril/blob/79f0c5f48d7f30ef1821782a8777c9302ab7a612/demo/protocol-demo/src/demonstrator.rs#L604 and https://github.com/input-output-hk/mithril/blob/79f0c5f48d7f30ef1821782a8777c9302ab7a612/demo/protocol-demo/src/demonstrator.rs#L634)
 
+* We have made some pairing in order to include an internal lib with a `lib.rs` that exposes (and re-exposes) the internal modules. A PR and an ADR are in progress.
+
+* We have also reviewed and merged the PR of the new `mithril-common` library that will be used to implement shared features among the nodes. In order to simplify the CI, it may be a good idea to implement matrix builds with parameters inside the jobs definition, instead of simply duplicating the code.
+
 ## 2022-05-05
 
 #### Mithril session
