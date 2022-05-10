@@ -20,7 +20,13 @@ try to fix all links in the wiki at least
 
 # May 2022
 
-## 2022-05-05
+## 2022-05-10
+
+#### Mithril session
+
+* We have reviewed the upcoming `crypto_helper` module in `mithril-common` and talked about issues when importing `#[cfg(test)]` modules from the common library (and how to bypass them)
+
+## 2022-05-09
 
 #### Mithril session
 
