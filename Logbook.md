@@ -24,7 +24,14 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* We have reviewed the upcoming `crypto_helper` module in `mithril-common` and talked about issues when importing `#[cfg(test)]` modules from the common library (and how to bypass them)
+* We have reviewed and merged the `crypto_helper` module in `mithril-common` and talked about issues when importing `#[cfg(test)]` modules from the common library (and how to bypass them)
+
+* Some modifications on the `mithril-core` library are in progress and will need to be adapted in the `crypto_helper` (mainly types renaming at this time)
+
+* We have paired on the computation of the real beacon based on the immutable files of the Cardano node: 
+  * We have noticed that the latest immutable number associated files are updated until the following immutable number files are created 
+  * Thus we have decided to rely on the penultimate immutable number to compute the beacon
+  * The Open API specifications and corresponding `entities` type will be modified accordingly by removing the now deprecated `block` field and replacing it by an `immutable_number` field
 
 ## 2022-05-09
 
