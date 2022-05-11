@@ -34,7 +34,7 @@ try to fix all links in the wiki at least
   * Is it a security hole to embed the latest `immutable number` files even if they are not certified?
   * If we can't embed them, can we still use the latest ledger state (which could considered as tampered by the Cardano node and/or could be a security hole if tampered and used jointly with tampered latest `immutable number` files)?
 
-* We have noticed that some tests are flaky and fail from time to time. For example this [one](https://github.com/input-output-hk/mithril/runs/6367026653?check_suite_focus=true#step:8:10). We need to investigate further to understand if it is due to the recent changes of the CI made to analyze the Rust test results.
+* We have noticed that some tests are flaky and fail from time to time. For example this [one](https://github.com/input-output-hk/mithril/runs/6367026653?check_suite_focus=true#step:8:10). We need to investigate further to understand if it is due to the recent changes of the CI made to analyze the Rust test results or this is linked to the modifications done in the `mithril-core` library.
 
 ## 2022-05-10
 
