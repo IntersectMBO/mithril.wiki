@@ -20,6 +20,22 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-11
+
+#### Mithril session
+
+* We have reviewed and talked about the implementation of the upcoming `VerificationKeyStore` 
+
+* We have also reviewed the in progress work on the `Snapshotter` and its `digest/fingerprint` computation feature
+
+* :warning:  Question: What data do we need to certify and to embed in the snapshot ?
+  * If we work with an `immutable number` that is the penultimate, it means that we can't certify the last `immutable number`associated files
+  * But maybe these files are used by the Cardano node to compute the ledger states
+  * Is it a security hole to embed the last `immutable number` files even if they are not certified?
+  * If we can't embed them, can we still use the latest ledger state (which could considered as tampered by the Cardano node and/or could be a security hole if tampered and used jointly with tampered latest `immutable number` files)?
+
+* We have noticed that some tests are flaky and fail from time to time. For example this [one](https://github.com/input-output-hk/mithril/runs/6367026653?check_suite_focus=true#step:8:10). We need to investigate further to understand if it is due to the recent changes of the CI made to analyze the Rust test results.
+
 ## 2022-05-10
 
 #### Mithril session
