@@ -20,6 +20,27 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-12
+
+#### Mithril session
+
+* We talked about the penultimate `immutable number` and its consequences regarding security. Apparently, the ledger state is computed with the latest immutable. We will continue our work by using a digest computed from the penultimate `immutable number` and include in the snapshot the latest `immutable number` associated files, as well as the ledger state. In parallel, we will investigate this issue and assess the security risks
+
+* We still have some troubles with the CI that is very flaky from time to time. As there is no clear patter, we will carry on our investigation and re-trigger the failed jobs manually in the mean time
+
+* Adding a cargo workspace looks like a good idea, but will require to modify the CI pipeline. As it is not a priority, we will work on it later
+
+* We have reviewed the matrix build [PR](https://github.com/input-output-hk/mithril/pull/196) of the CI and it will be merged shortly, after some minor fixes. It looks very good :+1: 
+
+* We have also reviewed the PRs in progress:
+  * [Aggregator Real Beacon](https://github.com/input-output-hk/mithril/pull/194)
+  * [Verification Key store](https://github.com/input-output-hk/mithril/pull/197)
+  * [Real Key Registration](https://github.com/input-output-hk/mithril/pull/198)
+
+* During these reviews, we have talked about some difficulties on how to better synchronize our developments and avoid going in different directions. One of the issues was to better understand/define the role of the stores in the current implementation of the nodes. We have stated that the business components (`Snaphotter`, `MultiSigner`, ... ):
+  * should embed the stores in their local implementations and determine where and how to use them
+  * the store should be injected at startup time in the `main.rs` dependencies init sequence
+
 ## 2022-05-11
 
 #### Mithril session
