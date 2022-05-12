@@ -41,6 +41,8 @@ try to fix all links in the wiki at least
   * should embed the stores in their local implementations and determine where and how to use them
   * the store should be injected at startup time in the `main.rs` dependencies init sequence
 
+* An idea would be to implement alphabetical order of the dependencies in the `Cargo.toml` files for better readability. The [`cargo-sort`](https://lib.rs/crates/cargo-sort) tool does this and we could implement it the `make check` calls and as a new step in the CI build jobs
+
 ## 2022-05-11
 
 #### Mithril session
