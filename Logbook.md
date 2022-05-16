@@ -20,6 +20,19 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-16
+
+#### Mithril session
+
+* We have tried to test the struct mocking with the `mockall` crate, but we didn't achieved a good result. We will try again during another session
+
+* We have reviewed the Real Beacon Producer [PR](https://github.com/input-output-hk/mithril/pull/194):
+  * The code is ok and is ready to be merged
+  * This PR will be merged first as the digest computation is needed for remaining tickets of the iteration
+  * The end to end tests is red in the CI
+
+* We have paired on fixing the end to end test lab that is red, but we have not found a solution yet. We suspect a de synchronization of the digests between the nodes. We will carry on our investigation tomorrow in order to fix the test and proceed to the merge.
+
 ## 2022-05-12
 
 #### Mithril session
