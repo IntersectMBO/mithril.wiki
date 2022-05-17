@@ -25,14 +25,23 @@ try to fix all links in the wiki at least
 #### Mithril session
 
 * We have decided to gather in a `Technical Retrospective` every Friday at the end of the sprint:
-  * Manage the technical debt and code quality
+  * Manage the technical debt and code quality (Review of `TODOs`)
   * Talk/Redact ADRs with at least:
     * Expose internal libs
     * Errors handling and propagating
     * Containerization and CI integration
     * Configuration with env vars
 
-* We have continued pairing on fixing the end to end test lab for the Realish Beacon issuance [PR](https://github.com/input-output-hk/mithril/pull/194). The issue is more difficult to fix than expected. In order to move forward, we have temporarily removed the multi signature in the Mithril Client (and accordingly commented the code). We will put it back, when the digest/certificate hash computation is final.
+* We have continued pairing on fixing the end to end test lab for the Realish Beacon issuance [PR](https://github.com/input-output-hk/mithril/pull/194):
+  * The issue is more difficult to fix than expected
+  * In order to move forward, we have temporarily removed the multi signature in the Mithril Client (and accordingly commented the code)
+  * We will put it back, when the digest/certificate hash computation is final
+  * The end to end test is very long to run in the CI. This issue will be fixed shortly: Cardano node db files will be embedded as artifacts 
+  * The PR has been merged :partying_face: 
+
+* We have also reviewed the Real Signers registration [PR](https://github.com/input-output-hk/mithril/pull/198):
+  * We have dealt with the numerous conflicts created after merging the Realish Beacon issuance [PR](https://github.com/input-output-hk/mithril/pull/194)
+  * Some optimizations have been proposed in this [PR](https://github.com/input-output-hk/mithril/pull/200). We will review it and merge it shortly
 
 ## 2022-05-16
 
