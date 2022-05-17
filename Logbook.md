@@ -42,6 +42,7 @@ try to fix all links in the wiki at least
 * We have also reviewed the Real Signers registration [PR](https://github.com/input-output-hk/mithril/pull/198):
   * We have dealt with the numerous conflicts created after merging the Realish Beacon issuance [PR](https://github.com/input-output-hk/mithril/pull/194)
   * Some optimizations have been proposed in this [PR](https://github.com/input-output-hk/mithril/pull/200). We will review it and merge it shortly
+  * The PR has been merged :partying_face:
 
 ## 2022-05-16
 
