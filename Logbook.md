@@ -32,7 +32,7 @@ try to fix all links in the wiki at least
     * Containerization and CI integration
     * Configuration with env vars
 
-* We have continued pairing on fixing the end to end test lab for the Realish Beacon issuance [PR](https://github.com/input-output-hk/mithril/pull/194) 
+* We have continued pairing on fixing the end to end test lab for the Realish Beacon issuance [PR](https://github.com/input-output-hk/mithril/pull/194). The issue is more difficult to fix than expected. In order to move forward, we have temporarily removed the multi signature in the Mithril Client (and accordingly commented the code). We will put it back, when the digest/certificate hash computation is final.
 
 ## 2022-05-16
 
