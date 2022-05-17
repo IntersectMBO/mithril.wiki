@@ -20,6 +20,20 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-17
+
+#### Mithril session
+
+* We have decided to gather in a `Technical Retrospective` every Friday at the end of the sprint:
+  * Manage the technical debt and code quality
+  * Talk/Redact ADRs with at least:
+    * Expose internal libs
+    * Errors handling and propagating
+    * Containerization and CI integration
+    * Configuration with env vars
+
+* We have continued pairing on fixing the end to end test lab for the Realish Beacon issuance [PR](https://github.com/input-output-hk/mithril/pull/194) 
+
 ## 2022-05-16
 
 #### Mithril session
