@@ -20,6 +20,16 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-18
+
+#### Mithril session
+
+* We have fixed the very long test end to end execution time which is now back to nominal work :rocket: 
+
+* We have reviewed the following PRs, that will be merged shortly:
+  * Local snapshot store of the aggregator [#203](https://github.com/input-output-hk/mithril/pull/203)
+  * Create multi signature in Mithril Aggregator runtime [#204](https://github.com/input-output-hk/mithril/pull/204)
+
 ## 2022-05-17
 
 #### Mithril session
