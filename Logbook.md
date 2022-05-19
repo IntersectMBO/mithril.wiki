@@ -74,7 +74,7 @@ rm -rf mithril/
 
 # Demo Step 1: Display real beacon
 
-## Clean immutables
+## Prepare immutables
 rm -f ./db/immutable/{00011,00012}.{chunk,primary,secondary} && tree -h ./db
 
 ## Launch Aggregator
