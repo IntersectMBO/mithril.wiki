@@ -114,7 +114,7 @@ curl -v -s "http://localhost:8080/aggregator/certificate-pending" | jq .
 ---
 
 # Demo Step 4: Display real beacon with another `immutable_file_number`
-# Then signers, run another round of signatures for the pending certificate
+# Then signers run another round of signatures for the pending certificate
 
 ## Copy next immutables
 cp -f ./db/immutable.next/00012.{chunk,primary,secondary} ./db/immutable/ && tree -h ./db
