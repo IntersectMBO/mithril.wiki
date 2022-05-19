@@ -20,6 +20,109 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-19
+
+#### Mithril session
+
+* We have merged the following PRs:
+  * Create multi signature in Mithril Aggregator runtime [#204](https://github.com/input-output-hk/mithril/pull/204)
+  * Pass on stm module [#199](https://github.com/input-output-hk/mithril/pull/199)
+
+* We have talked about some difficulties due to the fact that we are moving from `fake` to `real` data. We will add corresponding tasks to the next increment in order to be able to produce/verify real certificates from real Cardano node data
+
+* We have prepared the demo path for this iteration:
+  * Showcase of:
+    * The Mithril Aggregator node producing an evolving beacon following the database of the Cardano node
+    * The Mithril Signers proceeding to their registration with the Mithril Aggregator
+    * The production of the associated  multi signatures by the nodes accordingly to the pending certificate broadcast
+  * Presentation of the updated doc related to the open sourcing of the repository
+
+```
+# Mithril Multi Signatures End To End
+# With Real Beacon / Real Signer Registration
+
+# Resources
+
+## Github
+google-chrome https://github.com/input-output-hk/mithril
+
+## Architecture
+google-chrome mithril-mvp-architecture.jpg
+
+## Interact with the aggregator through the OpenAPI UI
+google-chrome  http://mithril.network/openapi-ui/
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Make build (if needed)
+cd mithril/
+git checkout d896b557b69b3db120dcbece784611671141a635
+cd mithril-aggregator && make build && cp target/release/mithril-aggregator ../../mithril-aggregator && cd .. 
+cd mithril-signer && make build && cp target/release/mithril-signer ../../mithril-signer && cd .. 
+cd mithril-client && make build && cp target/release/mithril-client ../../mithril-client && cd .. 
+cd ..
+rm -rf mithril/
+
+---
+
+# Demo Step 1: Display real beacon
+
+## Clean immutables
+rm -f ./db/immutable/{00011,00012}.{chunk,primary,secondary} && tree -h ./db
+
+## Launch Aggregator
+NETWORK=testnet URL_SNAPSHOT_MANIFEST=https://storage.googleapis.com/cardano-testnet/snapshots.json ./mithril-aggregator -vvvv --db-directory=./db --snapshot-interval=30
+
+## Display pending certificate
+curl -s "http://localhost:8080/aggregator/certificate-pending" | jq .
+
+---
+
+# Demo Step 2: Display real beacon with new `immutable_file_number`
+
+## Copy next immutables
+cp -f ./db/immutable.next/00011.{chunk,primary,secondary} ./db/immutable/ && tree -h ./db
+
+## Display pending certificate
+curl -s "http://localhost:8080/aggregator/certificate-pending" | jq .
+
+---
+
+# Demo Step 3: Register signers and show signers field updated in aggregator pending certificate route
+# Then signers sends single signatures that are aggregated in a multi signature by the aggregator
+# At this point, there is no more pending certificate
+
+## Launch Signer #0
+PARTY_ID=0 RUN_INTERVAL=30000 NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-signer -vvvv
+
+## Launch Signer #1
+PARTY_ID=1 RUN_INTERVAL=30000 NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-signer -vvvv
+
+## Display pending certificate
+curl -s "http://localhost:8080/aggregator/certificate-pending" | jq .
+
+## Display pending certificate (204)
+curl -v -s "http://localhost:8080/aggregator/certificate-pending" | jq .
+
+---
+
+# Demo Step 4: Display real beacon with another `immutable_file_number`
+# Then signers, run another round of signatures for the pending certificate
+
+## Copy next immutables
+cp -f ./db/immutable.next/00012.{chunk,primary,secondary} ./db/immutable/ && tree -h ./db
+
+## Display pending certificate
+curl -s "http://localhost:8080/aggregator/certificate-pending" | jq .
+```
+
 ## 2022-05-18
 
 #### Mithril session
