@@ -28,7 +28,9 @@ try to fix all links in the wiki at least
   * Create multi signature in Mithril Aggregator runtime [#204](https://github.com/input-output-hk/mithril/pull/204)
   * Pass on stm module [#199](https://github.com/input-output-hk/mithril/pull/199)
 
-* We have talked about some difficulties due to the fact that we are moving from `fake` to `real` data. We will add corresponding tasks to the next increment in order to be able to produce/verify real certificates from real Cardano node data
+* We have talked about some difficulties due to the fact that we are moving from `fake` to `real` data. We will add corresponding tasks to the next iteration in order to be able to produce/verify real certificates from real Cardano node data
+
+* We have taken some time to review the documentation PR [#205](https://github.com/input-output-hk/mithril/pull/205) and to make some modifications. It will shortly be ready for merging.
 
 * We have prepared the demo path for this iteration:
   * Showcase of:
