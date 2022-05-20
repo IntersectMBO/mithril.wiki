@@ -22,6 +22,13 @@ try to fix all links in the wiki at least
 
 ## 2022-05-20
 
+#### Technical Retrospective
+
+* We have done our first technical retrospective and have decided the following actions:
+  * **Action 1**: Reschedule the Mithril Sessions in the morning and focus them on pairing
+  * **Action 2**: Start working on the Rust version of the Test Lab
+  * **Action 3**: Fix flaky tests in CI [#207](https://github.com/input-output-hk/mithril/issues/207)
+
 #### Mithril session
 
 * We have reviewed the doc optimization PR [#205](https://github.com/input-output-hk/mithril/pull/205). Minor modifications will be made before merging it. We will work on it in an iterative manner until we have a satisfactory result.
