@@ -26,7 +26,16 @@ try to fix all links in the wiki at least
 
 * We have reviewed the doc optimization PR [#205](https://github.com/input-output-hk/mithril/pull/205). Minor modifications will be made before merging it. We will work on it in an iterative manner until we have a satisfactory result.
 
-* We have reviewed the new iteration goal: 
+* We have paired on the Aggregator local snapshot [#206](https://github.com/input-output-hk/mithril/pull/206) and fixed some issues regarding the serving of static files with `warp`.
+
+* We have prepared the next iteration with goal: `Produce/verify multi-signature & certificates for evolving snapshot` (with fake stake distribution)
+
+* An important point that we discussed is related to the data storage of the aggregator node:
+  * The data stores can be described as `extended key value` stores
+  * They must provide access to data depending on a `beacon`, as the `value` associated to a `key` may evolve from one beacon to another (e.g. the signer verification key of a party that is registered during an epoch and available to use in the next one)
+  * They must expose a function to list `all values` for one `beacon`
+  * They must expose a function to list the `n latest values inserted` for one beacon
+  * They must handle pruning of the data with a retention parameter
 
 ## 2022-05-19
 
