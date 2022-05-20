@@ -35,7 +35,7 @@ try to fix all links in the wiki at least
   * They must provide access to data depending on a `beacon`, as the `value` associated to a `key` may evolve from one beacon to another (e.g. the signer verification key of a party that is registered during an epoch and available to use in the next one)
   * They must expose a function to list `all values` for one `beacon`
   * They must expose a function to list the `n latest values inserted` for one beacon
-  * They must handle pruning of the data with a retention parameter
+  * They must handle pruning of the data with a retention parameter on the `beacon`
 ![Mithril](https://user-images.githubusercontent.com/5566665/169508355-bcd34007-d746-4268-8412-ae3e42896464.jpg)
 
 ## 2022-05-19
