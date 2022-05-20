@@ -20,6 +20,14 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-20
+
+#### Mithril session
+
+* We have reviewed the doc optimization PR [#205](https://github.com/input-output-hk/mithril/pull/205). Minor modifications will be made before merging it. We will work on it in an iterative manner until we have a satisfactory result.
+
+* We have reviewed the new iteration goal: 
+
 ## 2022-05-19
 
 #### Mithril session
