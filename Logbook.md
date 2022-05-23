@@ -24,6 +24,10 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We have reviewed the PR [#203](https://github.com/input-output-hk/mithril/pull/203) related to the Local Snapshot Store in the Mithril aggregator and we have merged it :partying_face: 
+
+* We have paired on improving the end to end test so that it waits for the aggregator to be up and ready before running the tests on this PR [#208](https://github.com/input-output-hk/mithril/pull/208) which has also been merged
+
 ## 2022-05-20
 
 #### Technical Retrospective
