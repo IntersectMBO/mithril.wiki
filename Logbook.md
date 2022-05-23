@@ -27,7 +27,7 @@ try to fix all links in the wiki at least
 * We have reviewed the PR [#203](https://github.com/input-output-hk/mithril/pull/203) related to the Local Snapshot Store in the Mithril aggregator and we have merged it :partying_face: 
 
 * A difficulty that was met during this PR is to define which parameters should be used in the `clap` `Args` struct and those in the `Config` struct. It appears that we should:
-  * Use the `Args` for setting the 'run_mode` and the `verbosity level`
+  * Use the `Args` for setting the `run mode` and the `verbosity level`
   * Use the following order when setting a parameter in the config:
     1. Value in config file first
     2. Then in env var if exists
@@ -36,7 +36,9 @@ try to fix all links in the wiki at least
 
 * We have paired on improving the end to end test so that it waits for the aggregator to be up and ready before running the tests on this PR [#208](https://github.com/input-output-hk/mithril/pull/208) which has also been merged
 
-* We have discussed about the data stores 
+* We have discussed about the data stores of the aggregator and we have decided to use a simple approach. We will save the different certificate pending versions and embed directly the verification keys in them. A PR is in progress that will follow this approach
+
+* Also we have talked about a possible headless design in which the aggregator would be only responsible to produce static files (snapshot list, snapshot details, certificate details that would be the only information needed to restore a snapshot ; without any direct access to the aggregator)
 
 ## 2022-05-20
 
