@@ -20,6 +20,10 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-23
+
+#### Mithril session
+
 ## 2022-05-20
 
 #### Technical Retrospective
