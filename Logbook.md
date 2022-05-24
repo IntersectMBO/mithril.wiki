@@ -20,6 +20,20 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-24
+
+#### Mithril session
+
+* We have reviewed the PR [#209](https://github.com/input-output-hk/mithril/pull/209) that takes care of the Real Certificate Production in the Mithril Aggregator. We have paired on implementing the [`fixed`](https://crates.io/crates/fixed) crate in order to handle the `Hash` and `PartialEq` traits implementation for the `ProtocolParameters` struct
+
+* We have also reviewed the PR [#211](https://github.com/input-output-hk/mithril/pull/211) in relation with the data stores implementation in the store
+
+* These two PRs will be merged shortly, and then the stores will be wired in the Aggregator `Runtime` and `MultiSigner`
+
+* We have also discussed in details about the implementation of the data stores and the link between the `Beacons` and the `CertificatePendings` (with some [Miro charts](https://miro.com/app/board/o9J_lKq5Szc=/?moveToWidget=3458764526060616755&cot=14))
+
+* Also, we have reviewed the PR [#210](https://github.com/input-output-hk/mithril/pull/210) that enables a `Cargo Workspace` along with an enhanced CI workflow
+
 ## 2022-05-23
 
 #### Mithril session
