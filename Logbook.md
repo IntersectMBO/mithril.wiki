@@ -20,6 +20,18 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-25
+
+#### Mithril session
+
+* We have reviewed and merged the `Cargo Workspace` PR [#210](https://github.com/input-output-hk/mithril/pull/210) :partying_face: 
+
+* We have reviewed the latest version of the `Real Certificate Production in Mithril Aggregator` PR [#209](https://github.com/input-output-hk/mithril/pull/209):
+  * It has been merged
+  * A more robust hash computation is done in a new PR [#212](https://github.com/input-output-hk/mithril/pull/212)
+
+* We have also reviewed the `add generic adapters` PR [#211](https://github.com/input-output-hk/mithril/pull/211) that is being finalized and will be merged shortly. Once it is merged, we will pair on the wiring implementation of the stores in the aggregator
+
 ## 2022-05-24
 
 #### Mithril session
