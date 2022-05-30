@@ -20,6 +20,28 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-30
+
+#### Mithril session
+
+* We have talked about the fix on the CI warnings [#213](https://github.com/input-output-hk/mithril/pull/213):
+  * One fix is temporary (with an associated [TODO](https://github.com/input-output-hk/mithril/blob/3537077fb9cb07ff6e5d87272a56b6f7abf6e491/mithril-aggregator/src/runtime.rs#L75) in the code)
+  * The long term fix is to create a config for the `AggregatorRuntime` that implements the `From` trait with the general `Config` struct of the node
+
+* The aggregator runtime needs more tests than what is available currently. After the current work on the data stores is merged into it, we will start working on its integration tests :muscle:
+
+* We talked about the cryptographic library recent updates:
+  * Everything works fine with the latest merged implementation so far
+  * An update has been added regarding the `serde` configuration for the `Aggregate Verification Keys`
+  * We agreed that the panics should be replaced by errors for better error handling
+  * Some investigations will be lead regarding the flaky tests [#207](https://github.com/input-output-hk/mithril/issues/207), specifically in the `unsafe` parts of the code to check if they are responsible for this behavior
+
+* We have also paired on implementing a more testable version of the snapshot digester:
+  * Use of `mockall` in a common library and using it only as `dev-dependency`
+  * The PR [#218](https://github.com/input-output-hk/mithril/pull/218) has been merged
+  * This new version is currently implemented in PR [#214](https://github.com/input-output-hk/mithril/pull/214) that will be merged once it is done
+  * It is also used in the issue [#178](https://github.com/input-output-hk/mithril/issues/178) that is under development
+
 ## 2022-05-25
 
 #### Mithril session
