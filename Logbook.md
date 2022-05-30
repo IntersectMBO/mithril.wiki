@@ -42,6 +42,13 @@ try to fix all links in the wiki at least
   * This new version is currently implemented in PR [#214](https://github.com/input-output-hk/mithril/pull/214) that will be merged once it is done
   * It is also used in the issue [#178](https://github.com/input-output-hk/mithril/issues/178) that is under development
 
+* The data stores PR [#211](https://github.com/input-output-hk/mithril/pull/211) has been merged :partying_face: We have also paired on implementing a declination store for the Certificate Store [#222](https://github.com/input-output-hk/mithril/pull/222) that will be merged shortly
+
+* Now that the data stores are available, we will pair on:
+  * Use them in the runtime
+  * Use them in the http handlers
+  * Use them in the multi signer
+
 ## 2022-05-25
 
 #### Mithril session
