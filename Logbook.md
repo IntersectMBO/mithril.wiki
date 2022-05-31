@@ -20,6 +20,16 @@ try to fix all links in the wiki at least
 
 # May 2022
 
+## 2022-05-31
+
+#### Mithril session
+
+* We have talked about the bug [#223](https://github.com/input-output-hk/mithril/issues/223) and we have reviewed the proposed solution
+
+* We have paired on the state machine specification of the aggregator runtime and we have produced the following diagram that summarize the way it works:
+![Mithril](https://user-images.githubusercontent.com/5566665/171212444-feff7b6e-8a0f-4ee5-83f6-ac31458a003e.jpg)
+
+
 ## 2022-05-30
 
 #### Mithril session
