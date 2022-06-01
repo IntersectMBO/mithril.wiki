@@ -25,6 +25,17 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We have reviewed and closed multiple PRs:
+  * `Fix: URL for snapshot location is wrong` PR [#224](https://github.com/input-output-hk/mithril/pull/224) for bug [#223](https://github.com/input-output-hk/mithril/issue/223)
+  * `Make ImmutableFile public` PR [#228](https://github.com/input-output-hk/mithril/pull/228)
+  * `Enhanced configs for GCP deployments` PR [#234](https://github.com/input-output-hk/mithril/pull/234)
+
+* We have opened a complimentary issue to the bug [#223](https://github.com/input-output-hk/mithril/issue/223) in order to handle `Resolvable snapshots url in Mithril Aggregator` [#232](https://github.com/input-output-hk/mithril/issues/232)
+
+* We have discussed about the `Flaky Tests CI` issue [#207](https://github.com/input-output-hk/mithril/issues/207) in order to find ways to understand and solve the issue :thinking: 
+
+* Also we have paired on the creation of a `Verification Store` that will help implement smoothly the runtime of the aggregator. A PR should be created shortly for the issue `Use verification key store` [#233](https://github.com/input-output-hk/mithril/issue/233)
+
 # May 2022
 
 ## 2022-05-31
