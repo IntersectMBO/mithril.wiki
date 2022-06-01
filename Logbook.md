@@ -26,6 +26,7 @@ try to fix all links in the wiki at least
 #### Mithril session
 
 * We have reviewed and closed multiple PRs:
+  * `Aggregator uses a Certificate Store` PR [#227](https://github.com/input-output-hk/mithril/pull/227) that closes the issue [#179](https://github.com/input-output-hk/mithril/issues/179)
   * `Fix: URL for snapshot location is wrong` PR [#224](https://github.com/input-output-hk/mithril/pull/224) for bug [#223](https://github.com/input-output-hk/mithril/issue/223)
   * `Make ImmutableFile public` PR [#228](https://github.com/input-output-hk/mithril/pull/228)
   * `Enhanced configs for GCP deployments` PR [#234](https://github.com/input-output-hk/mithril/pull/234)
