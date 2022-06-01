@@ -13,10 +13,17 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages (TBD).
 
+* [June 2022](#june-2022)
 * [May 2022](#may-2022)
 * [April 2022](#april-2022)
 * [March 2022](#march-2022)
 * [2021](#2021)
+
+# June 2022
+
+## 2022-06-01
+
+#### Mithril session
 
 # May 2022
 
@@ -29,6 +36,9 @@ try to fix all links in the wiki at least
 * We have paired on the state machine specification of the aggregator runtime and we have produced the following diagram that summarize the way it works:
 ![Mithril](https://user-images.githubusercontent.com/5566665/171212444-feff7b6e-8a0f-4ee5-83f6-ac31458a003e.jpg)
 
+* We have reviewed and merged the PR [#219](https://github.com/input-output-hk/mithril/pull/219) related to signing real snapshot digest in the client
+
+* We have also reviewd the PR [#227](https://github.com/input-output-hk/mithril/pull/227) that closes the work on creating/using real certificates in the aggregator and the client. We have paired on fixing the end to end test that was not working anymore due to the underlying changes. This PR will be merged shortly.
 
 ## 2022-05-30
 
