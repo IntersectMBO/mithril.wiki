@@ -30,13 +30,88 @@ try to fix all links in the wiki at least
   * The issue has started at job run [#801](https://github.com/input-output-hk/mithril/actions/runs/2305776653) just after the release of the new `blst` crypto backend
   * We have tried to reproduce the flaky behavior before this release by relaunching multiple times the job run [#766](https://github.com/input-output-hk/mithril/actions/runs/2282875205) but it never failed
   * The `SIGILL` error is happening multiple times in the same job run with the same test executable as in [#1022](https://github.com/input-output-hk/mithril/runs/6692823130?check_suite_focus=true)
-  * We have downloaded the test binary computed by the CI in [#1024](https://github.com/input-output-hk/mithril/actions/runs/2422800787):
+  * We have downloaded the test binary file computed as an artifact by the CI in [#1024](https://github.com/input-output-hk/mithril/actions/runs/2422800787):
     * It causes the `SIGILL` in the CI
     * It does not cause the `SIGILL` on 2 computers out of the CI
   * It appears that the problem could be located between:
     * The machine allocated by Github actions that is not consistent
     * The `blst` backend or its `unsafe` implementation in `mithril-core`
 
+* We have prepared the demo path that will showcase a full end to end snapshot creation/certification/verification/restoration:
+```
+# Mithril Multi Signatures End To End
+# With Real Snapshot
+
+# Resources
+
+## Github
+google-chrome https://github.com/input-output-hk/mithril
+
+## Architecture
+google-chrome mithril-mvp-architecture.jpg
+
+## Interact with the aggregator through the OpenAPI UI
+google-chrome  http://mithril.network/openapi-ui/
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Make build (if needed)
+cd mithril/
+git checkout 4f387911f7747b810758b3a4783134856307c13a
+make build
+cp ./target/release/{mithril-aggregator,mithril-client,mithril-signer} ../
+cd ..
+rm -rf mithril/
+
+---
+# Demo Step 1: Create a real certificate/multisignature from a real snapshot
+
+## Prepare store
+rm -rf ./stores
+
+## Launch Aggregator
+NETWORK=testnet SNAPSHOT_STORE_TYPE=local SNAPSHOT_UPLOADER_TYPE=local PENDING_CERTIFICATE_STORE_DIRECTORY=./stores/aggregator/pending-cert_db CERTIFICATE_STORE_DIRECTORY=./stores/aggregator/cert_db URL_SNAPSHOT_MANIFEST= ./mithril-aggregator -vvvv --db-directory=./db --runtime-interval=30
+
+## Launch Signer #0
+PARTY_ID=0 RUN_INTERVAL=30000 NETWORK=testnet DB_DIRECTORY=./db AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-signer -vvvv
+
+## Launch Signer #1
+PARTY_ID=1 RUN_INTERVAL=30000 NETWORK=testnet DB_DIRECTORY=./db AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-signer -vvvv
+
+## Display pending certificate
+curl -s "http://localhost:8080/aggregator/certificate-pending" | jq .
+
+---
+
+# Demo Step 2: Restore a real snapshot with a real certificate/multisignature validation
+
+## Get Latest Snapshot Digest
+LATEST_DIGEST=$(curl -s http://localhost:8080/aggregator/snapshots | jq -r '.[0].digest')
+echo $LATEST_DIGEST
+
+## List Snapshots
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client list -vvv
+
+## Show Latest Snapshot
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client show $LATEST_DIGEST -vvv
+
+## Download Latest Snapshot (Optional)
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client download $LATEST_DIGEST -vvv
+
+## Restore Latest Snapshot
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client restore $LATEST_DIGEST -vvv
+
+## Launch a Cardano Node
+docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind,source="$(pwd)/data/testnet/$LATEST_DIGEST/db",target=/data/db/ -e NETWORK=testnet inputoutput/cardano-node
+
+```
 
 ## 2022-06-01
 
