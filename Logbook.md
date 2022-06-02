@@ -21,6 +21,17 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-02
+
+#### Mithril session
+
+* We have discussed about the `Flaky Tests CI` issue [#207](https://github.com/input-output-hk/mithril/issues/207) and the tests that we have been running yesterday. Here are our findings:
+  * We have not succeeded in outputting a stack trace: we are completely blind and have no clue of what causes the crash
+  * The issue has started at job run [#801](https://github.com/input-output-hk/mithril/actions/runs/2305776653) just after the release of the new `blst` crypto backend
+  * We have tried to reproduce the flaky behavior before this release by relaunching multiple times the job run [#766](https://github.com/input-output-hk/mithril/actions/runs/2282875205) but it never failed
+  * The `SIGILL` error is happening multiple times in the same job run with the same test executable as in [#1022](https://github.com/input-output-hk/mithril/runs/6692823130?check_suite_focus=true)
+
+
 ## 2022-06-01
 
 #### Mithril session
