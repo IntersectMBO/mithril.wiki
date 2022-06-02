@@ -30,6 +30,12 @@ try to fix all links in the wiki at least
   * The issue has started at job run [#801](https://github.com/input-output-hk/mithril/actions/runs/2305776653) just after the release of the new `blst` crypto backend
   * We have tried to reproduce the flaky behavior before this release by relaunching multiple times the job run [#766](https://github.com/input-output-hk/mithril/actions/runs/2282875205) but it never failed
   * The `SIGILL` error is happening multiple times in the same job run with the same test executable as in [#1022](https://github.com/input-output-hk/mithril/runs/6692823130?check_suite_focus=true)
+  * We have downloaded the test binary computed by the CI in [#1024](https://github.com/input-output-hk/mithril/actions/runs/2422800787):
+    * It causes the `SIGILL` in the CI
+    * It does not cause the `SIGILL` on 2 computers out of the CI
+  * It appears that the problem could be located between:
+    * The machine allocated by Github actions that is not consistent
+    * The `blst` backend or its `unsafe` implementation in `mithril-core`
 
 
 ## 2022-06-01
