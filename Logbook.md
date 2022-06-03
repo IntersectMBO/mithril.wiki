@@ -11,7 +11,7 @@ Rules:
 try to fix all links in the wiki at least
   * notify the team
 
-* Move (and link) recurring sections to relevant dedicated pages (TBD).
+* Move (and link) recurring sections to relevant dedicated pages.
 
 * [June 2022](#june-2022)
 * [May 2022](#may-2022)
@@ -20,6 +20,14 @@ try to fix all links in the wiki at least
 * [2021](#2021)
 
 # June 2022
+
+## 2022-06-03
+
+#### Mithril session
+
+* We have concentrated our efforts in order to fix the bug [#244](https://github.com/input-output-hk/mithril/issues/244) that froze the API service of the Mithril Aggregator during the snapshot digest computation and the snapshot archive creation. The problem has been fixed in the PR [#246](https://github.com/input-output-hk/mithril/pull/246) and is deployed on the GCP environment :partying_face: 
+
+* We also discussed about how to implement the end to end test in Rust
 
 ## 2022-06-02
 
