@@ -25,7 +25,7 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* We have concentrated our efforts in order to fix the bug [#244](https://github.com/input-output-hk/mithril/issues/244) that froze the API service of the Mithril Aggregator during the snapshot digest computation and the snapshot archive creation. The problem has been fixed in the PR [#246](https://github.com/input-output-hk/mithril/pull/246) and is deployed on the GCP environment :partying_face: 
+* We have concentrated our efforts on pairing to fix the bug [#244](https://github.com/input-output-hk/mithril/issues/244) that froze the API service of the Mithril Aggregator during the snapshot digest computation and the snapshot archive creation. The problem has been fixed in the PR [#246](https://github.com/input-output-hk/mithril/pull/246) and is deployed on the GCP environment :partying_face: 
 
 * We also discussed about how to implement the end to end test in Rust
 
