@@ -21,6 +21,24 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-07
+
+#### Mithril session
+
+* The PR `Use verification key/beacon stores in Mithril Aggregator multi signer` [#247](https://github.com/input-output-hk/mithril/pull/247) has been reviewed and merged
+
+* We have prepared the tickets for the sprint
+
+* We have talked about the `Flaky Tests CI` issue [#207](https://github.com/input-output-hk/mithril/issues/207) and tried to find ways to fix it ([`cargo-valgrind`](https://crates.io/crates/cargo-valgrind), [`signal_hook`](https://crates.io/crates/signal-hook), using other backend crypto libraries using the same curve). Some tests are in progress :crossed_fingers: 
+
+* We have paired on the Mithril Aggregator runtime state machine (linked with `Use store for Pending Certificates` [#221](https://github.com/input-output-hk/mithril/issues/221))
+
+* We have also talked about the end to end tests migration to Rust and we have stated that:
+  * The first development will be iso with the current version in Haskell (checking that the current scenario is working: `snapshots/certificates are produced by querying the aggregator REST API`)
+  * It will be integrated as a new dependency in the Cargo Workspace of the repository (and will not embed any other dependency from it)
+  * It should be easy to add new scenario in it when required
+  * It will bootstrap itself from a previously created snapshot (if possible, should require keeping previous state in a new run)
+
 ## 2022-06-03
 
 #### Mithril session
