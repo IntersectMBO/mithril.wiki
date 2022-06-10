@@ -25,6 +25,8 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* The `Flaky Tests CI` bug [#207](https://github.com/input-output-hk/mithril/issues/207) has been apparently fixed by switching the crypto backend of the `mithril-core` library to the one used by `zcash` :partying_face:. There is a configuration available to switch back to `blst`. In the mean time a bug has been created on the repository of the `blst` backend.
+
 * We have reviewed the development (in progress) of the Devnet with nodes in SPO mode launched with Docker, that is related to issue [#249](https://github.com/input-output-hk/mithril/issues/249)
 
 * We have reviewed the Rust adaptation of the end to end test of the issue [#248](https://github.com/input-output-hk/mithril/issues/248)
