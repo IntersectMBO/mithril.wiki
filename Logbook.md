@@ -25,12 +25,22 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* The bug `Fix digester hash is not deterministic` [#241](https://github.com/input-output-hk/mithril/issues/241) has been closed: the bug does not reproduce anymore on GCP :partying_face: 
+
 * We have reviewed and merged the PRs related to issue `Use "local" SD in Mithril Aggregator` [#252](https://github.com/input-output-hk/mithril/issues/252):
   * `Use stake store in Mithril Aggregator multi signer` [#257](https://github.com/input-output-hk/mithril/pull/257)
   * `Remove stakes in Mithril Aggregator pending certificate` [#258](https://github.com/input-output-hk/mithril/pull/258)
 
-* We have also reviewed the in progress PR related to issue `Implement state machine runtime in Mithril Aggregator` [#221](https://github.com/input-output-hk/mithril/issues/221)
+* We have also reviewed the PR (in progress) related to issue `Implement state machine runtime in Mithril Aggregator` [#221](https://github.com/input-output-hk/mithril/issues/221)
 
+* Also we have talked and reviewed works on the rewritten end to end test:
+  * `Migrate test-lab to Rust` issue [#248](https://github.com/input-output-hk/mithril/issues/248)
+    * Handling of return code in `mithril-client`
+    * Macro implementation for retries/delays
+  * `Deploy test network w/ nodes in SPO mode` issue [#249](https://github.com/input-output-hk/mithril/issues/249)
+    * The devnet is now working with SPO nodes
+    * The code is being cleaned-up 
+    * There are still issues with running Cardano nodes when launched with Docker Compose
 
 ## 2022-06-10
 
