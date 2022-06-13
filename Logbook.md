@@ -25,11 +25,18 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We have reviewed and merged the PRs related to issue `Use "local" SD in Mithril Aggregator` [#252](https://github.com/input-output-hk/mithril/issues/252):
+  * `Use stake store in Mithril Aggregator multi signer` [#257](https://github.com/input-output-hk/mithril/pull/257)
+  * `Remove stakes in Mithril Aggregator pending certificate` [#258](https://github.com/input-output-hk/mithril/pull/258)
+
+* We have also reviewed the in progress PR related to issue `Implement state machine runtime in Mithril Aggregator` [#221](https://github.com/input-output-hk/mithril/issues/221)
+
+
 ## 2022-06-10
 
 #### Mithril session
 
-* We have reviewed the development following PRs:
+* We have reviewed the following PRs:
   * Setup Devnet with nodes in SPO mode launched with Docker, related to issue [#249](https://github.com/input-output-hk/mithril/issues/249). There are still some instablity on the nodes and investigations are in progress to solve the issue
   * Rust adaptation of the end to end test of the issue [#248](https://github.com/input-output-hk/mithril/issues/248)
   * Implementation of the aggregator state machine runtime related to [#221](https://github.com/input-output-hk/mithril/issues/221)
