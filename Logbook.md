@@ -21,9 +21,18 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-13
+
+#### Mithril session
+
 ## 2022-06-10
 
 #### Mithril session
+
+* We have reviewed the development following PRs:
+  * Setup Devnet with nodes in SPO mode launched with Docker, related to issue [#249](https://github.com/input-output-hk/mithril/issues/249). There are still some instablity on the nodes and investigations are in progress to solve the issue
+  * Rust adaptation of the end to end test of the issue [#248](https://github.com/input-output-hk/mithril/issues/248)
+  * Implementation of the aggregator state machine runtime related to [#221](https://github.com/input-output-hk/mithril/issues/221)
 
 ## 2022-06-09
 
@@ -35,7 +44,7 @@ try to fix all links in the wiki at least
 
 * We have reviewed the Rust adaptation of the end to end test of the issue [#248](https://github.com/input-output-hk/mithril/issues/248)
 
-* We have also reviewed the implementation of the aggregator state machine runtime lined to [#221](https://github.com/input-output-hk/mithril/issues/221). We have done some pairing on this issue in order to refine the state machine transitions
+* We have also reviewed the implementation of the aggregator state machine runtime linked to [#221](https://github.com/input-output-hk/mithril/issues/221). We have done some pairing on this issue in order to refine the state machine transitions
 
 ## 2022-06-07
 
