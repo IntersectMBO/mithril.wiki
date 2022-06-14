@@ -21,6 +21,16 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-14
+
+#### Mithril session
+
+* We have reviewed the `Implement state machine runtime in Mithril Aggregator` issue [#221](https://github.com/input-output-hk/mithril/issues/221). The issue is almost completed and should be merged shortly :smile: 
+
+* We have also reviewed and paired on the `Deploy test network w/ nodes in SPO mode` issue [#249](https://github.com/input-output-hk/mithril/issues/249). It is still impossible to launch a working Cardano private devnet in Docker Compose :thinking: Although we fixed networking issues that triggered warnings regarding the IP Subscriptions, we still receive `TraceNoLedgerView` errors and we can see that the nodes don't produce any blocks. We will carry on investigating this issue. However, the devnet behaves properly when launched with the shell
+
+* Finally, we have reviewed and paired on the `Migrate test-lab to Rust` issue [#248](https://github.com/input-output-hk/mithril/issues/248). We will merge the code shortly :rocket:. Once this issue and the previous one are done, we will followup with uncommission the "legacy" version of the end to end test and we will also work on improving the coverage of the tests
+
 ## 2022-06-13
 
 #### Mithril session
