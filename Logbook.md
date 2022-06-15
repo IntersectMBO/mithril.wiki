@@ -21,6 +21,22 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-15
+
+#### Mithril session
+
+* We have reviewed and merged the following PR:
+  * `Rust test lab` [#260](https://github.com/input-output-hk/mithril/pull/260)
+  * `Mithril/Cardano devnet with SPO nodes` [#262](https://github.com/input-output-hk/mithril/pull/262)
+  * `Use stake store in Mithril Signer` [#263](https://github.com/input-output-hk/mithril/pull/263)
+
+* We have talked about the demo path for this iteration
+
+* We have paired on the `Mithril Aggregator runtime state machine` [#221](https://github.com/input-output-hk/mithril/issues/221):
+  * Implementation of the `/certificate-pending` route with the certificate pending store
+  * End to end tests to make sure that the new runtime is working properly
+  * We will merge it shortly :muscle: 
+
 ## 2022-06-14
 
 #### Mithril session
