@@ -35,6 +35,7 @@ try to fix all links in the wiki at least
 * We have paired on the `Mithril Aggregator runtime state machine` [#221](https://github.com/input-output-hk/mithril/issues/221):
   * Implementation of the `/certificate-pending` route with the certificate pending store
   * End to end tests to make sure that the new runtime is working properly
+  * We have noticed a bug with `digest` encoding in the certificate that will be solved in the PR
   * We will merge it shortly :muscle: 
 
 ## 2022-06-14
