@@ -21,6 +21,129 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-16
+
+#### Mithril session
+
+* We have paired on fixing the last issues with `Implement state machine runtime in Mithril Aggregator` [#221](https://github.com/input-output-hk/mithril/issues/221). The `runtime state machine` PR [#261](https://github.com/input-output-hk/mithril/pull/261) has been merged :partying_face: 
+
+* We have also prepared the demo path for this iteration:
+  * **Mithril Multi Signatures End To End: On new devnet with Real Evolving Snapshots / new Aggregator runtime state machine**
+```
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Checkout correct commit
+cd mithril/
+git checkout 5fef1c7427cc7f11fad0e9fcc7f550e259768185
+
+--- 
+# Demo: Bootstrap and start a Mithril/Cardano devnet
+
+## Change directory
+cd mithril-test-lab/mithril-devnet
+
+## Run devnet with 1 BTF and 2 SPO Cardano nodes
+MITHRIL_IMAGE_ID=main-f9a51d8 NUM_BFT_NODES=1 NUM_POOL_NODES=2 ./devnet-run.sh
+
+## Watch devnet logs
+watch -n 1 LINES=5 ./devnet-log.sh
+
+## Watch devnet queries
+watch -n 1 ./devnet-query.sh
+
+## Visualize devnet topology
+./devnet-visualize.sh
+
+## Stop devnet
+./devnet-stop.sh
+```
+
+  * **Mithril Test Lab: Rust End to end tests**
+```
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Make build (if needed)
+mkdir bin
+cd mithril/
+git checkout 5fef1c7427cc7f11fad0e9fcc7f550e259768185
+cargo build --release
+cp target/release/mithril-{aggregator,client,signer,end-to-end} ../bin/
+#cp target/release/mithril-{aggregator,client,signer,end-to-end} ~/.cabal/bin
+cd ..
+rm -rf mithril
+
+--- 
+# Demo: Bootstrap a Cardano node from a testnet Mithril snapshot
+
+# Launch test end to end (error timeout)
+./bin/mithril-end-to-end --db-directory ./db.timeout/ --bin-directory ./bin
+
+# Launch test end to end (success)
+./bin/mithril-end-to-end --db-directory ./db/ --bin-directory ./bin
+
+```
+
+  * **Mithril Restore from GCP: On testnet snapshots** (if it works :crossed_fingers:)
+```
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Make build (if needed)
+cd mithril/
+git checkout 5fef1c7427cc7f11fad0e9fcc7f550e259768185
+cd mithril-client && make build && cp mithril-client ../../ && cd ..
+cd ..
+rm -rf mithril
+
+--- 
+s
+# Demo: Bootstrap a Cardano node from a testnet Mithril snapshot
+
+# Aggregator
+## GCP logs
+ssh curry@aggregator.api.mithril.network -- docker-compose logs -f mithril-aggregator
+
+## Show pending certificate
+watch -n 1 "curl -s -X 'GET' 'http://aggregator.api.mithril.network/aggregator/certificate-pending' -H 'accept: application/json' | jq ."
+
+## Show snapshots
+watch -n 1 "curl -s -X 'GET' 'http://aggregator.api.mithril.network/aggregator/snapshots' -H 'accept: application/json' | jq ."
+
+# Client
+## Get Latest Snapshot Digest
+LATEST_DIGEST=$(curl -s http://aggregator.api.mithril.network/aggregator/snapshots | jq -r '.[0].digest')
+echo $LATEST_DIGEST
+
+## List Snapshots
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://aggregator.api.mithril.network/aggregator ./mithril-client list -vvv
+
+## Show Latest Snapshot
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://aggregator.api.mithril.network/aggregator ./mithril-client show $LATEST_DIGEST -vvv
+
+## Download Latest Snapshot (Optional)
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://aggregator.api.mithril.network/aggregator ./mithril-client download $LATEST_DIGEST -vvv
+
+## Restore Latest Snapshot
+NETWORK=testnet AGGREGATOR_ENDPOINT=http://aggregator.api.mithril.network ./mithril-client restore $LATEST_DIGEST -vvv
+
+## Launch a Cardano Node
+docker run -v cardano-node-ipc:/ipc -v cardano-node-data:/data --mount type=bind,source="$(pwd)/data/testnet/$LATEST_DIGEST/db",target=/data/db/ -e NETWORK=testnet inputoutput/cardano-node
+```
+
 ## 2022-06-15
 
 #### Mithril session
