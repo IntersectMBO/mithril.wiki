@@ -28,7 +28,8 @@ try to fix all links in the wiki at least
 * We have paired on fixing the last issues with `Implement state machine runtime in Mithril Aggregator` [#221](https://github.com/input-output-hk/mithril/issues/221). The `runtime state machine` PR [#261](https://github.com/input-output-hk/mithril/pull/261) has been merged :partying_face: 
 
 * We have also prepared the demo path for this iteration:
-  * Mithril Multi Signatures End To End: On new devnet with Real Evolving Snapshots / new Aggregator runtime state machine
+1.  Mithril Multi Signatures End To End: On new devnet with Real Evolving Snapshots / new Aggregator runtime state machine
+
 ```
 # Setup demo
 
@@ -63,7 +64,8 @@ watch -n 1 ./devnet-query.sh
 ./devnet-stop.sh
 ```
 
-    * Mithril Test Lab: Rust End to end tests
+2.  Mithril Test Lab: Rust End to end tests
+
 ```
 # Setup demo
 
@@ -93,7 +95,8 @@ rm -rf mithril
 
 ```
 
-    * Mithril Restore from GCP: On testnet snapshots (if it works :crossed_fingers:)
+3.  Mithril Restore from GCP: On testnet snapshots (if it works :crossed_fingers:)
+
 ```
 # Setup demo
 
