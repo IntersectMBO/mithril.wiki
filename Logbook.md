@@ -21,6 +21,17 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-17
+
+#### Mithril session
+
+* We have prepared the tickets for the next iteration
+
+* We have also discussed about the best way to handle the `Handle the poolId along with party_id in Core/Aggregator/Signer` issue [#276](https://github.com/input-output-hk/mithril/issues/276). Here is the strategy we agreed on:
+  * Remove the `party_id` in `mithril-core` interface (and recompute it inside the lib with custom sort based on stake and verification_key)
+  * Switch the `party_id(u64)` with `pool_id(string)` in `mithril-aggregator`
+  * Switch the `party_id(u64)` with `pool_id(string)` in `mithril-signer`
+
 ## 2022-06-16
 
 #### Mithril session
