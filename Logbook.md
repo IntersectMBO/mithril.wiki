@@ -25,6 +25,16 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We had talks about the GCP aggregator stabilization [#273](https://github.com/input-output-hk/mithril/issues/273). Among issues, there seems to be some trouble with user rights on the file system. We will investigate them shortly. We now have multiple snapshots that are properly produced at each new beacon and that can be restored with the Mithril Client. We will continue focusing on this issue in the next few days. Also, we need to determine what is the target topology of the Cardano nodes we want to run on that environment (SPO or not).
+
+* We have reviewed the draft `Add chain observer interface` PR [#281](https://github.com/input-output-hk/mithril/pull/281) that will be completed shortly. We have also talked about the first implementation of this interface using the Cardano cli related to `Retrieve SD from cardano-cli in Aggregator/Signer`[#275](https://github.com/input-output-hk/mithril/issues/275). This will require some modifications of the Mithril nodes (Docker development containers, CI generated docker) and it will also some adaptation work on the end to end test runner and on the devnet.
+
+* A few tickets have been added to the board:
+  * `Add Single Signatures store to aggregator` [#282](https://github.com/input-output-hk/mithril/issues/282)
+  * `Remove Mithril error codes in aggregator` [#283](https://github.com/input-output-hk/mithril/issues/283)
+
+* We have talked about the need for integration tests, particularly to increase test coverage of the Aggregator runtime (which is very well unit tested and correctly end to end tested). We will start to work on that point shortly.
+
 ## 2022-06-17
 
 #### Mithril session
