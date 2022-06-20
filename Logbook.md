@@ -35,6 +35,25 @@ try to fix all links in the wiki at least
 
 * We have talked about the need for integration tests, particularly to increase test coverage of the Aggregator runtime (which is very well unit tested and correctly end to end tested). We will start to work on that point shortly.
 
+#### Technical discussions Mithril/Light Wallets
+
+* We had a meeting with the Light Wallets team in order to start understanding:
+  * How we can use the Mithril protocol for light wallets
+  * What technical difficulties we might encounter
+
+* We could use Mithril on two sides:
+  * On the backend side by enabling fast bootstrapping of full nodes used by light wallets (aligned with the current use case we are working on)
+  * On the frontend side, which could be a very interesting use case:
+    * Provide a SPV mechanism for light wallets (as described in this [documentation](https://mithril.network/doc/core-concepts/spv/) from Mithril website)
+    * It may be possible to use Mithril certificates and embed more information about the Cardano chain than what we currently do such as Utxo set (which should be possible with the current Mithril network architecture). A light wallet would be able to certify the chain (including stake distribution) up to the previous epoch by following the Mithril certificate chain. From this point, as stake distribution is fixed up to the next epoch, a 'classical' SPV mechanism a la Bitcoin could be possible. However this assumption should be validated at first
+    * Maybe we could run a full node on the client side?
+
+* A light wallet would need to run the `mithril-core` library to verify the multi signatures :
+  * An iOS or Android app, that would use it as a static library
+  * A browser plugin, that would also embed it as a static library
+  * A browser web page, with WASM compiled from Rust (however, we don't know at this stage if it will be complicated due to the underlying cryptographic backend)
+  * In any case, there should a single library (audited and trusted) on top of which to build applications
+
 ## 2022-06-17
 
 #### Mithril session
