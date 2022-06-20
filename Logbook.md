@@ -54,6 +54,8 @@ try to fix all links in the wiki at least
   * A browser web page, with WASM compiled from Rust (however, we don't know at this stage if it will be complicated due to the underlying cryptographic backend)
   * In any case, there should a single library (audited and trusted) on top of which to build applications
 
+* We will carry on investigating on these use cases with regular meetings and workshops
+
 ## 2022-06-17
 
 #### Mithril session
