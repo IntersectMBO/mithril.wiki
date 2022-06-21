@@ -25,6 +25,16 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We have reviewed the incoming issues and their respective PRs:
+  * `Provide interface for retrieving SD from external source in Aggregator/Signer` [#250](https://github.com/input-output-hk/mithril/issues/250): should be merged shortly
+  * `Retrieve SD from cardano-cli in Aggregator/Signer` [#275](https://github.com/input-output-hk/mithril/issues/275): the parsing of the datas from the stake distribution is almost done, and the cal to the `cardano-cli` is in progress
+  * `Stabilize GCP aggregator` [#273](https://github.com/input-output-hk/mithril/issues/273): the developments are in progress
+  * `Use the devnet in rust e2e tests` [#274](https://github.com/input-output-hk/mithril/issues/274): 
+    * The first PR has been merged: `Add devnet choose nodes to start` [#278](https://github.com/input-output-hk/mithril/pull/278)
+    * The adaptation of the end to end test runner is in progress
+  * `Remove Mithril error codes in aggregator` [#283](https://github.com/input-output-hk/mithril/issues/283) has been merged :partying_face: 
+  * `Handle the poolId along with party_id in Core/Aggregator/Signer`: [#276](https://github.com/input-output-hk/mithril/issues/276): work is blocked by [#250](https://github.com/input-output-hk/mithril/issues/250) and will resume once it is merged
+
 ## 2022-06-20
 
 #### Mithril session
