@@ -21,6 +21,22 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-22
+
+#### Mithril session
+
+* The incoming PR related to the stake distribution interface have been reviewed:
+  * `Add chain observer interface` [#281](https://github.com/input-output-hk/mithril/pull/281) (and merged)
+  * `Greg/250/chain observer` [#286](https://github.com/input-output-hk/mithril/pull/286) (and merged)
+  * `Use offsetted epochs in Mithril Aggregator/Signer` [#287](https://github.com/input-output-hk/mithril/pull/287) (ready but not merged yet)
+
+* We had discussions about:
+  * The second step of the end to end tests runner which should use the new devnet in order to launch Cardano nodes (related to `Use the devnet in rust e2e tests` [#274](https://github.com/input-output-hk/mithril/issues/274)). We must take great care to the execution time of the tests as they are ran in the CI.
+  * The need to implement and use the `cardano-cli` in the Mithril nodes (related to `Retrieve SD from cardano-cli in Aggregator/Signer` [#275](https://github.com/input-output-hk/mithril/issues/275)). We will pair on this tomorrow
+  * The need to clearly define scenarios to implement in the integration tests vs those run on the end to end tests (related to `Add integration tests in Mithril Aggregator` [#284](https://github.com/input-output-hk/mithril/issues/284))
+  * The evolution that we should do on the Aggregator runtime in order to better manage the `epoch` transition vs the `immutable file number` transition in the `beacon`
+  * The runtime of the Signer that should be implemented with a state machine (as done in the Aggregator)
+
 ## 2022-06-21
 
 #### Mithril session
