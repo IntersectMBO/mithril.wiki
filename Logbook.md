@@ -21,6 +21,25 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-23
+
+* We have reviewed and paired on the almost finished work on the `Use the devnet in rust e2e tests` [#274](https://github.com/input-output-hk/mithril/issues/274):
+  * The end to end test runner is now able to interact with the devnet
+  * It raised some issues with single signature registrations that take too long and make the tests fail with more than 1 pool node on the Cardano network. Some optimizations are being done in the issue `Add Single Signatures store to aggregator` [#282](https://github.com/input-output-hk/mithril/issues/282)
+  * This should drastically reduce the average time to run the tests on the CI (from 9 minutes to less that 3 minutes) :partying_face: 
+
+* We have noticed some issues with the configuration cascade that is not working properly because of the default values of `clap` that always override any value passed with environment vars. We will need to work specifically on this problem shortly. 
+
+* In the mean time, some optimizations have been done in the PR `Enhance runtime configuration of Mithril Aggregator` [#291](https://github.com/input-output-hk/mithril/pull/291) that has been merged in order to `Stabilize GCP aggregator` [#273](https://github.com/input-output-hk/mithril/issues/273). There are still issues related to epoch transitions (fake at the moment) that are occuring too often and that trigger unwanted transitions in the runtime of the Aggregator. We will add a quickfix on this in order to resume the snapshots production on GCP and at the same time we are implementing the real epoch retrieval from the `cardano-cli` (see `Retrieve SD from cardano-cli in Aggregator/Signer` [#275](https://github.com/input-output-hk/mithril/issues/275))
+
+* We have also planned our developments for the switch to the real stake distribution of the Cardano network in `Retrieve SD from cardano-cli in Aggregator/Signer` [#275](https://github.com/input-output-hk/mithril/issues/275):
+  * We will deploy in two phases:
+    1. Use real `epoch` but fake `stake distribution`
+    2. Use real `epoch` and real `stake distribution`
+  * A difficulty is to used dynamic `PoolId` from Cardano network as `party_id` in the Mithril network. This implies some modifications on the Docker images production (so that they embed a `cardano-cli` binary), the end to end test runner, as well as the devnet
+
+#### Mithril session
+
 ## 2022-06-22
 
 #### Mithril session
