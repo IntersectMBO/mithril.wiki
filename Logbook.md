@@ -21,7 +21,24 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-24
+
+#### Mithril session
+
+* We have reviewed and merged the issue `Add Single Signatures store to aggregator` [#282](https://github.com/input-output-hk/mithril/issues/282). It has raised some questions regarding some optimizations in the single signature registration process. We have opened a new issue to follow their implementation: `Optimize single signature in Mithril Aggregator/Signer` [#296](https://github.com/input-output-hk/mithril/issues/296)
+
+* We have talked about PRs related to the switch of the `epoch`retrieval from the Cardano node:
+  * `Devnet retrieves 'PoolId' artifacts from Cardano node` [#292](https://github.com/input-output-hk/mithril/pull/292)
+  * `Greg/250/chain observer` [#294](https://github.com/input-output-hk/mithril/pull/294)
+  * A new PR is in progress for updating the Docker images so that they embed the `cardano-cli`
+  * A new PR is in progress for wiring the `cardano_cli_observer` in the aggregator and the signer instead of the `fake_observer`
+  * The merge of these PR will unlock the creation of the snapshots on GCP that is currently blocked
+
+* We also had talks about the finalization of the end to end test runner working on top of the devnet. We will merge shortly
+
 ## 2022-06-23
+
+#### Mithril session
 
 * We have reviewed and paired on the almost finished work on the `Use the devnet in rust e2e tests` [#274](https://github.com/input-output-hk/mithril/issues/274):
   * The end to end test runner is now able to interact with the devnet
@@ -37,8 +54,6 @@ try to fix all links in the wiki at least
     1. Use real `epoch` but fake `stake distribution`
     2. Use real `epoch` and real `stake distribution`
   * A difficulty is to used dynamic `PoolId` from Cardano network as `party_id` in the Mithril network. This implies some modifications on the Docker images production (so that they embed a `cardano-cli` binary), the end to end test runner, as well as the devnet
-
-#### Mithril session
 
 ## 2022-06-22
 
