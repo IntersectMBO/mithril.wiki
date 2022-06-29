@@ -21,6 +21,20 @@ try to fix all links in the wiki at least
 
 # June 2022
 
+## 2022-06-29
+
+#### Mithril session
+
+* We have re synchronized ourselves in order to progressively roll out the new features related to retrieving the real epoch and stake distribution from the Cardano node:
+  * **First: real epoch**
+    * Wiring the new chain observer to the Aggregator and the Signer (only for the epoch retrieval code)
+    * Merging the new test lab that works directly with the devnet
+    * Fixing the rights issues between Cardano and Mithril nodes on GCP
+  * **Second: real stake distribution**
+    * Activating the real stake distribution retrieval in the chain observer
+    * Activating of the `PoolId` handling in the evnet and the test lab
+    * Update the configuration of the Mithril nodes on GCP
+
 ## 2022-06-24
 
 #### Mithril session
