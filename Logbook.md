@@ -35,6 +35,8 @@ try to fix all links in the wiki at least
     * Activating of the `PoolId` handling in the evnet and the test lab
     * Update the configuration of the Mithril nodes on GCP
 
+* We have also talked about the enhancements to be done on the documentation website as described in `improve UI/UX of documentation site` [#245](https://github.com/input-output-hk/mithril/issues/245). These will be done shortly. We also discussed about including `live` information gathered from the Aggregator
+
 ## 2022-06-24
 
 #### Mithril session
