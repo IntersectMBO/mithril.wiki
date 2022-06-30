@@ -13,13 +13,75 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [July 2022](#july-2022)
 * [June 2022](#june-2022)
 * [May 2022](#may-2022)
 * [April 2022](#april-2022)
 * [March 2022](#march-2022)
 * [2021](#2021)
 
+# July 2022
+
 # June 2022
+
+## 2022-06-30
+
+* We have reviewed and merged one of the latest stage of the GCP Aggregator stabilization for this issue `Stabilize GCP Aggregator` [#273](https://github.com/input-output-hk/mithril/issues/273)
+
+* We have paired on the `Retrieve SD from cardano-cli in Aggregator/Signer` [#275](https://github.com/input-output-hk/mithril/issues/275) issue and we have merged the real `epoch` retrieval from the Cardano node. There is still a problem with the Docker images that crash because of a version issue of `glibc` (version `2.29` is expected but not available on the `debian:buster-slim` image used). We will fix the problem by using a different base image for the Docker files.
+
+* Also we have paired on preparing the demo path:
+  * Road map to Open Sourcing
+  * Workshop summary presentation (see [`miro board`](https://miro.com/app/board/o9J_lKq5Szc=/?moveToWidget=3458764528543356358&cot=14))
+  * End to end demo on `devnet` with `real` Epoch Retrieval from `Cardano` node:
+```
+# Setup demo
+
+## Checkout correct commit
+cd mithril/
+cd mithril-client && make build && cp mithril-client ../../ && cd ..
+rm -rf mithril
+
+--- 
+# Demo: Bootstrap and start a Mithril/Cardano devnet
+
+## Change directory
+cd mithril-test-lab/mithril-devnet
+
+## Run devnet with 1 BTF and 2 SPO Cardano nodes
+NUM_BFT_NODES=1 NUM_POOL_NODES=2 ./devnet-run.sh
+
+## Watch devnet logs
+watch -n 1 LINES=5 ./devnet-log.sh
+
+## Watch devnet queries
+watch -n 1 ./devnet-query.sh
+
+## Visualize devnet topology
+./devnet-visualize.sh
+
+## Stop devnet
+./devnet-stop.sh
+
+# Client
+## Get Latest Snapshot Digest
+LATEST_DIGEST=$(curl -s http://localhost:8080/aggregator/snapshots | jq -r '.[0].digest')
+echo $LATEST_DIGEST
+
+## List Snapshots
+NETWORK=devnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client list -vvv
+
+## Show Latest Snapshot
+NETWORK=devnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client show $LATEST_DIGEST -vvv
+
+## Download Latest Snapshot (Optional)
+NETWORK=devnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client download $LATEST_DIGEST -vvv
+
+## Restore Latest Snapshot
+NETWORK=devnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client restore $LATEST_DIGEST -vvv
+```
+
+#### Mithril session
 
 ## 2022-06-29
 
