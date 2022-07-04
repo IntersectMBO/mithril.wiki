@@ -38,6 +38,9 @@ try to fix all links in the wiki at least
   * Some questions remain such as:
     * Is the Mithril `Epoch 0` an empty epoch (which means no other certificate than the Genesis one will be produced)?
     * What is the exhaustive list of information that we need to embed in the `Medata(p,n)` group? (Among `Certificate Version`, `Protocol Parameters`, `Dates`, `Signers List` which included their single signature in the multi signature)
+  * Here is a diagram that summarizes the structure of the chain:
+
+![Mithril](https://user-images.githubusercontent.com/5566665/177158950-c49cb394-932c-4e6f-9c80-17c77569e916.jpg)
 
 # June 2022
 
