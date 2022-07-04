@@ -42,6 +42,8 @@ try to fix all links in the wiki at least
 
 [![Mithril](https://user-images.githubusercontent.com/5566665/177158950-c49cb394-932c-4e6f-9c80-17c77569e916.jpg)](https://user-images.githubusercontent.com/5566665/177158950-c49cb394-932c-4e6f-9c80-17c77569e916.jpg)
 
+* We have paired and merged the last step of retrieving the real Stake Distribution from the Cardano node `Use SD from cardano-cli in Aggregator/Signer` [#314](https://github.com/input-output-hk/mithril/issues/314) :partying_face: 
+
 # June 2022
 
 ## 2022-06-30
