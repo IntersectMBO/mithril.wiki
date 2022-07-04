@@ -22,9 +22,28 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-04
+
+#### Mithril session
+
+* The tickets of the current iteration have been sliced and created in the board
+
+* We have reviewed and merged the PR `Improve UI/UX documentation website` [#309](https://github.com/input-output-hk/mithril/pull/309). The UI/UX review comments have been taken into account in their vast majority. The website content is under redaction and this work will continue during the iteration
+
+* We had a session related to the `Certificate Chain` which goal was to:
+  * Specify which information to embed in the `Genesis Certificate`
+  * Specify which information to embed in the other certificates of the chain
+  * Define how to link the certificates to each others
+  * Define how to verify a certificate
+  * Some questions remain such as:
+    * Is the Mithril `Epoch 0` an empty epoch (which means no other certificate than the Genesis one will be produced)?
+    * What is the exhaustive list of information that we need to embed in the `Medata(p,n)` group? (Among `Certificate Version`, `Protocol Parameters`, `Dates`, `Signers List` which included their single signature in the multi signature)
+
 # June 2022
 
 ## 2022-06-30
+
+#### Mithril session
 
 * We have reviewed and merged one of the latest stage of the GCP Aggregator stabilization for this issue `Stabilize GCP Aggregator` [#273](https://github.com/input-output-hk/mithril/issues/273)
 
@@ -80,8 +99,6 @@ NETWORK=devnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-cl
 ## Restore Latest Snapshot
 NETWORK=devnet AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator ./mithril-client restore $LATEST_DIGEST -vvv
 ```
-
-#### Mithril session
 
 ## 2022-06-29
 
