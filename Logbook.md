@@ -22,6 +22,18 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-05
+
+#### Mithril session
+
+* We have reviewed and merged the following PRs:
+    * `User Manual & Getting Started documentation` [#321](https://github.com/input-output-hk/mithril/pull/321)
+    * `Enhance Signer re-registration` [#322](https://github.com/input-output-hk/mithril/pull/322)
+
+* We have paired on updating the state machine of the Aggregator runtime so that it computes the stake distribution only once for an epoch:
+![Mithril](https://user-images.githubusercontent.com/5566665/177405789-18ce60d2-3b88-4578-a368-004d282e2bc6.jpg)
+
+
 ## 2022-07-04
 
 #### Mithril session
