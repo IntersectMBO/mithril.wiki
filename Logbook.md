@@ -31,10 +31,20 @@ try to fix all links in the wiki at least
     * `Enhance Signer re-registration` [#322](https://github.com/input-output-hk/mithril/pull/322)
 
 * We have paired on updating the state machine of the Aggregator runtime so that it computes the stake distribution only once for an epoch:
+
 ![Mithril](https://user-images.githubusercontent.com/5566665/177405789-18ce60d2-3b88-4578-a368-004d282e2bc6.jpg)
 
+* We have also paired on creating the state machine of the Signer runtime:
+
+![Mithril2](https://user-images.githubusercontent.com/5566665/177406172-8feccb1c-ef22-488f-a37b-b6281358cf74.jpg)
+
+* During this pairing session we had many discussions about:
+  * The usefulness of the `Beacon` used in the certificate pending 
+  * The fore coming work that will be done regarding the Certificate Chain implementation
+  * And some long term implications of the multiple Aggregators running and what it means on how we compute the multi signatures
 
 ## 2022-07-04
+
 
 #### Mithril session
 
