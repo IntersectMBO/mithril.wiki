@@ -26,7 +26,7 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* We have paired on getting the project one step toward open sourcing:
+* We have paired on getting the project one step further toward open sourcing:
   * Creating a service account so that we are autonomous in managing the cloud operations (Aggregator hosting and Terraform on the CI)
   * Activating the `Discussions` feature on the repository
   * Finding how to correctly handling the `latest` tagging of Docker images (such as what has been done on [`hydra`](https://github.com/input-output-hk/hydra-poc/blob/master/.github/workflows/docker.yaml))
