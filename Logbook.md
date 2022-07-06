@@ -22,6 +22,29 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-06
+
+#### Mithril session
+
+* We have paired on getting the project one step toward open sourcing:
+  * Creating a service account so that we are autonomous in managing the cloud operations (Aggregator hosting and Terraform on the CI)
+  * Activating the `Discussions` feature on the repository
+  * Finding how to correctly handling the `latest` tagging of Docker images (such as what has been done on [`hydra`](https://github.com/input-output-hk/hydra-poc/blob/master/.github/workflows/docker.yaml))
+  * Finding a way to add an automatically renewing SSL certificate to the Aggregator API (with `Let's encrypt`)
+  * Reviewing the new documentation tutorial pages (that need a second pair of eyes and beta testers to verify that they are functional and easy to use) 
+
+* We had discussions about:
+  * **Upgradable protocol parameters**: the Aggregator will keep on broadcasting the `Protocol Parameters` used for the current epoch and they will be stored y the Signers (along with the `Verification Keys` for easy retrieval and usage)
+  * **Epoch offsetting strategy**: the `-1` and `-2` that are used to work with the `Stake Distribution` and the `Verification Keys` are well defined constants that will probably never change (as they provide sufficient security). It is therefore better to use them as _hard-coded_ constants that will be provided at compilation time for the Signer and the Aggregator, than as an information provided at runtime by the Aggregator
+  * **Certificate Chain Verification Requirements**: The `multi signatures` embedded in the `Certificates` must be verifiable even though the cryptographic library has evolved along the way
+    * The message signed needs to be switched to a `map` format where we are free to add new entries without breaking the chain validation (today only with a `immutable_digest` entry and later with other such as `utxo_set` for example)
+    * We could maintain a set of `verifier` functions in the core library for each earlier version (could be cumbersome)
+    * We could add a `verifier` function compiled in `WASM` that is stored in the certificate
+    * We could add a `format migration` feature to the certificate chain
+    * We could add `milestone genesis certificates` that would provide a complimentary signature to certificates (produced with the `genesis keys` in the certificate) from time to time (e.g. every `N` epochs or as soon as a break in backward compatibility is introduced in the code)
+    * We could also implement such a mechanism automatically by using the Cardano chain (but that would involve posting a transaction on it)
+  * **Releases packaging**: In order to facilitate the distribution of the nodes (particularly to the SPO) and to have a broad adoption of the protocol, we will need to work on deploying packages for each release (`.deb`, `.rpm`, ...) with the CI
+
 ## 2022-07-05
 
 #### Mithril session
@@ -40,7 +63,7 @@ try to fix all links in the wiki at least
 
 * During this pairing session we had many discussions about:
   * The usefulness of the `Beacon` used in the certificate pending 
-  * The fore coming work that will be done regarding the Certificate Chain implementation
+  * The fore coming work that will be done regarding the `Certificate Chain` implementation
   * And some long term implications of the multiple Aggregators running and what it means on how we compute the multi signatures
 
 ## 2022-07-04
