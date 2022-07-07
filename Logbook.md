@@ -22,6 +22,21 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-07
+
+#### Mithril session
+
+* We have reviewed and closed the `Enhance runtime state machine Aggregator` [#323](https://github.com/input-output-hk/mithril/issues/323) issue which will prevent the Aggregator to update the stake distribution too often
+
+* We have also merged some bug fixes and enhancements:
+  * `fix a bug in Beacon PartialOrd` [#330](https://github.com/input-output-hk/mithril/pull/330)
+  * `Add 'latest' tag to Docker images` [#334](https://github.com/input-output-hk/mithril/pull/334)
+  * `Update 'cardano-cli' to version 1.35.0 on GCP` [#335](https://github.com/input-output-hk/mithril/pull/335)
+  * `Clean 'CertificatePending' entity` [#331](https://github.com/input-output-hk/mithril/pull/331)
+  * `Enhance documentation website` [#332](https://github.com/input-output-hk/mithril/pull/332)
+
+* We have paired on the `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296) that should be merged shortly
+
 ## 2022-07-06
 
 #### Mithril session
