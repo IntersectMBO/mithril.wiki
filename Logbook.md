@@ -22,6 +22,18 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-08
+
+#### Mithril session
+
+* We have reviewed the work in progress regarding the integration tests of the Aggregator runtime of this issue `Add integration tests in Mithril Aggregator` [#284](https://github.com/input-output-hk/mithril/issues/284). We had discussions about the purpose of the tests and decided to use the runtime tests as unit tests and work on a happy path scenario with the full node for the integration test.
+
+* We have reviewed the issue `Cannot sync a cardano-node using latest snapshot on GCP` [#344](https://github.com/input-output-hk/mithril/issues/344). After investigations, it appears that the issue is linked to the `1.35.0` version of the Cardano node and is fixed in the `1.35.1`
+
+* We also had discussions about the use of `nigthly`/`pre-release`/`release` tags (and packages & environments). We will start with the `nightly` one
+
+* Also, the CI is very flaky at this time (mainly because the test lab is failing due to using the same epoch for registration and signing). We have decided to activate an epoch offset of `-1` and to work on fine tuning the `devnet` to accelerate the production of immutable files and epochs. This should fix the problem and should be available shortly.
+
 ## 2022-07-07
 
 #### Mithril session
