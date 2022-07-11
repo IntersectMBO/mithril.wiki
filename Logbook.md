@@ -22,6 +22,17 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-11
+
+#### Mithril session
+
+* We have talked about solving the flakiness of the test lab in the CI. The solution is under development and the new version of the end to end test runner along with the activation of the epoch offset should work. At the same time, the parameters of the `devnet` are fine tuned in order to keep the fast test execution time. A PR `Lessen test lab flakyness` [#350](https://github.com/input-output-hk/mithril/pull/350) has been pushed and will be merged shortly
+
+* The website documentation enhancements has been reviewed in the PR `Enhance documentation website` [#349](https://github.com/input-output-hk/mithril/pull/349). It will be merged shortly and will deploy the following changes:
+  * Enhanced `Getting Started` pages
+  * Enhanced `Developer Docs > Mithril Network` pages
+  * Reorganized `About Mithril` section with clear `Mithril Protocol` and `Mithril Network` menus
+
 ## 2022-07-08
 
 #### Mithril session
