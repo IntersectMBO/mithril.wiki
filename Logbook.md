@@ -37,6 +37,8 @@ try to fix all links in the wiki at least
   * `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296) 
   * `Implement certificate chain Aggregator/Signer/Client` [#316](https://github.com/input-output-hk/mithril/issues/316)
 
+* We have paired on the issue `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296), on the PR `Set indices to be represented as vectors instead of unique` [#351](https://github.com/input-output-hk/mithril/pull/351) in order to find the best way to deduplicate indices of the single signatures before generating a multi signature. We will continue pairing on this tomorrow.
+
 ## 2022-07-11
 
 #### Mithril session
