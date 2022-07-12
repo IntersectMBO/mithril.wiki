@@ -22,6 +22,21 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-12
+
+#### Mithril session
+
+* We have paired on the bug of the issue `Fix test lab CI flakiness` [#352](https://github.com/input-output-hk/mithril/issues/352):
+  * A fix to the single signer of the Mithril Signer was applied (concerning the late instantiation of the protocol initializer) 
+  * We fine tuned the runtime intervals of the Signer and Aggregator nodes (which were running with the same cadence and thus was a source of flakiness)
+  * We made some tests with `2` signers and an epoch offset of `-1` and the execution time of the test lab is still very good (~2m 30s)
+  * We will merge with `2` signers and an epoch offset of `0` at first (as there are still some unexplained delays in signer registration with a non `0` epoch offset)
+  * We have also identified an optimization when producing the CI run attempts artifacts (to separate them clearly). It will be included in this PR
+
+* We also discussed about the ongoing issues:
+  * `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296) 
+  * `Implement certificate chain Aggregator/Signer/Client` [#316](https://github.com/input-output-hk/mithril/issues/316)
+
 ## 2022-07-11
 
 #### Mithril session
