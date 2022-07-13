@@ -22,6 +22,16 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-13
+
+* We have reviewed the PR `Add certificate chain Aggregator/Signer/Client` [#355](https://github.com/input-output-hk/mithril/pull/355/files) in relation with `Implement certificate chain Aggregator/Signer/Client` [#316](https://github.com/input-output-hk/mithril/issues/316) and discussed about some small adjustments that will be done shortly
+
+* We have also reviewed and merged the `Enhance documentation website` [#356](https://github.com/input-output-hk/mithril/pull/356) with:
+  * The enhanced `Glossary` section of the website
+  * The enhanced `Mithril Certificate Chain in depth` page
+
+#### Mithril session
+
 ## 2022-07-12
 
 #### Mithril session
