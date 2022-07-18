@@ -22,6 +22,19 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-18
+
+#### Mithril session
+
+* We have made a review of the PRs that have been merged during the previous iterations and of the **technical debt** that we have accumulated so far. We have decided to take some time to lower this debt during the current iteration
+
+* Here is a list of the issues that have been listed as such:
+  * Add and use a `Verification Key Store` in the Signer
+  * The previous issue should fix a bug that makes the Signer to not recognize its `Verification Key` in the `Signers` list retrieved from the `Pending Certificate` (and trigger a `UnregisteredVerificationKey` error) after a restart (due to the randomness of the `Verification Keys`)
+  * Reunite the `BeaconStore` and the `BeaconProvider` in the Aggregator (we need to check if we want to remove completely the `BeaconStore`)
+  * The previous issue should fix a bug that makes the Aggregator create a new `Pending Certificate` for a `Beacon` that already has a `Certificate`
+  * A bug that makes the Aggregator disk saturate (because the temp snapshot archive file is not deleted after upload)
+
 ## 2022-07-13
 
 #### Mithril session
