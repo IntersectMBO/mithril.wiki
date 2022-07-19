@@ -22,6 +22,19 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-19
+
+#### Mithril session
+
+* The tickets of the current iteration have been sliced and created in the board
+
+* We have reviewed and paired on the issue `Add integration tests in Mithril Aggregator` [#284](https://github.com/input-output-hk/mithril/issues/284). The `AggregatorConfig` struct was wrongly holding a reference to the `DependencyManager` which was preventing from using the full features of the `DumbImmutableFileObserver` (that will power the newly added tests).
+
+* We have also talked about how the `Showcase` section of the documentation website and the type of information that would be displayed. A first version could showcase:
+  * The `Pending Certificate` if it exists, and the list of the latest `Snapshots` on a first page
+  * The `Snapshots` provides a link to the associated `Certificate` details on a new page
+  * The `Certificate` provides a link to the `Previous Certificate` in the chain if it exists
+
 ## 2022-07-18
 
 #### Mithril session
