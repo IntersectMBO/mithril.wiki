@@ -22,6 +22,21 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-20
+
+#### Mithril session
+
+* We have reviewed and paired on the `Add integration tests in Mithril Aggregator` [#284](https://github.com/input-output-hk/mithril/issues/284). It is still under progress for the implementation of the _Happy Path_, but will be ready to merge shortly
+
+* We have reviewed the `Implement certificate chain Aggregator/Signer/Client` [#316](https://github.com/input-output-hk/mithril/issues/316). Some enhancements will be done in the `End to End Tests Runner` and the PR should be merged shortly.
+
+* We have discussed about the short term fix for the issue `Signer can not sign after restart (UnregisteredVerificationKey)` [#361](https://github.com/input-output-hk/mithril/issues/361). We agreed to switch temporarily to a deterministic `Verification Key` generator. The fix has been merged and works as expected on GCP :partying_face: The long term fix will be implemeted in `Add/Use Protocol Initializer Store in Signer` [#362](https://github.com/input-output-hk/mithril/issues/362)
+
+* We also had discussions about the `Showcase snapshots/certificate pending on doc website` [#315](https://github.com/input-output-hk/mithril/issues/315) issue and listed some nice to have features:
+  * Use for the demo with the `devnet` in local website
+  * Have a refresh every `30s` on the first page
+  * Implement responsive design pages
+
 ## 2022-07-19
 
 #### Mithril session
