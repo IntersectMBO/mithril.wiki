@@ -22,6 +22,16 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-21
+
+#### Mithril session
+
+* We have reviewed the showcase interface in its first version `Showcase snapshots/certificate pending on doc website` [#315](https://github.com/input-output-hk/mithril/issues/315).It is working and displays the first information retrieved from the Aggregator. Some more work needs to be done in order to complete the issue
+
+* We have reviewed and talked about the `Implement certificate chain Aggregator/Signer/Client` [#316](https://github.com/input-output-hk/mithril/issues/316): there seem to be a problem with the stake distribution update that prevents the Aggregator to produce multi signatures. Some investigation are in progress. If the fix is not obvious, a feature flag will be activated to allow the merging of the PR
+
+* We have discussed and contributed to the issue `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296), specifically about the dedupliction of the won lottery indices. The PR should be merged shortly
+
 ## 2022-07-20
 
 #### Mithril session
