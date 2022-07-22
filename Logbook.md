@@ -22,6 +22,18 @@ try to fix all links in the wiki at least
 
 # July 2022
 
+## 2022-07-22
+
+#### Mithril session
+
+* We have reviewed the latest developments for the issue `Implement certificate chain Aggregator/Signer/Client` [#316](https://github.com/input-output-hk/mithril/issues/316). The PR has been merged :partying_face: 
+
+* The PR `Set indices to be represented as vectors instead of unique` [#351](https://github.com/input-output-hk/mithril/pull/351) has been merged and thus closes the issue `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296) :tada: 
+
+* We have reviewed and talked about the issue `Add integration tests in Mithril Aggregator` [#284](https://github.com/input-output-hk/mithril/issues/284) which should be ready to be merged shortly
+
+* We have also reviewed the developments in progress of the website `Showcase` section of issue `Showcase snapshots/certificate pending on doc website` [#315](https://github.com/input-output-hk/mithril/issues/315). The first results look very good and we are keen on seeing it live on the website! As there is not always a `Pending Certificate` available, we were asking ourselves if maybe we could add a `/beacon` route on the Aggregator API that would display the current `Beacon` :thinking: 
+
 ## 2022-07-21
 
 #### Mithril session
