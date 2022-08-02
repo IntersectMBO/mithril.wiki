@@ -13,12 +13,35 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [August 2022](#august-2022)
 * [July 2022](#july-2022)
 * [June 2022](#june-2022)
 * [May 2022](#may-2022)
 * [April 2022](#april-2022)
 * [March 2022](#march-2022)
 * [2021](#2021)
+
+# August 2022
+
+## 2022-08-02
+
+#### Mithril session
+
+* We have reviewed the PRs that have been done last week and took some time to talk about the epoch offset used to implement the Certificate Chain
+
+* We have discussed about several topics:
+  * The flakiness of the CI that was partially fixed, but sometimes another error occurs which is apparently related to a gap in the certificate chain (one epoch is not signed). We will investigate that issue and also work on the possibility of verifying AVK signed certificates up to `N` previous epochs to avoid breaking the chain (currently `N` is 1, it could be a parameter of the Client). Also the code to verify a certificate could maybe be optimized for clarity (too many intricate `match`)
+  * Implementing a `Service Builder`in the Aggregator to simplify usage of dependencies
+  * Removing the `Beacon Store` (see issue `Reunite Beacon Store/Provider Aggregator`[#363](https://github.com/input-output-hk/mithril/issues/363)) and using only the `Beacon Provider` instead. This also means that we need to create a store for the `States` of the state machine of the Aggregator. This will allow the Aggregator to restart gracefully (and not sign the same `Immutable File Number` multiple times)
+  * Improving the source of the `Immutable File Number` that should be only the responsibility of the `Chain Observer` and use this source to feed to the `Immutable Digester` (who should only be responsible for computation of the digest)
+  * Also, the computation of the digest takes too long. An optimization would be to cache the digest of each immutable files and compute the digest as a root of a Merkle tree for example. This would require to compute almost only the hash of the latest `Immutable File Number` and would drastically reduce the time and CPU resources needed for computation
+  * We could simplify state stores parameters by using only one `Store Directory` and use it as a prefix for all the stores data path. This would greatly reduce the complexity of the setup of the nodes and would avoid impacting other resources each time a new to store is added (GCP, test lab, ...)
+  * Also in order to simplify querying and debugging of the stores we could:
+    * Implement a `SQLite` adapter
+    * Provide specific tools for retrieving/gathering the data from the stores
+* We also agreed that some efforts are still needed to stabilize the system so that 
+  * Snapshots and certificates are producing consistently (there are many hiccups on GCP)
+  * The Signer seems to be mainly responsible for this and the ongoing re factorization and improvements in progress should allow it shortly 
 
 # July 2022
 
