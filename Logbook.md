@@ -23,6 +23,18 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-03
+
+#### Mithril session
+
+* We have reviewed and merged a PR `Improve aggregator dependencies management` [#382](https://github.com/input-output-hk/mithril/pull/382) regarding some optimization on the dependency management in the Aggregator
+
+* We have discussed about the issue `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317) and we have stated that:
+  * We will use the `Beacon Provider` from the Aggregator in the Signer, which implies that the module will be moved to the `mithril-common` folder
+  * The `Immutable Digester` will be fed with a `Beacon` at which it will compute the digest
+  * The Signer will not rely any more on the `Beacon` retrieved from the `Pending Certificate` of the Aggregator
+  * We will also pair on this issue once these adjustments are done
+
 ## 2022-08-02
 
 #### Mithril session
