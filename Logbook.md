@@ -35,6 +35,10 @@ try to fix all links in the wiki at least
 
 * We have also talked about the `Multi Signer` of the Aggregator and the issue `Reunite Beacon Store/Provider Aggregator` [#363](https://github.com/input-output-hk/mithril/issues/363). We have decided to replace the `Beacon Store` dependency with a `Beacon` that is fed by the runtime. Also, we have agreed that this module could be simplified and we will work on that step by step. Maybe we can split the module in sub modules and we should wait for the Certificate Chain to be fully functional before making to impacting modifications. In the mean time, we agreed on pairing whenever breaking modifications are applied we should be doing them in pair
 
+* We have paired intensively on the issue `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317)
+
+* A last point we have discussed is that we should define a dedicated type for handling serialized keys from the Core library
+
 ## 2022-08-03
 
 #### Mithril session
