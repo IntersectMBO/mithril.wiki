@@ -33,7 +33,7 @@ try to fix all links in the wiki at least
   * We will use the `Beacon Provider` from the Aggregator in the Signer, which implies that the module will be moved to the `mithril-common` folder
   * The `Immutable Digester` will be fed with a `Beacon` at which it will compute the digest
   * The Signer will not rely any more on the `Beacon` retrieved from the `Pending Certificate` of the Aggregator
-  * We will also pair on this issue once these adjustments are done
+  * We will also paired on this issue after these adjustments have been done
 
 ## 2022-08-02
 
