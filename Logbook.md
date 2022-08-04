@@ -23,6 +23,15 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-04
+
+#### Mithril session
+
+* We had discussions about how we can handle missing certificates for some epochs in the `Certificate Chain`. The problem is tricky and could be solved by:
+  * Using a higher epoch offset and embedding in the signed message multiple `Next AVKs`. This could work, but would be cumbersome (as the Signers would have to wait more epochs before being able to sign)
+  * Use the Aggregator beacon to handle certificate creation for an epoch at a later epoch when network is back up. This means that the Aggregator is in charge of broadcasting the epoch to be used by the Signers to individually sign. This solution is likely to be the  most simple to deploy, but it might not cover all of the cases that would be responsible for an epoch drop in the chain (for example if the Signers were not able to gather previous Stake Distribution on their end)
+  * A last chance to cover such an epoch drop would be to re genesis the chain
+
 ## 2022-08-03
 
 #### Mithril session
