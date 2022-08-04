@@ -30,7 +30,10 @@ try to fix all links in the wiki at least
 * We had discussions about how we can handle missing certificates for some epochs in the `Certificate Chain`. The problem is tricky and could be solved by:
   * Using a higher epoch offset and embedding in the signed message multiple `Next AVKs`. This could work, but would be cumbersome (as the Signers would have to wait more epochs before being able to sign)
   * Use the Aggregator beacon to handle certificate creation for an epoch at a later epoch when network is back up. This means that the Aggregator is in charge of broadcasting the epoch to be used by the Signers to individually sign. This solution is likely to be the  most simple to deploy, but it might not cover all of the cases that would be responsible for an epoch drop in the chain (for example if the Signers were not able to gather previous Stake Distribution on their end)
-  * A last chance to cover such an epoch drop would be to re genesis the chain
+  * In a multiple Aggregator network, if an Aggregator misses an epoch (due to networking, or operations , it should be able to recover the chain by retrieving from any other up to date aggregator
+  * A last option to cover such an epoch drop would be to re genesis the chain (will always work, but hard to operate)
+
+* We have also talked about the `Multi Signer` of the Aggregator and the issue `Reunite Beacon Store/Provider Aggregator` [#363](https://github.com/input-output-hk/mithril/issues/363). We have decided to replace the `Beacon Store` dependency with a `Beacon` that is fed by the runtime. Also, we have agreed that this module could be simplified and we will work on that step by step. Maybe we can split the module in sub modules and we should wait for the Certificate Chain to be fully functional before making to impacting modifications. In the mean time, we agreed on pairing whenever breaking modifications are applied we should be doing them in pair
 
 ## 2022-08-03
 
