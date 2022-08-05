@@ -23,6 +23,18 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-05
+
+* We have reviewed some work that has been done yesterday on the `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317)
+
+* We have also created new issues (wth high priority) related to fixes/optimizations that need to be implemented to:
+  * `Produce valid certificate chain for several epochs on Testnet` [#397](https://github.com/input-output-hk/mithril/issues/397)
+  * `Produce valid certificate chain for several epochs on Devnet` [#396](https://github.com/input-output-hk/mithril/issues/396)
+
+* Following our conversations from the previous days, we created an issue `Simplify the Multi Signer in Aggregator` [#398](https://github.com/input-output-hk/mithril/issues/398) that will conduct a study on what is the best strategy to enhance the Multi Signer
+
+#### Mithril session
+
 ## 2022-08-04
 
 #### Mithril session
