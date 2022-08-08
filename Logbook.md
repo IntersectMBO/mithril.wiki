@@ -27,9 +27,9 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* We have reviewed and merged all the PRs that relate to issue `Configure SSL certificate for Mithril Aggregator GCP` [#324](https://github.com/input-output-hk/mithril/issues/324). The showcase is now working correctly on the production documentation website and it will be activated in the navbar shortly
+* We have reviewed and merged all the PRs that relate to issue `Configure SSL certificate for Mithril Aggregator GCP` [#324](https://github.com/input-output-hk/mithril/issues/324). The showcase is now working correctly on the production documentation website and it will be activated in the navbar shortly :partying_face: 
 
-
+* We have reviewed and paired on the issue `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317) that is a blocker for 3 other issues so that we can complete it asap and not jeopardize the demo of the iteration. There is still much work to do and some questions are still open (in particular regarding the epoch that should be used: from the Cardano node or the Pending Cetificate). This is our main focus for the following days
 
 ## 2022-08-05
 
