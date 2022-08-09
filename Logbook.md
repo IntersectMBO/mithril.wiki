@@ -23,6 +23,14 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-09
+
+#### Mithril session
+
+* We have paired on the `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317) and `Add/Use Protocol Initializer Store in Signer` [#362](https://github.com/input-output-hk/mithril/issues/362) issues all day long. We hope to merge very shortly :muscle: 
+
+* We have also had discussions on the `Add Store Protocol Parameters in Aggregator` [#385](https://github.com/input-output-hk/mithril/issues/385): this implies that the `Next Protocol Parameters` are broadcasted in the `Pending Certificate` of the Aggregator
+
 ## 2022-08-08
 
 #### Mithril session
