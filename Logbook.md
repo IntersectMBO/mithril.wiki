@@ -23,6 +23,16 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-10
+
+#### Mithril session
+
+* We have reviewed and merged the issue `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317) :partying_face: it apparently solves the problem that prevented the creation of certificates because signer registration was not done properly at each epoch
+
+* We have also reviewed and merged the issue `Add/Use Protocol Initializer Store in Signer` [#362](https://github.com/input-output-hk/mithril/issues/362). The non deterministic verification keys have been rolled back and a bug has been fixed in the `Clerk` computation . With invariant `Stake Distribution`, the network is able to generate a valid `Certificate Chain` :muscle: 
+
+* We still have some flakiness occurring when the stake distribution changes and we are actively investigating them
+
 ## 2022-08-09
 
 #### Mithril session
