@@ -140,6 +140,24 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
 
 * We still have some flakiness occurring when the stake distribution changes and we are actively investigating them
 
+#### Mithril Research/Engineering sync
+
+* This was the first official meeting to synchronize Research and Engineering teams. This meeting will take place every 2 weeks
+
+* We have mainly discussed about how to handle an `Epoch gap in the Certificate Chain` (see `Mithril Client fail to validate certificate chain if the previous certificate is more than one epoch older` [#377](https://github.com/input-output-hk/mithril/issues/377):
+  * Having no epoch gap in the Certificate Chain is mandatory to guarantee the security of the protocol an avoid "long range" attacks
+  * `Re-genesis` the Certificate Chain is always possible and "nuclear" option used if nothing else works
+  * In case of multiple Aggregators, downloading a valid chain from another Aggregator is possible
+  * Also an Aggregator should be able to try different protocol parameters in order to produce the multi signature:
+    * They would provide the same security level
+    * But the first tried would produce lighter signatures (whereas the quorum would be harder to be reached)
+    * If a multi signature is produced, no other tries
+    * If not, a different set of parameters is tried
+  * If an Aggregator is not able to produce a valid certificate at epoch `n`, and is now at epoch `n+1`:
+    * It should use the previously valid stake distribution (`next AVK`) in certificate at epoch `n-1`
+    * Instead of the stake distribution at epoch `n` which is not validated
+    * And produce a certificate for epoch `n+1`
+
 ## 2022-08-09
 
 #### Mithril session
