@@ -23,6 +23,113 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-11
+
+#### Mithril session
+
+* We have reviewed the PRs about:
+  * Integration tests on the Signer (incoming)
+  * `Add Store Protocol Parameters in Aggregator` [#385](https://github.com/input-output-hk/mithril/issues/385) that is ready to be merged
+
+* All our efforts have paid off and we now have the GCP Aggregator working smoothly, see issue  `Produce valid certificate chain for several epochs on Testnet`[#397](https://github.com/input-output-hk/mithril/issues/397). However, we will monitor it closely to be sure that there are no other snapshot producing blockers
+
+* Also we have noticed that the refresh rate of the runtime interval of the Mithril nodes (especially the Aggregator) seem to have a high impact on flakiness of the CI/devnet. We are still activaly investigating this issue `Produce valid certificate chain for several epochs on Devnet`[#396](https://github.com/input-output-hk/mithril/issues/396), however the flakiness is now considerably mitigated
+
+* We have also prepared the demo path:
+```
+# Mithril Certificate Chain
+# On devnet, with evolving undeterministic verification keys, with evolving stake distribution
+
+# Resources
+
+## Github
+google-chrome https://github.com/input-output-hk/mithril
+
+## Architecture
+google-chrome https://mithril.network/doc/mithril/mithril-network/architecture
+
+## Certificate Chain
+google-chrome https://mithril.network/doc/mithril/mithril-protocol/certificates
+
+## Explorer
+google-chrome https://mithril.network/showcase/
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Checkout correct commit
+cd mithril/
+git checkout 4325260ec657b4cde0d4be5c6ff2a23241f2d886
+cd mithril-client && make build && cp mithril-client ../../ && cd ..
+
+---
+# Demo: Download & Restore Latest Snapshot All In One (~20 min)
+NETWORK=testnet && AGGREGATOR_ENDPOINT=https://aggregator.api.mithril.network/aggregator && LATEST_DIGEST=$(curl -s ${AGGREGATOR_ENDPOINT}/snapshots | jq -r '.[0].digest') && echo $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client list -vvv && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client show $LATEST_DIGEST -vvv && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client download $LATEST_DIGEST -vvv && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client restore $LATEST_DIGEST -vvv
+
+NETWORK=testnet && AGGREGATOR_ENDPOINT=https://aggregator.api.mithril.network/aggregator && LATEST_DIGEST=$(curl -s ${AGGREGATOR_ENDPOINT}/snapshots | jq -r '.[0].digest') && echo $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client list && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client show $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client download $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client restore $LATEST_DIGEST
+
+--- 
+# Demo: Launch a Mithril Network explorer
+
+## Change directory
+cd mithril-showcase
+
+## Build website
+make dev
+
+## Open explorer
+google-chrome http://localhost:3000/showcase
+
+--- 
+# Demo: Bootstrap and start a Mithril/Cardano devnet
+
+## Change directory
+cd mithril-test-lab/mithril-devnet
+
+## Run devnet with 1 BTF and 2 SPO Cardano nodes
+MITHRIL_IMAGE_ID=main-4325260 NUM_BFT_NODES=1 NUM_POOL_NODES=2 EPOCH_LENGTH=45 SLOT_LENGTH=1.0 DELEGATE_PERIOD=90 ./devnet-run.sh
+
+## Watch devnet logs
+watch -n 1 LINES=5 ./devnet-log.sh
+
+## Watch devnet queries
+watch -n 1 NODES=cardano ./devnet-query.sh
+
+## Visualize devnet topology
+./devnet-visualize.sh
+
+## Stop devnet
+./devnet-stop.sh
+
+# Client
+## Get Latest Snapshot Digest
+NETWORK=devnet
+AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator
+LATEST_DIGEST=$(curl -s ${AGGREGATOR_ENDPOINT}/snapshots | jq -r '.[0].digest')
+echo $LATEST_DIGEST
+
+## List Snapshots
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client list
+
+## Show Latest Snapshot
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client show $LATEST_DIGEST
+
+## Download Latest Snapshot (Optional)
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client download $LATEST_DIGEST
+
+## Restore Latest Snapshot
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client restore $LATEST_DIGEST
+
+## All at once
+NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST_DIGEST=$(curl -s ${AGGREGATOR_ENDPOINT}/snapshots | jq -r '.[0].digest') && echo $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client list && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client show $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client download $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client restore $LATEST_DIGEST
+```
+
 ## 2022-08-10
 
 #### Mithril session
