@@ -23,6 +23,21 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-17
+
+#### Mithril session
+
+* We have reviewed and merged the PR `Certificate chain integration test for Aggregator` [#424](https://github.com/input-output-hk/mithril/pull/424).It should fix some bugs related to issue `Produce valid certificate chain for several epochs on Devnet` [#396](https://github.com/input-output-hk/mithril/issues/396)
+
+* We have also reviewed and paired on the `Greg/317/signer integration test` [#426](https://github.com/input-output-hk/mithril/pull/426). It should be merged shortly
+
+* We have also discussed about the `Certificate Chain`:
+  * `Epoch Gap`: We will work on handling the Epoch Gap with using the latest "certified" stake distribution to sign the current epoch as defined in the previous Research/Engineering session. The mechanism needs to:
+    * Detect a gap in the `Certificate Chain` in the Aggregator
+    * Modify the `Beacon` of the `Pending Certificate` to use the previous `Epoch` in the Aggregator
+    * Make the Signers use the `Epoch` from the `Beacon` of the `Pending Certificate` in order to select the `Protocol Initializer` and `Stake Distribution` to use to produce `Single Signatures`
+
+
 ## 2022-08-11
 
 #### Mithril session
