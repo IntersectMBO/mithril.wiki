@@ -48,6 +48,9 @@ try to fix all links in the wiki at least
       * Export the `payload/message` to be signed in the `Genesis Certificate` from the Aggregator (via cli) and store a `Proto Genesis Certificate` (unsigned)
       * Use the `Genesis Private Key` to sign this `message` and create a `Genesis Signature` (cold process, done out of Mithril Network on the `mainnet`, can be done via Mithril cli on the `testnet` and `devnet`)
       * Import the `Genesis Signature` back in the Aggregator and update the `Proto Genesis Certificate` and convert it to a definitive `Genesis Certificate` (metadata will be updated and hash needs to be recomputed, done via cli)
+  * `Mithril Keys Certification`: This subject is still under definition, but some issue arose about:
+    * Do we need to run a Mitril Signer on the `Block Producing Node` just for this certification (the one that holds the cold keys required to sign and that is closed to the outside)? Or is this operation done by the Cardano Node itself?
+    * The Mithril Signer will be running on the `Relay Node`, the one that is opened to the outside world (and does not have access to the hot keys)
 
 ## 2022-08-11
 
