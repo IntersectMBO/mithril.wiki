@@ -32,10 +32,13 @@ try to fix all links in the wiki at least
 * We have also reviewed and paired on the `Greg/317/signer integration test` [#426](https://github.com/input-output-hk/mithril/pull/426). It should be merged shortly
 
 * We have also discussed about the `Certificate Chain`:
-  * `Epoch Gap`: We will work on handling the Epoch Gap with using the latest "certified" stake distribution to sign the current epoch as defined in the previous Research/Engineering session. The mechanism needs to:
+  * `Epoch Gap`: We will work in the first place on handling the Epoch Gap with using the latest "certified" stake distribution to sign the current epoch as defined in the previous Research/Engineering session. This will be done when the `devnet` is working smoothly. The mechanism needs to:
     * Detect a gap in the `Certificate Chain` in the Aggregator
     * Modify the `Beacon` of the `Pending Certificate` to use the previous `Epoch` in the Aggregator
     * Make the Signers use the `Epoch` from the `Beacon` of the `Pending Certificate` in order to select the `Protocol Initializer` and `Stake Distribution` to use to produce `Single Signatures`
+  * `Multiple Protocol Parameters`: the Aggregator can try multiple sets of parameters (with equivalent security level) on the gathered `Single Signatures` in order to produce the most efficient `Multi Signature`. It will try the harder to reach parameters first. The only constraints on the parameters are:
+    * They must shared the same parameter `phi_f` value that is used to create `Protocol Initializer`
+    * The Signer must use the worst case parameters (the one with the highest number of lottery attempts `m`)
 
 
 ## 2022-08-11
