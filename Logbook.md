@@ -52,6 +52,28 @@ try to fix all links in the wiki at least
     * Do we need to run a Mitril Signer on the `Block Producing Node` just for this certification (the one that holds the cold keys required to sign and that is closed to the outside)? Or is this operation done by the Cardano Node itself?
     * The Mithril Signer will be running on the `Relay Node`, the one that is opened to the outside world (and does not have access to the hot keys)
 
+#### Daedalus/Lace Session
+
+* This was the first meeting with the `Daedalus/Lace` team. The goal was to understand each other needs and to setup short term goals and working environment
+
+* `Daedalus` end of life will happen soon and `Lace` will replace it (with an Open Source approach). `Lace` will also handle a light client wallet
+
+* We showcased the restoration of a `Cardano Node` on the `testnet` thanks to a `Mithril Snapshot` 
+
+* Questions discussed:
+  * Is it possible to restore not the full immutable database, but instead work with the range of missing files? (Answer is yes, but not on the first version as the feature is not implemented yet)
+  * How secured is Mithril and the downloaded snapshot? (Answer is fully secured by design, %age of SPOs participating, and protocol parameters selection)
+  * Who pays for the bandwidth? (Answer is IOG for the Aggregator that it currently hosts, and each Aggregator provider when multiple are available. Also we have plans for using peer to peer networks for hosting the archives)
+  * What about Utxo set? (Answer is not implemented yet, but will allow Mithril to handle light wallets)
+  * What about the new `testnet`? (Answer is we need to work in that issue, but the new testnet is not stable enough at the moment)
+  * Do the Mithril client binaries exist for Linux, macOS and Windows? (Answer is not yet but easy to do, will be part of the work)
+  * How to communicate with a Mithril Client? (Answer is stdout or text file in a first version, then IPC later. It will provide a percentage of completion and error/log messages. Will work the same whether running on Daedalus or Lace)
+  * How to integrate Mithril snapshot restoration in the wallet? (Answer is by being a part of the `Cardano Launcher` module of the wallet. Once the archive is extracted, Mithril is not used/needed anymore)
+
+* Next steps for the PoC:
+  * Setup another meeting to create technical tasks in Jira/Github Projects with engineers
+  * Create a dedicated private Slack channel with members from the 2 teams
+
 ## 2022-08-11
 
 #### Mithril session
