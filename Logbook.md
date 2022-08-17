@@ -37,9 +37,17 @@ try to fix all links in the wiki at least
     * Modify the `Beacon` of the `Pending Certificate` to use the previous `Epoch` in the Aggregator
     * Make the Signers use the `Epoch` from the `Beacon` of the `Pending Certificate` in order to select the `Protocol Initializer` and `Stake Distribution` to use to produce `Single Signatures`
   * `Multiple Protocol Parameters`: the Aggregator can try multiple sets of parameters (with equivalent security level) on the gathered `Single Signatures` in order to produce the most efficient `Multi Signature`. It will try the harder to reach parameters first. The only constraints on the parameters are:
-    * They must shared the same parameter `phi_f` value that is used to create `Protocol Initializer`
-    * The Signer must use the worst case parameters (the one with the highest number of lottery attempts `m`)
-
+    * They must share the same parameter `phi_f` value that is used to create `Protocol Initializer`
+    * The Signers must use the worst case parameters (the one with the highest number of lottery attempts `m`)
+  * `Genesis Certificate`: We will try to put in place a process in the `testnet` that is as close as possible as what we will deploy on the `mainnet`. The genesis mechanism would the as follows:
+    * The Aggregator must wait until a `Genesis Certificate` is available before appending any Certificate to the chain
+    * In the mean time, the Signers will be able to proceed to the key registration
+    * At a manually selected epoch (preferably at the beginning of the epoch), the `Genesis Certificate Bootstrap` will happen
+    * Once the `Genesis Certificate` is saved in the Aggregator store, it will be able to produce valid `Certificates` and to append them to the chain. This should start occurring at the next epoch.
+    * The `Genesis Certificate Bootstrap` will be done as follows:
+      * Export the `payload/message` to be signed in the `Genesis Certificate` from the Aggregator (via cli) and store a `Proto Genesis Certificate` (unsigned)
+      * Use the `Genesis Private Key` to sign this `message` and create a `Genesis Signature` (cold process, done out of Mithril Network on the `mainnet`, can be done via Mithril cli on the `testnet` and `devnet`)
+      * Import the `Genesis Signature` back in the Aggregator and update the `Proto Genesis Certificate` and convert it to a definitive `Genesis Certificate` (metadata will be updated and hash needs to be recomputed, done via cli)
 
 ## 2022-08-11
 
