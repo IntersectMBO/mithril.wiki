@@ -33,6 +33,15 @@ try to fix all links in the wiki at least
 
 * Following the occurrence of this bug, we have thought that it would be a good idea to implement a `Max Error` feature for a runtime cycle: if the runtime is in error `M` times in a row for the same state, the Aggregator runtime would panic. This would also help us spot early problems in state transitions
 
+* We had also discussions about the `Mithril Keys Certification`:
+  * In order to verify the SPO that is running a Mithril Signer, we will sign the `Mithril Verification Key` with the `Cardano Hot Secret Key` aka `KES.skey` and we will verify it with the `Cardano Hot Verification Key` aka `KES.vkey` that is stored inside the `Operational Certificate` of the Cardano Node of the SPO
+  * Every 6 epochs, the `KES Keys` are rotated and a new `Operational Certificate` will be issued. This means that we need to retrieve the current `Operational Certificate` at each epoch (before the Signer registers its keys with the Aggregator)
+  * We will try to stay on the `Cardano Relay Node` and avoid if possible to work with the `Block Producing Node`. It means that the `PoolId` which is the hash of the `Cold Verification Key` should be declared by the SPO (and also verify that it matches with the one included in the `Operational Certificate`)
+  * The `Mithril Verification Key Signature` must be verified on the Signer at startup and also on the Aggregator during registration
+  * We will include the `KES.skey` siging of the `Operational Certificate` in the core library
+  * We will maybe use the `Cardano Cli` to verify the signatures as it will require less work at first. This code should be incorporated into the core library when we go to mainnet
+  * We also need to find a way to retrieve the `Operational Certificate` from the `Cardano Cli`
+
 ## 2022-08-17
 
 #### Mithril session
