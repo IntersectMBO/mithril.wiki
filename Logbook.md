@@ -23,6 +23,16 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-18
+
+#### Mithril session
+
+* We have reviewed and merged the latest modifications of the issue `Add signer integration test` [#430](https://github.com/input-output-hk/mithril/issues/430) :partying_face: 
+
+* We have paired on understanding and fixing a bug on the Aggregator `Aggregator is stuck in "Signing" state when epoch changes` [#431](https://github.com/input-output-hk/mithril/issues/431). Some PRs that fix the problem are in progress and will be merged shortly
+
+* Following the occurrence of this bug, we have thought that it would be a good idea to implement a `Max Error` feature for a runtime cycle: if the runtime is in error `M` times in a row for the same state, the Aggregator runtime would panic. This would also help us spot early problems in state transitions
+
 ## 2022-08-17
 
 #### Mithril session
