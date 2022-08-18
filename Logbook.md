@@ -27,7 +27,7 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* We have reviewed and merged the latest modifications of the issue `Add signer integration test` [#430](https://github.com/input-output-hk/mithril/issues/430) :partying_face: 
+* We have reviewed and will merge shortly the latest modifications of the issue `Add signer integration test` [#430](https://github.com/input-output-hk/mithril/issues/430) 
 
 * We have paired on understanding and fixing a bug on the Aggregator `Aggregator is stuck in "Signing" state when epoch changes` [#431](https://github.com/input-output-hk/mithril/issues/431). Some PRs that fix the problem are in progress and will be merged shortly
 
