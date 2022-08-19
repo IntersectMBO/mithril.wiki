@@ -43,7 +43,8 @@ try to fix all links in the wiki at least
   * Before we merge this PR, we will need to have a running SPO node on GCP (that needs to be configured) so that we don't miss epochs in the Certificate Chain
 
 * We had also talks about the `Genesis Keys`:
-  * We will store the `Genesis Keys` with the same codec as the other keys used in Mithril (by using `serde` (de)serialization and `base64` encoding)
+  * We will probably store the `Genesis Keys` with the same codec as the other keys used in Mithril (by using `serde` (de)serialization and `base64` encoding) in the first place
+  * However, the `Genesis Keys` used by the Cardano Node seem to be using a `cbor` format. We will try to handle this encoding instead
   * Another question that was raised is where can we find the `mainnet` `Genesis Verification Key`?
 
 
