@@ -31,6 +31,22 @@ try to fix all links in the wiki at least
 
 * We have also reviewed the first PR of the issue `Aggregator is stuck in "Signing" state when epoch changes` [#431](https://github.com/input-output-hk/mithril/issues/431) that will be merged shortly. We will pair on the second part of the issue which requires some modifications of the Snapshots store
 
+* We had also discussions about the `Mithril Keys Certification`:
+  * We have reviewed the PR `New STM registration procedure` [#433](https://github.com/input-output-hk/mithril/pull/433)
+  * We still need to find out how to retrieve all the information needed (`KES Key period` with Cardano Cli and `Cold Verification Key` maybe from the Core Cardano Node)
+  * We were wondering if the `KES Keys` are renewed by overwriting the files. If this is he case, it means that we would need to reconfigure the Signer node after renewal of the keys
+  * The Signer does 2 new things during key registration:
+    * Sign the Mithril Verification Key with the `KES Secret Key` to produce a `KES Signature`
+    * Send the `Operational Certificate`, the `Cold Verification Key`, the `KES Period` and the `KES Signature` to the Aggregator during the registration process
+  * The Aggregator will verify the authenticity of the `Pool Id` and the associated `Mithril Verification Key` during the registration of the Signer. It will allow the Aggregator to match the `Pool Id` with the `Stake Share` retrieved from the Cardano Node. We still need to check if the `Operational Certificate`, the `Cold Verification Key`, the `KES Period` and the `KES Signature` need to be stored on the Aggregator
+  * For now, the Core library will keep computing the Merkle trees the same way and use only the Stakes from the registered Signers (and not from the whole Cardano Network)
+  * Before we merge this PR, we will need to have a running SPO node on GCP (that needs to be configured) so that we don't miss epochs in the Certificate Chain
+
+* We had also talks about the `Genesis Keys`:
+  * We will store the `Genesis Keys` with the same codec as the other keys used in Mithril (by using `serde` (de)serialization and `base64` encoding)
+  * Another question that was raised is where can we find the `mainnet` `Genesis Verification Key`?
+
+
 ## 2022-08-18
 
 #### Mithril session
