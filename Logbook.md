@@ -23,6 +23,14 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-19
+
+#### Mithril session
+
+* We have merged the `Add signer integration test` [#430](https://github.com/input-output-hk/mithril/issues/430) :partying_face: 
+
+* We have also reviewed the first PR of the issue `Aggregator is stuck in "Signing" state when epoch changes` [#431](https://github.com/input-output-hk/mithril/issues/431) that will be merged shortly. We will pair on the second part of the issue which requires some modifications of the Snapshots store
+
 ## 2022-08-18
 
 #### Mithril session
