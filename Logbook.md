@@ -23,6 +23,23 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-22
+
+#### Mithril session
+
+* We have paired on numerous bug fixes and enhancements related to the flakiness of the CI:
+  * `Remove quorum check in aggregator multi-signer` [#441](https://github.com/input-output-hk/mithril/pull/441)
+  * `Make fake Beacon static` [#442](https://github.com/input-output-hk/mithril/pull/442)
+  * `Ask for a Protocol parameters for test_setup::setup_signers` [#445](https://github.com/input-output-hk/mithril/pull/445)
+  * `Fix Multi Signature Determinism` [#447](https://github.com/input-output-hk/mithril/pull/447)
+
+* We have reviewed and merged:
+  * The PR `Aggregator check existing certificate` [#435](https://github.com/input-output-hk/mithril/pull/435) which closes the issue `Aggregator is stuck in "Signing" state when epoch changes` [#431](https://github.com/input-output-hk/mithril/issues/431) :partying_face: 
+  * The PR `Move Certificate Verifier to Common` [#436](https://github.com/input-output-hk/mithril/pull/436). It prepares the work to be done in the issue `Bootstrap Certificate Chain w/ Genesis Certificate` [#364](https://github.com/input-output-hk/mithril/issues/364) for which we have been talking about the steps that needs to be completed
+  * The PR `add code doc & factor service initialization` [#440](https://github.com/input-output-hk/mithril/pull/440) that relates to issue `Prepare open-sourcing of repository` [#92](https://github.com/input-output-hk/mithril/issues/92)
+
+* We had discussions about the need to handle data structure update and to have debug tools. A way to work on these two issues is to use [`SQLite`](https://www.sqlite.org/index.html) and implement a store adapter on top of it. We will run a small PoC on this implementation
+
 ## 2022-08-19
 
 #### Mithril session
