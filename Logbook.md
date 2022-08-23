@@ -34,7 +34,7 @@ try to fix all links in the wiki at least
   * The issue `Bootstrap Certificate Chain w/ Genesis Certificate` [#364](https://github.com/input-output-hk/mithril/issues/364) that requires an update of the Aggregator runtime state machine
   * The issue `Less signatures when phi_f is increased` [#448](https://github.com/input-output-hk/mithril/issues/448) which was apparently due to the usage of a wrong value of the `Protocol Parameters`
 
-* We have activated the `Require approvals` feature on the repository before merging new PRs (this will be needed when open sourcing the repsoitory)
+* We have activated the `Require approvals` feature on the repository before merging new PRs (this will be needed when open sourcing the repository)
 
 ## 2022-08-22
 
