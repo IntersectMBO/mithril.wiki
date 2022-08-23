@@ -23,6 +23,17 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-23
+
+#### Mithril session
+
+* We have reviewed and merged the `Repository is missing a CONTRIBUTING document` [#446](https://github.com/input-output-hk/mithril/issues/446). We also had discussions about the final steps before open sourcing a branch protection rules before merging a PR ([see](https://github.com/input-output-hk/mithril/settings/branch_protection_rules/new))
+
+* We have paired on:
+  * The issue `use SQL store`[#444](https://github.com/input-output-hk/mithril/issues/444)
+  * The issue `Bootstrap Certificate Chain w/ Genesis Certificate` [#364](https://github.com/input-output-hk/mithril/issues/364) that requires an update of the Aggregator runtime state machine
+  * The issue `Less signatures when phi_f is increased` [#448](https://github.com/input-output-hk/mithril/issues/448) which was apparently due to the usage of a wrong value of the `Protocol Parameters`
+
 ## 2022-08-22
 
 #### Mithril session
