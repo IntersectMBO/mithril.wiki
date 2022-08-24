@@ -23,6 +23,16 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-24
+
+#### Mithril session
+
+* We have reviewed the PR `Flaky tests` [#374](https://github.com/input-output-hk/mithril/pull/374) that corrects the CI flakiness of `mithril-core` :partying_face: . There is still a question regarding the implementation of the `portable` feature of `blast` that we need to investigate as we are using the artifacts built by the CI to created Docker images (and in the future released binaries). Also when merging this PR we will have to reset/recreate the stores on the GCP Aggregator (as the keys currently generated with `zcash` are not compatible with the `blast`keys). We should merge at the end of the iteration
+
+* We have reviewed the latest commits of the PR `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438). We will continue to work on it and expect to merge it shortly
+
+* Also, we have paired on the `use SQL store` [#444](https://github.com/input-output-hk/mithril/issues/444)
+
 ## 2022-08-23
 
 #### Mithril session
