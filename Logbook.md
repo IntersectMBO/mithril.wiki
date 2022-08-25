@@ -23,6 +23,69 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-25
+
+#### Mithril session
+
+* We have reviewd the final version of the PR `Flaky tests` [#374](https://github.com/input-output-hk/mithril/pull/374) and we have paired on optimizing the `portable` feature implementation
+
+* We also had discussions about the difficulty we face when trying to implement the `SQLite` store adapter. We will try a different approach by working the underlying crate used by the crate we are trying to implement
+
+* We have prepared a path for the demo with the goal of `Open Sourcing` the GitHub repository :1st_place_medal::
+  * Showcasing the restoration of a `tesnet` `Cardano Node` from a `Mithril Snapshot` hosted on GCP (and also showcasing the `Mithril Explorer`)
+```
+# Mithril End ot End
+# On devnet, with evolving undeterministic verification keys, with evolving stake distribution, with real Certificate chain (without genesis)
+
+# Resources
+
+## Github
+google-chrome https://github.com/input-output-hk/mithril
+
+## Website
+google-chrome https://mithril.network/doc
+
+## Explorer
+google-chrome https://mithril.network/explorer/
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Checkout correct commit
+cd mithril/
+git checkout 2c286878d070b842cd40f63ae580456cc50c00f7
+cd mithril-client && make build && cp mithril-client ../../ && cd ..
+cd ..
+
+---
+# Demo: Restore a snapshot from testnet
+
+## Prepare vars
+NETWORK=testnet
+AGGREGATOR_ENDPOINT=https://aggregator.api.mithril.network/aggregator
+LATEST_DIGEST=$(curl -s ${AGGREGATOR_ENDPOINT}/snapshots | jq -r '.[0].digest') && echo $LATEST_DIGEST
+
+## List snasphots
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client list
+
+## Show snasphot details
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client show $LATEST_DIGEST
+
+## Download snasphot
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client download $LATEST_DIGEST
+
+## Restore snasphot
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client restore $LATEST_DIGEST
+```
+  * Showcasing the final version of the documentation website (that we have already made public)
+  * Making the GitHub repository public in live :rocket:
+
 ## 2022-08-24
 
 #### Mithril session
