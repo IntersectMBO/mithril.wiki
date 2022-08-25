@@ -32,6 +32,8 @@ try to fix all links in the wiki at least
 * We also had discussions about the difficulty we face when trying to implement the `SQLite` store adapter. We will try a different approach by working the underlying crate used by the crate we are trying to implement
 
 * We have prepared a path for the demo with the goal of `Open Sourcing` the GitHub repository :1st_place_medal::
+  * Making the GitHub repository public in live :rocket:
+  * Showcasing the final version of the documentation website (that we have already made public)
   * Showcasing the restoration of a `tesnet` `Cardano Node` from a `Mithril Snapshot` hosted on GCP (and also showcasing the `Mithril Explorer`)
 ```
 # Mithril End ot End
@@ -83,8 +85,6 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client downl
 ## Restore snasphot
 NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client restore $LATEST_DIGEST
 ```
-  * Showcasing the final version of the documentation website (that we have already made public)
-  * Making the GitHub repository public in live :rocket:
 
 ## 2022-08-24
 
