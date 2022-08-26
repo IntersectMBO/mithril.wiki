@@ -23,11 +23,25 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-26
+
+#### Mithril session
+
+* We have sliced and created the tickets for the new iteration
+
+* We have cleaned up the stales branches of the repository
+
+* We have merged the PR `Flaky tests` [#374](https://github.com/input-output-hk/mithril/pull/374) :partying_face: We now use `blst` as the crypto backend (with `portable` feature activated in the CI). We have also resetted the stores of the GCP Aggregator (as the previous keys were not compatible with `blst`)
+
+* As we will start working on the Mithril Keys Certification we had some discussions about this feature (and about `cbor` encodings for the keys)
+
+* Also, we have paired on the PR `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438), that we will merge shortly
+
 ## 2022-08-25
 
 #### Mithril session
 
-* We have reviewd the final version of the PR `Flaky tests` [#374](https://github.com/input-output-hk/mithril/pull/374) and we have paired on optimizing the `portable` feature implementation
+* We have reviewed the final version of the PR `Flaky tests` [#374](https://github.com/input-output-hk/mithril/pull/374) and we have paired on optimizing the `portable` feature implementation
 
 * We also had discussions about the difficulty we face when trying to implement the `SQLite` store adapter. We will try a different approach by working the underlying crate used by the crate we are trying to implement
 
