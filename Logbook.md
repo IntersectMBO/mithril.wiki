@@ -23,6 +23,16 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-29
+
+#### Mithril session
+
+* We have paired on the issue `Bootstrap Certificate Chain w/ Genesis Certificate` [#364](https://github.com/input-output-hk/mithril/issues/364). We are close to being ready to merge the PR `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438)
+
+* We also had discussions about:
+  * Issue `use SQL store` [#444](https://github.com/input-output-hk/mithril/issues/444) for which the implementation of an iterator on top of `SQLite` is pretty complicated. We will try a simpler implementation of the iterator at first
+  * Issue `Simplify the Multi Signer in Aggregator` [#398](https://github.com/input-output-hk/mithril/issues/398) for which we will dedicate a session this week
+
 ## 2022-08-26
 
 #### Mithril session
