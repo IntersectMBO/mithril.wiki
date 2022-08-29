@@ -41,6 +41,8 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We have open sourced the repository!!! :tada: 
+
 * We have reviewed the final version of the PR `Flaky tests` [#374](https://github.com/input-output-hk/mithril/pull/374) and we have paired on optimizing the `portable` feature implementation
 
 * We also had discussions about the difficulty we face when trying to implement the `SQLite` store adapter. We will try a different approach by working the underlying crate used by the crate we are trying to implement
