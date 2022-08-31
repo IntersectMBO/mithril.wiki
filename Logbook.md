@@ -23,6 +23,20 @@ try to fix all links in the wiki at least
 
 # August 2022
 
+## 2022-08-31
+
+#### Mithril session
+
+* We have reviewed the new issues that have been created:
+  * `permission denied issue in dev-net` [#459](https://github.com/input-output-hk/mithril/issues/459): we have hard times reproducing the issue. Therefore, we have asked the user to provide with more details about his setup. However, we have merged a PR that could fix the permission issue `Fix attempt 'Permission Denied' in devnet` [#467](https://github.com/input-output-hk/mithril/pull/467). We are waiting for a feedback of the user to see if this patch fixes the problem
+  * `Provide machine-readable output for mithril-client` [#464](https://github.com/input-output-hk/mithril/issues/464): We will start working on it shortly
+  
+* We have received and reviewed a first PR from the community `DATA_STORE_DIRECTORY` [#465](https://github.com/input-output-hk/mithril/pull/465) that adds a missing configuration update on the Signer setup for a SPO
+
+* We also had discussions about the PR in progress:
+  * `Greg/444/sql store` [#460](https://github.com/input-output-hk/mithril/pull/460) has been merged as a first milestone of the PoC we are conductig on switching the stores to `SQLite` :muscle:. We will work on the enhancement of the iterator management (and avoid loading the full store in memory) and also on moving the actual stores in the Aggregator and Signer nodes in the nex future
+  * `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438): we need to fix the panic that occurs sometimes on the Signers and we should be able to merge the PR then. Once the PR is merged, we will be able to bootstrap a brand new `preprod` GCP Aggregator as in issue `Deploy mithril demo infra on 'preprod' network` [#457](https://github.com/input-output-hk/mithril/issues/457)
+
 ## 2022-08-30
 
 #### Mithril session
