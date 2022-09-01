@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [September 2022](#september-2022)
 * [August 2022](#august-2022)
 * [July 2022](#july-2022)
 * [June 2022](#june-2022)
@@ -20,6 +21,34 @@ try to fix all links in the wiki at least
 * [April 2022](#april-2022)
 * [March 2022](#march-2022)
 * [2021](#2021)
+
+# September 2022
+
+## 2022-09-01
+
+#### Mithril session
+
+* We had discussions about the fixing of the flakiness of the CI that we are trying to fix in the `Bootstrap Certificate Chain w/ Genesis Certificate` [#364](https://github.com/input-output-hk/mithril/issues/364). We have paired and prepared some fixes in the `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438). Also a fix on the `mithril-core` has been merged in order to `Avoid panics in 'StmInitializer'` [#472](https://github.com/input-output-hk/mithril/pull/472)
+
+* We also had some talks about the migration of the Aggregator hosted on GCP to the `preview` network:
+  * At first, we will decommission the `testnet` snapshotting
+  * Then, it will be replaced by the `preview` network (target ETA is EOW)
+  * In a second time, we will work on supporting multiple networks
+
+* In order to work efficiently with SPOs, we will need to work with regular releases:
+  * We intend to create new releases every 1/2 weeks
+  * We will name our deployment environments the same way as the Cardano networks (`devnet`, `preview`, `preprod`, `mainnet`)
+  * When a commit is pushed on a working branch, the `devnet` is launched in the `run-test-lab` job of the CI
+  * When a commit is merged on the `main` branch, a terraform deployment will be triggered on the `preview` from the CI
+  * When a `tag` is created (maybe following a specific format), a terraform deployment will be triggered on the `preprod` from the CI
+  * The Signer, Client and Aggregator nodes will be released synchronously with the same tag version
+  * We will probably implement a feature where if a Signer or a Client requests the Aggregator with a different version, a `400` bad request will be returned
+  
+* We also had discussions about the issue `Simplify the Multi Signer in Aggregator` [#398](https://github.com/input-output-hk/mithril/issues/398) and we have tried to elaborate a road map to implement it:
+  * The strategy is to make the multi signer pure and let the state machine handle the state
+  * We will define a clear interface for interacting with the state
+  * In a second time, we will also try to enhance the state machine of the Aggregator, then of the Signer
+  * We will use an event driven state machine that gets updated given a list of `(State, Event) -> ApplyTransition -> NewState` by depiling queued events. We still need to find a way to handle the synchronous responses of the http server routes
 
 # August 2022
 
