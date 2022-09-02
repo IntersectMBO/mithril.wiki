@@ -24,6 +24,36 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-02
+
+#### Mithril session
+
+* We have talked about the incoming PR that include breaking changes:
+  * `Move GCP Aggregator to 'preview' network` [#470](https://github.com/input-output-hk/mithril/pull/470)
+  * `Update Blake dependency` [#474] (https://github.com/input-output-hk/mithril/pull/474)
+  * `Use Sqlite datastore in Aggregator & Signer` [#477](https://github.com/input-output-hk/mithril/pull/477)
+  * `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438)
+  * We will, at least, merge #470 and #474 at the same time: (Scheduled for Next Monday)
+    * Requires that the SPOs recompile their Signer node, update the configuration (`NETWORK=preview` and `NETWORK_MAGIC=2`)
+    * Involves a full reset of the Aggregator on GCP, and a manual intervention to produce new certificates
+  * If possible, we will also merge #477:
+    * Requires that the SPOs recompile their Signer node
+    * Involves a full reset of the Aggregator on GCP, and a manual intervention to produce new certificates
+  * When ready, we merge #438:
+    * Transparent for SPOs
+    * Requires a reset of the `Snapshots` and `Certificate Chain` (which will be bootstrapped with a `Genesis Certificate`) on the Aggregator
+
+* We have paired on the last bug that creates flakiness in the CI in the `Bootstrap Certificate Chain w/ Genesis Certificate` [#364](https://github.com/input-output-hk/mithril/issues/364). It appears that a discrepancy occurs from time to time (~5%) on the computation of the `Next Aggregate Verification Key` between the Signers and the Aggregator. We are still investigating the issue and we should fix it shortly
+
+* We have also paired on the issue `Implement Certification of the Mithril Verification Keys in Signer/Aggregator` [#455](https://github.com/input-output-hk/mithril/issues/455) in order to elaborate the best way to implement this feature. We have agreed on:
+  * Implementing this feature in `mithril-common` in order to keep `mithril-core` chain agnostic
+  * In order to guarantee that no Mithril node can interact with the core library without being authenticated (now and in the future):
+    * The `mithril-core` library should be directly imported only by the `mithril-common` crate (we should probably enforce this rule in the CI)
+    * A Cardano specific `ProtocolKeyRegistration` will be implemented as a wrapper around the `mithril_core::KeyReg` and added as a sub module of `crypto_helper` module
+    * A Cardano specific `ProtocolInitializer` will be implemented as a wrapper around the `mithril_core::StmInitializer` and added as a sub module of `crypto_helper` module
+    * We will extend the `entities::Signer` type so that it includes the Cardano specific material required for Signer certification (`Operational Certificate` of the SPO, `Signer Verification Key Signature` signed by the `KES Secret Key` of the SPO). This will allow the `Signer Verification Key Certifier` to certify that the Signer node is the genuine holder of a `poolId` on the Cardano network and of a `Mithril Signer Verification Key`
+    * Another required information is the `KES Period` that can be retrieved from the `cardano-cli` and that will be retrieved through the current `Chain Observer` (using the field `qKesCurrentKesPeriod` of the command `cardano-cli query kes-period-info`)
+
 ## 2022-09-01
 
 #### Mithril session
