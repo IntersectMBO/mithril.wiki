@@ -40,7 +40,6 @@ try to fix all links in the wiki at least
     * The Stake Distribution to be deterministically computed on all the nodes 
   * We will probably have to work on different implementations of the `Chain Observer`:
     * Propose an evolution of the `cardano-cli` that allows to target a specific epoch when computing the Stake Distribution
-    * Maintain our own binary a la [`db-analyser`](https://github.com/input-output-hk/ouroboros-network/tree/master/ouroboros-consensus-cardano-tools/src/Cardano/Tools/DBAnalyser)
     * Investigate other technologies that allow to observe the evolution of the chain
 
 #### Mithril session
