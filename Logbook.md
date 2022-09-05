@@ -24,6 +24,27 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-05
+
+* We have merged the issue `Deploy mithril demo infra on 'preview' network` [#457](https://github.com/input-output-hk/mithril/issues/457) (as well as the PR `Update Blake dependency` [#474](https://github.com/input-output-hk/mithril/pull/474)). The Aggregator hosted on GCP is now running on the `preview` network and producing snapshots :muscle: 
+
+* We have debriefed about the previous session and the Certification of the Mithril Signer Verification Keys and we all agreed on the next steps discussed previously
+
+* We have spent some time to dig in the Haskell code that makes the calculation of the stake distribution and we have found out that the `cardano-cli` provides the full precision on the stake distribution when the `--out-file` option is activated. An issue has been created to adapt the current implementation of the `Chain Observer` and take advantage of this option `Enhance Stake Distribution retrieval` [#480](https://github.com/input-output-hk/mithril/issues/480)
+
+* :warning: We have also tried to understand the source of flakiness on the CI and we have noticed that the computation of the stake distribution may be responsible: 
+  * We have noticed that even though we plugged all the Mithril nodes of the test lab on the same Cardano node of the `devnet`, the nodes retrieved different stake distributions during the same epoch
+  * We have leaded another experimentation with stake delegation and we have clearly found that we could actually have different results during the same epoch
+  * This is a problem as we are expecting:
+    * The Stake Distribution to be computed for the previous epoch (and not the current epoch)
+    * The Stake Distribution to be deterministically computed on all the nodes 
+  * We will probably have to work on different implementations of the `Chain Observer`:
+    * Propose an evolution of the `cardano-cli` that allows to target a specific epoch when computing the Stake Distribution
+    * Maintain our own binary a la [`db-analyser`](https://github.com/input-output-hk/ouroboros-network/tree/master/ouroboros-consensus-cardano-tools/src/Cardano/Tools/DBAnalyser)
+    * Investigate other technologies that allow to observe the evolution of the chain
+
+#### Mithril session
+
 ## 2022-09-02
 
 #### Mithril session
