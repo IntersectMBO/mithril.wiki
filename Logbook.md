@@ -24,6 +24,21 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-06
+
+#### Mithril session
+
+* We have been reviewing and finalizing the PR `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438). It is ready and will be merged tomorrow. Here are the operational implications:
+  * Reset the `Certificate Chain` of the GCP hosted Aggregator
+  * Bootstrap the `Genesis Certificate` on the GCP Aggregator
+  * Transparent for SPOs
+
+* Regarding the flakiness of the CI:
+  * We attribute it to the way the `Stake Distribution` computed by the `cardano-cli`
+  * The expected error rate on the CI is `~4%`. If this rate gets too high, we will have to deactivate the stake delegation feature of the test lab until we find a better solution
+
+* We have also worked on the migration of the stores of the Aggregator/Signer to `SQLite` as in `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475). We still have a few issues to fix and we will also work on an automatic upgrade mechanism (especially on the Signer side) before merging
+
 ## 2022-09-05
 
 #### Mithril session
