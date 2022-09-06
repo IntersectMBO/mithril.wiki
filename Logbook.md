@@ -26,6 +26,8 @@ try to fix all links in the wiki at least
 
 ## 2022-09-05
 
+#### Mithril session
+
 * We have merged the issue `Deploy mithril demo infra on 'preview' network` [#457](https://github.com/input-output-hk/mithril/issues/457) (as well as the PR `Update Blake dependency` [#474](https://github.com/input-output-hk/mithril/pull/474)). The Aggregator hosted on GCP is now running on the `preview` network and producing snapshots :muscle: 
 
 * We have debriefed about the previous session and the Certification of the Mithril Signer Verification Keys and we all agreed on the next steps discussed previously
@@ -41,8 +43,6 @@ try to fix all links in the wiki at least
   * We will probably have to work on different implementations of the `Chain Observer`:
     * Propose an evolution of the `cardano-cli` that allows to target a specific epoch when computing the Stake Distribution
     * Investigate other technologies that allow to observe the evolution of the chain
-
-#### Mithril session
 
 ## 2022-09-02
 
