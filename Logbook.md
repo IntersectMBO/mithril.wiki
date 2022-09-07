@@ -30,14 +30,24 @@ try to fix all links in the wiki at least
 
 * The PR `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438) has been merged and deployed successfully on the GCP Aggregator. However we had hard times to run the `genesis bootstrap` command. A fix is available in this PR `Update Genesis GCP infra` [#487](https://github.com/input-output-hk/mithril/pull/487). The first `Genesis Certificate` has been generated and saved successfully at epoch `29` of the `preview` network and we should see new `Certificates` produced as soon as the transition to epoch `30` has taken effect :tada: 
 
-* We had discussions about the `Signers` displayed in the `Certificates` of the Explorer:
-  * We could display the stakes as `ADA` value or as `%age` of total stakes enrolled in the Mithril network
-  * We could also display which Signers have their individual signatures included in the certificate
-
 * We have also worked on the preparation of the migration from `JSON` to `SQLite` stores (which must take place on the Aggregator as well as the Signers), and have identified few options:
   * Add a specific command line in Aggregator/Signer to handle the migration
   * Handle the migration with dedicated scripts, which would be cumbersome and does not look like the best option
   * Add a new binary build in the cargo projects of Aggregator/Signer (that looks like the best option to take advantage of the CI and drop the code within a short time frame after release)
+
+* We had discussions about the `Signers` displayed in the `Certificates` of the Explorer:
+  * We could display the stakes as `ADA` value or as `%age` of total stakes enrolled in the Mithril network
+  * We could also display which Signers have their individual signatures included in the certificate
+
+* We have added a new [`Dev Blog`](https://mithril.network/doc/dev-blog) on the documentation website. This will help handle communications with the SPOs regarding breaking changes, deprecated features, new versions release, ...
+
+* We need to work on the release process in order to manage correctly the evolution of the network with SPO users. We have talked about the options and questions we have, and will address them in a dedicated session:
+  * Rhythm of releases
+  * Versioning of the crates vs the Github tags
+  * Validation of the release candidates
+  * Trunk based or Gitflow?
+  * Packaging of the releases
+  * Automatic updates?
 
 ## 2022-09-06
 
