@@ -31,7 +31,7 @@ try to fix all links in the wiki at least
 * We have been reviewing and finalizing the PR `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438). It is ready and will be merged tomorrow. Here are the operational implications:
   * Reset the `Certificate Chain` of the GCP hosted Aggregator
   * Bootstrap the `Genesis Certificate` on the GCP Aggregator
-  * Transparent for SPOs
+  * Requires that the SPOs recompile their Signer node (to handle faster registration), but previous version is compatible and will continue working
 
 * Regarding the flakiness of the CI:
   * We attribute it to the way the `Stake Distribution` computed by the `cardano-cli`
