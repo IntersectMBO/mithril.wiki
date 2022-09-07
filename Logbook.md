@@ -49,6 +49,18 @@ try to fix all links in the wiki at least
   * Packaging of the releases
   * Automatic updates?
 
+#### Mithril Research/Engineering sync
+
+* We have talked about the possible implementations of the optimization described in issue `Extend API to accept signature generation without Merkle path` [#161](https://github.com/input-output-hk/mithril/issues/161) and in PR `Switch blst` [#159](https://github.com/input-output-hk/mithril/pull/159#issuecomment-1111955469)
+
+* We also talked about the way we could create more compact certificates by avoiding duplication of the common parts of the Merkle paths stored
+
+* We have discussed the way we could provide a `Security Level` of the Chain on the Mithril Explorer, which relates to issue `Include probability of success for different parameters` [#48](https://github.com/input-output-hk/mithril/issues/48). Researchers will provide a formula based on `k`, `m`, and `phi_f` protocol parameters that be used to compute a probability that an adversarial party produces a valid multi-signature
+
+* We discussed about the evolution of the protocol parameters and Researchers will come back with proposed set of parameters that fits the number of Signers involved in the network
+
+* Finally, we talked about the RFP regarding the understanding of the impact of the percentage of the stakes involved in the network vs the security level, as it appears that the paper assumption of 100% stakes involved is not realistic. Also some very different scenarios can occur when we think about only a share of the stakes involved: if 10% of stakes are involved in Mithril network and 10% of the stakes of the Cardano network are considered adversarial, do we consider that 100% (all the adversaries of Cardano) or 10% (the share of adversaries of Cardano) of the Mithril stakes are adversarial?
+
 ## 2022-09-06
 
 #### Mithril session
