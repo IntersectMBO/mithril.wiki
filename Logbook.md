@@ -35,6 +35,8 @@ try to fix all links in the wiki at least
   * Handle the migration with dedicated scripts, which would be cumbersome and does not look like the best option
   * Add a new binary build in the cargo projects of Aggregator/Signer (that looks like the best option to take advantage of the CI and drop the code within a short time frame after release)
 
+* Once we have migrated to `SQLite` our stores, we will move on the relational implementation of the stores. We will have to work on an upgrade mechanism that will automatically upgrade the database schema when required
+
 * We had discussions about the `Signers` displayed in the `Certificates` of the Explorer:
   * We could display the stakes as `ADA` value or as `%age` of total stakes enrolled in the Mithril network
   * We could also display which Signers have their individual signatures included in the certificate
