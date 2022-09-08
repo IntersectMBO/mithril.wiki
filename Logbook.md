@@ -24,6 +24,21 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-08
+
+#### Mithril session
+
+* The `Genesis Certificate` deployement worked as expected and new Snapshots are now available on the [Mithril Explorer](https://mithril.network/explorer/) :tada: 
+
+* We have reviewed and paired on the PR `Use Sqlite datastore in Aggregator & Signer` [#477](https://github.com/input-output-hk/mithril/pull/477) of the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475) with a main focus on the migration tool that is being built in order to migrate existing `JSON` stores to `SQLite`. We are at the stage of making the tool as easy to use as possible for the SPOs that will use it. Also we will create a `How to migrate stores` guide and a post on the dev blog that explains why and how use this tool. We should be able to merge next week
+
+* We have also reviewed, paired and merged many fixes and improvements PR:
+  * `Align signer & aggregator state machines logs` [#486](https://github.com/input-output-hk/mithril/pull/486)
+  * `Update Genesis GCP infra` [#487](https://github.com/input-output-hk/mithril/pull/487)
+  * `Fix auto create 'stores' directory in Signer` [#488](https://github.com/input-output-hk/mithril/pull/488)
+  * `Add Pull Request Template` [#489](https://github.com/input-output-hk/mithril/pull/489)
+  * `Upgrade dependencies & enhance makefiles` [#490](https://github.com/input-output-hk/mithril/pull/490)
+
 ## 2022-09-07
 
 #### Mithril session
