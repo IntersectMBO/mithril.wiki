@@ -24,6 +24,10 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-12
+
+#### Mithril session
+
 ## 2022-09-08
 
 #### Mithril session
