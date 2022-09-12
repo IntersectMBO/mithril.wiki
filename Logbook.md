@@ -45,6 +45,8 @@ try to fix all links in the wiki at least
 
 * We have agreed that a relevant test case of Daedalus/Mithril would be to boostrap a `mainnet` archive with/without Mithril snapshot. This will require that we run a `mainnet` "test" environment. This will be part of our release/environments concerns/discussions
 
+* Also, as we have been using the Cardano infrastructure (node/cli) quite a lot during our developments, we will organize a retrospective to give some feedback about it
+
 ## 2022-09-08
 
 #### Mithril session
