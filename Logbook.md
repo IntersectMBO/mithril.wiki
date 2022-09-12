@@ -28,6 +28,23 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* We have talked about the nearly ready to merge issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475):
+  * How long do we keep the migration binaries available before decommissioning them? (From `2` to `4` weeks)
+  * How to communicate with the SPOs about that breaking change and provide them with simple yet efficient documentation (This will be implemented inside a dedicated dev blog post)
+
+* We have reviewed and merged the `Record 'contributing' Signers only in Certificate` [#495](https://github.com/input-output-hk/mithril/issues/495)
+
+* We had discussions about the issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497) that makes the `Stake Distribution` computation non deterministic and source of `A provided signature is invalid` error messages when a Signer submits individual signatures. In order to fix swiftly the problem, we have defined a plan:
+  * **Solution 1**: Add a feature that makes the `Stake Store` retrieve always the same `Stake Values` until a better solution is found (worst case scenario; this will not be necessary, as we moved to Solution 2 directly)
+  * **Solution 2**: Compute the `Stake Distribution` differently by gathering the Stakes from the previous epoch pool by pool (best solution for `testnet`; solution that is under development in the PR `Fix Stake Distribution retrieval` [#499](https://github.com/input-output-hk/mithril/pull/499))
+  * **Solution 3**: Modify the `cardano-cli` so that it computes the stake distribution at the previous epoch (better solution for long term and `mainnet`; we will explore it in the future)
+  * **Solution 4**: Package a custom developped cli in Haskell that will query the ledger state and retrieve the`Stake Distribution` of the correct epoch (good solution, but drawback is that we need to package/deliver several binaries at once)
+ * Other solutions have been debated such as calling Haskell functions from Rust or using a third party chain indexer
+
+* We have postponed the talks about the release process and we will resume them tomorrow during a dedicated session. 
+
+* We have agreed that a relevant test case of Daedalus/Mithril would be to boostrap a `mainnet` archive with/without Mithril snapshot. This will require that we run a `mainnet` "test" environment. This will be part of our release/environments concerns/discussions
+
 ## 2022-09-08
 
 #### Mithril session
