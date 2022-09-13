@@ -24,6 +24,28 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-13
+
+#### Mithril session
+
+* We have reviewed and merged the issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497). The Stake Distribution should get back to normal `2` epochs after rebuilding the Signer. We will keep monitoring the GCP hosted Aggregator to check that the deployment goes well and does not prevent the Snapshot production
+
+* We have paired on the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475) and finalized the steps to follow in order to smoothly migrate the Signer/Aggregator nodes stores. The `Use Sqlite datastore in Aggregator & Signer` [#477](https://github.com/input-output-hk/mithril/pull/477) should be merged tomorrow
+
+* We have also worked on defining the `Release Process` for the Mithril Network:
+  * We will use a common version (`semver`) for all the crates of the repository and for the GitHub release
+  * All the nodes should be able to display the current version they are running
+  * In case of a version mismatch, the Aggregator should return an error so that the Signer/Client nodes are updated regularly
+  * We will work with GitHub environments to support deployments of versions on multiple environments
+  * A new version `0.1.2` will have the following life cycle:
+    * A commit `abc123` merged on `main` branch is deployed on `testing` environment named `preview-main`
+    * A commit `abc123` tagged with `0.1.2-rc1` is deployed on `preprod` environment named `preview-pre-release`
+    * A GitHub release `0.1.2` is created and linked with the `0.1.2-rc1` tag and marked as `pre-release`
+    * A tag `0.1.2-rc1` is qualified and selected for release or rejected (and replaced by a `0.1.2-rc2` tag if necessary)
+    * If the tag `0.1.2-rc1` is selected, a new tag is created and name `0.1.2` on the same commit `abc123`
+    * The GitHub release is linked to the `0.1.2` tag and marked as `release`
+    * The commit `abc123` with tag `0.1.2` is deployed to the `prod` environment named `preprod-release`
+
 ## 2022-09-12
 
 #### Mithril session
