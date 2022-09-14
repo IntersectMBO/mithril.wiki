@@ -30,6 +30,11 @@ try to fix all links in the wiki at least
 
 * Following the merge of the issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497), the stakes stores on GCP (Aggregator and Signers) are ok. We keep an eye on the list of signers in the Certificates from epoch `37` that should embed new Signers and the error rate on the individual signatures registration that should drop
 
+* We have paired and merged the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475) that activates the new `SQLite` data store:
+  * The Aggregator and the Signers nodes running on GCP have been successfully migrated to use the new store adapter
+  * We encountered a few difficulties when migrating the Aggregator stores. It appears that being able to qualify the migration on a testing environment would have been very helpful
+  * We are expecting the SPOs to migrate their stores (as explained in this [dev blog post](https://mithril.network/doc/dev-blog/2022/09/14/sqlite-stores))
+
 * We have have continued working on the `Release Process` setup:
   * A dedicated issue has been created `Implement Release process` [#500](https://github.com/input-output-hk/mithril/issues/500) and some tasks have been added to it
   * Here is the updated definition of the process:
@@ -58,7 +63,10 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* We have reviewed and merged the issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497). The Stake Distribution should get back to normal `2` epochs after rebuilding the Signer. We will keep monitoring the GCP hosted Aggregator to check that the deployment goes well and does not prevent the Snapshot production
+* We have reviewed and merged the issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497):
+  * The Stake Distribution should get back to normal `2` epochs after rebuilding the Signer
+  * We will keep monitoring the GCP hosted Aggregator to check that the deployment goes well and does not prevent the Snapshot production. 
+  * The SPOs should rebuild their Signer node (as explained in this [dev blog post](https://mithril.network/doc/dev-blog/2022/09/13/stake-distribution-retrieval))
 
 * We have paired on the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475) and finalized the steps to follow in order to smoothly migrate the Signer/Aggregator nodes stores. The `Use Sqlite datastore in Aggregator & Signer` [#477](https://github.com/input-output-hk/mithril/pull/477) should be merged tomorrow
 
