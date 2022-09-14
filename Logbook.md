@@ -24,6 +24,36 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-14
+
+#### Mithril session
+
+* Following the merge of the issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497), the stakes stores on GCP (Aggregator and Signers) are ok. We keep an eye on the list of signers in the Certificates from epoch `37` that should embed new Signers and the error rate on the individual signatures registration that should drop
+
+* We have have continued working on the `Release Process` setup:
+  * A dedicated issue has been created `Implement Release process` [#500](https://github.com/input-output-hk/mithril/issues/500) and some tasks have been added to it
+  * Here is the updated definition of the process:
+    * We will use a common version (`semver`) for all the crates of the repository and for the GitHub release
+    * All the nodes should be able to display the current version they are running
+    * In case of a version mismatch, the Aggregator should return an error so that the Signer/Client nodes are updated regularly
+    * We will work with GitHub environments to support deployments of versions on multiple environments
+    * A new version `0.1.2` will have the following life cycle:
+      * A commit `abc123` merged on `main` branch is deployed on `testing` environment named `testing-preview`
+      * A commit `def456` tagged with `0.1.2-prerelease1` is deployed on `preprod` environment named `pre-release-preview`
+      * A GitHub release `0.1.2` is created and linked with the `0.1.2-rc1` tag and marked as `pre-release`
+      * A tag `0.1.2-prerelease1` is qualified and selected for release or rejected (and replaced by a `0.1.2-prerelease2` tag if necessary on a `ghj789`)
+      * If the tag `0.1.2-prerelease1` is selected, a new tag is created and name `0.1.2` on the same commit `def456`
+      * The GitHub release is linked to the `0.1.2` tag and marked as `release`
+      * The commit `def456` with tag `0.1.2` is deployed to the `prod` environment named `release-preprod`
+   * Some questions remain:
+     * When to update `cargo.toml` crates version vs creation of the draft release on GitHub?
+     * How to handle `merge lock` during qualification of a release candidate (with only `main` branch) (Use of feature flag?)
+     * How to handle `Protocol Versions` smoothly (backward compatibility of messages w/ [`Avro`](https://avro.apache.org/) or equivalent solution?)
+     * How to simplify the update process for the SPOs (with debian package for example)?
+     * How to handle real SPOs on the `testing-preview` and  `pre-release-preprod` environments (vs key rotations, secret keys management, ...)?
+   * The deployment schema is now:
+![Image](https://user-images.githubusercontent.com/5566665/190104482-1dfe1344-b95b-499a-a973-8d9d442b1493.jpg)
+
 ## 2022-09-13
 
 #### Mithril session
