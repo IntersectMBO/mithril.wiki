@@ -45,6 +45,8 @@ try to fix all links in the wiki at least
     * If the tag `0.1.2-rc1` is selected, a new tag is created and name `0.1.2` on the same commit `abc123`
     * The GitHub release is linked to the `0.1.2` tag and marked as `release`
     * The commit `abc123` with tag `0.1.2` is deployed to the `prod` environment named `preprod-release`
+    * Diagram of the release process is below:
+![Mithril](https://user-images.githubusercontent.com/5566665/190088634-7ad1873a-48b8-4eeb-87e4-ca4a66c35d8b.jpg)
 
 ## 2022-09-12
 
