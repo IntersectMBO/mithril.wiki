@@ -24,11 +24,23 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-15
+
+#### Mithril session
+
+* As expected, `2` epochs after applying the fix on the Stake Distribution computation of issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497), the Signers have been able to produce reliably individual signatures that are successfully registered on the Aggregator :muscle: 
+
+* We have followed up on the merge of the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475). We have made some fixes on the migrators. We have helped the SPOs who had hard times migrating some of their stores and everything looks good now :tada: 
+
+* We have talked about a nice to have feature of **pruning** automatically the stores of the Signer/Aggregator nodes. This will be implemented shortly in this issue `Add auto pruning in stores` [#504](https://github.com/input-output-hk/mithril/issues/504)
+
+* Also we have paired on the issue `Implement Certification of the Mithril Verification Keys in Signer/Aggregator` [#455](https://github.com/input-output-hk/mithril/issues/455). We are working on a plan to deploy smoothly the feature to the SPOs before activating it on the Aggregator, so that a transition window will be opened for SPOs to deploy the change on their Signer nodes. We will keep on pairing on this complex topic during this iteration
+
 ## 2022-09-14
 
 #### Mithril session
 
-* Following the merge of the issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497), the stakes stores on GCP (Aggregator and Signers) are ok. We keep an eye on the list of signers in the Certificates from epoch `37` that should embed new Signers and the error rate on the individual signatures registration that should drop
+* Following the merge of the issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497), the stakes stores on GCP (Aggregator and Signers) are OK. We keep an eye on the list of signers in the Certificates from epoch `37` that should embed new Signers and the error rate on the individual signatures registration that should drop
 
 * We have paired and merged the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475) that activates the new `SQLite` data store:
   * The Aggregator and the Signers nodes running on GCP have been successfully migrated to use the new store adapter
