@@ -52,6 +52,12 @@ try to fix all links in the wiki at least
   * A more elaborated setup (`preprod` or `mainnet`) would probably require that we split the `Mithril Signer` in 2 parts:
     * A first part running on the `Core` server only responsible for signing the `Mithril Signer Verification Keys` (when requested by the other part)
     * A second part running on the `Relay` server and responsible for the rest of the Mithril protocol (registering with Aggregator, sending individual signatures, ...)
+  * Here is a sketch of the naive setup:
+![Mithril](https://user-images.githubusercontent.com/5566665/190671698-ef864166-56a4-4761-85d7-ee8bc7378915.jpg)
+  * And a sketch of the real setup:
+![Mithril (1)](https://user-images.githubusercontent.com/5566665/190671895-f4c69cff-30f4-4455-a636-3ccc06c4cc35.jpg)
+
+
 
 
 ## 2022-09-15
