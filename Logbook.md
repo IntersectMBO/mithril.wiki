@@ -24,6 +24,29 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-19
+
+#### Mithril session
+
+* We have planned the topics that will be showcased during the demo of the iteration:
+  * SQLite migration
+  * Genesis Certificate on the Certificate Chain
+  * New Dev Blog section the documentation website
+  * 10 signing SPOs on the `preview` network milestone
+  * Release process under construction
+
+* We have talked about the issue [Add auto pruning in stores#504](https://github.com/input-output-hk/mithril/issues/504) that is almost ready and should be merged shortly
+
+* We have also discussed about the issue [Implement Certification of the Mithril Verification Keys in Signer/Aggregator#455](https://github.com/input-output-hk/mithril/issues/455):
+  * We will create a poll inside "Discussions" tab in order to get a better understanding of how SPOs host their `preview` and `preprod` pools vs `mainnet` (`Core + Relay / with firewall rules`, `Core + Relay / No firewall rules`, `Core only`)
+  * A first possible design to handle properly the certification is a `Proxy` version:
+    
+![Mithril](https://user-images.githubusercontent.com/5566665/191070223-cc1095c1-f5b0-42f3-8c07-3d121182504c.jpg)
+
+  * A preferred design (that should be more adapted to the SPOs) is a `Async Validator` version:
+
+![Mithril (1)](https://user-images.githubusercontent.com/5566665/191070241-07d37290-faac-4178-9c19-8b29b97e580c.jpg)
+
 ## 2022-09-16
 
 #### Mithril session
@@ -56,9 +79,6 @@ try to fix all links in the wiki at least
 ![Mithril](https://user-images.githubusercontent.com/5566665/190671698-ef864166-56a4-4761-85d7-ee8bc7378915.jpg)
   * And a sketch of the real setup:
 ![Mithril (1)](https://user-images.githubusercontent.com/5566665/190671895-f4c69cff-30f4-4455-a636-3ccc06c4cc35.jpg)
-
-
-
 
 ## 2022-09-15
 
