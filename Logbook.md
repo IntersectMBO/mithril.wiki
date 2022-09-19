@@ -44,8 +44,14 @@ try to fix all links in the wiki at least
 ![Mithril](https://user-images.githubusercontent.com/5566665/191070223-cc1095c1-f5b0-42f3-8c07-3d121182504c.jpg)
 
   * A preferred design (that should be more adapted to the SPOs) is a `Async Validator` version:
+    1. Signer creates key material to sign when crossing epoch threshold (the protocol initializer with its associated verification key)
+    2. Validator calls signer when "ready" (on cron, or manually) and ask for key material to sign
+    3. Validator uses hot KES keys to sign the key material and send it to the signer
+    4. Signer can then start registration process once it has signed material
 
 ![Mithril (1)](https://user-images.githubusercontent.com/5566665/191070241-07d37290-faac-4178-9c19-8b29b97e580c.jpg)
+
+* In the [Mithril Explorer](https://mithril.network/explorer/) we will display the security level (or probability of an adversarial party to create a fake certificate) on each snapshot (and provide the formula used to compute it when hovering the protocol parameters displayed)
 
 ## 2022-09-16
 
