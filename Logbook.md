@@ -37,6 +37,17 @@ try to fix all links in the wiki at least
 
 * We have talked about the issue [Add auto pruning in stores#504](https://github.com/input-output-hk/mithril/issues/504) that is almost ready and should be merged shortly
 
+* We have reviewed and discussed in depth the issue [Implement Release process#500](https://github.com/input-output-hk/mithril/issues/500):
+  * Issue is completed, need to flesh it out in the form of a document?
+  * Deployment of hosting environments is dependent on some work about deploying custom SPOs
+  * Have a single version for all crates?
+  * How to handle version for artifacts that do not change but get promoted?
+  * References:
+    * https://hackernoon.com/deployment-choice-code-promotion-vs-artifact-promotion
+    * https://www.stevesmith.tech/blog/pipeline-antipattern-artifact-promotion/
+    * https://github.com/clowdhaus/trunk-based-artifact-promotion
+  * Informations about build number needs to be added (`version = sha1 + build number`)
+
 * We have also discussed about the issue [Implement Certification of the Mithril Verification Keys in Signer/Aggregator#455](https://github.com/input-output-hk/mithril/issues/455):
   * We will create a poll inside "Discussions" tab in order to get a better understanding of how SPOs host their `preview` and `preprod` pools vs `mainnet` (`Core + Relay / with firewall rules`, `Core + Relay / No firewall rules`, `Core only`)
   * A first possible design to handle properly the certification is a `Proxy` version:
