@@ -48,6 +48,8 @@ try to fix all links in the wiki at least
     * https://github.com/clowdhaus/trunk-based-artifact-promotion
   * Informations about build number needs to be added (`version = sha1 + build number`)
 
+* We have decided to dedicate a future session to setting up a SPO pool as explained in this [guide](https://www.coincashew.com/coins/overview-ada/guide-how-to-build-a-haskell-stakepool-node) to better understand the way SPO work
+
 * We have also discussed about the issue [Implement Certification of the Mithril Verification Keys in Signer/Aggregator#455](https://github.com/input-output-hk/mithril/issues/455):
   * We will create a poll inside "Discussions" tab in order to get a better understanding of how SPOs host their `preview` and `preprod` pools vs `mainnet` (`Core + Relay / with firewall rules`, `Core + Relay / No firewall rules`, `Core only`)
   * A first possible design to handle properly the certification is a `Proxy` version:
