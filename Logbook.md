@@ -24,6 +24,21 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-20
+
+#### Mithril session
+
+* We had reviewed and merged the issue [Add auto pruning in stores#504](https://github.com/input-output-hk/mithril/issues/504) :tada::
+
+* We have discovered a bug that is responsible of deadlocks on the Aggregator database and created an issue [Fix database dead locks in Aggregator#517](https://github.com/input-output-hk/mithril/issues/517)
+
+* We have created some issues with features that we need to implement or low priority bugs we need to fix:
+  * [Fix CLI args precedence in Client/Signer/Aggregator#511](https://github.com/input-output-hk/mithril/issues/511)
+  * [Add export path in Client CLI#512](https://github.com/input-output-hk/mithril/issues/512)
+  * [Compute Security Level in Mithril Explorer#513](https://github.com/input-output-hk/mithril/issues/513)
+  * [Optimize Snapshot Digest Computation#510](https://github.com/input-output-hk/mithril/issues/510)
+  * [Handle Epoch gap in Certificate Chain#514](https://github.com/input-output-hk/mithril/issues/514)
+
 ## 2022-09-19
 
 #### Mithril session
