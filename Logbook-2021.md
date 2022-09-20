@@ -1,4 +1,6 @@
 
+[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1)
+
 # 2021
 
 ## 2021-12-01 - Weekly
