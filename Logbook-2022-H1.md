@@ -1,3 +1,6 @@
+
+[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook)
+
 # June 2022
 
 ## 2022-06-30
