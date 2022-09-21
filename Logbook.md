@@ -24,6 +24,16 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-21
+
+#### Mithril session
+
+* We have paired on the issue [Fix database dead locks in Aggregator#517](https://github.com/input-output-hk/mithril/issues/517). After investigation, it appears that although we have implemented the store adapters behind `RwLock`, in some situation a database lock is possible: 
+  * If a transaction is opened by an adapter, the whole database is locked. Thus an attempt to make a query will result in a `Error 5: database is locked`, until the transaction is committed or rollback
+  * A first issue is that in the case an error occurred during the transaction, it was never closed and resulted in a permanent lock of the database (until the service was restarted)
+  * We are working on some improvements that will make the system more resilient and efficient (although it requires some modifications on the CI to make sure the version of `sqlite` is at east `3.35`)
+  * We will continue working on a this issue tomorrow as it also creates some flakiness in the CI test lab runs
+
 ## 2022-09-20
 
 #### Mithril session
