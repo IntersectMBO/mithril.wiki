@@ -34,6 +34,13 @@ try to fix all links in the wiki at least
   * We are working on some improvements that will make the system more resilient and efficient (although it requires some modifications on the CI to make sure the version of `sqlite` is at east `3.35`)
   * We will continue working on a this issue tomorrow as it also creates some flakiness in the CI test lab runs
 
+#### Mithril Research/Engineering sync
+
+* We had discussions about:
+  * Signer Registration (see discussion [How should we link the Mithril identity with Cardano identity #508](https://github.com/input-output-hk/mithril/discussions/508)): it can be trusted because of the Genesis Certificate, so there is no specific problem with it
+  * Stake Distribution (new discussion to be setup to share these information with the community): understanding the portion of the stakes that is required to be secure, and how to possibly ramp up Mithril on the `mainnet` in multiple phases (with the implication of IOG stakes at first until we reach the required portion of all Cardano stakes)
+  * Batch verification of the Certificates multi-signatures which would be provided by a batch verification function in the core library. This would involve a slightly different way of validating the Certificate Chain to take advantage of this feature
+
 ## 2022-09-20
 
 #### Mithril session
