@@ -24,6 +24,110 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-22
+
+#### Mithril session
+
+* We have paired on the issue [Fix database dead locks in Aggregator#517](https://github.com/input-output-hk/mithril/issues/517). The solution that we have implemented is the following:
+  * Add a minimum version of `SQLite`: `3.35+` so that we can use `DELETE...RETURNING` statements that avoid explicit use of transactions
+  * Update the CI so that it embeds this minimum version of `SQLite`
+  * Add a retry mechanism to fetching data (simple but efficient with fixed sleep duration and max retry limit)
+  * We have merged the PR [fix SQLite deadlocks #521](https://github.com/input-output-hk/mithril/pull/521)
+  * We will keep watching if the database locks keep occurring on GCP and on the CI
+
+* We had talks about evolution of the stores that will be required by the issue [Implement Certification of the Mithril Verification Keys in Signer/Aggregator#455](https://github.com/input-output-hk/mithril/issues/455):
+  * We will probably prepare a manual update script (as only the Aggregator is concerned with this upgrade)
+  * We definitely need to work with a relational data model soon to handle smoothly this type of upgrade (that could also occur on the Signer)
+  * This will be addressed in issue [Move stores to relational design with SQLite#476](https://github.com/input-output-hk/mithril/issues/476)
+
+* We have also prepared a demo path for the first demo with the members of the **Mithril Pioneer Program**:
+  1. Introduction
+  2. Showcase of the `Genesis Certificate` on the `devnet`
+  3. Presentation of the milestone of `10` SPOs signing on our `preview` network
+  4. Presentation of the `Dev Blog`
+  5. Showcase of the SQLite migration
+  6. Presentation of the `Store Retention` feature
+  7. Presentation of the upcoming `Release Process`
+  8. Conclusion
+  9. Q&A
+
+* Here is the showcase path for the `Genesis Certificate` on the `devnet`:
+```
+# Mithril Genesis Certificate
+# On devnet, with evolving undeterministic verification keys, with evolving stake distribution, with full Certificate chain, without keys certification
+
+# Resources
+
+## Github
+google-chrome https://github.com/input-output-hk/mithril
+
+## Website
+google-chrome https://mithril.network/doc
+
+## Explorer
+google-chrome https://mithril.network/explorer/
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Checkout correct commit
+cd mithril/
+git checkout b7069fd6281f21052f90b80d149f743471c63bbe
+cd mithril-client && make build && cp mithril-client ../../ && cd ..
+cd ..
+
+---
+
+# Demo: Run devnet 
+
+## Start explorer
+cd mithril/mithril-explorer
+make dev &
+cd ../..
+google-chrome http://localhost:3000/explorer
+
+## Change directory
+cd mithril/mithril-test-lab/mithril-devnet
+
+## Query Cardano
+watch -n 1 NODES=cardano ./devnet-query.sh
+
+## Logs Mithril
+watch -n 1 NODES=mithril LINES=100 ./devnet-log.sh
+
+## Start devnet
+./devnet-stop.sh && ./devnet-run.sh
+./devnet-stop.sh && DELEGATE_PERIOD=100 EPOCH_LENGTH=60 ./devnet-run.sh
+
+---
+# Demo: Restore a snapshot from devnet
+
+## Prepare vars
+NETWORK=devnet
+AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator
+GENESIS_VERIFICATION_KEY=5b33322c3235332c3138362c3230312c3137372c31312c3131372c3133352c3138372c3136372c3138312c3138382c32322c35392c3230362c3130352c3233312c3135302c3231352c33302c37382c3231322c37362c31362c3235322c3138302c37322c3133342c3133372c3234372c3136312c36385d
+LATEST_DIGEST=$(curl -s ${AGGREGATOR_ENDPOINT}/snapshots | jq -r '.[0].digest')
+echo $LATEST_DIGEST
+
+## List snasphots
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_KEY=$GENESIS_VERIFICATION_KEY ./mithril-client list
+
+## Show snasphot details
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_KEY=$GENESIS_VERIFICATION_KEY ./mithril-client show $LATEST_DIGEST
+
+## Download snasphot
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_KEY=$GENESIS_VERIFICATION_KEY ./mithril-client download $LATEST_DIGEST
+
+## Restore snasphot
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_KEY=$GENESIS_VERIFICATION_KEY ./mithril-client restore $LATEST_DIGEST
+```
+
 ## 2022-09-21
 
 #### Mithril session
