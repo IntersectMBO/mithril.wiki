@@ -102,7 +102,6 @@ watch -n 1 NODES=cardano ./devnet-query.sh
 watch -n 1 NODES=mithril LINES=100 ./devnet-log.sh
 
 ## Start devnet
-./devnet-stop.sh && ./devnet-run.sh
 ./devnet-stop.sh && DELEGATE_PERIOD=100 EPOCH_LENGTH=60 ./devnet-run.sh
 
 ---
