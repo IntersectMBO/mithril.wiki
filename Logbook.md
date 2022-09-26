@@ -21,8 +21,20 @@ try to fix all links in the wiki at least
 * [April 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#april-2022)
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+# September 2022
+
+## 2022-09-26
 
 # September 2022
+
+* We have paired and merged on the issue [migrate snapshot store to SQLite#518](https://github.com/input-output-hk/mithril/issues/518). The last store has been successfully migrated on the GCP hosted Aggregator :tada: However, we faced some difficulties with dynamic libraries (`libssl`) that was different between the compiled binary and the running OS which made the `migrator` binary crash. We will have to take care of these details when ramping up the new release process (issue [Implement Release process#500](https://github.com/input-output-hk/mithril/issues/500))
+
+* We have discussed about the progress of the issue [Implement Certification of the Mithril Verification Keys in Signer/Aggregator#455](https://github.com/input-output-hk/mithril/issues/455)
+
+* We have also paired on setting up a SPO node from scratch on the `preview` network:
+  * We have followed this [guide](https://docs.cardano.org/development-guidelines/operating-a-stake-pool/creating-a-stake-pool)
+  * After few attempts, we have been able to activate a pool on the `preview` network that is [pool15qde6mnkc0jgycm69ua0grwxmmu0tke54h5uhml0j8ndw3kcu9x](https://preview.cexplorer.io/pool/pool15qde6mnkc0jgycm69ua0grwxmmu0tke54h5uhml0j8ndw3kcu9x) :muscle: 
+  * We will keep on working on streamlining the setup of SPOs for our `testing` and `pre-release` future environments, as well as the management tasks of a SPO to use them in the long run
 
 ## 2022-09-22
 
