@@ -23,9 +23,31 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 # September 2022
 
+## 2022-09-27
+
+#### Mithril session
+
+* We had discussions about the issue [Move stores to relational design with SQLite#476](https://github.com/input-output-hk/mithril/issues/476) for which we will probably proceed in multiple phases (Signer + Aggregator):
+  * Use a relational data model that will be used to implement the current `Store traits`
+  * Implement a data model upgrade a la [`sqitch`](https://sqitch.org/)
+  * Refactor(if needed) the several `Store traits` used to access these datas
+  * Create ways of aggregating the relational data (with new routes to access them). We will need to dedicate a session for this
+
+* We talked about the next steps following the setup of our first SPO on `preview`:
+  * Automate with scripts to deploy easily with `terraform` in the different environments
+  * Handle pool metadata hosting on the documentation website
+  * Implement the Core/Relay nodes topology
+  * Work on automating the rotation of the keys
+  * We will dedicate a session to these next steps
+
+* We also discussed about the progress of the issue [Implement Certification of the Mithril Verification Keys in Signer/Aggregator#455](https://github.com/input-output-hk/mithril/issues/455) which is close to getting ready:
+  * Test adaptation to do (vs hybrid mode of the Signer/Aggregator certification for a smooth transition with SPOs)
+  * Updating documentation to reflect the changes
+  * Write a blog post to explain the Certification activation road map (with `Mithril Certifier` to come)
+
 ## 2022-09-26
 
-# September 2022
+#### Mithril session
 
 * We have paired and merged on the issue [migrate snapshot store to SQLite#518](https://github.com/input-output-hk/mithril/issues/518). The last store has been successfully migrated on the GCP hosted Aggregator :tada: However, we faced some difficulties with dynamic libraries (`libssl`) that was different between the compiled binary and the running OS which made the `migrator` binary crash. We will have to take care of these details when ramping up the new release process (issue [Implement Release process#500](https://github.com/input-output-hk/mithril/issues/500))
 
