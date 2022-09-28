@@ -21,7 +21,25 @@ try to fix all links in the wiki at least
 * [April 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#april-2022)
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+
 # September 2022
+
+## 2022-09-28
+
+#### Mithril session
+
+* We have talked about the issue [Fix CLI args precedence in Client/Signer/Aggregator #511](https://github.com/input-output-hk/mithril/issues/511):
+  * The problem is linked to the default value of the arguments passed by `clap` that is always used (even though an overriding value has been passed by an environment var or via a configuration file)
+  * Some of the arguments used to setup the nodes are thus working only if we use the clap arguments which is not very convenient/coherent (as the vast majority of the others are set with environment vars)
+  * The best solution is to not use default values for configuration that can be overridden (all except `run_mode` and `verbosity_level`)
+  * We will formalize this rule in a dedicated [`ADR`](https://mithril.network/doc/adr/)
+
+* We have also made a deep review of the PR [New STM registration procedure #433](https://github.com/input-output-hk/mithril/pull/433) that is linked to issue [Implement Certification of the Mithril Verification Keys in Signer/Aggregator #455](https://github.com/input-output-hk/mithril/issues/455):
+  * The development of the first phase are close to getting ready and we hope to merge it soon
+  * It will not include breaking changes as the Signer and Aggregator will be able to work on hybrid modes:
+    * **Declarative mode** with a non certified `PoolId` (as already running)
+    * **Certified mode** with a certified `PoolId` (activated only when a Signer is associated to an `Operational Certificate` and a `KES Secret Key`
+  * A second phase will involve the development of a dedicated `Mithril Certifier` that will help handling `KES Secret Key` that will not be stored on the same Cardano node (`Core`) as the `Mithril Signer` which will be running on top of the `Relay` Cardano node
 
 ## 2022-09-27
 
