@@ -24,6 +24,14 @@ try to fix all links in the wiki at least
 
 # September 2022
 
+## 2022-09-29
+
+#### Mithril session
+
+* We have reviewed the work in progress on the issues:
+  * [Fix CLI args precedence in Client/Signer/Aggregator #511](https://github.com/input-output-hk/mithril/issues/511): some re factorization of the commands and their arguments handling is in progress and should be completed shortly. This will fix a problem of having to use unnecessary arguments for some sub commands.
+  * [Implement Certification of the Mithril Verification Keys in Signer/Aggregator#455](https://github.com/input-output-hk/mithril/issues/455): the adaptation of the test setups (module `test_setup` in `mithril-common`) is under development. In particular, it requires to be able to generate on the fly `Operational Certificates`, `KES Key Pairs` and `Cold Key Pairs`
+
 ## 2022-09-28
 
 #### Mithril session
