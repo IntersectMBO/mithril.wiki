@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [October 2022](#october-2022)
 * [September 2022](#september-2022)
 * [August 2022](#august-2022)
 * [July 2022](#july-2022)
@@ -22,7 +23,17 @@ try to fix all links in the wiki at least
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
+# October 2022
+
 # September 2022
+
+## 2022-09-30
+
+#### Mithril session
+
+* We have reviewed the PRs on the current issues:
+  * [Fix CLI args precedence in Client/Signer/Aggregator #511](https://github.com/input-output-hk/mithril/issues/511): We have paired on fixing the test lab that was not working properly and we have also made some optimizations concerning the default configurations handling. The PR is now completed and will be merged very shortly
+  * [Implement Certification of the Mithril Verification Keys in Signer/Aggregator#455](https://github.com/input-output-hk/mithril/issues/455): the unit tests have been adapted so that the new key certification is properly tested along with the legacy declarative version. Some optimizations are in progress and a full pair review of the PR [New STM registration procedure #433](https://github.com/input-output-hk/mithril/pull/433) will be done early next week (as well as documentation updates)
 
 ## 2022-09-29
 
