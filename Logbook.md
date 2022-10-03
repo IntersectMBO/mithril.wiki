@@ -47,9 +47,17 @@ try to fix all links in the wiki at least
     * This ensures that only the holder of the SPO `Cold Secret Key` is able to register its `PoolId` and `Mithril Signer Verification Key` on a Mithril network
   * We will open a GitHub discussion regarding this subject and we will as well create clear documentation for this feature
 
-
-
-    
+* Following our work from last week, we have continued working on the setup of the new `Release Process`, as in issue [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500):
+  * :warning: The reset of the `preview` and `preprod` networks that will occur in a near future will require a new `Genesis Certificate` for the current `testing` environment
+  * We agreed that the SPO that we host on the `testing` and `pre-release` environments will be in a `naive` setup at first (only one `Core` Cardano node, a `Relay` Cardano node will be added in a second time). We won't apply heavy security requirements on the keys (cold/air-gap) and we will keep things simple and maintainable with automation
+  * Once a commit artifacts are deployed on the `testing-preview` and/or `pre-release-preview` environments, we will launch automated `Smoke Tests` (to be defined) that will validate the conformity of the development (by testing the available routes and their responses, and that snapshots/certificates are produced after a deployment)
+  * A `pre-release` deployment will be tested on a 24-48 hours depending if it is a minor or patch update before being qualified as releasable
+  * Some selected SPOs will be running some Signer nodes on the `pre-release-testing` environment and will provide with some feedback before release
+  * In case of critical bug fix, the qualification phase will be drastically shortened and the main indicator that will be used will be `MTTR` (Main Time To Repair)
+  * We still have to find solutions on how to manage the window release length vs the merge locks that it could create
+  * We will have to refine our vision of how to manage failing deployments with dedicated process/checklists
+  * We will try to release a new version every 2 weeks, even if it only embeds crates update and small fixes
+  * We have decided to implement a lightweight `Monitoring` / `Alerting` / `Status Page` solution: [`uptime robot`](https://uptimerobot.com/) that will help us monitor closely failing deployments and provide status feedback
 
 # September 2022
 
