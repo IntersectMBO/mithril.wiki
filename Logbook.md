@@ -25,6 +25,32 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-03
+
+#### Mithril session
+
+* We have reviewed the issue [Fix CLI args precedence in Client/Signer/Aggregato #511](https://github.com/input-output-hk/mithril/issues/511):
+  * The adaptation needs also to be done on the Client (so that the use of the `Genesis Verification Key` is mandatory only on the `restore` command)
+  * The PR [make parameters precedence on signer #529](https://github.com/input-output-hk/mithril/pull/529) has been merged
+  * The PR [Fix crash on startup GCP Aggregator #535](https://github.com/input-output-hk/mithril/pull/535) has been merged to fix the GCP infrastructure
+
+* We have paired on implementing a `Verified Signer` on the Mithril Explorer for the Signers that have registered their SPO with the certification process as in [Implement Certification of the Mithril Verification Keys in Signer/Aggregator #455](https://github.com/input-output-hk/mithril/issues/455). Also the `devnet` Docker images were not working since the merge of the PR [fix SQLite deadlocks #521](https://github.com/input-output-hk/mithril/pull/521)
+
+* We have talked about the process of Mithril Keys Certification which was challenged on the Discord channel:
+  * The `Operational Certificate` does not need to be available on the Cardano chain (which means that any pool that has not produced blocks yet can register on a Mithril network)
+  * The validation mechanism works this way:
+    * The `Mithril Signer Verification Key` is signed by the `KES Secret Key` of the SPO
+    * This signature is verified with the `KES Verification Key` stored in the `Operational Certificate`
+    * The `Operational Certificate` is signed by the `Cold Secret Key`
+    * This signature is verified with the `Cold Verification Key` stored in the `Operational Certificate`
+    * The `PoolId` is computed as the hash of the `Cold Verification Key` stored in the `Operational Certificate`
+    * This ensures that only the holder of the SPO `Cold Secret Key` is able to register its `PoolId` and `Mithril Signer Verification Key` on a Mithril network
+  * We will open a GitHub discussion regarding this subject and we will as well create clear documentation for this feature
+
+
+
+    
+
 # September 2022
 
 ## 2022-09-30
