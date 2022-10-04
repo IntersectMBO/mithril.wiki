@@ -33,7 +33,7 @@ try to fix all links in the wiki at least
 * Discovery of the GitHub repository (Project, Wiki, ...)
 * Discovery of the documentation website and of the Mithril Explorer
 * Q&A session
-* Plan next days/weeks
+* Plan next sessions in the following days/weeks
 
 #### Mithril session
 
