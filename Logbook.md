@@ -25,6 +25,24 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-04
+
+#### On-boarding Reza on Mithril:
+
+* Presentation of the team
+* Discovery of the GitHub repository (Project, Wiki, ...)
+* Discovery of the documentation website and of the Explorer
+* Q&A session
+* Plan next days/weeks
+
+#### Mithril session
+
+* We have discovered a problem with `cargo2junit` plugin in the CI: the `test-mithril-core` job was not able to produce tests result file and failed. It did not make the CI fail completely which was odd behavior (green in the "Actions" tab and red in the "Pull Requests" tab). We have identified that it was apparently due to stale cache version on the CI. However, a fix has been merged with the PR [Enhance Mithril networks documentation #534](https://github.com/input-output-hk/mithril/pull/534) that will avoid failure when that situation occurs
+
+* We have also talked about the progress of the issues:
+  * [Implement Certification of the Mithril Verification Keys in Signer/Aggregator #455](https://github.com/input-output-hk/mithril/issues/455): final review will be done this week and the work can be showcased during the iteration demo
+  * [Fix CLI args precedence in Client/Signer/Aggregator#511](https://github.com/input-output-hk/mithril/issues/511): the work merged on the Aggregator can be showcased during the iteration demo and the adaptation of the Client is in progress
+
 ## 2022-10-03
 
 #### Mithril session
