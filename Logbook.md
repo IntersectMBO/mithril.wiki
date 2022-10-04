@@ -27,11 +27,11 @@ try to fix all links in the wiki at least
 
 ## 2022-10-04
 
-#### On-boarding Reza on Mithril:
+#### On-boarding Reza on Mithril
 
 * Presentation of the team
 * Discovery of the GitHub repository (Project, Wiki, ...)
-* Discovery of the documentation website and of the Explorer
+* Discovery of the documentation website and of the Mithril Explorer
 * Q&A session
 * Plan next days/weeks
 
