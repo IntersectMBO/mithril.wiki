@@ -40,8 +40,12 @@ try to fix all links in the wiki at least
 * We have discovered a problem with `cargo2junit` plugin in the CI: the `test-mithril-core` job was not able to produce tests result file and failed. It did not make the CI fail completely which was odd behavior (green in the "Actions" tab and red in the "Pull Requests" tab). We have identified that it was apparently due to stale cache version on the CI. However, a fix has been merged with the PR [Enhance Mithril networks documentation #534](https://github.com/input-output-hk/mithril/pull/534) that will avoid failure when that situation occurs
 
 * We have also talked about the progress of the issues:
-  * [Implement Certification of the Mithril Verification Keys in Signer/Aggregator #455](https://github.com/input-output-hk/mithril/issues/455): final review will be done this week and the work can be showcased during the iteration demo
+  * [Implement Certification of the Mithril Verification Keys in Signer/Aggregator #455](https://github.com/input-output-hk/mithril/issues/455): 
+    * Final review will be done this week and the work can be showcased during the iteration demo
+    * Many discussion have taken place in the discord channel regarding the security of the certification. They have been resumed on a discussion as well: [How should we link the Mithril identity with Cardano identity #508](https://github.com/input-output-hk/mithril/discussions/508#discussioncomment-3793493)
   * [Fix CLI args precedence in Client/Signer/Aggregator#511](https://github.com/input-output-hk/mithril/issues/511): the work merged on the Aggregator can be showcased during the iteration demo and the adaptation of the Client is in progress
+
+
 
 ## 2022-10-03
 
