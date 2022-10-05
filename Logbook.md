@@ -30,9 +30,9 @@ try to fix all links in the wiki at least
 #### Mithril session
 
 * We have paired on resolving the issue that we discovered regarding `KES Period` usage in [Implement Certification of the Mithril Verification Keys in Signer/Aggregator #455](https://github.com/input-output-hk/mithril/issues/455):
-  * **Simple (but not complete) solution implemented**store the `KES Period` along with the `SignerWithStake` in the aggregator store and send it back to the Signers for them to make a valid key registration (even if the `KES Period` has expired when used)
+  * **Simple (but not complete) solution implemented**: store the `KES Period` along with the `SignerWithStake` in the aggregator store and send it back to the Signers for them to make a valid key registration (even if the `KES Period` has expired when used)
   * **Simple solution (next steps)**: enforce the range of valid `KES Periods` valid for an `Epoch` (which should be easily computable given the current `Slot` and the genesis parameters `slotsPerKESPeriod` and `maxKESEvolution` (could be added to the Aggregator `Beacon` in the pending certificate or computed from the `Epoch` number directly on the Signer node)
-  * **More difficult solution**: Build the `KeyReg` at the same time on the Signers and Aggregator and store the `CloseReg` (and use it on the Signer when the time has come). This would require a broadcatst/gossip mechanism between the nodes
+  * **More difficult solution**: build the `KeyReg` at the same time on the Signers and Aggregator and store the `CloseReg` (and use it on the Signer when the time has come). This would require a broadcatst/gossip mechanism between the nodes
 
 * We also had some discussions on the design of the Signer (with Key Certification) given the topology of the Cardano nodes run by the SPOs:
   * We could use the `Core` node to process the signature w/ KES secret key given a message through the Cardano CLI
@@ -40,6 +40,13 @@ try to fix all links in the wiki at least
   * Some other discussions will take place to find the best architecture in the next weeks
 
 * We have made a thorough peer review (with the whole team) of the PR [New STM registration procedure #433](https://github.com/input-output-hk/mithril/pull/433) that should be merged before the end of the week :muscle: 
+
+#### Mithril Research/Engineering sync
+
+* We discussed about the security that should be applied to `Mithril Secret Keys` versus the `Cardano Secret Keys`:
+  * The best option is to delete the keys as soon as the associated `Certificate` is produced
+  * We must keep in mind that in case of an epoch gap in the `Certificate Chain`, we may need the keys for `1` more epoch
+  * The storage of the keys is also a concern (maybe they should be on the Core node)
 
 ## 2022-10-04
 
