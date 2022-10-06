@@ -43,6 +43,70 @@ try to fix all links in the wiki at least
   4. Conclusion
   5. Q&A
 
+  * Showcase path of the `Mithril Keys Certification`:
+```
+# Mithril Keys Certification
+# On devnet, with evolving undeterministic verification keys, with evolving stake distribution, with full Certificate chain, with keys certification
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Checkout correct branch
+cd mithril/
+git switch mock_certification
+cd mithril-client && make build && cp mithril-client ../../ && cd ..
+cd ..
+
+---
+
+# Demo: Run devnet 
+
+## Start explorer
+cd mithril/mithril-explorer
+make dev &
+cd ../..
+google-chrome http://localhost:3000/explorer
+
+## Change directory
+cd mithril/mithril-test-lab/mithril-devnet
+
+## Query Cardano
+watch -n 1 NODES=cardano ./devnet-query.sh
+
+## Logs Mithril
+watch -n 1 NODES=mithril LINES=100 ./devnet-log.sh
+
+## Start devnet with 5 pools
+./devnet-stop.sh && NUM_POOL_NODES=5 DELEGATE_PERIOD=100 EPOCH_LENGTH=60 ./devnet-run.sh
+
+---
+# Demo: Restore a snapshot from devnet
+
+## Prepare vars
+NETWORK=devnet
+AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator
+GENESIS_VERIFICATION_KEY=5b33322c3235332c3138362c3230312c3137372c31312c3131372c3133352c3138372c3136372c3138312c3138382c32322c35392c3230362c3130352c3233312c3135302c3231352c33302c37382c3231322c37362c31362c3235322c3138302c37322c3133342c3133372c3234372c3136312c36385d
+LATEST_DIGEST=$(curl -s ${AGGREGATOR_ENDPOINT}/snapshots | jq -r '.[0].digest')
+echo $LATEST_DIGEST
+
+## List snasphots
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_KEY=$GENESIS_VERIFICATION_KEY ./mithril-client list
+
+## Show snasphot details
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_KEY=$GENESIS_VERIFICATION_KEY ./mithril-client show $LATEST_DIGEST
+
+## Download snasphot
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_KEY=$GENESIS_VERIFICATION_KEY ./mithril-client download $LATEST_DIGEST
+
+## Restore snasphot
+NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_KEY=$GENESIS_VERIFICATION_KEY ./mithril-client restore $LATEST_DIGEST
+```
 
 ## 2022-10-05
 
