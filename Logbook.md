@@ -39,7 +39,7 @@ try to fix all links in the wiki at least
 * We have also worked on the demo path of this iteration:
   1. Introduction
   2. Showcase of the `Mithril Keys Certification` on the `devnet`
-  3. Presentation of the evolution of arguments handling in the nodes CLI
+  3. Presentation of the `Evolution of arguments handling in the CLI` of the nodes 
   4. Conclusion
   5. Q&A
 
