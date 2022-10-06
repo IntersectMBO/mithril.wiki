@@ -43,7 +43,7 @@ try to fix all links in the wiki at least
   4. Conclusion
   5. Q&A
 
-  * Showcase path of the `Mithril Keys Certification`:
+* Showcase path of the `Mithril Keys Certification`:
 ```
 # Mithril Keys Certification
 # On devnet, with evolving undeterministic verification keys, with evolving stake distribution, with full Certificate chain, with keys certification
