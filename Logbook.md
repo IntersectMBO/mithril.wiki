@@ -108,6 +108,14 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_KEY=$GENESIS_VERIFICATION_KEY ./mithril-client restore $LATEST_DIGEST
 ```
 
+* We have also talked about:
+  * The possibility to use the Mithril Signer as a process that would not be running as daemon. It could be launched by a `cron` or the Cardano node itself at regular intervals
+  * With that perspective, we could piggyback on the Cardano node which would be used to broadcast (Tx/Rx) the messages and store them in a bus. The Mithril Signer would use this bus whenever it is launched
+
+* During the demo some interesting points were addressed:
+  * The `Mithril Relay` design seems to be preferred as it would provide more security (the `Cardano Relay` is very likely to be subject to attack attempts)
+  * We need to understand the impact of using `Operational Certificates` for `Multiple Pools` and see if this is a concern (as each server would have its own `Operational Certificate`) 
+
 ## 2022-10-05
 
 #### Mithril session
