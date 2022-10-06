@@ -25,6 +25,25 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-06
+
+#### Mithril session
+
+* We have discussed about the peer review that we have made yesterday on the PR [New STM registration procedure #433](https://github.com/input-output-hk/mithril/pull/433). All the points noted during the session have been fixed. The documentation part will be added today, stating that ths feature is experimental. We will prepare a Dev Blog post in a separate review that will explain the next steps:
+  * Testing of the new feature with volunteer SPOs for a transient period that allows both `Certified` and `Non Certified` SPOs for smooth transitioning
+  * Improvement of the design so that it fits well with the SPO Cardano nodes architecture (Core/Relay/Firewall/Keys security)
+  * Progressive deprecation of the `Non Certified` mode
+
+* We have talked about the issue [Fix CLI args precedence in Client/Signer/Aggregator #511](https://github.com/input-output-hk/mithril/issues/511) that will be merged very shortly once some issues with the test lab are fixed
+
+* We have also worked on the demo path of this iteration:
+  1. Introduction
+  2. Showcase of the `Mithril Keys Certification` on the `devnet`
+  3. Presentation of the evolution of arguments handling in the nodes CLI
+  4. Conclusion
+  5. Q&A
+
+
 ## 2022-10-05
 
 #### Mithril session
