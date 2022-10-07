@@ -25,6 +25,17 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-07
+
+#### Mithril session
+
+* We have reviewed the last version of the issue [Fix CLI args precedence in Client/Signer/Aggregator #511](https://github.com/input-output-hk/mithril/issues/511). Everything is done now, except the `digest` argument that could probably be passed without being named (as this is the case until now). This will avoid current users of the client to break their implementation. The PR should be merged early next week
+
+* Many comments have been received on the PR [New STM registration procedure #433](https://github.com/input-output-hk/mithril/pull/433). They are currently being treated and the review should be merged early next week
+
+* Here is the schema presented yesterday during the demo that illustrates the certification process of the Mithril verification keys:
+![Mithril (1)](https://user-images.githubusercontent.com/5566665/194577137-7fa3136d-ad76-480f-9c84-bc66a4af4645.jpg)
+
 ## 2022-10-06
 
 #### Mithril session
