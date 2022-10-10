@@ -53,6 +53,16 @@ try to fix all links in the wiki at least
   * Deadline EOW Slide deck for the talk
   * Reza + Arnaud -> presentation 1-slide for CH keynote + Slide deck
 
+#### Mithril session
+
+* We had discussions about the `rename` attribute in `serde` annotations. It was used in almost all of the entities fields even though they had the same as the JSON version. The redundant annotations have been removed in the PR [Enhance serde annotations #538](https://github.com/input-output-hk/mithril/pull/538) that has been merged
+
+* We have reviewed some build time analysis that have been produced in order to understand the bottleneck of the build step of the CI. We didn't find any interesting information and we think that it is maybe due some cache loading issue within the CI. We will continue our investigations
+
+* We have reviewed the modifications done to the PR [New STM registration procedure #433](https://github.com/input-output-hk/mithril/pull/433). We are pairing on final modifications before we can merge it tomorrow
+
+* Also, the PR [use command and parameters for the client #536](https://github.com/input-output-hk/mithril/pull/536) has been reviewed and merged
+
 ## 2022-10-07
 
 #### Mithril session
