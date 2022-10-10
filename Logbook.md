@@ -25,6 +25,34 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-10
+
+#### Team Session
+
+* Key certification
+  We need to compute the KES range -> need to pass the KES period
+  * compute range for KES period from genesis parameters
+* Pb: we don't know what's really useful on mainnet
+  registration process requires each signer to know the key of every other signer
+* write one or more CIPs for "Mithril Decentralisation"?
+  * Mithril networking CIP
+  * key registration process
+* What about multi-pool runners? -> no need to take care of
+* Signer deployment -> which deployment model?
+  Mithril Deployment Model CIP? RFC?
+* TODO:
+  1. draft something for each "CIP" -> 2 pager (A3) respecting somewhat the structure of a CIP
+  2. check with CIP process "guardians" whether or not they would fit -> Michael, Matthias
+     a. if OK -> write the full thing
+     b. if NOK -> turn into a GH discussion -> invite people from Community + IOG to react/comment/propose
+* Use [A3 format](https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/790c29aba035c8d315706a1d4415a7f5_MIT16_660JIAP12_3-4.pdf) ?
+* Edinburgh:
+  * JP -> presentation 15'
+  * Iñigo -> support + Q/A
+  * Arnaud -> test demo w/ daedalus
+  * Deadline EOW Slide deck for the talk
+  * Reza + Arnaud -> presentation 1-slide for CH keynote + Slide deck
+
 ## 2022-10-07
 
 #### Mithril session
@@ -50,7 +78,7 @@ try to fix all links in the wiki at least
 * We have also worked on the demo path of this iteration:
   1. Introduction
   2. Showcase of the `Mithril Keys Certification` on the `devnet`
-  3. Presentation of the `Evolution of arguments handling in the CLI` of the nodes 
+  3. Presentation of the `Evolution of arguments handling in the CLI` of the nodes
   4. Conclusion
   5. Q&A
 
@@ -76,7 +104,7 @@ cd ..
 
 ---
 
-# Demo: Run devnet 
+# Demo: Run devnet
 
 ## Start explorer
 cd mithril/mithril-explorer
@@ -125,7 +153,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 
 * During the demo some interesting points were addressed:
   * The `Mithril Relay` design seems to be preferred by the SPOs as it would provide more security (the `Cardano Relay` is very likely to be subject to attack attempts)
-  * We need to understand the impact of using `Operational Certificates` for `Multiple Pools` and see if this is a concern (as each server would have its own `Operational Certificate`) 
+  * We need to understand the impact of using `Operational Certificates` for `Multiple Pools` and see if this is a concern (as each server would have its own `Operational Certificate`)
 
 ## 2022-10-05
 
@@ -141,7 +169,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
   * Or maybe use the `Relay` node to act as a proxy to make this operation
   * Some other discussions will take place to find the best architecture in the next weeks
 
-* We have made a thorough peer review (with the whole team) of the PR [New STM registration procedure #433](https://github.com/input-output-hk/mithril/pull/433) that should be merged before the end of the week :muscle: 
+* We have made a thorough peer review (with the whole team) of the PR [New STM registration procedure #433](https://github.com/input-output-hk/mithril/pull/433) that should be merged before the end of the week :muscle:
 
 #### Mithril Research/Engineering sync
 
@@ -165,7 +193,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 * We have discovered a problem with `cargo2junit` plugin in the CI: the `test-mithril-core` job was not able to produce tests result file and failed. It did not make the CI fail completely which was odd behavior (green in the "Actions" tab and red in the "Pull Requests" tab). We have identified that it was apparently due to stale cache version on the CI. However, a fix has been merged with the PR [Enhance Mithril networks documentation #534](https://github.com/input-output-hk/mithril/pull/534) that will avoid failure when that situation occurs
 
 * We have also talked about the progress of the issues:
-  * [Implement Certification of the Mithril Verification Keys in Signer/Aggregator #455](https://github.com/input-output-hk/mithril/issues/455): 
+  * [Implement Certification of the Mithril Verification Keys in Signer/Aggregator #455](https://github.com/input-output-hk/mithril/issues/455):
     * Final review will be done this week and the work can be showcased during the iteration demo
     * Many discussion have taken place in the discord channel regarding the security of the certification. They have been resumed on a discussion as well: [How should we link the Mithril identity with Cardano identity #508](https://github.com/input-output-hk/mithril/discussions/508#discussioncomment-3793493)
   * [Fix CLI args precedence in Client/Signer/Aggregator#511](https://github.com/input-output-hk/mithril/issues/511): the work merged on the Aggregator can be showcased during the iteration demo and the adaptation of the Client is in progress
@@ -273,7 +301,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 
 * We have also paired on setting up a SPO node from scratch on the `preview` network:
   * We have followed this [guide](https://docs.cardano.org/development-guidelines/operating-a-stake-pool/creating-a-stake-pool)
-  * After few attempts, we have been able to activate a pool on the `preview` network that is [pool15qde6mnkc0jgycm69ua0grwxmmu0tke54h5uhml0j8ndw3kcu9x](https://preview.cexplorer.io/pool/pool15qde6mnkc0jgycm69ua0grwxmmu0tke54h5uhml0j8ndw3kcu9x) :muscle: 
+  * After few attempts, we have been able to activate a pool on the `preview` network that is [pool15qde6mnkc0jgycm69ua0grwxmmu0tke54h5uhml0j8ndw3kcu9x](https://preview.cexplorer.io/pool/pool15qde6mnkc0jgycm69ua0grwxmmu0tke54h5uhml0j8ndw3kcu9x) :muscle:
   * We will keep on working on streamlining the setup of SPOs for our `testing` and `pre-release` future environments, as well as the management tasks of a SPO to use them in the long run
 
 ## 2022-09-22
@@ -336,7 +364,7 @@ cd ..
 
 ---
 
-# Demo: Run devnet 
+# Demo: Run devnet
 
 ## Start explorer
 cd mithril/mithril-explorer
@@ -383,7 +411,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 
 #### Mithril session
 
-* We have paired on the issue [Fix database dead locks in Aggregator#517](https://github.com/input-output-hk/mithril/issues/517). After investigation, it appears that although we have implemented the store adapters behind `RwLock`, in some situation a database lock is possible: 
+* We have paired on the issue [Fix database dead locks in Aggregator#517](https://github.com/input-output-hk/mithril/issues/517). After investigation, it appears that although we have implemented the store adapters behind `RwLock`, in some situation a database lock is possible:
   * If a transaction is opened by an adapter, the whole database is locked. Thus an attempt to make a query will result in a `Error 5: database is locked`, until the transaction is committed or rollback
   * A first issue is that in the case an error occurred during the transaction, it was never closed and resulted in a permanent lock of the database (until the service was restarted)
   * We are working on some improvements that will make the system more resilient and efficient (although it requires some modifications on the CI to make sure the version of `sqlite` is at east `3.35`)
@@ -440,7 +468,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 * We have also discussed about the issue [Implement Certification of the Mithril Verification Keys in Signer/Aggregator#455](https://github.com/input-output-hk/mithril/issues/455):
   * We will create a poll inside "Discussions" tab in order to get a better understanding of how SPOs host their `preview` and `preprod` pools vs `mainnet` (`Core + Relay / with firewall rules`, `Core + Relay / No firewall rules`, `Core only`)
   * A first possible design to handle properly the certification is a `Proxy` version:
-    
+
 ![Mithril](https://user-images.githubusercontent.com/5566665/191070223-cc1095c1-f5b0-42f3-8c07-3d121182504c.jpg)
 
   * A preferred design (that should be more adapted to the SPOs) is a `Async Validator` version:
@@ -472,7 +500,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
       * The message signed is the actual `Mithril Signer Verification Key`valid for `1` epoch
       * The secret key used is the `KES Secret Key` which is a hot rotated key (for which a Rust library is available, done by IOG at https://github.com/input-output-hk/kes)
   * The architecture of a Cardano SPO on the `mainnet` implies that:
-    * A `Core Server` hosts a `Core` (or `Block Producing`) Cardano node, which is a `Full` node that has access to SPO hot secret keys and is isolated from the rest of the world (except that it is allowed to communicate with one or multiple associated `Relay` nodes) 
+    * A `Core Server` hosts a `Core` (or `Block Producing`) Cardano node, which is a `Full` node that has access to SPO hot secret keys and is isolated from the rest of the world (except that it is allowed to communicate with one or multiple associated `Relay` nodes)
     * A `Relay Server` hosts a `Relay` Cardano node, which is a `Full` node which is accessible from other external Cardano node peers, but does not have access to the SPO secret keys
   * A naive setup for running a `Certified Mithril Signers` (`devnet` or `preview`) requires that the Mithril Signer node has access to:
     * An Aggregator that is external to the SPO infrastructure via a REST API (to send individual signatures)
@@ -490,9 +518,9 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 
 #### Mithril session
 
-* As expected, `2` epochs after applying the fix on the Stake Distribution computation of issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497), the Signers have been able to produce reliably individual signatures that are successfully registered on the Aggregator :muscle: 
+* As expected, `2` epochs after applying the fix on the Stake Distribution computation of issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497), the Signers have been able to produce reliably individual signatures that are successfully registered on the Aggregator :muscle:
 
-* We have followed up on the merge of the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475). We have made some fixes on the migrators. We have helped the SPOs who had hard times migrating some of their stores and everything looks good now :tada: 
+* We have followed up on the merge of the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475). We have made some fixes on the migrators. We have helped the SPOs who had hard times migrating some of their stores and everything looks good now :tada:
 
 * We have talked about a nice to have feature of **pruning** automatically the stores of the Signer/Aggregator nodes. This will be implemented shortly in this issue `Add auto pruning in stores` [#504](https://github.com/input-output-hk/mithril/issues/504)
 
@@ -539,7 +567,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 
 * We have reviewed and merged the issue `Stake distribution discrepancy` [#497](https://github.com/input-output-hk/mithril/issues/497):
   * The Stake Distribution should get back to normal `2` epochs after rebuilding the Signer
-  * We will keep monitoring the GCP hosted Aggregator to check that the deployment goes well and does not prevent the Snapshot production. 
+  * We will keep monitoring the GCP hosted Aggregator to check that the deployment goes well and does not prevent the Snapshot production.
   * The SPOs should rebuild their Signer node (as explained in this [dev blog post](https://mithril.network/doc/dev-blog/2022/09/13/stake-distribution-retrieval))
 
 * We have paired on the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475) and finalized the steps to follow in order to smoothly migrate the Signer/Aggregator nodes stores. The `Use Sqlite datastore in Aggregator & Signer` [#477](https://github.com/input-output-hk/mithril/pull/477) should be merged tomorrow
@@ -582,7 +610,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
   * **Solution 4**: Package a custom developped cli in Haskell that will query the ledger state and retrieve the`Stake Distribution` of the correct epoch (good solution, but drawback is that we need to package/deliver several binaries at once)
  * Other solutions have been debated such as calling Haskell functions from Rust or using a third party chain indexer
 
-* We have postponed the talks about the release process and we will resume them tomorrow during a dedicated session. 
+* We have postponed the talks about the release process and we will resume them tomorrow during a dedicated session.
 
 * We have agreed that a relevant test case of Daedalus/Mithril would be to boostrap a `mainnet` archive with/without Mithril snapshot. This will require that we run a `mainnet` "test" environment. This will be part of our release/environments concerns/discussions
 
@@ -592,7 +620,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 
 #### Mithril session
 
-* The `Genesis Certificate` deployement worked as expected and new Snapshots are now available on the [Mithril Explorer](https://mithril.network/explorer/) :tada: 
+* The `Genesis Certificate` deployement worked as expected and new Snapshots are now available on the [Mithril Explorer](https://mithril.network/explorer/) :tada:
 
 * We have reviewed and paired on the PR `Use Sqlite datastore in Aggregator & Signer` [#477](https://github.com/input-output-hk/mithril/pull/477) of the issue `Deploy SQLite store adapter` [#475](https://github.com/input-output-hk/mithril/issues/475) with a main focus on the migration tool that is being built in order to migrate existing `JSON` stores to `SQLite`. We are at the stage of making the tool as easy to use as possible for the SPOs that will use it. Also we will create a `How to migrate stores` guide and a post on the dev blog that explains why and how use this tool. We should be able to merge next week
 
@@ -607,7 +635,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 
 #### Mithril session
 
-* The PR `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438) has been merged and deployed successfully on the GCP Aggregator. However we had hard times to run the `genesis bootstrap` command. A fix is available in this PR `Update Genesis GCP infra` [#487](https://github.com/input-output-hk/mithril/pull/487). The first `Genesis Certificate` has been generated and saved successfully at epoch `29` of the `preview` network and we should see new `Certificates` produced as soon as the transition to epoch `30` has taken effect :tada: 
+* The PR `Implement Real Genesis Certificate` [#438](https://github.com/input-output-hk/mithril/pull/438) has been merged and deployed successfully on the GCP Aggregator. However we had hard times to run the `genesis bootstrap` command. A fix is available in this PR `Update Genesis GCP infra` [#487](https://github.com/input-output-hk/mithril/pull/487). The first `Genesis Certificate` has been generated and saved successfully at epoch `29` of the `preview` network and we should see new `Certificates` produced as soon as the transition to epoch `30` has taken effect :tada:
 
 * We have also worked on the preparation of the migration from `JSON` to `SQLite` stores (which must take place on the Aggregator as well as the Signers), and have identified few options:
   * Add a specific command line in Aggregator/Signer to handle the migration
@@ -661,18 +689,18 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 
 #### Mithril session
 
-* We have merged the issue `Deploy mithril demo infra on 'preview' network` [#457](https://github.com/input-output-hk/mithril/issues/457) (as well as the PR `Update Blake dependency` [#474](https://github.com/input-output-hk/mithril/pull/474)). The Aggregator hosted on GCP is now running on the `preview` network and producing snapshots :muscle: 
+* We have merged the issue `Deploy mithril demo infra on 'preview' network` [#457](https://github.com/input-output-hk/mithril/issues/457) (as well as the PR `Update Blake dependency` [#474](https://github.com/input-output-hk/mithril/pull/474)). The Aggregator hosted on GCP is now running on the `preview` network and producing snapshots :muscle:
 
 * We have debriefed about the previous session and the Certification of the Mithril Signer Verification Keys and we all agreed on the next steps discussed previously
 
 * We have spent some time to dig in the Haskell code that makes the calculation of the stake distribution and we have found out that the `cardano-cli` provides the full precision on the stake distribution when the `--out-file` option is activated. An issue has been created to adapt the current implementation of the `Chain Observer` and take advantage of this option `Enhance Stake Distribution retrieval` [#480](https://github.com/input-output-hk/mithril/issues/480)
 
-* :warning: We have also tried to understand the source of flakiness on the CI and we have noticed that the computation of the stake distribution may be responsible: 
+* :warning: We have also tried to understand the source of flakiness on the CI and we have noticed that the computation of the stake distribution may be responsible:
   * We have noticed that even though we plugged all the Mithril nodes of the test lab on the same Cardano node of the `devnet`, the nodes retrieved different stake distributions during the same epoch
   * We have leaded another experimentation with stake delegation and we have clearly found that we could actually have different results during the same epoch
   * This is a problem as we are expecting:
     * The Stake Distribution to be computed for the previous epoch (and not the current epoch)
-    * The Stake Distribution to be deterministically computed on all the nodes 
+    * The Stake Distribution to be deterministically computed on all the nodes
   * We will probably have to work on different implementations of the `Chain Observer`:
     * Propose an evolution of the `cardano-cli` that allows to target a specific epoch when computing the Stake Distribution
     * Investigate other technologies that allow to observe the evolution of the chain
@@ -727,7 +755,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
   * When a `tag` is created (maybe following a specific format), a terraform deployment will be triggered on the `preprod` from the CI
   * The Signer, Client and Aggregator nodes will be released synchronously with the same tag version
   * We will probably implement a feature where if a Signer or a Client requests the Aggregator with a different version, a `400` bad request will be returned
-  
+
 * We also had discussions about the issue `Simplify the Multi Signer in Aggregator` [#398](https://github.com/input-output-hk/mithril/issues/398) and we have tried to elaborate a road map to implement it:
   * The strategy is to make the multi signer pure and let the state machine handle the state
   * We will define a clear interface for interacting with the state
@@ -743,7 +771,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 * We have reviewed the new issues that have been created:
   * `permission denied issue in dev-net` [#459](https://github.com/input-output-hk/mithril/issues/459): we have hard times reproducing the issue. Therefore, we have asked the user to provide with more details about his setup. However, we have merged a PR that could fix the permission issue `Fix attempt 'Permission Denied' in devnet` [#467](https://github.com/input-output-hk/mithril/pull/467). We are waiting for a feedback of the user to see if this patch fixes the problem
   * `Provide machine-readable output for mithril-client` [#464](https://github.com/input-output-hk/mithril/issues/464): We will start working on it shortly
-  
+
 * We have received and reviewed a first PR from the community `DATA_STORE_DIRECTORY` [#465](https://github.com/input-output-hk/mithril/pull/465) that adds a missing configuration update on the Signer setup for a SPO
 
 * We also had discussions about the PR in progress:
@@ -786,7 +814,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT GENESIS_VERIFICATION_K
 
 #### Mithril session
 
-* We have open sourced the repository!!! :tada: 
+* We have open sourced the repository!!! :tada:
 
 * We have reviewed the final version of the PR `Flaky tests` [#374](https://github.com/input-output-hk/mithril/pull/374) and we have paired on optimizing the `portable` feature implementation
 
@@ -881,7 +909,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client resto
   * `Fix Multi Signature Determinism` [#447](https://github.com/input-output-hk/mithril/pull/447)
 
 * We have reviewed and merged:
-  * The PR `Aggregator check existing certificate` [#435](https://github.com/input-output-hk/mithril/pull/435) which closes the issue `Aggregator is stuck in "Signing" state when epoch changes` [#431](https://github.com/input-output-hk/mithril/issues/431) :partying_face: 
+  * The PR `Aggregator check existing certificate` [#435](https://github.com/input-output-hk/mithril/pull/435) which closes the issue `Aggregator is stuck in "Signing" state when epoch changes` [#431](https://github.com/input-output-hk/mithril/issues/431) :partying_face:
   * The PR `Move Certificate Verifier to Common` [#436](https://github.com/input-output-hk/mithril/pull/436). It prepares the work to be done in the issue `Bootstrap Certificate Chain w/ Genesis Certificate` [#364](https://github.com/input-output-hk/mithril/issues/364) for which we have been talking about the steps that needs to be completed
   * The PR `add code doc & factor service initialization` [#440](https://github.com/input-output-hk/mithril/pull/440) that relates to issue `Prepare open-sourcing of repository` [#92](https://github.com/input-output-hk/mithril/issues/92)
 
@@ -891,7 +919,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client resto
 
 #### Mithril session
 
-* We have merged the `Add signer integration test` [#430](https://github.com/input-output-hk/mithril/issues/430) :partying_face: 
+* We have merged the `Add signer integration test` [#430](https://github.com/input-output-hk/mithril/issues/430) :partying_face:
 
 * We have also reviewed the first PR of the issue `Aggregator is stuck in "Signing" state when epoch changes` [#431](https://github.com/input-output-hk/mithril/issues/431) that will be merged shortly. We will pair on the second part of the issue which requires some modifications of the Snapshots store
 
@@ -916,7 +944,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client resto
 
 #### Mithril session
 
-* We have reviewed and will merge shortly the latest modifications of the issue `Add signer integration test` [#430](https://github.com/input-output-hk/mithril/issues/430) 
+* We have reviewed and will merge shortly the latest modifications of the issue `Add signer integration test` [#430](https://github.com/input-output-hk/mithril/issues/430)
 
 * We have paired on understanding and fixing a bug on the Aggregator `Aggregator is stuck in "Signing" state when epoch changes` [#431](https://github.com/input-output-hk/mithril/issues/431). Some PRs that fix the problem are in progress and will be merged shortly
 
@@ -966,7 +994,7 @@ NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client resto
 
 * `Daedalus` end of life will happen soon and `Lace` will replace it (with an Open Source approach). `Lace` will also handle a light client wallet
 
-* We showcased the restoration of a `Cardano Node` on the `testnet` thanks to a `Mithril Snapshot` 
+* We showcased the restoration of a `Cardano Node` on the `testnet` thanks to a `Mithril Snapshot`
 
 * Questions discussed:
   * Is it possible to restore not the full immutable database, but instead work with the range of missing files? (Answer is yes, but not on the first version as the feature is not implemented yet)
@@ -1033,7 +1061,7 @@ NETWORK=testnet && AGGREGATOR_ENDPOINT=https://aggregator.api.mithril.network/ag
 
 NETWORK=testnet && AGGREGATOR_ENDPOINT=https://aggregator.api.mithril.network/aggregator && LATEST_DIGEST=$(curl -s ${AGGREGATOR_ENDPOINT}/snapshots | jq -r '.[0].digest') && echo $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client list && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client show $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client download $LATEST_DIGEST && NETWORK=$NETWORK AGGREGATOR_ENDPOINT=$AGGREGATOR_ENDPOINT ./mithril-client restore $LATEST_DIGEST
 
---- 
+---
 # Demo: Launch a Mithril Network explorer
 
 ## Change directory
@@ -1045,7 +1073,7 @@ make dev
 ## Open explorer
 google-chrome http://localhost:3000/showcase
 
---- 
+---
 # Demo: Bootstrap and start a Mithril/Cardano devnet
 
 ## Change directory
@@ -1095,7 +1123,7 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
 
 * We have reviewed and merged the issue `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317) :partying_face: it apparently solves the problem that prevented the creation of certificates because signer registration was not done properly at each epoch
 
-* We have also reviewed and merged the issue `Add/Use Protocol Initializer Store in Signer` [#362](https://github.com/input-output-hk/mithril/issues/362). The non deterministic verification keys have been rolled back and a bug has been fixed in the `Clerk` computation . With invariant `Stake Distribution`, the network is able to generate a valid `Certificate Chain` :muscle: 
+* We have also reviewed and merged the issue `Add/Use Protocol Initializer Store in Signer` [#362](https://github.com/input-output-hk/mithril/issues/362). The non deterministic verification keys have been rolled back and a bug has been fixed in the `Clerk` computation . With invariant `Stake Distribution`, the network is able to generate a valid `Certificate Chain` :muscle:
 
 * We still have some flakiness occurring when the stake distribution changes and we are actively investigating them
 
@@ -1121,7 +1149,7 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
 
 #### Mithril session
 
-* We have paired on the `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317) and `Add/Use Protocol Initializer Store in Signer` [#362](https://github.com/input-output-hk/mithril/issues/362) issues all day long. We hope to merge very shortly :muscle: 
+* We have paired on the `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317) and `Add/Use Protocol Initializer Store in Signer` [#362](https://github.com/input-output-hk/mithril/issues/362) issues all day long. We hope to merge very shortly :muscle:
 
 * We have also had discussions on the `Add Store Protocol Parameters in Aggregator` [#385](https://github.com/input-output-hk/mithril/issues/385): this implies that the `Next Protocol Parameters` are broadcasted in the `Pending Certificate` of the Aggregator
 
@@ -1129,7 +1157,7 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
 
 #### Mithril session
 
-* We have reviewed and merged all the PRs that relate to issue `Configure SSL certificate for Mithril Aggregator GCP` [#324](https://github.com/input-output-hk/mithril/issues/324). The showcase is now working correctly on the production documentation website and it will be activated in the navbar shortly :partying_face: 
+* We have reviewed and merged all the PRs that relate to issue `Configure SSL certificate for Mithril Aggregator GCP` [#324](https://github.com/input-output-hk/mithril/issues/324). The showcase is now working correctly on the production documentation website and it will be activated in the navbar shortly :partying_face:
 
 * We have reviewed and paired on the issue `Add state machine runtime Signer` [#317](https://github.com/input-output-hk/mithril/issues/317) that is a blocker for 3 other issues so that we can complete it asap and not jeopardize the demo of the iteration. There is still much work to do and some questions are still open (in particular regarding the epoch that should be used: from the Cardano node or the Pending Cetificate). This is our main focus for the following days
 
@@ -1189,9 +1217,9 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
   * Also in order to simplify querying and debugging of the stores we could:
     * Implement a `SQLite` adapter
     * Provide specific tools for retrieving/gathering the data from the stores
-* We also agreed that some efforts are still needed to stabilize the system so that 
+* We also agreed that some efforts are still needed to stabilize the system so that
   * Snapshots and certificates are producing consistently (there are many hiccups on GCP)
-  * The Signer seems to be mainly responsible for this and the ongoing re factorization and improvements in progress should allow it shortly 
+  * The Signer seems to be mainly responsible for this and the ongoing re factorization and improvements in progress should allow it shortly
 
 # July 2022
 
@@ -1199,13 +1227,13 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
 
 #### Mithril session
 
-* We have reviewed the latest developments for the issue `Implement certificate chain Aggregator/Signer/Client` [#316](https://github.com/input-output-hk/mithril/issues/316). The PR has been merged :partying_face: 
+* We have reviewed the latest developments for the issue `Implement certificate chain Aggregator/Signer/Client` [#316](https://github.com/input-output-hk/mithril/issues/316). The PR has been merged :partying_face:
 
-* The PR `Set indices to be represented as vectors instead of unique` [#351](https://github.com/input-output-hk/mithril/pull/351) has been merged and thus closes the issue `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296) :tada: 
+* The PR `Set indices to be represented as vectors instead of unique` [#351](https://github.com/input-output-hk/mithril/pull/351) has been merged and thus closes the issue `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296) :tada:
 
 * We have reviewed and talked about the issue `Add integration tests in Mithril Aggregator` [#284](https://github.com/input-output-hk/mithril/issues/284) which should be ready to be merged shortly
 
-* We have also reviewed the developments in progress of the website `Showcase` section of issue `Showcase snapshots/certificate pending on doc website` [#315](https://github.com/input-output-hk/mithril/issues/315). The first results look very good and we are keen on seeing it live on the website! As there is not always a `Pending Certificate` available, we were asking ourselves if maybe we could add a `/beacon` route on the Aggregator API that would display the current `Beacon` :thinking: 
+* We have also reviewed the developments in progress of the website `Showcase` section of issue `Showcase snapshots/certificate pending on doc website` [#315](https://github.com/input-output-hk/mithril/issues/315). The first results look very good and we are keen on seeing it live on the website! As there is not always a `Pending Certificate` available, we were asking ourselves if maybe we could add a `/beacon` route on the Aggregator API that would display the current `Beacon` :thinking:
 
 ## 2022-07-21
 
@@ -1274,14 +1302,14 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
 #### Mithril session
 
 * We have paired on the bug of the issue `Fix test lab CI flakiness` [#352](https://github.com/input-output-hk/mithril/issues/352):
-  * A fix to the single signer of the Mithril Signer was applied (concerning the late instantiation of the protocol initializer) 
+  * A fix to the single signer of the Mithril Signer was applied (concerning the late instantiation of the protocol initializer)
   * We fine tuned the runtime intervals of the Signer and Aggregator nodes (which were running with the same cadence and thus was a source of flakiness)
   * We made some tests with `2` signers and an epoch offset of `-1` and the execution time of the test lab is still very good (~2m 30s)
   * We will merge with `2` signers and an epoch offset of `0` at first (as there are still some unexplained delays in signer registration with a non `0` epoch offset)
   * We have also identified an optimization when producing the CI run attempts artifacts (to separate them clearly). It will be included in this PR
 
 * We also discussed about the ongoing issues:
-  * `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296) 
+  * `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296)
   * `Implement certificate chain Aggregator/Signer/Client` [#316](https://github.com/input-output-hk/mithril/issues/316)
 
 * We have paired on the issue `Optimize single signature in Mithril Aggregator/Signer/Core` [#296](https://github.com/input-output-hk/mithril/issues/296), on the PR `Set indices to be represented as vectors instead of unique` [#351](https://github.com/input-output-hk/mithril/pull/351) in order to find the best way to deduplicate indices of the single signatures before generating a multi signature. We will continue pairing on this tomorrow.
@@ -1333,7 +1361,7 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
   * Activating the `Discussions` feature on the repository
   * Finding how to correctly handling the `latest` tagging of Docker images (such as what has been done on [`hydra`](https://github.com/input-output-hk/hydra-poc/blob/master/.github/workflows/docker.yaml))
   * Finding a way to add an automatically renewing SSL certificate to the Aggregator API (with `Let's encrypt`)
-  * Reviewing the new documentation tutorial pages (that need a second pair of eyes and beta testers to verify that they are functional and easy to use) 
+  * Reviewing the new documentation tutorial pages (that need a second pair of eyes and beta testers to verify that they are functional and easy to use)
 
 * We had discussions about:
   * **Upgradable protocol parameters**: the Aggregator will keep on broadcasting the `Protocol Parameters` used for the current epoch and they will be stored y the Signers (along with the `Verification Keys` for easy retrieval and usage)
@@ -1364,7 +1392,7 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
 ![Mithril2](https://user-images.githubusercontent.com/5566665/177406172-8feccb1c-ef22-488f-a37b-b6281358cf74.jpg)
 
 * During this pairing session we had many discussions about:
-  * The usefulness of the `Beacon` used in the certificate pending 
+  * The usefulness of the `Beacon` used in the certificate pending
   * The fore coming work that will be done regarding the `Certificate Chain` implementation
   * And some long term implications of the multiple Aggregators running and what it means on how we compute the multi signatures
 
@@ -1389,6 +1417,4 @@ NETWORK=devnet && AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator && LATEST
 
 [![Mithril](https://user-images.githubusercontent.com/5566665/177158950-c49cb394-932c-4e6f-9c80-17c77569e916.jpg)](https://user-images.githubusercontent.com/5566665/177158950-c49cb394-932c-4e6f-9c80-17c77569e916.jpg)
 
-* We have paired and merged the last step of retrieving the real Stake Distribution from the Cardano node `Use SD from cardano-cli in Aggregator/Signer` [#314](https://github.com/input-output-hk/mithril/issues/314) :partying_face: 
-
-
+* We have paired and merged the last step of retrieving the real Stake Distribution from the Cardano node `Use SD from cardano-cli in Aggregator/Signer` [#314](https://github.com/input-output-hk/mithril/issues/314) :partying_face:
