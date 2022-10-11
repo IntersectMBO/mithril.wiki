@@ -25,6 +25,26 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-11
+
+#### Mithril session
+
+* The PR [New STM registration procedure #433](https://github.com/input-output-hk/mithril/pull/433) has finally been merged :rocket:. A data store upgrade has been produced as well as some explanation about the process in a [dev blog post](https://mithril.network/doc/dev-blog/2022/10/11/keys-certification-badge/). We are monitoring the GCP network and expect feedbacks from the community soon
+
+* We have discussed and sliced the first tasks to be done on the new release process as in issue [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500):
+  * [Get/Show current version on Mithril nodes cli / APIs #541](https://github.com/input-output-hk/mithril/issues/541)
+  * [Adapt CI workflows to work with the new release process #543](https://github.com/input-output-hk/mithril/issues/543)
+  * [Setup new hosted environments for testing-preview, pre-release-preview and release-preprod) with their terraform and GitHub environments #542](https://github.com/input-output-hk/mithril/issues/542)
+
+* We also had talks about:
+  * The optimizations of the Docker images in issue [Optimize Docker CI images #318](https://github.com/input-output-hk/mithril/issues/318):
+    * We have recreated an ad hoc builder for the `devnet` images (and thus got rid of the legacy `libssl1.1` dependency)
+    * We have aligned all the source images from `ubuntu:latest` to `ubuntu:22.04`
+  * Serialization/Deserialization of the keys in the `entities` models:
+    * We will try to implement automatic serialization/deserialization either with `serde` annotations or with a custom behavior
+    * We may have to take care of log verbosity and implementation of custom display traits
+  
+
 ## 2022-10-10
 
 #### Team Session
