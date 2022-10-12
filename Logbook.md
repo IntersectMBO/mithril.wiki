@@ -25,6 +25,18 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-12
+
+#### Mithril session
+
+* Following the activation of the experimental Signer certified registration, SPOs have reported troubles with their nodes:
+  * Issue [Unhelpful Log message#546](https://github.com/input-output-hk/mithril/issues/546): The error messages provided were not helpful to the users. We paired on improving them by a giving a detailed feedback on the bad request status code from the Aggregator
+  * Issue [Signer registration fails with key certification mode#548](https://github.com/input-output-hk/mithril/issues/548): Signer trying to register by using the certification mode fails because the `KES Signature` can't be verified. This is still under investigation as the underlying cryptography is complex. In the mean time, we have paired and merged a temporary fix that tries all the possible `KES Period` values: the Signer are now registered. We expect them to be able to sign the snapshots in `2` epochs (rebuild of their nodes is however mandatory)
+
+* We have noticed some warning messages in the CI jobs and have created the issue [Update workflow github actions#550](https://github.com/input-output-hk/mithril/issues/550). A first PR will be merged shortly to update a first part of the GitHub actions. We will keep an eye on the other actions to be updated as soon as updates are released
+
+* We have also merged the PR [remove SQL migration tool #540](https://github.com/input-output-hk/mithril/pull/540) which decommission the data stores migration tools of the Aggregator and the Signer
+
 ## 2022-10-11
 
 #### Mithril session
