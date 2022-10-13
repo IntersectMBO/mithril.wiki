@@ -25,6 +25,22 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-13
+
+#### Mithril session
+
+* We had talks and paired on the issue [Implement Release process#500](https://github.com/input-output-hk/mithril/issues/500):
+  * The process of artifacts promotion required some clarifications:
+    * Each commit triggers a first `CI` workflow that builds artifacts and deploys to `testing` environment
+    * Each git tag triggers a second `Pre-Release` workflow that promotes artifacts to `pre-release` environment and also creates the associated GitHub release (same name, in `pre-release` status)
+    * When the release candidate is validated, the `pre release` status is removed from the GitHub release and that promotes artifacts to `release` environment 
+  * We have tried to define a process regarding when/how to update the versions of the crates:
+    * One version for the workspace and one different version for `mithril-core` 
+    * Just after releasing a version `0.1.2`:
+      * We commit a new `0.1.3-dev` version until we are happy with a release candidate (tagged `0.1.3-rcX`)
+      * When we are ready to release a candidate, we update the version to `0.1.3` and we tag it as `0.1.3` (and re test it)
+      * We then release version `0.1.3` and we start all over again this process
+   
 ## 2022-10-12
 
 #### Mithril session
