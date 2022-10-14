@@ -25,6 +25,27 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-14
+
+#### Mithril session
+
+* Following the release of the experimental certified signers mode, we can now see some green badges next to the verified `PoolIds` in the certificates of the Explorer :tada: 
+
+* We have discussed about the issue [Get/Show current version on Mithril nodes cli / APIs#541](https://github.com/input-output-hk/mithril/issues/541):
+  * The node will display its version when launched
+  * We will add a `version` command on the CLIs that will output the running version
+  * We will add headers with versions in the Signer and Client requests as well as in the Aggregator responses
+
+* We have talked and paired on the [Adapt CI workflows to work with the new release process#543](https://github.com/input-output-hk/mithril/issues/543). We have made a PoC of the pre-release pipeline in order to test that:
+  * We catch the correct triggers :heavy_check_mark: 
+  * We can retrieve artifacts produced in a previous/different workflow run :heavy_check_mark:
+  * We can produce GitHub releases from the workflows run :heavy_check_mark:
+
+* During our discussions, we have talked about how to handle:
+  * Adding new information that are part of the signed message (as Signers will probably not all upgrade at the same time). In that case will it be possible to produce signatures in that conditions ? 
+  * A solution could be to type certificates depending on what information is signed and to chain only the ones that embed the next stake distribution
+  * We will probably have the same issue when we upgrade protocol versions that are not backward compatible
+
 ## 2022-10-13
 
 #### Mithril session
