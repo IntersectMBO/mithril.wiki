@@ -29,13 +29,13 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* We had talks about issue [Get/Show current version on Mithril nodes cli / APIs#541](https://github.com/input-output-hk/mithril/issues/541). We agreed that:
+* We had talks about issue [Get/Show current version on Mithril nodes cli / APIs #541](https://github.com/input-output-hk/mithril/issues/541). We agreed that:
   * The Client/Signer nodes should expose the version they run in the headers when requesting the Aggregator
   * The Aggregator node should expose the version it runs in a header when it is called
   * We could implement a version check system that returns an error message stating an update is required if the Aggregator version is not compatible with the Client/Signer version
 
-* We also discussed about the issue [Implement Release process#500](https://github.com/input-output-hk/mithril/issues/500):
-  * [Adapt CI workflows to work with the new release process#543](https://github.com/input-output-hk/mithril/issues/543): In progress, has been tested in a temporary repository and new workflows will be added soon
+* We also discussed about the issue [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500):
+  * [Adapt CI workflows to work with the new release process #543](https://github.com/input-output-hk/mithril/issues/543): In progress, has been tested in a temporary repository and new workflows will be added soon
   * A first task of extracting the documentation generation in a separate workflow is in progress
   * We think that we may need to handle the documentation a bit differently than the rest of the process:
     * We need to produce new dev blog posts without releasing a new version
