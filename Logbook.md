@@ -25,6 +25,24 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-18
+
+#### Mithril session
+
+* We have discussed and paired on the issue [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500):
+  * Following our previous discussions, we have decided all the details regarding the handling of versions
+  * The decisions have been gathered in a new ADR, waiting for review in the PR [ADR of the release process #556](https://github.com/input-output-hk/mithril/pull/556)
+  * We have agreed on:
+    * Working on a distribution release that will package all the artifacts produced for the nodes/libraries
+    * Each node will have its own version
+    * A communication protocol version will be introduced to handle compatibility between nodes
+    * The CI will automatically append the hash of the commit for which the artifacts are being produced. This will allow a full artifacts promotion flow
+    * We will try to sign the releases with GPG e.g.
+
+* We have also talked about:
+  * Issue [Setup new hosted environments for testing-preview, pre-release-preview and release-preprod) with their terraform and GitHub environments #542](https://github.com/input-output-hk/mithril/issues/542): Work is in progress, should be completed shortly with ful `terraform` environments
+  * Issue [Simplify the Multi Signer in Aggregator #398](https://github.com/input-output-hk/mithril/issues/398): We will resume work on this issue shortly as there are no breaking changes planned on the multi signer currently
+    
 ## 2022-10-17
 
 #### Mithril session
