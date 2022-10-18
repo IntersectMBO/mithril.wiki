@@ -45,6 +45,17 @@ try to fix all links in the wiki at least
 
 * We have investigated the case of a SPO which was unable to get the `Verified Signer` badge. It appears that his pool Id was spoofed by one of the Signer nodes running on the GCP platform. We have fixed and merged the PR [Fix mithril infra configuration #554](https://github.com/input-output-hk/mithril/pull/554)
 
+* We have talked more about the release process during the team session:
+  * Regarding the versions management of the versions, we have worked on several ideas:
+    * We could have an hybrid version where the major+minor would be handled by the `cargo.toml` version and the patch would be handled remotely in a "directory" of all versions
+    * We could also handle the full version in a remote directory
+    * We could package the version in an external file dedicated to the versioning and that would be embedded in the GitHub package
+    * Another idea that looks simpler is to add a patch identifier that reflects the commit id like in `-{COMMIT_SHA1}` for example
+  * Regarding the documentation website:
+    * There will be only one version of the website that is deployed when a merge occurs on the main branch
+    * The website will support 2 versions: `current` and `next`
+    * We will create a commit post release that will update the `current` and `next` versions and also the versions in the `cargo.toml` file(s)
+
 ## 2022-10-14
 
 #### Mithril session
