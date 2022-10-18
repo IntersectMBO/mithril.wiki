@@ -56,11 +56,31 @@ try to fix all links in the wiki at least
     * The website will support 2 versions: `current` and `next`
     * We will create a commit post release that will update the `current` and `next` versions and also the versions in the `cargo.toml` file(s)
 
+#### Meeting with Alex Sierkov / Daedalus Turbo project
+
+We had an introductory call today with Alex and the Mithril team. After some presentations, we went through the current state of Mithril and the short term roadmap, emphasizing our current target is to address the specific need of fast bootstrap of a full node.
+
+Alex asked some questions about the roadmap:
+- What do we think of distributing data using "alternative" to HTTP?
+  > _We think this is a good idea, we made room for it in the snapshot's schema, and we did not tackle it for want of time and because it seems something that can be contributed later_
+- What's the plan for deploying to mainnet and how much stake do you need?
+  > _We don't know exactly yet, one idea would be to grade the signatures according to the amount of stake while we ramp up. Beside, signers are known so that's also a possible source of trust_
+- How about speeding up client's  state reconstruction process through some form of indexing (eg. think SPV + Bloom filter)?
+  > _That's something we explored briefly in the initial prototype phase. We want to make mithril "extensible" in the sense that SPO could sign various artifacts beside the node's db, which could make this feature possible_
+- What about the use case of a node/wallet catching up on a few months of activity?
+  > _Right now we "naively" sign and store full snapshots but obviously we want to chunk those for download and snapshot signing performance reasons_
+
+We agreed on these follow-up items:
+- Answer any question Alex has on the dedicated discord channel (#moria of course)
+- Alex is most welcomed to attend the bi-weekly demo/Q&A session.
+  > If need be we are comfortable with the idea of "Mithril Office Hours" on a weekly basis should the community feels a need for it
+- @Reza will be main contact point with the team when it comes to discussing features and roadmap
+
 ## 2022-10-14
 
 #### Mithril session
 
-* Following the release of the experimental certified signers mode, we can now see some green badges next to the verified `PoolIds` in the certificates of the Explorer :tada: 
+* Following the release of the experimental certified signers mode, we can now see some green badges next to the verified `PoolIds` in the certificates of the Explorer :tada:
 
 * We have discussed about the issue [Get/Show current version on Mithril nodes cli / APIs#541](https://github.com/input-output-hk/mithril/issues/541):
   * The node will display its version when launched
@@ -68,12 +88,12 @@ try to fix all links in the wiki at least
   * We will add headers with versions in the Signer and Client requests as well as in the Aggregator responses
 
 * We have talked and paired on the [Adapt CI workflows to work with the new release process#543](https://github.com/input-output-hk/mithril/issues/543). We have made a PoC of the pre-release pipeline in order to test that:
-  * We catch the correct triggers :heavy_check_mark: 
+  * We catch the correct triggers :heavy_check_mark:
   * We can retrieve artifacts produced in a previous/different workflow run :heavy_check_mark:
   * We can produce GitHub releases from the workflows run :heavy_check_mark:
 
 * During our discussions, we have talked about how to handle:
-  * Adding new information that are part of the signed message (as Signers will probably not all upgrade at the same time). In that case will it be possible to produce signatures in that conditions ? 
+  * Adding new information that are part of the signed message (as Signers will probably not all upgrade at the same time). In that case will it be possible to produce signatures in that conditions ?
   * A solution could be to type certificates depending on what information is signed and to chain only the ones that embed the next stake distribution
   * We will probably have the same issue when we upgrade protocol versions that are not backward compatible
 
@@ -85,14 +105,14 @@ try to fix all links in the wiki at least
   * The process of artifacts promotion required some clarifications:
     * Each commit triggers a first `CI` workflow that builds artifacts and deploys to `testing` environment
     * Each git tag triggers a second `Pre-Release` workflow that promotes artifacts to `pre-release` environment and also creates the associated GitHub release (same name, in `pre-release` status)
-    * When the release candidate is validated, the `pre release` status is removed from the GitHub release and that promotes artifacts to `release` environment 
+    * When the release candidate is validated, the `pre release` status is removed from the GitHub release and that promotes artifacts to `release` environment
   * We have tried to define a process regarding when/how to update the versions of the crates:
-    * One version for the workspace and one different version for `mithril-core` 
+    * One version for the workspace and one different version for `mithril-core`
     * Just after releasing a version `0.1.2`:
       * We commit a new `0.1.3-dev` version until we are happy with a release candidate (tagged `0.1.3-rcX`)
       * When we are ready to release a candidate, we update the version to `0.1.3` and we tag it as `0.1.3` (and re test it)
       * We then release version `0.1.3` and we start all over again this process
-   
+
 ## 2022-10-12
 
 #### Mithril session
@@ -123,7 +143,7 @@ try to fix all links in the wiki at least
   * Serialization/Deserialization of the keys in the `entities` models:
     * We will try to implement automatic serialization/deserialization either with `serde` annotations or with a custom behavior
     * We may have to take care of log verbosity and implementation of custom display traits
-  
+
 
 ## 2022-10-10
 
