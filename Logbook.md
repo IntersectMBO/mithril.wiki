@@ -25,6 +25,21 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-19
+
+#### Mithril session
+
+* We have discussed about how we could implement a differential download system for immutable files:
+  * It would allow to download a specific range of immutable files
+  * Parallelization would be easy to implement for snapshot chunks download, verify and restore
+  * In this setup, we would only sign the penultimate immutable file instead of the whole immutable folder
+  * We would also need to add a snapshot retrieve route by immutable file number
+
+* We have also paired on the issue [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500):
+  * Conceptualizing and formalizing the case of `hotfix` for a release (added in the [ADR of the release process #556](https://github.com/input-output-hk/mithril/pull/556))
+  * Implementing multi target compilation of the nodes: the Client binaries will be available for Linux, macOS and Windows and the Signer for Linux and macOS(in the PR [Adapt ci workflow to Release Process #557](https://github.com/input-output-hk/mithril/pull/557))
+  * Stabilizing the deployment environments of issue [Setup new hosted environments for testing-preview, pre-release-preview and release-preprod) with their terraform and GitHub environments #542](https://github.com/input-output-hk/mithril/issues/542)
+
 ## 2022-10-18
 
 #### Mithril session
