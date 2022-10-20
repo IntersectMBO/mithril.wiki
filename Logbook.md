@@ -30,13 +30,91 @@ try to fix all links in the wiki at least
 #### Mithril session
 
 * We have worked on the demo path of this iteration:
- 1. Introduction
- 2. Presentation of the results of the SPO certification on the hosted Aggregator
- 3. Presentation of the release process updated
- 4. Showcase of the CI/CD Workflows: Testing -> Pre-Release -> Release
- 5. Showcase of the bootstrap of a deployment environment on preview
- 6. Conclusion
- 7. Q&A
+  1. Introduction
+  2. Presentation of the results of the SPO certification on the hosted Aggregator
+  3. Presentation of the release process updated
+  4. Showcase of the CI/CD Workflows: Testing -> Pre-Release -> Release
+  5. Showcase of the bootstrapping of a deployment environment on preview
+  6. Conclusion
+  7. Q&A
+
+* Showcase path of the `bootstrapping of a deployment environment on preview`:
+```bash
+# Mithril Bootstrap Deployment Environment
+# On preview network
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+---
+
+# Demo: Bootstrap Deployment Environment 
+
+## Change directory
+cd mithril/mithril-infra
+
+## Setup environment variables
+DEPLOY_ENVIRONMENT=demo-preview
+API_DOMAIN=api.mithril.network
+
+
+## Setup terraform variables
+cat > env.$DEPLOY_ENVIRONMENT.tfvars << EOF
+environment_prefix                   = "demo"
+environment_suffix                   = ""
+cardano_network                      = "preview"
+google_project                       = "mithril-test-365514"
+google_region                        = "europe-west1"
+google_zone                          = "europe-west1-b"
+google_machine_type                  = "e2-medium"
+google_service_credentials_json      = "../gcp-credentials.json"
+google_application_credentials_json  = ""
+mithril_api_domain                   = "$API_DOMAIN"
+mithril_image_id                     = "latest"
+mithril_genesis_verification_key_url = "https://raw.githubusercontent.com/input-output-hk/mithril/main/TEST_ONLY_genesis.vkey"
+mithril_genesis_secret_key           = ""
+mithril_signers = {
+  "1" = {
+    pool_id = "pool15qde6mnkc0jgycm69ua0grwxmmu0tke54h5uhml0j8ndw3kcu9x",
+  },
+  "2" = {
+    pool_id = "pool10g0tvpyc3phkym8r6hamdulyzd6shzjldpahyvdkljl7ur2adfe",
+  }
+}
+EOF
+
+## Create & init terraform workspace
+terraform workspace new $DEPLOY_ENVIRONMENT
+terraform init
+
+## Plan terraform deployment
+terraform plan --var-file=env.$DEPLOY_ENVIRONMENT.tfvars
+
+## Apply terraform deployment
+terraform apply --var-file=env.$DEPLOY_ENVIRONMENT.tfvars
+
+## Connect to VM and list docker containers
+ssh curry@aggregator.demo-preview.$API_DOMAIN -- docker ps
+ssh curry@aggregator.demo-preview.$API_DOMAIN -- tree /home/curry/data
+
+## Query aggregator REST API
+curl -sk https://aggregator.demo-preview.$API_DOMAIN/aggregator/epoch-settings | jq .
+watch -n 1 "curl -sk https://aggregator.demo-preview.$API_DOMAIN/aggregator/epoch-settings | jq ."
+
+## Destroy terraform deployment
+terraform destroy --var-file=env.$DEPLOY_ENVIRONMENT.tfvars
+ssh-keygen -f "/home/jp/.ssh/known_hosts" -R "aggregator.demo-preview.$API_DOMAIN"
+rm -f env.$DEPLOY_ENVIRONMENT.tfvars
+rm -rf .terraform
+rm -rf terraform.tfstate.d
+rm -f .terraform.lock.hcl
+```
 
 ## 2022-10-19
 
