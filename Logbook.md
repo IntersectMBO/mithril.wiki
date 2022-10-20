@@ -25,6 +25,19 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-20
+
+#### Mithril session
+
+* We have worked on the demo path of this iteration:
+ 1. Introduction
+ 2. Presentation of the results of the SPO certification on the live environment
+ 3. Presentation of the release process updated
+ 4. Showcase of the CI/CD Workflows: Testing -> Pre-Release -> Release
+ 5. Showcase of the deployment of a test environment from scratch on preview
+ 6. Conclusion
+ 7. Q&A
+
 ## 2022-10-19
 
 #### Mithril session
