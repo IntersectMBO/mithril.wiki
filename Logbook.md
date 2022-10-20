@@ -31,7 +31,7 @@ try to fix all links in the wiki at least
 
 * We have worked on the demo path of this iteration:
  1. Introduction
- 2. Presentation of the results of the SPO certification on the live environment
+ 2. Presentation of the results of the SPO certification on the hosted Aggregator
  3. Presentation of the release process updated
  4. Showcase of the CI/CD Workflows: Testing -> Pre-Release -> Release
  5. Showcase of the deployment of a test environment from scratch on preview
