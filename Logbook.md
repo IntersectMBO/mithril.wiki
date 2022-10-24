@@ -25,7 +25,25 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-24
+
+#### Mithril session
+
+* We have prepared the new tickets of the iteration:
+  * [Implement stores migration process #562](https://github.com/input-output-hk/mithril/issues/562)
+  * [Implement Mithril SPO on testing/pre-release environments #563](https://github.com/input-output-hk/mithril/issues/563)
+
+* The PR [ADR of the release process #556](https://github.com/input-output-hk/mithril/pull/556) has been reviewed and merged. The ADR is available at https://mithril.network/doc/adr/3
+
+* We have paired on the sub issues of [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500):
+  * [Adapt CI workflows to work with the new release process #543](https://github.com/input-output-hk/mithril/issues/543)
+  * [Setup new hosted environments for testing-preview, pre-release-preview and release-preprod) with their terraform and GitHub environments #542](https://github.com/input-output-hk/mithril/issues/542)
+
+* We have also paired on the issue [API version #565](https://github.com/input-output-hk/mithril/issues/565) in order to add the communication protocol version to response headers of the Aggregator
+
 ## 2022-10-21
+
+#### Mithril session
 
 * We have fixed the issue with `cargo sort` that was crashing the CI with PR [Cargo update sort and dependencies #558](https://github.com/input-output-hk/mithril/pull/558)
 
@@ -34,8 +52,6 @@ try to fix all links in the wiki at least
 * The issue that we have with the Signer registration (as in issue [Signer registration fails with key certification mode #548](https://github.com/input-output-hk/mithril/issues/548)) seems to be related to the fact that KES Secret Keys evolves in memory. This explains why we can verify the signature only with a `0` value for the KES Period. In order to fix the problem some solutions exist:
   * Compute the correct KES Period when doing the signature of the Mithril Verification Key (`current_period - start_period`, `current_period` given by the cardano cli and `start_period` given by the Operational Certificate). We will pair on this solution next week
   * Update the cardano cli so that it computes the signature with the in memory KES Secret Key. We expect an estimate from the Cardano node team for this feature
-
-#### Mithril session
 
 ## 2022-10-20
 
