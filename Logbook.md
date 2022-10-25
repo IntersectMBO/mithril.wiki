@@ -25,6 +25,26 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-25
+
+#### Mithril session
+
+* We have paired on fixing partially the issue [Signer registration fails with key certification mode #548](https://github.com/input-output-hk/mithril/issues/548):
+  * We will merge shortly the PR [Fix KES key update #569](https://github.com/input-output-hk/mithril/pull/569)
+  * Once merged, we will make sure that the certification works as expected and that some Signers (that would have been recompiled) will show a verification on a KES Period strictly greater than `0`
+  * Then we will reduce the range of KES Period verification to `[current_period - start_period - 1,current_period - start_period + 1]`
+  * Later the `KES Agent` of the Cardano node will take care of signing the Operational Certificate with the correctly evolved KES Secret Key
+
+* We have discussed about the Mithril network API version and we have stated that it should be the version of the OpenAPI specification. This will be the only version given by request/response headers of the Client/Signer/Aggregator nodes. We will continue by enforcing semver compatibility and return a`HTTP 406` error for example in case of incompatible versions
+
+* Finally, we have continued working on the issue [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500):
+  * [Adapt CI workflows to work with the new release process #543](https://github.com/input-output-hk/mithril/issues/543)
+  * [Setup new hosted environments for testing-preview, pre-release-preview and release-preprod) with their terraform and GitHub environments #542](https://github.com/input-output-hk/mithril/issues/542)
+
+* As the `preview` Cardano network will be re-spin next week (November, 1st), we will:
+  * Add a deployment environment `release-preprod` temporarily on the `CI` workflow 
+  * Communicate with the SPOs so that they run their test Signer nodes on this new environment
+
 ## 2022-10-24
 
 #### Mithril session
