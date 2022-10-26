@@ -25,6 +25,30 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-26
+
+#### Mithril session
+
+* We have discussed about the issue [Implement stores migration process #562](https://github.com/input-output-hk/mithril/issues/562):
+  * This issue is closely linked to [Move stores to relational design with SQLite #476](https://github.com/input-output-hk/mithril/issues/476). We will start working on it once #562 is completed
+  * We have agreed that it would be easier to release a first version of the system that is already handling the migration steps described by sequential migration files
+
+* We have reviewed, paired and merged the PR [Adapt ci workflow to Release Process #557](https://github.com/input-output-hk/mithril/pull/557) :tada::
+  * We need to find a way to reuse docker artifacts between pipelines
+  * We must make some tests on the macOS and Windows client binaries to make sure they are working properly
+
+* The following PRs have been also merged:
+  * [Fix KES key update #569](https://github.com/input-output-hk/mithril/pull/569)
+  * [Configurable Aggregator snapshot bucket #570](https://github.com/input-output-hk/mithril/pull/570)
+
+* Finally, we have decided to spin-up the `release-preprod` environment at the EOW:
+  * After merge of the breaking change PR [Single signature without merkle path #484](https://github.com/input-output-hk/mithril/pull/484) or re-spin after this merge)
+  * Temporarily implement it in the [CI](https://github.com/input-output-hk/mithril/actions/workflows/ci.yml) pipeline (and then moving it to the [Release](https://github.com/input-output-hk/mithril/actions/workflows/release.yml) pipeline when it is released)
+  * Communicate with the SPOs on discord and dev blog:
+    * Explain that the current Aggregator running on `preview` is deprecated and will be decommissioned Nov, 1st
+    * Explain that they need to move their Signer nodes to `release-preprod` environment which will be the `stable` environment
+    * Encourage them to also have a Signer node running on the `pre-release-preview` environment to keep participating in the testing effort
+
 ## 2022-10-25
 
 #### Mithril session
