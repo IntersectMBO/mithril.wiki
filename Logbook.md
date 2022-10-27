@@ -25,6 +25,19 @@ try to fix all links in the wiki at least
 
 # October 2022
 
+## 2022-10-27
+
+#### Mithril session
+
+* We have reviewed and merged the following PRs:
+  * [Package artifacts in a archive for each environment #572](https://github.com/input-output-hk/mithril/pull/572)
+  * [Fix Aggregator snapshot url #573](https://github.com/input-output-hk/mithril/pull/573)
+  * [Add 'devnet' video demo #564](https://github.com/input-output-hk/mithril/pull/564)
+
+* We have discussed about the issue [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500):
+  * Some fixes/optimizations will be addressed shortly on the CI pipeline
+  * We will continue our efforts on deploying the new `release-preprod` environment that should be up and running by tomorrow :muscle: 
+
 ## 2022-10-26
 
 #### Mithril session
