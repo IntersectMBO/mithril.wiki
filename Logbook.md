@@ -34,6 +34,8 @@ try to fix all links in the wiki at least
   * We have agreed that it would be easier to release a first version of the system that is already handling the migration steps described by sequential migration files
 
 * We have reviewed, paired and merged the PR [Adapt ci workflow to Release Process #557](https://github.com/input-output-hk/mithril/pull/557) :tada::
+  * There is small bug regarding naming of artifacs
+  * We still need to hve the CI append the commit sha in the versions of the cargo.toml files
   * We need to find a way to reuse docker artifacts between pipelines
   * We must make some tests on the macOS and Windows client binaries to make sure they are working properly
 
