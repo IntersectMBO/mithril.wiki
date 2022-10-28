@@ -31,7 +31,7 @@ try to fix all links in the wiki at least
 
 * We have worked toward releasing the new `release-preprod` environment:
   * :heavy_check_mark: Deprecate current aggregator: it will not be updated anymore when some branches are merged on main
-  * :heavy_check_mark: Use `release-preprod` as the new environment that is deployed when branches are merged on main (temporarily, until the new `preview` cardano testnet is re-spun)
+  * :heavy_check_mark: Use [`release-preprod`](https://mithril.network/explorer/) as the new environment that is deployed when branches are merged on main (temporarily, until the new `preview` cardano testnet is re-spun)
   * :x: Merge breaking changes of mithril-core in the PR [Single signature without merkle path #484](https://github.com/input-output-hk/mithril/pull/484). A blocking issue forced us to postpone the merge until a fix is implemented.
   * :watch: Fast re-genesis the aggregator of release-preprod  (<30 min). Will be done after the #484 merge.
   * :watch: Communicate with SPOs on discord and dev blog about the new & deprecated environments. A blog post has been created and is under review in PR [New environments documentation #575](https://github.com/input-output-hk/mithril/pull/575)
