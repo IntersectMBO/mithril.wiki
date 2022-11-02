@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [November 2022](#november-2022)
 * [October 2022](#october-2022)
 * [September 2022](#september-2022)
 * [August 2022](#august-2022)
@@ -22,6 +23,29 @@ try to fix all links in the wiki at least
 * [April 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#april-2022)
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+
+# November 2022
+
+## 2022-11-02
+
+#### Mithril session
+
+* We have paired on fixing the tests not working with the PR [Single signature without merkle path #484](https://github.com/input-output-hk/mithril/pull/484). The PR is now merged, and the `release-preprod` environment has been accordingly re-genesis (as the AVK format is not anymore compatible) :tada: 
+
+* We have merged the PR [Activate new Mithril networks #577](https://github.com/input-output-hk/mithril/pull/577) that activates the new Mithril networks for each workflow of the new release process:
+
+| Mithril Network | Workflow | 
+| ------- | ------- | 
+| `testing-preview` | CI | 
+| `pre-release-preview` | Pre-Release | 
+| `release-preprod` | Release | 
+
+* Tomorrow we will create the first distribution release of the repository. We ave discussed about this first release and nice to have features to implement shortly in the distribution:
+  * Debian package 
+  * GPG signature of the binaries
+  * Better handling of Docker artifacts re-tagging
+  * Manual testing of Client artifacts for macOS and Windows platforms
+
 
 # October 2022
 
