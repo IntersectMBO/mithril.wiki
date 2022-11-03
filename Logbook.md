@@ -26,6 +26,18 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-03
+
+#### Mithril session
+* We have paired and merged the PR producing the debian packages for the installation of the Linux binaries in the CI. We will adjust the documentation to make this installation the **preferred** installation type for Mithril nodes
+
+* We have worked on the demo path of this iteration:
+  1. Introduction
+  1. Presentation of the new release process and of the first distribution
+  1. Presentation of single signature without Merkle path
+  1. Conclusion
+  1. Q&A
+
 ## 2022-11-02
 
 #### Mithril session
