@@ -34,10 +34,51 @@ try to fix all links in the wiki at least
 
 * We have worked on the demo path of this iteration:
   1. Introduction
-  1. Presentation of the new release process and of the first distribution
+  1. Showcase of the new release process and of the first Mithril distribution
   1. Presentation of single signature without Merkle path
   1. Conclusion
   1. Q&A
+
+* Showcase path of the `new release process and of the first Mithril distribution`:
+```
+# Demo: Bootstrap a Cardano node from a preprod Mithril snapshot with latest Client distribution
+
+## Download binary
+rm -f mithril-client
+wget https://github.com/input-output-hk/mithril/releases/download/2244.0/mithril-client_0.1.0.12bb705_amd64.deb
+sudo dpkg -x mithril-client_0.1.0.12bb705_amd64.deb .
+sudo mv usr/bin/mithril-client ./mithril-client
+
+## Test installation
+./mithril-client
+./mithril-client --version
+
+## Get Latest Snapshot Digest
+export NETWORK=preprod
+export AGGREGATOR_ENDPOINT=https://aggregator.release-preprod.api.mithril.network/aggregator
+export GENESIS_VERIFICATION_KEY=$(wget -q -O - https://raw.githubusercontent.com/input-output-hk/mithril/main/TEST_ONLY_genesis.vkey)
+
+SNAPSHOT_DIGEST=$(curl -s $AGGREGATOR_ENDPOINT/snapshots | jq -r '.[0].digest')
+echo $SNAPSHOT_DIGEST
+
+## List Snapshots
+./mithril-client list
+
+## Show Latest Snapshot
+./mithril-client show $SNAPSHOT_DIGEST
+
+## Download Latest Snapshot
+./mithril-client download $SNAPSHOT_DIGEST
+
+## Restore Latest Snapshot
+./mithril-client restore $SNAPSHOT_DIGEST
+
+## Launch a Cardano Node
+docker run -v $(pwd)/ipc:/ipc -v cardano-node-data:/data --mount type=bind,source="$(pwd)/data/preprod/$SNAPSHOT_DIGEST/db",target=/data/db/ -e NETWORK=preprod inputoutput/cardano-node
+
+## Query tip of the chain
+watch -n 1 "sudo CARDANO_NODE_SOCKET_PATH=./ipc/node.socket ./cardano-cli query tip --cardano-mode --testnet-magic 1 | jq ."
+```
 
 ## 2022-11-02
 
