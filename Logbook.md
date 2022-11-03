@@ -30,6 +30,8 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
+* The first distribution of Mithril has been released [2244.0](https://github.com/input-output-hk/mithril/releases/tag/2244.0) :rocket: :tada: :muscle: 
+
 * We have paired and merged the PR [Add Debian packaging to CI #579](https://github.com/input-output-hk/mithril/pull/579) producing the debian packages for the installation of the Linux binaries in the CI. We will adjust the documentation to make this installation the **preferred** installation type for Mithril nodes
 
 * We have worked on the demo path of this iteration:
