@@ -29,7 +29,8 @@ try to fix all links in the wiki at least
 ## 2022-11-03
 
 #### Mithril session
-* We have paired and merged the PR producing the debian packages for the installation of the Linux binaries in the CI. We will adjust the documentation to make this installation the **preferred** installation type for Mithril nodes
+
+* We have paired and merged the PR [Add Debian packaging to CI #579](https://github.com/input-output-hk/mithril/pull/579) producing the debian packages for the installation of the Linux binaries in the CI. We will adjust the documentation to make this installation the **preferred** installation type for Mithril nodes
 
 * We have worked on the demo path of this iteration:
   1. Introduction
