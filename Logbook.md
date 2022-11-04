@@ -26,6 +26,18 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-04
+
+#### Mithril session
+
+* We have reviewed the work in progress on the Mithril explorer for issue [Provide a 'copy' button for the aggregator URL in explorer #576](https://github.com/input-output-hk/mithril/issues/576). The associated PR should be ready to merge shortly
+
+* We have identified some problems on the `testing-preview` and `pre-release-preview` networks that were not producing snapshot for epoch `10`. Apparently some problems may exist in the fast bootstrap genesis tools/process. We are investigating the problem. In the mean time we have:
+  * Reset the `testing-preview` network with fast bootstrap genesis: new certificates are produced and no epoch gap with protocol initializers/verification keys exist in the databases of the signer and aggregator nodes. We will see if the problem occurs again in the following epochs
+  * Re-genesis the `pre-release-preview` network (as fast genesis is not possible anymore once new signers have registered). New certificates should be produced in the next epoch
+
+* Following the release of Rust `1.65.0` some `clippy` warnings occurred in the CI and were blocking the process. We have paired to apply a fix for these warnings in [Update rust dependencies #583](https://github.com/input-output-hk/mithril/pull/583)
+
 ## 2022-11-03
 
 #### Mithril session
