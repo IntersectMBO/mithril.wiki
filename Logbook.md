@@ -26,6 +26,23 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-07
+
+#### Mithril session
+
+* We have prepared the tickets for the current iteration:
+  * [Add signature of binaries in the artifacts released #587](https://github.com/input-output-hk/mithril/issues/587)
+  * [Activate deployment to crates.io #588](https://github.com/input-output-hk/mithril/issues/588)
+  * [Add versioning to documentation #555](https://github.com/input-output-hk/mithril/issues/555)
+  * [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586)
+  * [Deprecate Signer Declarative Pool Id mode #585](https://github.com/input-output-hk/mithril/issues/585)
+
+* We have reviewed the enhancements of the Mithril Explorer of issue [Provide a 'copy' button for the aggregator URL in explorer #576](https://github.com/input-output-hk/mithril/issues/576). A nice feature to have is also to be able to open the explorer to a specific Aggregator. We need to investigate if there exists security concern regarding this feature (or if it is problem to make the explorer available to potentially adversaries Aggregators)
+
+* We will resume our work on the issue [Simplify the Multi Signer in Aggregator #398](https://github.com/input-output-hk/mithril/issues/398) tomorrow with a dedicated session
+
+* We have also started working on the issue during the team session [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586). A first draft of the CIP is available on the [wiki](https://github.com/input-output-hk/mithril/wiki/network-cip). We will keep iterating on it this week and next week as well.
+
 ## 2022-11-04
 
 #### Mithril session
