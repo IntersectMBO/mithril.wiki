@@ -26,6 +26,18 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-08
+
+#### Mithril session
+
+* We have reviewed, paired on a bug and merged the PR [Enhance explorer aggregator selection #590](https://github.com/input-output-hk/mithril/pull/590) that closes issue [Provide a 'copy' button for the aggregator URL in explorer #576](https://github.com/input-output-hk/mithril/issues/576) and also bring some enhancements of the [Mithril Explorer](https://mithril.network/explorer) like display of the epoch settings as well as the usage of redux storage that simplifies the code
+
+* We have also paired on the issue [Simplify the Multi Signer in Aggregator #398](https://github.com/input-output-hk/mithril/issues/398) and worked on a first step: remove the responsibility of producing certificates form the multi-signer published on the branch [simplify_multi_signer](https://github.com/input-output-hk/mithril/tree/ensemble/simplify_multi_signer)
+
+* We have also been experimenting with:
+  * Running a test network on `mainnet` in order to evaluate the path to being live on the `mainnet`
+  * Producing multi-signatures with full security parameters (k=2422, m=20973, f=0.2) on a `devnet`
+
 ## 2022-11-07
 
 #### Mithril session
