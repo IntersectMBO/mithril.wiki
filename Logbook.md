@@ -26,6 +26,19 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-089
+
+#### Mithril session
+
+* We have reviewed the following PRs:
+  * [Fix explorer state reload #592](https://github.com/input-output-hk/mithril/pull/592) has been merged and introduces new unit tests for the explorer
+  * [Decommission legacy infra #578](https://github.com/input-output-hk/mithril/pull/578) has been reviewed and will be merged next week. At the same time the previous test infrastructure for Mithril will be destroyed
+  * [database migration framework #571](https://github.com/input-output-hk/mithril/pull/571) has been reviewed and will e ready to merge next week
+
+* We have paired on the issue [Simplify the Multi Signer in Aggregator #398](https://github.com/input-output-hk/mithril/issues/398)and almost finished the refactoring of the Certificate production out of the multi-signer. We will keep our work on it in the following days
+
+* Finally, we have paired on the [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586) and continued redacting the CIP. A draft is available [here](https://hackmd.io/@f641wW0dT8WNt_kpSeV-7g/r1pwMv5Hs). We have scheduled 2 dedicated sessions next week to continue our work.
+
 ## 2022-11-08
 
 #### Mithril session
