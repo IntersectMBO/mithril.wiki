@@ -26,7 +26,27 @@ try to fix all links in the wiki at least
 
 # November 2022
 
-## 2022-11-089
+## 2022-11-14
+
+#### Mithril session
+
+* We have talked about issue [Implement stores migration process #562](https://github.com/input-output-hk/mithril/issues/562) and reviewed the PR [database migration framework #571](https://github.com/input-output-hk/mithril/pull/571). We have decided to align the version number of the database to the version number of the node. The auto upgrade mechanism will be:
+  * Check if the version of the node has changed (from previously recorded in the database state)
+  * If the version has changed, select the ordered list of upgrade files that need to be applied to the node
+  * For each of these files (associated to a version):
+    * Apply the upgrade file (first file)
+    * If upgrade went OK, check the upgraded database (second file)
+    * If upgrade is checked successfully, record the updated version to the database
+  * Once all the upgrades have been applied, record the current version of the application and the last updated date
+  * There are 2 special cases:
+    * Table creation, for which a first upgrade will be a `CREATE IF NOT EXISTS` query
+    * If list of upgrades to apply includes a version lower that the currently recorded version, for which a panic and error message should happen
+
+* We have also paired on the issue [API version #565](https://github.com/input-output-hk/mithril/issues/565) for which we have added the `Mithril API Version` in the headers of the calls made to the Aggregator from the Signer/Client
+
+* Finally, we have continued pairing on the issue [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586). We will do another dedicated session with the whole team this week
+
+## 2022-11-10
 
 #### Mithril session
 
