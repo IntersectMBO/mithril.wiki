@@ -26,6 +26,20 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-15
+
+#### Mithril session
+
+* We have merged the PR [add API version in HTTP headers #566](https://github.com/input-output-hk/mithril/pull/566) that closes the issue [API version #565](https://github.com/input-output-hk/mithril/issues/565). The next step is to enforce the compatibility of the nodes and as for update when an incompatibility is detected
+
+* We have reviewed the final modifications of the PR [database migration framework #571](https://github.com/input-output-hk/mithril/pull/571) that should be merged shorty. Once this is done, we will work on the automatic upgrade of the stores of the nodes.
+
+* We also have reviewed, requested some modifications and merged this PR [More refined list of pre-reqs #591](https://github.com/input-output-hk/mithril/pull/591) coming from the community
+
+* Following many comments, and some confusion that we have noticed on the discord channel regarding the configuration of the nodes for the several environments, we have merged this PR [Enhance Mithril Networks documentation #593](https://github.com/input-output-hk/mithril/pull/593) which goal is to provide clear section for the configuration in every guide that requires it. This section is now centralized to provide up to date  information efficiently. Also, we have removed all the mentions to the now decommissioned previous infrastructure that used to be accessible on the `https://aggregator.api.mithril.network/aggregator` endpoint
+
+* Finally, we have merged the PR [Upgrade to Cardano 1.35.4 #595](https://github.com/input-output-hk/mithril/pull/595) that uses the latest stable version of the cardano node as the previous `1.35.3` will not be working any more by November 16th
+
 ## 2022-11-14
 
 #### Mithril session
