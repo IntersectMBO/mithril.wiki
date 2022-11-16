@@ -40,7 +40,7 @@ try to fix all links in the wiki at least
   * [`2246.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2246.0-prerelease): This was missing update of the versions of the modified nodes
   * [`2246.1-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2246.1-prerelease): This pre-release is under qualification and should be released tomorrow :muscle: 
 
-* We have paired and merged the PR [database migration framework #571](https://github.com/input-output-hk/mithril/pull/571) that implements database version update detection and that closes issue  :tada: [Implement stores migration process #562](https://github.com/input-output-hk/mithril/issues/562)
+* We have paired and merged the PR [database migration framework #571](https://github.com/input-output-hk/mithril/pull/571) that implements database version update detection and that closes issue [Implement stores migration process #562](https://github.com/input-output-hk/mithril/issues/562) :tada:
 
 * Finally, we have continued our pairing effort on the elaboration of the CIP for piggybacking Mithril nodes on the Cardano node network layer
 
