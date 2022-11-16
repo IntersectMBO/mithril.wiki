@@ -26,6 +26,24 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-16
+
+#### Mithril session
+
+* We have created few tickets, some of which are bugs:
+  * Bug: [CI does not trigger for PR from forks #597](https://github.com/input-output-hk/mithril/issues/597)
+  * Bug: [Computation of Stake Distribution is blocking on Aggregator #596](https://github.com/input-output-hk/mithril/issues/596)
+  * Task: [Add nodes/libraries versions matrix in releases #599](https://github.com/input-output-hk/mithril/issues/599)
+  * Task: [SQL automatic migration #600](https://github.com/input-output-hk/mithril/issues/600)
+
+* We have created pre-releases for a new distribution `2246`:
+  * [`2246.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2246.0-prerelease): This was missing update of the versions of the modified nodes
+  * [`2246.1-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2246.1-prerelease): This pre-release is under qualification and should be released tomorrow :muscle: 
+
+* We have paired and merged the PR [database migration framework #571](https://github.com/input-output-hk/mithril/pull/571) that implements database version update detection and that closes issue  :tada: [Implement stores migration process #562](https://github.com/input-output-hk/mithril/issues/562)
+
+* Finally, we have continued our pairing effort on the elaboration of the CIP for piggybacking Mithril nodes on the Cardano node network layer
+
 ## 2022-11-15
 
 #### Mithril session
