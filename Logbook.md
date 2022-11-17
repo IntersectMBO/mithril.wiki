@@ -34,9 +34,33 @@ try to fix all links in the wiki at least
   1. Introduction
   1. Showcase of the Store Automatic Migration first milestone for Signer and Aggregator
   1. Showcase of the enhancements of the Explorer
-  1. Live release of the `2246.1` distribution
+  1. Showcase of live release of the `2246.1` distribution
   1. Conclusion
   1. QA
+
+* Showcase path of the :+1: 
+```
+## Open pre-release page
+google-chrome https://github.com/input-output-hk/mithril/releases/tag/2246.1-prerelease
+
+## Create final tag
+git tag -s 2246.1 0bff212a767399b01aef152e27782a7e7ba934f2 -m "2246.1 release"
+
+## Push the final tag
+git push origin 2246.1
+
+## Open Pre-lease Workflow
+google-chrome https://github.com/input-output-hk/mithril/actions/workflows/pre-release.yml
+
+## Open release page
+### Generate release notes
+### Uncheck "Set as a pre-release"
+### Check "Set as the latest release"
+google-chrome https://github.com/input-output-hk/mithril/releases/tag/2246.1
+
+## Open Release workflow
+google-chrome https://github.com/input-output-hk/mithril/actions/workflows/release.yml
+```
 
 * We have also reviewed the issues of the current iteration and prepared work for the next iteration. We have created a new issue [Create manually triggered workflow to test Client binaries of all platforms (Windows, macOS, Linux) against testing-preview network #601](https://github.com/input-output-hk/mithril/issues/601) that relates to the epic [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500)
 
