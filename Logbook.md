@@ -50,13 +50,13 @@ git switch main
 git fetch
 git pull --rebase
 
-## Show tag on reository
+## Show tag on repository
 git log --oneline
 
 ## Create final tag
 git tag -s 2246.1 0bff212a767399b01aef152e27782a7e7ba934f2 -m "2246.1 release"
 
-## Show tag on reository
+## Show tag on repository
 git log --oneline
 
 ## Push the final tag
