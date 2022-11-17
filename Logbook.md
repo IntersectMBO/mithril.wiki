@@ -45,8 +45,19 @@ try to fix all links in the wiki at least
 ## Open pre-release page
 google-chrome https://github.com/input-output-hk/mithril/releases/tag/2246.1-prerelease
 
+## Switch to main branch
+git switch main
+git fetch
+git pull --rebase
+
+## Show tag on reository
+git log --oneline
+
 ## Create final tag
 git tag -s 2246.1 0bff212a767399b01aef152e27782a7e7ba934f2 -m "2246.1 release"
+
+## Show tag on reository
+git log --oneline
 
 ## Push the final tag
 git push origin 2246.1
