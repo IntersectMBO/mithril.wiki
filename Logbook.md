@@ -26,6 +26,20 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-17
+
+#### Mithril session
+
+* We have prepared the demo path of this iteration:
+  1. Introduction
+  1. Showcase of the Store Automatic Migration first milestone for Signer and Aggregator
+  1. Showcase of the enhancements of the Explorer
+  1. Live release of the `2246.1` distribution
+  1. Conclusion
+  1. QA
+
+* We have also reviewed the issues of the current iteration and prepared work for the next iteration. We have created a new issue [Create manually triggered workflow to test Client binaries of all platforms (Windows, macOS, Linux) against testing-preview network #601](https://github.com/input-output-hk/mithril/issues/601) that relates to the epic [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500)
+
 ## 2022-11-16
 
 #### Mithril session
