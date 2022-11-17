@@ -38,8 +38,10 @@ try to fix all links in the wiki at least
   1. Conclusion
   1. QA
 
-* Showcase path of the :+1: 
+* Showcase path of the `Live release of the 2246.1 distribution`:
 ```
+# Demo: Release distribution `2246.1`
+
 ## Open pre-release page
 google-chrome https://github.com/input-output-hk/mithril/releases/tag/2246.1-prerelease
 
