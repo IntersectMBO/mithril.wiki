@@ -26,6 +26,24 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-21
+
+#### Mithril session
+
+* We have sliced the tickets of this iteration
+
+* We have talked about the issue [SQL automatic migration #600](https://github.com/input-output-hk/mithril/issues/600) for which we will need to embed the actual SQL upgrade files. For this we will probably make use of a macro such as [`include_bytes`](https://doc.rust-lang.org/std/macro.include_bytes.html#)
+
+* We have discussed about he next steps for the issue [Simplify the Multi Signer in Aggregator #398](https://github.com/input-output-hk/mithril/issues/398) and about some possible enhancements in the test setup functions from the crypto helper so that they can provide a simpler usage in the integration tests
+
+* We have also talked about the bug [CI does not trigger for PR from forks #597](https://github.com/input-output-hk/mithril/issues/597) that might be trickier than what we expected. We will pair on tomorrow in order to understand what is the bets way to fix the problem.
+
+* A new bug has been created [Store migration process does not accept a newer version #603](https://github.com/input-output-hk/mithril/issues/603) that should be fixed shortly
+
+* Finally, these PR have been merged:
+  * [Enhance Mithril networks infra #584](https://github.com/input-output-hk/mithril/pull/584), also the environments have been migrated to handle the associated breaking change in the terraform deployment
+  * [Update dependencies #602](https://github.com/input-output-hk/mithril/pull/602)
+
 ## 2022-11-17
 
 #### Mithril session
