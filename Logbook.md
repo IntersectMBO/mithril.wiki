@@ -26,6 +26,15 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-22
+
+#### Mithril session
+
+* We have discussed and paired on some bugs:
+  * [Computation of Stake Distribution is computed twice during Signer registration #596](https://github.com/input-output-hk/mithril/issues/596): It has been fixed and merged
+  * [CI does not trigger for PR from forks #597](https://github.com/input-output-hk/mithril/issues/597):This issue is a little bit trickier than what we expected as it also has security implications. We have created a dummy PR from a fork [Remove 'clippy' file #605](https://github.com/input-output-hk/mithril/pull/605) and have made some experiments in order to prepare a plan for fixing the problem. We will continue to work on the problem in the following days
+  * [Store migration process does not accept a newer version #603](https://github.com/input-output-hk/mithril/issues/603): This issue require that we make some adjustments on the way we handle database upgrades. We will rollback to a separate version for the nodes and the database. We will concentrate our efforts on this issue as it is blocking on the CI
+
 ## 2022-11-21
 
 #### Mithril session
