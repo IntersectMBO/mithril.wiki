@@ -26,6 +26,24 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-23
+
+#### Mithril session
+
+* We have merged a quick fix on [Store migration process does not accept a newer version #603](https://github.com/input-output-hk/mithril/issues/603) that as blocking the CI. It simply deactivates the panic that occurs when version mismatch is detected. The real fix will come with the issue [SQL automatic migration #600](https://github.com/input-output-hk/mithril/issues/600)
+
+* We have also paired on the issue [Activate deployment to crates.io #588](https://github.com/input-output-hk/mithril/issues/588) for which:
+  * We have pushed the PR [Deployment to crates.io #610](https://github.com/input-output-hk/mithril/pull/610) that should be merged shortly
+  * We are waiting for the API token of the `crates.io` account of IOG that will be used to deploy. In the mean time, we have kept a `dry-run` version of the publication step in the Release workflow
+
+* Finally, we have paired on the issue [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586):
+  * We made a full review of the CIP
+  * We have agreed that a light summary of the protocol should be added at the beginning of the CIP
+  * We still have to properly design the bootstrap of the certificate chain for an aggregator in this decentralized context
+  * In order to complete the work during this iteration and to get a first clean version:
+    * We will all re-read the document prior to new pairing sessions
+    * We will schedule 3 other pairing sessions dedicated at that CIP in the following days
+
 ## 2022-11-22
 
 #### Mithril session
