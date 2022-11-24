@@ -26,6 +26,25 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-24
+
+#### Mithril session
+
+* We have merged the following PRs:
+  * [Deployment to crates.io #610](https://github.com/input-output-hk/mithril/pull/610): 
+    * We just need to update the final `API_TOKEN` in the GitHub secrets once we receive it
+    * We will wait for a cleanup of the README file of the `mithril-stm` crates (aka `mithril-core`) before activating the publication to crates.io
+    * When publication tie has come, we will remove the `--dry-run` argument in the publish step of the Pre-release workflow
+  * [Add Daedalus/Mithril benchmark video #614](https://github.com/input-output-hk/mithril/pull/614) that adds the YouTube video of the benchmark we have done on the `mainnet` with/without Mihtril. It is accessible on the [Bootstrap a Cardano Node](https://mithril.network/doc/manual/getting-started/bootstrap-cardano-node/) guide of the documentation website
+
+* We have paired on the issue [Add nodes/libraries versions matrix in releases #599](https://github.com/input-output-hk/mithril/issues/599) and we have merged the PR [Produce versions table in Release description #612](https://github.com/input-output-hk/mithril/pull/612) that will add a version table in the release description automatically
+
+* Finally we have paired on the issue [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586):
+  * We have carefully reviewed the `Mithril Signer Protocol` part and have made some refinements on it
+  * :warning: We have identified a tricky issue regarding the signer registration for which we need to find a consensus among the nodes. In order to do so, we could probably use the slot leader to certify (with its VRF keys) the list of signers registered to Mithril for an epoch
+  * We have also scheduled a new session tomorrow dedicated at finalizing the specifications of this mini protocol
+
+
 ## 2022-11-23
 
 #### Mithril session
