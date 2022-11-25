@@ -26,6 +26,16 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-25
+
+#### Mithril session
+
+* We have merged the PR [Fix KES period verification #609](https://github.com/input-output-hk/mithril/pull/609) which narrows the range of KES Period verification when a signer registers. This closes the issue [Signer registration fails with key certification mode #548](https://github.com/input-output-hk/mithril/issues/548). The next step is to deprecate the unverified signer registration as detailed in [Deprecate Signer Declarative Pool Id mode #585](https://github.com/input-output-hk/mithril/issues/585). After a few weeks period we will decommission this mode of registration
+
+* We have reviewed the PR [Greg/600/database migration #611](https://github.com/input-output-hk/mithril/pull/611). There are still some modifications that need to be addressed such as using a separate version mechanism from the one used by the application itself in order to be compatible with the life cycle of the nodes versions. We will pair on this early next week
+
+* We have continued pairing on the issue [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586). We have completed a first version of the `Mithril Signer Registration Protocol` specification. We will continue with multiple pairing sessions in order duplicates this on the other mini protocols that need to be specified, as well as on the Motivation, Rationale and Path to Active sections
+
 ## 2022-11-24
 
 #### Mithril session
