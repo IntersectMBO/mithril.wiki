@@ -26,6 +26,25 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-28
+
+#### Mithril session
+
+* We have talked about the issue [CI does not trigger for PR from forks #597](https://github.com/input-output-hk/mithril/issues/597). We will probably have to trigger the CI only when a PR is created/updated/merged in order to avoid duplicate triggers. We need to make sure that this  is not a problem when we retrieve the produced artifacts from other workflows. We will conduct some tests on that matter in the following days
+
+* We have paired on the issue [SQL automatic migration #600](https://github.com/input-output-hk/mithril/issues/600) and the associated PR should be ready to merge shortly
+
+* We have merged the following PRs:
+  * [STM Readme update #616](https://github.com/input-output-hk/mithril/pull/616): This makes the publication to crates.io ready. We just miss the `API_TOKEN` in order to create the first publication
+  * [Deprecate uncertified signer registration #617](https://github.com/input-output-hk/mithril/pull/617): The stable mode of registration of signers is now the Certified Pool Id mode. We will decommission the deprecated declarative mode in a couple of weeks (see issue [Deactivate uncertified signer registration #621](https://github.com/input-output-hk/mithril/issues/621))
+  * [Update 'testing-preview' protocol parameters #618](https://github.com/input-output-hk/mithril/pull/618): The `testing-preview` environment now uses the full security parameters (which will be activated in `2` epochs)
+
+* Finally, we have paired on the [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586):
+  * We have reworked all the min protocols to follow the formalism of the [Shelley Networking Protocol](https://hydra.iohk.io/build/21553193/download/2/network-spec.pdf)
+  * We have identified a difficulty with the consensus that needs to be reached on the verification keys of the signers when we broadcast the signer registration. We will work on this subject with researchers in the next days to try to find a solution
+  * In the mean time, we will complete the redaction of the first draft of the CIP tomorrow in a dedicated session
+  * We will also have to create a Mithril CIP in the next future as in [CIP-0035](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0035). It will commit our team to be fully part of the CIP process
+
 ## 2022-11-25
 
 #### Mithril session
