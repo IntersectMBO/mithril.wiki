@@ -26,6 +26,31 @@ try to fix all links in the wiki at least
 
 # November 2022
 
+## 2022-11-29
+
+#### Mithril session
+
+* We have reviewed the PR [Add Mithril SPO on testing/pre-release environments #589](https://github.com/input-output-hk/mithril/pull/589) that will be ready to merge shortly after the documentation is updated. It will allow the creation/maintenance of SPOs on the Mithril test networks
+
+* We have reviewed and paired on the [SQL automatic migration #600](https://github.com/input-output-hk/mithril/issues/600) that has been merged and will be embedded in the next distribution `2248`
+
+* We have also reviewed and merged the [Add versioning to documentation #555](https://github.com/input-output-hk/mithril/issues/555) issue that separates the documentation website in 2 separate versions (accessible via the drop-down top right menu on the website):
+  * **Current** version: that has been merged with the latest distribution
+  * **Next** version: the under construction version that will be shipped with the next distribution
+
+* We have paired on the [CI does not trigger for PR from forks #597](https://github.com/input-output-hk/mithril/issues/597) for which we are still having some troubles with the management of the build caches. We will keep on investigating on this issue in the next days
+
+* We have continued working on the issue [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586) which is close to get in a decent first draft status. In the next days, we will:
+  * Make a full review of the document 
+  * Enhance the schema overview to make it closer to the final specifications
+  * Enhance the description of the handling of the several aggregators certificate chains (regarding the genesis certificate) in this decentralized setup
+  * Work on dedicated sessions with researchers in order to find answers and solutions to the signer registration consensus problem that we have identified
+
+* Regarding the publication of the `mithril-stm` crypto library to `crates.io`, we will proceed as follow:
+ * First publish the crate with a crates.io `API Token` from Inigo
+ * He will then invite other members of the team as co-owners of the crate
+ * Finally, a team will be created in the IOHG GitHub organization that will also be added as owner of the crate
+
 ## 2022-11-28
 
 #### Mithril session
