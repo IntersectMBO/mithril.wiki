@@ -47,9 +47,9 @@ try to fix all links in the wiki at least
   * Work on dedicated sessions with researchers in order to find answers and solutions to the signer registration consensus problem that we have identified
 
 * Regarding the publication of the `mithril-stm` crypto library to `crates.io`, we will proceed as follow:
- * First publish the crate with a crates.io `API Token` from Inigo
- * He will then invite other members of the team as co-owners of the crate
- * Finally, a team will be created in the IOHG GitHub organization that will also be added as owner of the crate
+  * First publish the crate with a crates.io `API Token` from Inigo
+  * He will then invite other members of the team as co-owners of the crate
+  * Finally, a team will be created in the IOHG GitHub organization that will also be added as owner of the crate
 
 ## 2022-11-28
 
