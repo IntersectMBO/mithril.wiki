@@ -49,7 +49,7 @@ try to fix all links in the wiki at least
 * Regarding the publication of the `mithril-stm` crypto library to `crates.io`, we will proceed as follow:
   * First publish the crate with a crates.io `API Token` from Inigo
   * He will then invite other members of the team as co-owners of the crate
-  * Finally, a team will be created in the IOHG GitHub organization that will also be added as owner of the crate
+  * Finally, a team will be created in the IOHG GitHub organization that will also be added as owner of the crate (name of the team to be confirmed, e.g. `Core`, `Crypto`, `Rust`, `Mithril`, and will depend on the strategy defined regarding grouping of the published crates)
 
 ## 2022-11-28
 
