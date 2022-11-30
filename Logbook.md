@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [December 2022](#december-2022)
 * [November 2022](#november-2022)
 * [October 2022](#october-2022)
 * [September 2022](#september-2022)
@@ -24,7 +25,30 @@ try to fix all links in the wiki at least
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
+# December 2022
+
 # November 2022
+
+## 2022-11-30
+
+#### Mithril session
+
+* We have created the following issues:
+  * [Protocol parameters transition is not working #627](https://github.com/input-output-hk/mithril/issues/627): A bug is preventing correct transition when updating the protocol parameters
+  * [Deactivate uncertified signer registration #621](https://github.com/input-output-hk/mithril/issues/621): Decommission of the deprecated declarative signer registration mode
+
+* We have discussed about the [CI does not trigger for PR from forks #597](https://github.com/input-output-hk/mithril/issues/597) which is very tricky. We have decided to rollback the trigger of the artifacts recording, Docker registry, Terraform deployments on the CI only when there is a push on the main branch. In other cases, only the build and testing part will run. This means that we will have to create tags for new distributions on commits merged by collaborators of the repository. We will investigate further and try to find a better option. We aso have had many difficulties with the CI being very slow for the last few days with some delays of more than 2 hours
+
+* The issue [Implement Mithril SPO on testing/pre-release environments #563](https://github.com/input-output-hk/mithril/issues/563) has been merged and some tests SPOs are being setup on the `testing-preview` network
+
+* We have also reviewed and merged the PR [make SQL entities to create their projection #625](https://github.com/input-output-hk/mithril/pull/625)
+
+* We have paired on the issue [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586)
+  * We made final adjustments of the lately redacted parts Abstract, Motivation, Specification/Overview, Rationale, Path to Active and Further Reading
+  * We had a meeting with researchers regarding the issue that we ave on achieving consensus on the signer registration:
+    * The best option that we have at this time is to make a transaction on chain to reach the consensus  (for every signer registration at each epoch)
+    * We could probably have a KES like evolution mechanism for the Mithril keys in order to reduce the transaction frequency at once every few epochs
+    * Researchers will keep on reviewing our DIP draft and trying to find other solutions
 
 ## 2022-11-29
 
