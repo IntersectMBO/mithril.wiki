@@ -38,7 +38,7 @@ try to fix all links in the wiki at least
   1. Video demo of benchmark bootstrap of Daedalus on mainnet with/without Mithril
   1. Finalization/optimizations of the release process
   1. Announcement of deprecation of declarative Pool ID signer registration and next steps
-  1. Conclusion
+  1. Conclusion/Next steps
   1. QA
 
 # November 2022
