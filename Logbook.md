@@ -41,6 +41,10 @@ try to fix all links in the wiki at least
   1. Conclusion/Next steps
   1. QA
 
+* We have prepared the pre-release of the next distribution: [`2248.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2248.0-prerelease). It is currently tested and should be released tomorrow
+
+* We have also been working on the issue [CI does not trigger for PR from forks #597](https://github.com/input-output-hk/mithril/issues/597). We are now able to run correctly the CI for a PR that comes from a fork. We agreed that it could be a good idea to separate the CI workflow in 2 parts and putting the Docker build/push and Terraform deployment steps in a new Testing workflow
+
 # November 2022
 
 ## 2022-11-30
