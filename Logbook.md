@@ -33,7 +33,7 @@ try to fix all links in the wiki at least
 
 * We have prepared the demo path of this iteration:
   1. Introduction
-  1. Showcase of the first draft of the "CIP Mithril Decentralized Network"
+  1. Presentation of the first draft of the "CIP Mithril Decentralized Network"
   1. Showcase of the Store Automatic Migration second milestone for Signer and Aggregator
   1. Video demo of benchmark bootstrap of Daedalus on mainnet with/without Mithril
   1. Finalization/optimizations of the release process
