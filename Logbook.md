@@ -27,6 +27,20 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-01
+
+#### Mithril session
+
+* We have prepared the demo path of this iteration:
+  1. Introduction
+  1. Showcase of the first draft of the "CIP Mithril Decentralized Network"
+  1. Showcase of the Store Automatic Migration second milestone for Signer and Aggregator
+  1. Video demo of benchmark bootstrap of Daedalus on mainnet with/without Mithril
+  1. Finalization/optimizations of the release process
+  1. Announcement of deprecation of declarative Pool ID signer registration and next steps
+  1. Conclusion
+  1. QA
+
 # November 2022
 
 ## 2022-11-30
