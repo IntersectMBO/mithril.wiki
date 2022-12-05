@@ -45,7 +45,12 @@ try to fix all links in the wiki at least
 
 * We have created the pre-release version `2248.1-prerelease` for the `2248` distribution. It has been qualified and under deployment a final `2248.1` release has been created. It is under deployment as the GitHub actions are currently very slow 
 
-* During our team session, we have made a final review of the issue [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586). A draft PR [Mithril Decentralized Network CIP #637](https://github.com/input-output-hk/mithril/pull/637) has been created and for which we are expecting feedback from the Cardano network team shortly
+* During our team session, we have made a final review of the issue [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586). A draft PR [Mithril Decentralized Network CIP #637](https://github.com/input-output-hk/mithril/pull/637) has been created and for which we are expecting feedback from the Cardano network team shortly. If we ask for SPOs to register their signers on the Cardano chain at each epoch it means that we need to find a way to incentive their contribution as well
+
+* We have also discussed about the [Compute Security Level in Mithril Explorer #513](https://github.com/input-output-hk/mithril/issues/513):
+  * We will probably use pre-computed values for the Security Level of the multi-signatures as we are already using the full security parameters on the [`testing-preview`](https://mithril.network/explorer?aggregator=https%3A%2F%2Faggregator.testing-preview.api.mithril.network%2Faggregator) network
+  * We could use only the Mithril Stake Share in order to get a reliable Security Indicator (if the full security protocol parameters are used and use 0 if not)
+  * We have also mentioned that displaying the Pool Ids (and/or tickers) of the SPO that have signed a certificate could be a good way to leave the choice of trusting a certificate based on who signed it (at least during ramp up phase on the `mainnet`)
 
 ## 2022-12-01
 
