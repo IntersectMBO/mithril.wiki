@@ -27,6 +27,26 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-05
+
+#### Mithril session
+
+* We have groomed the following issues ofor this iteration:
+  * [Optimize Snapshot Digest Computation #510](https://github.com/input-output-hk/mithril/issues/510)
+  * [Enforcement of API Protocol versions in Client/Signer/Aggregator #633](https://github.com/input-output-hk/mithril/issues/633)
+  * [Compute Security Level in Mithril Explorer#513](https://github.com/input-output-hk/mithril/issues/513) Needs more refinements from Product/Research
+  * [Add Stake Shares in Certificate #636](https://github.com/input-output-hk/mithril/issues/636)
+  * [Protocol parameters transition is not working #627](https://github.com/input-output-hk/mithril/issues/627)
+  * [Deactivate uncertified signer registration #621](https://github.com/input-output-hk/mithril/issues/621)
+
+* We have reviewed and merged the following PRs:
+  * [Fix Cardano bin download URL #635](https://github.com/input-output-hk/mithril/pull/635): A change of the download location for the cardano binaries that prevented the CI to work
+  * [Update dependencies #634](https://github.com/input-output-hk/mithril/pull/634): An update done at the end of each iteration to use the latest versions of the dependencies of the project
+
+* We have created the pre-release version `2248.1-prerelease` for the `2248` distribution. It has been qualified and under deployment a final `2248.1` release has been created. It is under deployment as the GitHub actions are currently very slow 
+
+* During our team session, we have made a final review of the issue [Prepare CIP/CPS for Mithril piggybacked on Cardano network #586](https://github.com/input-output-hk/mithril/issues/586). A draft PR [Mithril Decentralized Network CIP #637](https://github.com/input-output-hk/mithril/pull/637) has been created and for which we are expecting feedback from the Cardano network team shortly
+
 ## 2022-12-01
 
 #### Mithril session
