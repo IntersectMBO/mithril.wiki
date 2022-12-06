@@ -31,11 +31,9 @@ try to fix all links in the wiki at least
 
 #### Mithril session
 
-* We have done some cleaning on the repository and deleted he stale branches
+* We have published a new distribution [`2248.1`](https://github.com/input-output-hk/mithril/releases/tag/2248.1) and we have also published the first version of the `mithril-stm` library on [`crates.io`](https://crates.io/crates/mithril-stm) automatically with the CI/CD :muscle: 
 
 * We have also created the first ticket associated to the issue [Simplify the Multi Signer in Aggregator #398](https://github.com/input-output-hk/mithril/issues/398): issue [Extract the Certificate creation from the multi-signer #638](https://github.com/input-output-hk/mithril/issues/638) for which we have paired and finished a PR that will be merged shortly. We will add new sub issues in the next days and keep our efforts on this simplification.
-
-* We have published a new distribution [`2248.1`](https://github.com/input-output-hk/mithril/releases/tag/2248.1) and we have also published the first version of the `mithril-stm` library on [`crates.io`](https://crates.io/crates/mithril-stm) automatically with the CI/CD :muscle: 
 
 * In order to finalize issue [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500):
   * We have reviewed and merged the issue [Create manually triggered workflow to test Client binaries of all platforms (Windows, macOS, Linux) against testing-preview network #601](https://github.com/input-output-hk/mithril/issues/601)
@@ -43,7 +41,10 @@ try to fix all links in the wiki at least
   * We have also updated the PR [Start blog post describing release process #533](https://github.com/input-output-hk/mithril/pull/533)
   * Once all of the issues/PR are closed, we will close issue #500
 
-* We also had followed a presentation of the `ΔQSD` paradigm for quality and started applying it to the Mithril protocol. We will keep working on this in the next weeks.
+* We also had followed a presentation of the `ΔQSD` paradigm for quality and started applying it to the Mithril protocol. We will keep working on this in the next weeks
+
+* Finally, we have done some cleaning on the repository and deleted the stale branches
+
 
 ## 2022-12-05
 
