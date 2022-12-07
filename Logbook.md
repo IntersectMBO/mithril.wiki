@@ -27,6 +27,24 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-07
+
+#### Mithril session
+
+* We have reviewed and merged the dev blog post that describes the release process in the PR [Start blog post describing release process #533](https://github.com/input-output-hk/mithril/pull/533)
+
+* We have paired on the issue [Simplify the Multi Signer in Aggregator #398](https://github.com/input-output-hk/mithril/issues/398):
+  * Reviewed and merged the issue [Extract the Certificate creation from the multi-signer #638](https://github.com/input-output-hk/mithril/issues/638)
+  * Started working on the issue [Extract the signer registration from multi-signer #642](https://github.com/input-output-hk/mithril/issues/642) on which we will continue pairing tomorrow
+
+* We have made a test usage of the manually triggered workflow that has just been merged [Mithril Client multi-platform test](https://github.com/input-output-hk/mithril/actions/workflows/test-client.yml). We have agreed that we would use this manual workflow at least once when a pre-release distribution is created, and whenever is needed by the ongoing developments (as it is possible to target a commit from any branch)
+
+* We have talked about how to handle the breaking changes of issue [Remove VerificationKey and Stake from individual signature#619](https://github.com/input-output-hk/mithril/issues/619):
+  * The breaking changes require a re-genesis of the certificate chains of the `3` existing Mithril networks as soon as they are updated (which will not occur at the same time)
+  * We will establish a short term plan in order to have a minimal impact and to communicate accordingly with the Pioneer SPOs
+  * This will be a good opportunity to structure a deployment plan that will be re-used when a re-genesis is required
+  * We will also organize a dedicated session in order to work on possible solutions to avoid/limit the re-genesis in the future
+
 ## 2022-12-06
 
 #### Mithril session
