@@ -37,7 +37,24 @@ try to fix all links in the wiki at least
 
 * We have taken some time to debug the PR [check API version #641](https://github.com/input-output-hk/mithril/pull/641) for which the test end to end is always failing
 
-
+* Finally we have started designing a consistent way of handling compatibility between the Mithril nodes:
+  * We want to deal as efficiently as possible with situations where:
+    * We are introducing breaking changes that make nodes versions incompatible (avoid them if backward compatibility is possible or provide a way to dodge them. This is critical as we will need to get a very high level of participation of SPOs in order to provide full security for the certificates and also to avoid epoch gaps in the certificate chain)
+    * We are introducing breaking changes that make validation of a part of the certificate chain impossible (new version of nodes would not be able to validate previously generated certificates and reciprocally)
+  * We will create an ADR once our design is final
+  * Here some ideas that have talked about:
+    * We could use multiple versions of the `mithril-stm` crate and switch to the correct version to proceed to the certificate verification depending on the version embedded in the certificate. This solution is interesting but has some caveats: it is a bit cumbersome and raise questions on how to handle security issues that would be fixed in recent versions only for example. We will probably try to PoC this solution soon.
+    * We could use a shift mechanism that would activate versions later at a defined epoch transition: we would embed 2 versions (current + next) in the nodes and make an announcement to the SPOs that a new critical version must be installed before the epoch transition. This would give time to upgrade the signers and maximize our chances to avoid epoch gaps. This would also be a convenient way to prepare for new use cases that involve new types of data to certify. We will probably try to PoC this solution soon.
+  * We need to make some adjustments on the way we handle the detection of incompatible versions of the nodes:
+    * Our current `MITHRIL_API_VERSION` that is the OpenAPI specification version does not fully reflect incompatibility between nodes which can occur when the content of fields of the data exchanged are modified (e.g. in [Optimize Snapshot Digest Computation #510](https://github.com/input-output-hk/mithril/issues/510) where the way digest are computed changes or in [Remove VerificationKey and Stake from individual signature #619](https://github.com/input-output-hk/mithril/issues/619) where single and multi-signatures formats change)
+    * We could extend the "meaning" of the `MITHRIL_API_VERSION` version that would be updated when:
+       * OpenAPI specification is updated
+       * Encoding or values computation is modified
+       * Breaking changes in the certificate chain occur (such that a version of the node is not able to validate it completely)
+    * We could rely on the crates nodes versions to establish compatibility tables (this version of this node is compatible with these versions of the other nodes
+    * We could also rely on a baked minimum version of the distribution acceptable for a given node (e.g. aggregator running `2248.1` is compatible with signer not older than `2244` distribution)
+    * Some drawbacks exist with all the solutions. Relying on the distribution looks interesting even though it will more work
+    
 
 ## 2022-12-07
 
