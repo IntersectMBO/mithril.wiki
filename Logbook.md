@@ -51,7 +51,7 @@ try to fix all links in the wiki at least
        * OpenAPI specification is updated
        * Encoding or values computation is modified
        * Breaking changes in the certificate chain occur (such that a version of the node is not able to validate it completely)
-    * We could rely on the crates nodes versions to establish compatibility tables (this version of this node is compatible with these versions of the other nodes
+    * We could rely on the crates nodes versions to establish compatibility tables (e.g. this version of the aggregator is compatible with these versions of the signer node and these versions of the client node)
     * We could also rely on a baked minimum version of the distribution acceptable for a given node (e.g. aggregator running `2248.1` is compatible with signer not older than `2244` distribution)
     * Some drawbacks exist with all the solutions. Relying on the distribution looks interesting even though it will more work
     
