@@ -27,6 +27,18 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-08
+
+#### Mithril session
+
+* We have reviewed and merged the issue [Add signature of binaries in the artifacts released #587](https://github.com/input-output-hk/mithril/issues/587). This was the last issue of the epic issue [Implement Release process #500](https://github.com/input-output-hk/mithril/issues/500) that is now finalized :muscle: :tada: 
+
+* We have continued pairing on the issue [Extract the signer registration from multi-signer #642](https://github.com/input-output-hk/mithril/issues/642) and we will keep our pairing sessions on the issue [Simplify the Multi Signer in Aggregator #398](https://github.com/input-output-hk/mithril/issues/398) next week
+
+* We have taken some time to debug the PR [check API version #641](https://github.com/input-output-hk/mithril/pull/641) for which the test end to end is always failing
+
+
+
 ## 2022-12-07
 
 #### Mithril session
