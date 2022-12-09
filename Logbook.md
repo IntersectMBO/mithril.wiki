@@ -27,6 +27,24 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-09
+
+#### Mithril session
+
+* We have reviewed the code in progress and discussed about the issue [Optimize Snapshot Digest Computation #510](https://github.com/input-output-hk/mithril/issues/510):
+  * We have decided to use a `CacheProvider` trait the will be responsible to provide cache of the immutable files given its (their) `Immutable File Number`
+  * This will allow us to provide the following implementations:
+    * In memory at first, for being able to provide a minimal working implementation (for testing and that could also be used in the Client)
+    * In memory with state stored in the SQLite database (for Signer and Aggregator nodes that already have a store)
+    * In memory with state stored in a file with JSON format (that could used in the Client)
+  * We still wonder how we can test the trait efficiently:
+    * Use a mock to test behavior of the digester
+    * Benchmark the time gained with/without cache
+    * Maybe both approaches should be implemented
+
+* We have also prepared the issue [Deactivate uncertified signer registration #621](https://github.com/input-output-hk/mithril/issues/621) by deploying tests SPOs on the `pre-release-preview` and `release-preprod` that will be able to sign in `2` epochs and that should thus be ready when we decommission the declarative signer registration
+
+
 ## 2022-12-08
 
 #### Mithril session
