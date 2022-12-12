@@ -27,6 +27,28 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-12
+
+#### Mithril session
+
+* We have reviewed the drafts implementations of:[
+  * [Protocol parameters transition is not working #627](https://github.com/input-output-hk/mithril/issues/627) in the PR [Fix protocol parameters transition #650](https://github.com/input-output-hk/mithril/pull/650)
+  * [Optimize Snapshot Digest Computation #510](https://github.com/input-output-hk/mithril/issues/510)
+
+* We have merged the issue [Remove VerificationKey and Stake from individual signature #619](https://github.com/input-output-hk/mithril/issues/619). As there are some breaking changes on the encoding of the multi-signatures, we are compelled to proceed to a re-genesis of the certificate chains of the Mithril networks:
+  * We have defined a short-term plan (to be reproduced whenever we have a re-genesis on the tests networks):
+    * `testing-preview` re-genesis has been done. New certificates should show up tomorrow
+    * `pre-release-preview` re-genesis scheduled on Wednesday with new distribution pre-release. New certificates should be up on Thursday
+    * `release-preprod` re-genesis scheduled on Friday with new distribution release. New certificates should be up on Sunday
+    * Communications will be done with SPOs on the discord channel when we proceed to re-genesis of `pre-release-preview` and `release-preprod`
+  * We have also upgraded the version of `mithril-stm` to `0.2.0`
+  * We have also talked about how we could handle the breaking changes in `mithril-stm` in the future:
+    * when working on test networks, we simply re-genesis the certificate chain
+    * when working on `mainnet` in `beta` version (when we have not reached a high enough adoption rate), we simply re-genesis the certificate chain
+    * when working on `mainnet`: no more breaking changes, which means that the library should take care of handling compatibility as in other Cardano cryptographic libraries. The idea that we had to embed multiple versions of the library is not acceptable because of the high risk of embedding security vulnerabilities
+
+* We also have paired on the [Extract the signer registration from multi-signer #642](https://github.com/input-output-hk/mithril/issues/642). We have extracted the signer registration responsibility to a `Signer Registerer` module last week, which we have wired to the HTTP server and the state machine of the Aggregator. The last step will be to clean the multi-signer
+
 ## 2022-12-09
 
 #### Mithril session
