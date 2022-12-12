@@ -49,6 +49,14 @@ try to fix all links in the wiki at least
 
 * We also have paired on the [Extract the signer registration from multi-signer #642](https://github.com/input-output-hk/mithril/issues/642). We have extracted the signer registration responsibility to a `Signer Registerer` module last week, which we have wired to the HTTP server and the state machine of the Aggregator. The last step will be to clean the multi-signer
 
+* Our team session has mainly been dedicated to discussing about the Security Indicator of the certificates:
+  * Maybe we just need an "Unsafe" warning to be displayed in the UX (explorer and client) when the security is not full
+  * We could only rely on the percentage of stakes for this (as long as the full security protocol parameters are used)
+  * Using the signers list of the certificate might not be enough to guarantee security by checking that a well-known signer (or multiple) are listed. We could probably embed this list in the message that is signed, but this would only be interesting while we have not reached the 90% threshold of participation rate
+  * An important information is the adoption rate for which we could provide an evolution graph in the explorer
+  * Another idea, would be to have an external process (IOG hosted) that continuously checks the validity of the certificate chain produced by the aggregator, and in case of discrepancy with the actual Cardano chain, would revoke the genesis verification key used by clients to prevent them from restoring the snapshots
+  * We have agreed that we will add "Security" page to the documentation website that will explain how the ramp up (aka beta) phase on the `mainnet` will work and what security will be provided. We will dedicate a team session to the redaction of this page.
+
 ## 2022-12-09
 
 #### Mithril session
