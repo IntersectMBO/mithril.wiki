@@ -27,11 +27,30 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-13
+
+#### Mithril session
+
+* We have started working on moving toward mainnet. We have tried to assess the subjects that need to be addressed first:
+  * The storage of the keys & signatures is currently done with a hex encoding in the database stores (especially in the certificate chain) and in the messages exchanged by the nodes, and also in the Genesis verification key file for tests. We should be ready to handle multiple types of encoding in order to:
+    * Avoid breaking changes (e.g. not being able to validate the certificate chain after a change of encoding)
+    * Optimize the size of the data (e.g. the size of a certificate) (this should benchmarked)
+    * The solution that we have identified is to create a codec that would be able to:
+      * Serialize in the default (or a specific) encoding (which can evolve in the future)
+      * Deserialize the data by attempting to parse a list of maintained decoding formats
+  * Activate the Mithril nodes only when the attached Cardano node is (almost) fully synced (threshold to be determined). This will avoid unnecessary computations when they are not appropriate (e.g. compute stake distribution, snapshot digest and archive)
+  * Separate the objects used for communication between the nodes and the business objects they use
+  * We have also discussed about adaptations that will be needed in order to handle new types of certified data (not final):
+    * Associate a type to the certificates so that they can represent accurately certified data
+    * Make the signer sign `2` messages for each signing round (the next stake distribution and the message associated with the signing round)
+    * Let the aggregator select which message it needs to aggregate first (the next stake distribution if it has not already created a certificate for the epoch, the message of the signing round otherwise). This could also be an efficient strategy in a decentralized context
+  * We will keep thinking on other features and we will also need to get a share of the iteration velocity dedicated to refactoring/technical debt
+
 ## 2022-12-12
 
 #### Mithril session
 
-* We have reviewed the drafts implementations of:[
+* We have reviewed the drafts implementations of:
   * [Protocol parameters transition is not working #627](https://github.com/input-output-hk/mithril/issues/627) in the PR [Fix protocol parameters transition #650](https://github.com/input-output-hk/mithril/pull/650)
   * [Optimize Snapshot Digest Computation #510](https://github.com/input-output-hk/mithril/issues/510)
 
