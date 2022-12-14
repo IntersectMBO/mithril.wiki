@@ -27,6 +27,19 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-14
+
+#### Mithril session
+
+* We have prepared a pre-release for the next distribution: [`2250.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2250.0-prerelease). We have also made a re-genesis of the `pre-relase-preview` network for which we should see new certificates produced tomorrow, as described in issue [Re-genesis Mithril test networks #651](https://github.com/input-output-hk/mithril/issues/651)
+
+* We have reviewed the following issues:
+  * [Enforcement of API Protocol versions in Client/Signer/Aggregator #633](https://github.com/input-output-hk/mithril/issues/633): Some minor adjustments in progress and once done, it will be ready to be merged
+  * [Protocol parameters transition is not working #627](https://github.com/input-output-hk/mithril/issues/627): It has been merged and we will proceed to a test update of the protocol parameters on `testing-preview` soon
+  * [Optimize Snapshot Digest Computation #510](https://github.com/input-output-hk/mithril/issues/510): Some minor adjustments in progress and once done, it will be ready to be merged
+
+* Finally, we have paired on the issue [Extract the signer registration from multi-signer #642](https://github.com/input-output-hk/mithril/issues/642). It is completed and t will be merged tomorrow. We had encountered some difficulties when working on the tests and it appears that the `mithril_common::crypto_helper::tests_setup::setup_signers` could probably be refactored in order to avoid them. We will pair on this subject while working on the issue [Deactivate uncertified signer registration #621](https://github.com/input-output-hk/mithril/issues/621) for which tests added in #642 will break after merging and rebasing
+
 ## 2022-12-13
 
 #### Mithril session
