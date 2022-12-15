@@ -27,6 +27,19 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-15
+
+#### Mithril session
+
+* We have prepared the demo path of this iteration:
+  1. Introduction
+  1. Presentation of the optimization of the single signature (and why we need a re-genesis of the certificate chain)
+  1. Showcase of the optimization of the snapshot digest computation
+  1. Showcase of a protocol parameters transition
+  1. Presentation of the road map
+  1. Conclusion/Next steps
+  1. QA
+
 ## 2022-12-14
 
 #### Mithril session
