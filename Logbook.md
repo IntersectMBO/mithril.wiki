@@ -40,6 +40,12 @@ try to fix all links in the wiki at least
   1. Conclusion/Next steps
   1. QA
 
+* We have also:
+  * Merged the PR [Upgrade instances capacity infrastructure #656](https://github.com/input-output-hk/mithril/pull/656) that increases the memory of the instances VM running on the `testing-preview` and `pre-release-preview` networks
+  * Merged the PR [Extract signer registration from muti-signer in Aggregator #655](https://github.com/input-output-hk/mithril/pull/655)
+  * Reviewed the PR [Optimize snapshot digest computation #652](https://github.com/input-output-hk/mithril/pull/652) which will be ready to be merged by end of week
+  * Reviewed the PR [check API version #641](https://github.com/input-output-hk/mithril/pull/641) which will be merged by end of week
+
 ## 2022-12-14
 
 #### Mithril session
