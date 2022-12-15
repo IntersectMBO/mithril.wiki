@@ -35,7 +35,7 @@ try to fix all links in the wiki at least
   1. Introduction
   1. Presentation of the optimization of the single signature (and why we need a re-genesis of the certificate chain)
   1. Showcase of the optimization of the snapshot digest computation
-  1. Showcase of a protocol parameters transition
+  1. Showcase of a protocol parameters transition on a `devnet` network
   1. Presentation of the road map
   1. Conclusion/Next steps
   1. QA
