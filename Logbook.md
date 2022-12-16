@@ -43,7 +43,7 @@ try to fix all links in the wiki at least
 
 * We have also created a new issue [Delete test lab monitor #658](https://github.com/input-output-hk/mithril/issues/658) to clean the code base and to avoid having come build issues for some SPOs
 
-* Finally, we have released a new distribution `[2250.1`](https://github.com/input-output-hk/mithril/releases/tag/2250.1) :muscle: 
+* Finally, we have released a new distribution [`2250.1`](https://github.com/input-output-hk/mithril/releases/tag/2250.1) :muscle: 
 
 ## 2022-12-15
 
