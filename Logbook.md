@@ -27,6 +27,24 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-16
+
+#### Mithril session
+
+* We have reviewed and merged the PR:
+  * [Fix clippy warnings from Rust 1.66.0 #657](https://github.com/input-output-hk/mithril/pull/657) the new version of Rust created warnings that prevented the CI from being successful
+  * [Update dependencies #659](https://github.com/input-output-hk/mithril/pull/659) the fortnihtly update of dependencies of the repository
+
+* We have reviewed the final adjustements to the PR [Optimize snapshot digest computation #652](https://github.com/input-output-hk/mithril/pull/652) and talked about the robustness of the timed tests if we compile them for release (where the optimization is less obvious on small files). It should be merged very shortly
+
+* We have talked about some CI improvements that we need to address:
+  * Find a way to optimize the use of the cache as we have a hard limit of `10GB` that is reached very often and that leads to higher computation delays of the Rust jobs
+  * Find a way to add more tags to an existing Docker image on the registry instead of rebuilding them from scratch for Pre-Release and Release
+
+* We have also created a new issue [Delete test lab monitor #658](https://github.com/input-output-hk/mithril/issues/658) to clean the code base and to avoid having come build issues for some SPOs
+
+* Finally, we have released a new distribution `[2250.1`](https://github.com/input-output-hk/mithril/releases/tag/2250.1) :muscle: 
+
 ## 2022-12-15
 
 #### Mithril session
@@ -42,7 +60,7 @@ try to fix all links in the wiki at least
 
 * We have also:
   * Merged the PR [Upgrade instances capacity infrastructure #656](https://github.com/input-output-hk/mithril/pull/656) that increases the memory of the instances VM running on the `testing-preview` and `pre-release-preview` networks
-  * Merged the PR [Extract signer registration from muti-signer in Aggregator #655](https://github.com/input-output-hk/mithril/pull/655)
+  * Merged the PR [Extract signer registration from multi-signer in Aggregator #655](https://github.com/input-output-hk/mithril/pull/655)
   * Reviewed the PR [Optimize snapshot digest computation #652](https://github.com/input-output-hk/mithril/pull/652) which will be ready to be merged by end of week
   * Reviewed the PR [check API version #641](https://github.com/input-output-hk/mithril/pull/641) which will be merged by end of week
 
