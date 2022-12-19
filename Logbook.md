@@ -27,6 +27,31 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-19
+
+#### Mithril session
+
+* We have closed the following issues and PRs:
+  * [Re-genesis Mithril test networks #651](https://github.com/input-output-hk/mithril/issues/651): following the re-genesis of its certificate chain, the `release-preprod` network is producing new certificates, as expected, since yesterday
+  * [Optimize Snapshot Digest Computation #510](https://github.com/input-output-hk/mithril/issues/510): the cache is now available on the `testing-preview` and we already notice a speedup :muscle: 
+  * [Enforcement of API Protocol versions in Client/Signer/Aggregator #633](https://github.com/input-output-hk/mithril/issues/633): the nodes now embed a verification layer that enforces the usage of compatible versions of the nodes
+
+* We have created a new issue [Refactoring Crypto test helpers #663](https://github.com/input-output-hk/mithril/issues/663) to refactor the cryptographic test helpers used in the tests to provide easy access to protocol ready to use signers (key registration with Cardano certification, certificate chain, ...)
+
+* We have also paired on an issue with the PR [Decommission signer registration with declarative PoolId #653](https://github.com/input-output-hk/mithril/pull/653) for which tests that were broken locally were still succeeding on the CI. After investigating the cache, we verified that they were not the source of the problem. The problem is related to the usage of features in the context of Rust workspace (and feature unification): when we build (or test) by calling `cargo` command from the root of the workspace, the features used are different that the ones used if we use the command from the crate directory. We actually were building tests and release binaries with unwanted features. We will think about how to solve this issue in the following days as no perfect solution seem to exist and probably create an ADR to set rules on how to use features in the future to avoid this pitfall
+
+* During the team session, we discussed about:
+  * How to handle upgrades of the signer as smooth as possible when we reach `mainnet`:
+    * We must limit the usage of the re-genesis of the certificate chain to the strict necessary
+    * When a new version of the signer is released we need to reach the quorum at least once per epoch. This means that we can't afford to have the signers split in 2 populations that would not be able to create multi signature
+    * We will adopt a strategy that is close to the one used by Cardano: the idea is to deploy silently a new "big" version that gets activated once the deployment of the version is high enough (a la hard fork). This means that we need to monitor the deployment by using for example the single signatures that are regularly sent to the aggregator
+    * We will use a transaction on chain that will be read by the signer nodes to proceed to a synchronous upgrade
+    * Also, we will work in order to provide backward compatibility for "small" model updates:
+      * We need to version all the messages exchanged (protocol version + agent version)
+      * We need to provide golden tests to make sure that we can handle previous versions of the models in the newer versions
+  * We have decided to postpone the work on issue [Add Stake Shares in Certificate #636](https://github.com/input-output-hk/mithril/issues/636) as we are not completely ready to move forward on this subject
+   
+
 ## 2022-12-16
 
 #### Mithril session
