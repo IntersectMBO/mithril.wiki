@@ -27,6 +27,20 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-20
+
+#### Mithril session
+
+* We have paired and merged the issue [Deactivate uncertified signer registration #621](https://github.com/input-output-hk/mithril/issues/621):
+  * We have fixed the difficulties we faced yesterday regarding the usage of the Rust features when artifacts are built from the workspace. For this we have removed the usage of a feature flag that must be activated only on one crate: it must be activated for all at once. In our case, we have decided to simply not use one anymore and it lead us to refactor the protocol demo tool and make it use its own types (including direct access to `mithril-stm`types in order to keep it chain agnostic)
+  * We have also deactivated the uncertified signers from the Mithril networks
+
+* We have paired on the issue [Refactoring Crypto test helpers #663](https://github.com/input-output-hk/mithril/issues/663) and we have started implementing a PR. We will continue working on it tomorrow
+
+* We have also discussed about the way to implement the upgrade strategy we have talked about yesterday during our team session
+
+* Finally, we have created an issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665)in which we will try to provide better debugging information by adding context to errors and by providing less technical error messages
+
 ## 2022-12-19
 
 #### Mithril session
