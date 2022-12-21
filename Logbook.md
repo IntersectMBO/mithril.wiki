@@ -27,6 +27,20 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-21 :snowflake: 
+
+#### Mithril session
+
+* We have paired on the redaction of a document that prepares our work for [Handling Graceful Updates on Mithril Network](https://hackmd.io/9sJ6Xn7-T9eKszuRhzVT_w):
+  * We have raised many questions that we need to answer
+  * We will proceed with the redaction of an ADR
+  * We will PoC:
+    * Interaction with the Cardano chain (to activate a new version): read & write transactions
+    * Handle backward compatibility of API messages (with protobuf, AVRO, in house development etc.)
+  * Once these steps completed, we will move forward with the implementation
+
+* We have continued pairing on the issue [Refactoring Crypto test helpers #663](https://github.com/input-output-hk/mithril/issues/663) for which a PR should be ready shortly
+
 ## 2022-12-20
 
 #### Mithril session
