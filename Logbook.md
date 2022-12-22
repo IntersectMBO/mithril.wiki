@@ -27,6 +27,20 @@ try to fix all links in the wiki at least
 
 # December 2022
 
+## 2022-12-22 :santa: 
+
+#### Mithril session
+
+* We have talked about the issue [Upgrade Cardano devnet to 1.35.4 #523](https://github.com/input-output-hk/mithril/issues/523). The upgrade to the latest version of the Cardano node has introduced flakiness in the end to end test. We are currently working on fine tuning the genesis block of the `devnet` to fix these hiccups. We have also talked about the usage of a custom environment variable that will allow us to update the url where the cardano node is downloaded without modifying the workflow
+
+* We have paired and merged the issue [Refactoring Crypto test helpers #663](https://github.com/input-output-hk/mithril/issues/663) :+1: 
+  * It introduces a more versatile & clear way of preparing protocol fixtures to feed our unit & integration tests :muscle: 
+  * During our work we have identified other points that need refactoring:
+    * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668)
+    * [Factorize protocol crypto operations #669](https://github.com/input-output-hk/mithril/issues/669)
+
+* We have discussed about how we could remove the 'allow_non_certified_registration' feature and completely remove the uncertified part of the code. In order to do this, we need to investigate how we can dodge the spoofing of the Pool Ids from the signers nodes when we want to simulate stress tests in as close as possible conditions as in `mainnet` (i.e. 3K+ SPOs and ~100GB database). We will work on this subject shortly
+
 ## 2022-12-21 :snowflake: 
 
 #### Mithril session
@@ -53,7 +67,7 @@ try to fix all links in the wiki at least
 
 * We have also discussed about the way to implement the upgrade strategy we have talked about yesterday during our team session
 
-* Finally, we have created an issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665)in which we will try to provide better debugging information by adding context to errors and by providing less technical error messages
+* Finally, we have created an issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665) in which we will try to provide better debugging information by adding context to errors and by providing less technical error messages
 
 ## 2022-12-19
 
