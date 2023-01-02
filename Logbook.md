@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [January 2023](#january-2023)
 * [December 2022](#december-2022)
 * [November 2022](#november-2022)
 * [October 2022](#october-2022)
@@ -24,6 +25,17 @@ try to fix all links in the wiki at least
 * [April 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#april-2022)
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+
+# January 2023
+
+## 2023-01-02
+
+* We have reviewed and discussed about the issues that we have created before the holiday break
+
+* We have dedicated our efforts to debugging some flakiness on the CI that were discovered during the implementation of issue [Upgrade Cardano devnet to 1.35.4 #523](https://github.com/input-output-hk/mithril/issues/523):
+  * 30% of the run were blocked on the signer nodes at the "signer registration" step: nothing happened after this step. We have found the problem that was related to the `portable` feature that should be used when we run pre-compiled binaries in the test lab
+  * We still have some flakiness due to many immutable files being created at very close timestamps around epoch `10`. We will try fine tuning the Cardano node genesis configuration and the Mithril nodes in order to void this effect
+  * We have also investigated the problem that prevents the end to end test to run on some local development environments
 
 # December 2022
 
