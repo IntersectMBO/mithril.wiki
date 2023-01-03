@@ -28,6 +28,36 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-03
+
+* We had discussions about the issues regarding flakiness of the test lab in the CI. There are 3 options:
+  * Compile with `portable` feature all the binaries and use GitHub runners:
+    * We lose ~20% of performance on the STM computations
+    * We avoid ~30% of flakiness of the test lab
+    * We could add a matrix test lab with 5/10 runs in order to early detect flakiness
+  * Compile without `portable` feature all the binaries and use GitHub runners (current): 
+    * We have optimum performance on the STM computations
+    * We have ~30% of flakiness of the test lab
+    * No matrix test lab in this situation
+  * Compile without `portable` feature all the binaries and use hosted runners (possible?): 
+    * We have optimum performance on the STM computations
+    * We avoid ~30% of flakiness of the test lab
+    * We could add a matrix test lab with 5/10 runs in order to early detect flakiness
+
+* We have created some new issues related to the **Graceful Updates on Mithril Network**:
+  * [Write ADR for graceful updates #671](https://github.com/input-output-hk/mithril/issues/671):
+    * We have paired on this issue and have discussed the design of the ADR
+    * We will allocate 1-2 h a day to discuss on this topic during this iteration and probably the next
+    * We have already come to the conclusion that we should use a mechanism of feature flag in order to silently deploy a new breaking change version of the nodes that will be activated later, once enough signers have installed it. Soft updates will be deployed similarly as today as different versions will be compatible
+    * We will not implement an automatic update feature as it brings too many security issues
+    * This means that we will have to rely on an incentive mechanism of the SPOs in order to reach the adoption rate mandatory to activate a new version. If not, we could get stuck in the position where the threshold is never reached and the new version can not be activated
+    * We will probably have the signer and aggregator state machines perform an update of the version activation data when an epoch transition is detected (or at node startup). This will allow us to activate a new version for the very next epoch easily (even though there could be a transitory period during which activation occurs)
+    * We will need to trigger database migration as well at new version activation
+    * We still have to determine which version will be used to provide feature activation
+    * Also the testing strategy still needs to be defined for the test lab 
+  * [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672)
+  * [PoC handle backward compatibility of API messages #673](https://github.com/input-output-hk/mithril/issues/673)
+
 ## 2023-01-02
 
 * We have reviewed and discussed about the issues that we have created before the holiday break
