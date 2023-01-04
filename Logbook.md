@@ -28,6 +28,43 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-04
+
+* We have reviewed and merged the following PRs:
+  * [Batch verify #531](https://github.com/input-output-hk/mithril/pull/531)
+  * [Update kes #674](https://github.com/input-output-hk/mithril/pull/674)
+
+* We have mainly focused on drafting the ADR for the issue [Write ADR for graceful updates #671](https://github.com/input-output-hk/mithril/issues/671):
+  * We will handle breaking changes with an era mechanism similar to what is used to active a hard fork on Cardano
+  * An era (which could be named differently if this creates confusion for the SPOs) is a sort able value (that will be probably represented with variants of an enum in Rust)
+  * New eras are incrementally created 
+  * When we need to get a minimum threshold of the stakes to activate a breaking change update, an era is used
+  * When we need to make a soft update, there is no change in an era
+  * A new version of the signer/aggregator node will embed code that can act differently depending on the active era
+  * The era is activated for the next (or later) epoch whenever the penetration rate threshold of the version is reached
+  * The era transition will not be associated to a database upgrade for simplicity (we will soft update the database first if needed)
+  * The era activation is setup in an on chain transaction
+  * An updated node will activate the new era once the associated epoch is transitioned to
+  * A non updated node will detect era transitions once they are scheduled:
+    * Before it is activated: it will display warning in logs, asking for update
+    * After it is activated: it will crash, and display a clear error message asking for update
+  * If we need to add new configuration parameters, it will be done in the first version of the node that embeds the new era (and the configuration will be used when the era is activated)
+  * This mechanism will be used in situations such as:
+    * Signing a new type of message (to avoid not reaching the Mithril protocol quorum)
+    * Whenever a new version of the cryptographic library requires that all signer use the same version for the network to produce valid multi-signatures/certificates
+    * Previous case, including the case where a re-genesis of the certificate chain is needed (to avoid failed re-genesis)
+    * When we will change from a centralized setup to a decentralized setup:
+      * Transition to on-chain signer key registration
+      * Switch to Cardano network backend
+  * Regarding the monitoring:
+    * We will use versions of the signer/aggregator nodes to monitor the adoption rate of an era enabled nodes (expressed in %age of the Mithril stakes)
+    * Each version of the nodes will be mapped to their associated enabled era(s) in a dedicated wiki page of the repository
+    * We will rely on the signer registration call made by the signer to the aggregator to record the versions of the node:
+      * By adding a HTTP header with the version to the request sent in the centralized setup
+      * By appending the version to the transaction written on chain in the decentralized setup
+    * We will probably need to use a relational database model to compute accurately the adoption rate (and eventually display it on the explorer)
+  * We will probably need to think about the way we could update the certificate chain transparently to be more resistant to cryptographic updates (will be done separately) 
+
 ## 2023-01-03
 
 * We had discussions about the issues regarding flakiness of the test lab in the CI. There are 3 options:
