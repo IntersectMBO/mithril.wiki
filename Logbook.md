@@ -28,6 +28,17 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-05
+
+* We have mainly worked on the redaction of the ssue [Write ADR for graceful updates #671](https://github.com/input-output-hk/mithril/issues/671). We have created a PR [Mithril Network Update ADR #676](https://github.com/input-output-hk/mithril/pull/676). Next steps are:
+  * Make it review by all the team
+  * Prepare tickets for its implementation
+  * Answer remaining open questions such as:
+    * What value do we need for the stake share threshold to be reached before activating a new era?
+    * How to accurately compute this threshold given the evolution of the stakes on the Cardano chain (retiring/new pools)?
+
+* We have also tried to activate the `babbage` era on the devnet. Unfortunately this is not working properly: the Cardano nodes stop producing new slots at hard fork activation. We will thus complete the issue [Upgrade Cardano devnet to 1.35.4 #523](https://github.com/input-output-hk/mithril/issues/523) with running only on the `alonzo` era. Running the babbage era is not mandatory at the moment, but we will probably need it when we implement the new Mithril network update strategy.
+
 ## 2023-01-04
 
 * We have reviewed and merged the following PRs:
