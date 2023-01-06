@@ -28,6 +28,12 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-06
+
+* We have paired on the issue [Upgrade Cardano devnet to 1.35.4 #523](https://github.com/input-output-hk/mithril/issues/523):
+  * We have aligned the use of the `portable` Rust feature that is now used in the unit tests and release builds (used by the test lab, the docker images, the debian packages). This will avoid the flakiness of the test lab
+  * We have investigated the last flakiness observed that occurs at epoch transition. After investigation, it appears that this could be due to the offset applied when updating the protocol parameters: it should probably set to one more epoch (in order to avoid next protocol parameters fluctuation during an epoch). We will attempt to fix this problem shortly
+
 ## 2023-01-05
 
 * We have mainly worked on the redaction of the ssue [Write ADR for graceful updates #671](https://github.com/input-output-hk/mithril/issues/671). We have created a PR [Mithril Network Update ADR #676](https://github.com/input-output-hk/mithril/pull/676). Next steps are:
