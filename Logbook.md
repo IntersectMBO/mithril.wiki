@@ -28,6 +28,21 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-09
+
+* We have paired on the issue [Upgrade Cardano devnet to 1.35.4 #523](https://github.com/input-output-hk/mithril/issues/523) and tried to make the `devnet` work on all the developers computers. We have also kept on fixing the flakiness that occur
+
+* During our team session, we have reviewed the draft ADR for the issue [Write ADR for graceful updates #671](https://github.com/input-output-hk/mithril/issues/671):
+  * We could use a 2 phase commit in order to announce an upcoming era:
+    * First step: announce the new era not activated yet
+    * Second step: activate the new era
+  * All the signers should be able to verify the adoption rate (which means that they should also be able to compute stakes era adoption rate given nodes version). This will help avoid manual errors and also avoid some attack were the transitioned era does not exist (leading to all signer nodes down). The security threshold used in that case would be hard-coded in the nodes and would be different from the activation threshold. Also, we would need to embed in the node the correspondence table of the eras included in the node versions.
+  * We could use the Mithril certificate to provide the era marker and have signer create automatically the transaction when the threshold is reached. But it is probably a better idea to keep an manual activation for the era transition
+  * We miss incentive mechanism to avoid being stuck with not reaching the threshold before activating an era
+  * How do we handle rollbacks? What if something goes wrong?
+  * Maybe a dual mode would be the solution where there would be 2 `mainnet` networks (one for preview and the other for real use), and the preview would be activated one or more epoch in advance on the enrolled nodes for the preview. In a decentralized setup, we would need to be able to discriminate all the messages sent by Mithril network (and also the target a Mithril network with an era activation transaction)
+  * This means that every information that leaves the node should probably be labeled by the version of the node it comes from
+
 ## 2023-01-06
 
 * We have paired on the issue [Upgrade Cardano devnet to 1.35.4 #523](https://github.com/input-output-hk/mithril/issues/523):
