@@ -48,7 +48,7 @@ try to fix all links in the wiki at least
   * **Transaction Data**: we create a Plutus address for a script and we use the TxOutDatum as a placeholder for the era activation information. These information could be read by the cardano cli
   * The chain could also be read with:
     * Reading the database immutable files themselves
-    * Using oura or scrolls from txpipe
+    * Using oura or scrolls from txpipe to follow the chain
   * Regarding the secrets management, the SRE team is probably able to provide insights
   * On the long run, we will probably delegate the era activation to the governance mechanism of Cardano (Voltaire)
 
