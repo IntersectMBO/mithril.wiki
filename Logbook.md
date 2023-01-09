@@ -36,12 +36,21 @@ try to fix all links in the wiki at least
   * We could use a 2 phase commit in order to announce an upcoming era:
     * First step: announce the new era not activated yet
     * Second step: activate the new era
-  * All the signers should be able to verify the adoption rate (which means that they should also be able to compute stakes era adoption rate given nodes version). This will help avoid manual errors and also avoid some attack were the transitioned era does not exist (leading to all signer nodes down). The security threshold used in that case would be hard-coded in the nodes and would be different from the activation threshold. Also, we would need to embed in the node the correspondence table of the eras included in the node versions.
-  * We could use the Mithril certificate to provide the era marker and have signer create automatically the transaction when the threshold is reached. But it is probably a better idea to keep an manual activation for the era transition
-  * We miss incentive mechanism to avoid being stuck with not reaching the threshold before activating an era
+  * All the signers should be able to verify the adoption rate (which means that they should also be able to compute stakes era adoption rate given nodes version). This will help avoid manual errors and also avoid some attacks were the transitioned era does not exist (leading to all signer nodes down). The threshold used in that case would be hard-coded in the nodes and would be different than the activation threshold. Also, we would need to embed in the node the correspondence table of the eras included in the node versions.
+  * We could use the Mithril certificate to provide the era marker and have the signers create automatically the transaction when the threshold is reached. But it is probably a better idea to keep a manual activation for the era transition
+  * We definitely miss an incentive mechanism to avoid being stuck with not reaching the threshold and therefore not being able to activate an era
   * How do we handle rollbacks? What if something goes wrong?
-  * Maybe a dual mode would be the solution where there would be 2 `mainnet` networks (one for preview and the other for real use), and the preview would be activated one or more epoch in advance on the enrolled nodes for the preview. In a decentralized setup, we would need to be able to discriminate all the messages sent by Mithril network (and also the target a Mithril network with an era activation transaction)
+  * Maybe a dual mode would be the solution where there would be 2 `mainnet` networks (one for preview and the other for real use), and the preview would be activated one or more epoch in advance on the enrolled nodes. In a decentralized setup, we would need to be able to discriminate all the messages by Mithril network (and also to target a Mithril network with an era activation transaction)
   * This means that every information that leaves the node should probably be labeled by the version of the node it comes from
+
+* Finally, we discussed the possible implementations for the issue [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672):
+  * **Transaction Metadata**: probably not the better option
+  * **Transaction Data**: we create a Plutus address for a script and we use the TxOutDatum as a placeholder for the era activation information. These information could be read by the cardano cli
+  * The chain could also be read with:
+   * Reading the database immutable files themselves
+   * Using oura or scrolls from txpipe
+  * Regarding the secrets management, the SRE team is probably able to provide insights
+  * On the long run, we will probably delegate the era activation to the governance mechanism of Cardano (Voltaire)
 
 ## 2023-01-06
 
@@ -51,7 +60,7 @@ try to fix all links in the wiki at least
 
 ## 2023-01-05
 
-* We have mainly worked on the redaction of the ssue [Write ADR for graceful updates #671](https://github.com/input-output-hk/mithril/issues/671). We have created a PR [Mithril Network Update ADR #676](https://github.com/input-output-hk/mithril/pull/676). Next steps are:
+* We have mainly worked on the redaction of the issue [Write ADR for graceful updates #671](https://github.com/input-output-hk/mithril/issues/671). We have created a PR [Mithril Network Update ADR #676](https://github.com/input-output-hk/mithril/pull/676). Next steps are:
   * Make it review by all the team
   * Prepare tickets for its implementation
   * Answer remaining open questions such as:
