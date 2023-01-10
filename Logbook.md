@@ -28,6 +28,17 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-10
+
+* We have reviewed the ADR created for the issue [Write ADR for graceful updates #671](https://github.com/input-output-hk/mithril/issues/671) and made adjustments following the team remarks from yesterday meeting
+
+* We have also talked about the issue [PoC handle backward compatibility of API messages #673](https://github.com/input-output-hk/mithril/issues/673):
+  * We have clearly defined the perimeter of the PoC with the scenario we want to test
+  * The outcome we expect from the PoC
+  * Created the first sub issues to test different implementations:
+    * [PoC implementation with avro #678](https://github.com/input-output-hk/mithril/issues/678)
+    * [PoC implementation with protobuf #677](https://github.com/input-output-hk/mithril/issues/677)
+
 ## 2023-01-09
 
 * We have paired on the issue [Upgrade Cardano devnet to 1.35.4 #523](https://github.com/input-output-hk/mithril/issues/523) and tried to make the `devnet` work on all the developers computers. We have also kept on fixing the flakiness that occur
