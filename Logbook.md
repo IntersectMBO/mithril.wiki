@@ -28,6 +28,19 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-11
+
+* We have prepared the pre-release version of the new distribution: [`2302.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2302.0-prerelease), which has been deployed to the `pre-release-preview` network successfully. The distribution `2203` should be released by the end of week
+
+* We have noticed that some SPO are building their signer nodes from the main branch which leads them to not being able to sign as expected (as they are using a version that has no been released:
+  * We have created the issue [Update Run Signer Node documentation #681](https://github.com/input-output-hk/mithril/issues/681) in order to provide build instructions aligned with the release process
+  * It was tricky to debug as the versions of the nodes are updated just before creating the distribution. We have decided that it is better to update the versions along the way in each PR to avoid confusion. Thus we have created a PR [Update PR template #680](https://github.com/input-output-hk/mithril/pull/680) that adds this step in he verification checklist
+
+* We have also discussed and kept working on the PoCs in progress:
+  * [PoC implementation with avro #678](https://github.com/input-output-hk/mithril/issues/678)
+  * [PoC implementation with protobuf #677](https://github.com/input-output-hk/mithril/issues/677)
+  * [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672)
+
 ## 2023-01-10
 
 * We have reviewed the ADR created for the issue [Write ADR for graceful updates #671](https://github.com/input-output-hk/mithril/issues/671) and made adjustments following the team remarks from yesterday meeting
