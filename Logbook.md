@@ -38,6 +38,16 @@ try to fix all links in the wiki at least
   1. Conclusion/Next steps
   1. QA
 
+* We have talked about the solution implemented in the PR [Upgrade devnet to Cardano 1.35.4 #667](https://github.com/input-output-hk/mithril/pull/667) to fix the flakiness occurring at protocol parameters transition:
+  * We agreed on using `1` more offset when recording the new protocol parameters. This avoids broadcasting 2 different versions of the epoch settings during the same epoch (happens when the node restarts and the protocol parameters are updated in the aggregator)
+  * We decided to activate the matrix end to end tests with `3` runs
+  * The PR should be merged shortly
+
+* We have also discussed and exchanged about the PoC under development of the issue [PoC handle backward compatibility of API messages #673](https://github.com/input-output-hk/mithril/issues/673):
+  * We probably don't need many of the features provided by `protobuf` and `avro`, but it is worth assessing the feasibility of these solutions
+  * We will probably work on a more advanced PoC with an in house develpment based on `serde` and default values handling
+  *
+
 ## 2023-01-11
 
 * We have prepared the pre-release version of the new distribution: [`2302.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2302.0-prerelease), which has been deployed to the `pre-release-preview` network successfully. The distribution `2203` should be released by the end of week
