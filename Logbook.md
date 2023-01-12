@@ -46,7 +46,6 @@ try to fix all links in the wiki at least
 * We have also discussed and exchanged about the PoC under development of the issue [PoC handle backward compatibility of API messages #673](https://github.com/input-output-hk/mithril/issues/673):
   * We probably don't need many of the features provided by `protobuf` and `avro`, but it is worth assessing the feasibility of these solutions
   * We will probably work on a more advanced PoC with an in house develpment based on `serde` and default values handling
-  *
 
 ## 2023-01-11
 
