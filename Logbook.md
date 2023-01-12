@@ -28,6 +28,16 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-12
+
+* We have prepared the demo path of this iteration:
+  1. Introduction
+  1. Presentation of the new Batch Verification of Mithril multi-signature
+  1. Presentation of the strategy for Mithril Network Update
+  1. Showcase of the Mithril Client multi-platform test workflow
+  1. Conclusion/Next steps
+  1. QA
+
 ## 2023-01-11
 
 * We have prepared the pre-release version of the new distribution: [`2302.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2302.0-prerelease), which has been deployed to the `pre-release-preview` network successfully. The distribution `2203` should be released by the end of week
