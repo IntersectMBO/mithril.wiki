@@ -28,6 +28,17 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-13
+
+* We have released the new [`2303.0`](https://github.com/input-output-hk/mithril/releases/tag/2302.0) distribution:
+  * It has been successfully deployed to the `release-preprod` network :rocket: 
+  * However, a SPO has encountered an issue with a `SIGILL` error due to an "old" CPU (Q3'14). The quick-fix was to activate the `portable` feature at compilation. We maybe need to also force this feature in the `make build` script used by the SPOs to build their node. This will ensure that we have a higher adoption rate, even though there is a small impact on the performance
+
+* We have reviewed the following PRs:
+  * [Upgrade devnet to Cardano 1.35.4 #667](https://github.com/input-output-hk/mithril/pull/667), which has been merged 
+  * [Update PR template #680](https://github.com/input-output-hk/mithril/pull/680), which has been merged
+  * [Update build documentation #682](https://github.com/input-output-hk/mithril/pull/682) which will be merged shortly
+
 ## 2023-01-12
 
 * We have prepared the demo path of this iteration:
