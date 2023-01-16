@@ -28,6 +28,31 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-16
+
+* We have talked about the usage of the `portable` feature. We have decided to use it by default when building the nodes in order to maximize coverage. This will avoid the crashes encountered by some SPOs when they are building the binaries on a computer and deploying them on a different computer (with a different CPU). In the long run, SPOs will be able to build without the `portable` feature as an optimization of their node. The associated PR has been merged [Fix make build portable #685](https://github.com/input-output-hk/mithril/pull/685). Also, a fix has been merged in order to avoid SPOs receiving error messages when they run the `make build` command from the root of the repository with PR [https://github.com/input-output-hk/mithril/pull/684](https://github.com/input-output-hk/mithril/pull/684)
+
+* We have discussed about the PoC under development for the issue [PoC handle backward compatibility of API messages #673](https://github.com/input-output-hk/mithril/issues/673). It appears that the added value from library such as `avro` and `protobuf` is not as much as what we could have expected. In our opinion, we will be able to handle backward compatible messages with the usage of some `serde` annotations as well as a golden test strategy when updating our models. We will conduct a PoC for a in house development shortly
+
+* We have merged the issue [Update Run Signer Node documentation #681](https://github.com/input-output-hk/mithril/issues/681) related to the incomplete documentation for building a signer node as a SPO
+
+* During our team session:
+  * We have talked about the issue [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672):
+    * So far the PoC is working in a very basic setup and we can retrieve some Datum from the utxo of the script address with the Cardano cli
+    * Possible alternatives to writing smart contracts are:
+      * https://github.com/aiken-lang/aiken
+      * https://demeter.run/starter-kits
+    * A good entry point for using Plutus TX without nix is this repository: https://github.com/abailly/black-jack
+    * We have 2 options for deploying the script address that will be used to retrieve the era activation markers:
+      * Burn the address at compile time (depends on the Mithril network being used)
+      * Use a configuration option for this address. In order to avoid possible attacks, it looks reasonable to sign this script address with the Mithril Genesis Keys (preferred solution)
+    * Regarding the security of the smart contract:
+      * We will conduct at least an internal audit
+      * As the features are very simple, we shouldn't need any formal verification 
+    * A solution that makes use of the possibility for an utxo to have Datum exists but would require to change the address requested after each update. We will probably not use this technique.
+  * Regarding the stress testing of the network in a `mainnet` like setup. We will probably work with synthetic data. However, we will get in touch with the Ledger/Performance team of the Cardano node to get some insights/ideas on how they perform their load tests
+
+
 ## 2023-01-13
 
 * We have released the new [`2303.0`](https://github.com/input-output-hk/mithril/releases/tag/2302.0) distribution:
