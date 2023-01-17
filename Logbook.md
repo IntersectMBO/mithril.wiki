@@ -28,6 +28,19 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-17
+
+* We have debriefed on the PoC done with `protobuf` and `avro`:
+  * We have agreed that we will work on an in-house development that will allow us to leverage backward/forward compatibility for the API messages
+  * This is the outcome that we expected from issue [PoC handle backward compatibility of API messages #673](https://github.com/input-output-hk/mithril/issues/673) which is now closed
+  * We have worked on a Rust playground in order to test some hypothesis with `serde` [here](https://gist.github.com/rust-play/d4ae6ae4c1eb705a8ba8dfdfedd3b766), thus we don't need to make a specific PoC for this
+  * We have decided to move forward with the implementation of this backward/forward compatibility with the epic [Implement backward/forward compatible API messages #688](https://github.com/input-output-hk/mithril/issues/688)
+  * We have paired on the first issue of this epic [Implement the mechanism for the signer registration #689](https://github.com/input-output-hk/mithril/issues/689)
+
+* We have also discussed about the issue [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672) which still under development and that should be completed shortly
+
+* Finally, we have worked on an optimized solution for fixing the errors with the `make build` and `make test` commands when ran from the root of the repository and a PR has been created [Fix make errors from root v2 #687](https://github.com/input-output-hk/mithril/pull/687)
+
 ## 2023-01-16
 
 * We have talked about the usage of the `portable` feature. We have decided to use it by default when building the nodes in order to maximize coverage. This will avoid the crashes encountered by some SPOs when they are building the binaries on a computer and deploying them on a different computer (with a different CPU). In the long run, SPOs will be able to build without the `portable` feature as an optimization of their node. The associated PR has been merged [Fix make build portable #685](https://github.com/input-output-hk/mithril/pull/685). Also, a fix has been merged in order to avoid SPOs receiving error messages when they run the `make build` command from the root of the repository with PR [Fix make errors from root #684](https://github.com/input-output-hk/mithril/pull/684)
