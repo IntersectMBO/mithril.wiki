@@ -28,6 +28,19 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-18
+
+* We have paired on implementing the epic issue [Implement backward/forward compatible API messages #688](https://github.com/input-output-hk/mithril/issues/688):
+  * [Implement the mechanism for the signer registration #689](https://github.com/input-output-hk/mithril/issues/689): The issue has been merged and closed and gave us a clear path on how to implement the following adaptation of the entities to messages
+  * [Implement the mechanism for the signature registration#693](https://github.com/input-output-hk/mithril/issues/693): The issue has been created, and a PR has beeen created that will be merged shortly
+  * We will create new issues for the remaining entities that need to be converted
+
+* We have discussed about the next epic we need to groom that is related to how we will implement the eras activation and behavior switch. We will resume the grooming shortly and slice the epic into tickets
+
+* We have closed the issue [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672). There are a few tricky questions that we need to investigate related to the fact that multiple utxos can be created for a script address but that it is difficult to discriminate them. We will keep on investigating on this problem and see if it is a blocker for the implementation era activation marker data source
+
+* Also we have merged an optimization on the execution time of the end to end test with PR [Accelerate end to end test execution #692](https://github.com/input-output-hk/mithril/pull/692)
+
 ## 2023-01-17
 
 * We have debriefed on the PoC done with `protobuf` and `avro`:
