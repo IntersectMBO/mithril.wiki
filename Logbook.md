@@ -28,6 +28,19 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-19
+
+* We have talked about the issue [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672) and the problem we have noticed regarding the possibility to have multiple utxo for the same script address that would be in conflict. We will keep investigating in order to find a solution
+
+* We have mainly paired on the implementation of the epic [Implement backward/forward compatible API messages #688](https://github.com/input-output-hk/mithril/issues/688):
+  * [Implement the mechanism for the signature registration #693](https://github.com/input-output-hk/mithril/issues/693): reviewed and merged
+  * [Implement the mechanism for epoch settings #695](https://github.com/input-output-hk/mithril/issues/695): created, reviewed and merged
+  * [Implement the mechanism for certificate pending #696](https://github.com/input-output-hk/mithril/issues/696): created and waiting for review
+  * [Implement the mechanism for certificate #697](https://github.com/input-output-hk/mithril/issues/697): created, reviewed and ready to be mreged
+  * [Implement the mechanism for snapshots list #698](https://github.com/input-output-hk/mithril/issues/698): created and pending review
+  * [Implement the mechanism for snapshot #699](https://github.com/input-output-hk/mithril/issues/699): created, reviewed and ready to be merged
+  * We need to work on a way to efficiently remove the `entities` dependency from the `messages` module in `mithril-common` in order to handle properly the fields of messages that are entities currently
+
 ## 2023-01-18
 
 * We have paired on implementing the epic issue [Implement backward/forward compatible API messages #688](https://github.com/input-output-hk/mithril/issues/688):
