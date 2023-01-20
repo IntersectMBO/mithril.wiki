@@ -28,6 +28,19 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-20
+
+* We have discussed about the separation of the messages from the entities for sub fields of the message for issue [Implement backward/forward compatible API messages #688](https://github.com/input-output-hk/mithril/issues/688). We will probably have a fully separated approach: the messages will not make any reference to the entities in their definition. We will resume this work next week. Also we have noticed that the current implementation of API version enforcement is not compatible with the backward compatibility we are implementing: we have created a new issue [Update enforcement of API version with Semver #705](https://github.com/input-output-hk/mithril/issues/705) in order to refine the compatibility check with Semver
+
+* We have talked about the PoC on which we worked for issue [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672) and decided to rechallenge it with a second implementation that does not use a smart contract. This has been completed and works well, with a much simpler setup. Some drawbacks / pain-points still exist and we will brainstorm about them during our team session next week
+
+* Finally, we have discussed about the possibility of removing the `allow_non_certified_registration` Rust feature and all the dead code that we maintain with it. The only remaining point was to find a way of making stress test on a `mainnet` like environment without spoofing the pool ids (which this feature enables). It appears that a solution could be to rely on a synthetic `mainnet` (same number of SPOs and same type of immutable database, i.e. immutable files numbers and size):
+  * A fake cardano node would be responsible to create a regular intervals new immutable files in the database folder that is used by the aggregator/signers
+  * A fake cardano cli would be responsible for answering requests on the epoch, stake distribution, ...
+  * These fake cardano node & cli would communicate with a (remote?) service to get all node synchronized, and that would be in charge of gathering the verified pool ids of the signers in order to create a usable stake distribution
+  * Given the average memory usage of signer / aggregator nodes (~500MB/~1,000MB), and the number of nodes in a `mainnet` like network (~3000) it is not likely possible to host them all at once on a single computer
+  * We will keep thinking about the design of such an infrastructure to host our stress tests and decide shortly of the opportunity to get rid of the `allow_non_certified_registration` feature
+
 ## 2023-01-19
 
 * We have talked about the issue [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672) and the problem we have noticed regarding the possibility to have multiple utxo for the same script address that would be in conflict. We will keep investigating in order to find a solution
