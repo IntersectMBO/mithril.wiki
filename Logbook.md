@@ -28,6 +28,18 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-23
+
+* We have reviewed the updated PoC for issue [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672). The second solution wich does not rely on a smart contract seems to be the best solution in terms of simplicity and maintenance. We will probably add a signature to the data embedded in the datum to be able to authenticate them
+
+* We have reviewed and merged the issues (this closes the epic [Implement backward/forward compatible API messages #688](https://github.com/input-output-hk/mithril/issues/688)):
+  * [Implement the mechanism for snapshots list #698](https://github.com/input-output-hk/mithril/issues/698)
+  * [Implement the mechanism for certificate pending #696](https://github.com/input-output-hk/mithril/issues/696)
+  * [Update enforcement of API version with Semver #705](https://github.com/input-output-hk/mithril/issues/705)
+  * We have discussed about the proper way of handling the entities in the messages definition: we agreed that we will keep using entities in the messages and rely on their golden tests to detect problems when (if) we make changes to the entities used in the messages. This will simplify the maintenance and avoid code duplication
+
+* We have also started grooming the epic [Implement eras behavior switch #707](https://github.com/input-output-hk/mithril/issues/707). We will finish slicing the issues tomorrow and start working on their implementation
+
 ## 2023-01-20
 
 * We have discussed about the separation of the messages from the entities for sub fields of the message for issue [Implement backward/forward compatible API messages #688](https://github.com/input-output-hk/mithril/issues/688). We will probably have a fully separated approach: the messages will not make any reference to the entities in their definition. We will resume this work next week. Also we have noticed that the current implementation of API version enforcement is not compatible with the backward compatibility we are implementing: we have created a new issue [Update enforcement of API version with Semver #705](https://github.com/input-output-hk/mithril/issues/705) in order to refine the compatibility check with Semver
