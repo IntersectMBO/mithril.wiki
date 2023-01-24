@@ -28,6 +28,13 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-24
+
+* We have completed the grooming of the epic [Implement eras behavior switch #707](https://github.com/input-output-hk/mithril/issues/707) and created the following issues:
+  * [Implement an EraChecker that checks if an era is active #708](https://github.com/input-output-hk/mithril/issues/708): we have paired on this issue and a PR should be ready shortly
+  * [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709)
+  * [Implement an EraReader trait implementation with on chain transaction as source #710](https://github.com/input-output-hk/mithril/issues/710)
+
 ## 2023-01-23
 
 * We have reviewed the updated PoC for issue [PoC Read/Write transaction on chain (for version activation) #672](https://github.com/input-output-hk/mithril/issues/672). The second solution wich does not rely on a smart contract seems to be the best solution in terms of simplicity and maintenance. We will probably add a signature to the data embedded in the datum to be able to authenticate them
