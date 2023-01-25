@@ -28,6 +28,14 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-25
+
+* We have mainly paired on the [Implement an EraChecker that checks if an era is active #708](https://github.com/input-output-hk/mithril/issues/708). We have decided to re challenge the static implementation to make testing more straightforward. In the mean time we have also made an attempt at coding a breaking change that will probably happen when we add a new part in the message to sign (the Epoch in this illustrative example). We have used the `Either` implemented by the crate [`either`](https://crates.io/crates/either) to implement both behavior (`Left` is for new era, and `Right` is for legacy era). We have published the modification made to the `mithril-common` and `mithril-aggregator` creates on this branch [ensemble/708-create-era-checker-test-new-era](https://github.com/input-output-hk/mithril/tree/ensemble/708-create-era-checker-test-new-era). We will keep publishing on this branch the `mithril-signer` adaptation and we will use this example as a real test case for the overall implementation of the era. Also it gives us some track record and experience on how to handle breaking changes and what type of modification we should not do (e.g. modifying the entities stored in a non backward compatible fashion so that it could crash the nodes at era transition)
+
+* We have also create the pre-release of the new `2304` distribution that is available at [`2304.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2304.0-prerelease). It is being qualified and should be ready to be released by end of week.
+
+* A problem has been identified on the API version enforcement that should be fixed by this PR [Fix API version sent in wrong header #712](https://github.com/input-output-hk/mithril/pull/712)
+
 ## 2023-01-24
 
 * We have completed the grooming of the epic [Implement eras behavior switch #707](https://github.com/input-output-hk/mithril/issues/707) and created the following issues:
