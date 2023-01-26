@@ -38,6 +38,15 @@ try to fix all links in the wiki at least
   1. Conclusion/Next steps
   1. QA
 
+* Showcase of the backward compatibility of messages
+![01-demo-backward-compatibility](https://user-images.githubusercontent.com/5566665/214863999-de07242a-a2e8-4f41-822d-f4bcc7e64f1b.jpg)
+
+* Showcase of the API version enforcement
+![02-demo-api-version-enforcement](https://user-images.githubusercontent.com/5566665/214864315-0ab33201-2c43-4ad8-aaba-753c748337d7.jpg)
+
+* Presentation of the PoC for era activation with on chain transaction
+![03-demo-era-activation-on-chain](https://user-images.githubusercontent.com/5566665/214864375-17a5295d-73ef-4eac-ab50-33a81d070c39.jpg)
+
 * Showcase path for backward compatibility and version enforcement:
 ```
 # Demo: Backward compatibility and API version enforcement
