@@ -28,6 +28,16 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-26
+
+* We have prepared the demo path of this iteration:
+  1. Introduction
+  1. Showcase of the backward compatibility of messages
+  1. Showcase of the API version enforcement
+  1. Presentation of the Era activation with on chain transaction
+  1. Conclusion/Next steps
+  1. QA
+
 ## 2023-01-25
 
 * We have mainly paired on the issue [Implement an EraChecker that checks if an era is active #708](https://github.com/input-output-hk/mithril/issues/708). We have decided to re challenge the static implementation to make testing more straightforward. In the mean time we have also made an attempt at coding a breaking change that will probably happen when we add a new part in the message to sign (the Epoch in this illustrative example). We have used the `Either` pattern implemented by the crate [`either`](https://crates.io/crates/either) to implement both behavior (`Left` is for new era, and `Right` is for legacy era). We have published the modification made to the `mithril-common` and `mithril-aggregator` crates on this branch [ensemble/708-create-era-checker-test-new-era](https://github.com/input-output-hk/mithril/tree/ensemble/708-create-era-checker-test-new-era). We will keep publishing on this branch the `mithril-signer` adaptation and we will use this example as a real test case for the overall implementation of the era. Also it gives us some track record and experience on how to handle breaking changes and what type of modification we should not do (e.g. modifying the entities stored in a non backward compatible fashion so that it could crash the nodes at era transition)
