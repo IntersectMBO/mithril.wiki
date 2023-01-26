@@ -34,7 +34,7 @@ try to fix all links in the wiki at least
   1. Introduction
   1. Showcase of the backward compatibility of messages
   1. Showcase of the API version enforcement
-  1. Presentation of the Era activation with on chain transaction
+  1. Presentation of the PoC for era activation with on chain transaction
   1. Conclusion/Next steps
   1. QA
 
