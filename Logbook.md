@@ -30,6 +30,8 @@ try to fix all links in the wiki at least
 
 ## 2023-01-26
 
+* There seem to be a problem with the new [`2304.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2304.0-prerelease): Many signers are receiving a `ProtocolInitializerNotRegistered(CoreRegister(UnregisteredInitializer))` error when they are trying to sign. This means that the verification key they are using is not the on that was registered `2` epochs ago (i.e. before activation of the new release). The signer node we are maintaining does not have the problem, and the certificate chain is regularly appended at the moment. However, if we had used the full security parameters there would not have been enough signers to create new multi-signatures and the chain would have been broken. We have not seen such a problem on the `testing-preview` network. We will keep investigating and probably post-pone the release of the distribution until we understand the source of the problem
+
 * We have prepared the demo path of this iteration:
   1. Introduction
   1. Showcase of the backward compatibility of messages
