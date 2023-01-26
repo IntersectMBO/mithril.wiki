@@ -38,6 +38,122 @@ try to fix all links in the wiki at least
   1. Conclusion/Next steps
   1. QA
 
+* Showcase path for backward compatibility and version enforcement:
+```
+# Demo: Backward compatibility and API version enforcement
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Build docker images
+cd mithril/
+
+### Build docker images 0.1.1
+git switch api_0.1.1
+rm -f mithril-aggregator/mithril-aggregator && rm -f mithril-signer/mithril-signer && rm -f mithril-client/mithril-client
+make build && cp target/release/mithril-aggregator mithril-aggregator/mithril-aggregator && cp target/release/mithril-signer mithril-signer/mithril-signer && cp target/release/mithril-client mithril-client/mithril-client
+docker image rm mithril/mithril-signer-0.1.1 mithril/mithril-client-0.1.1 mithril/mithril-aggregator-0.1.1 --force
+docker build -t mithril/mithril-aggregator-0.1.1 -f mithril-aggregator/Dockerfile.ci .
+docker build -t mithril/mithril-signer-0.1.1 -f mithril-signer/Dockerfile.ci .
+docker build -t mithril/mithril-client-0.1.1 -f mithril-client/Dockerfile.ci .
+
+### Build docker images 0.1.2
+git switch api_0.1.2
+git rebase api_0.1.1
+rm -f mithril-aggregator/mithril-aggregator && rm -f mithril-signer/mithril-signer && rm -f mithril-client/mithril-client
+make build && cp target/release/mithril-aggregator mithril-aggregator/mithril-aggregator && cp target/release/mithril-signer mithril-signer/mithril-signer && cp target/release/mithril-client mithril-client/mithril-client
+docker image rm mithril/mithril-signer-0.1.2 mithril/mithril-client-0.1.2 mithril/mithril-aggregator-0.1.2 --force
+docker build -t mithril/mithril-aggregator-0.1.2 -f mithril-aggregator/Dockerfile.ci .
+docker build -t mithril/mithril-signer-0.1.2 -f mithril-signer/Dockerfile.ci .
+docker build -t mithril/mithril-client-0.1.2 -f mithril-client/Dockerfile.ci .
+
+### Build docker images 0.2.0
+git switch api_0.2.0
+git rebase api_0.1.2
+rm -f mithril-aggregator/mithril-aggregator && rm -f mithril-signer/mithril-signer && rm -f mithril-client/mithril-client
+make build && cp target/release/mithril-aggregator mithril-aggregator/mithril-aggregator && cp target/release/mithril-signer mithril-signer/mithril-signer && cp target/release/mithril-client mithril-client/mithril-client
+docker image rm mithril/mithril-signer-0.2.0 mithril/mithril-client-0.2.0 mithril/mithril-aggregator-0.2.0 --force
+docker build -t mithril/mithril-aggregator-0.2.0 -f mithril-aggregator/Dockerfile.ci .
+docker build -t mithril/mithril-signer-0.2.0 -f mithril-signer/Dockerfile.ci .
+docker build -t mithril/mithril-client-0.2.0 -f mithril-client/Dockerfile.ci .
+
+---
+
+# Demo: Run demo 
+
+## Reset demo if needed
+docker stop $(docker ps -a -q)
+rm -rf artifacts/node-bft1/mithril/aggregator
+rm -rf artifacts/node-pool1/mithril/signer
+rm -rf artifacts/node-pool2/mithril/signer
+
+## Start Cardano network
+cd ../devnet-demo
+./devnet-stop.sh && NODES=cardano EPOCH_LENGTH=60 ./devnet-run.sh
+watch -c "NODES=cardano ./devnet-query.sh"
+watch -c "docker ps --format '{{.Names}} - {{.Status}}' | sort"
+
+
+## Create functions
+function container_up {
+  API_VERSION=$1 docker-compose -f docker-compose-demo.yaml --profile $2 up --remove-orphans --force-recreate -d --no-build
+}
+
+function container_down {
+  docker stop $2-$1
+}
+
+function container_run {
+  API_VERSION=$1 docker-compose -f docker-compose-demo.yaml run $2 $3 $4
+}
+
+function container_exec {
+  docker exec -it $2-$1 $3 $4
+}
+
+function container_logs {
+  docker logs -f $2-$1
+}
+
+## Backward compatibility
+
+### Start network with version 0.1.1
+container_up 0.1.1 mithril-aggregator
+container_up 0.1.1 mithril-signer-1
+container_up 0.1.1 mithril-signer-2
+container_run 0.1.1 mithril-aggregator-genesis
+container_logs 0.1.1 mithril-signer-1 2>/dev/null | grep "register_signer" | grep "new_field"
+container_logs 0.1.1 mithril-signer-2 2>/dev/null | grep "register_signer" | grep "new_field"
+container_logs 0.1.1 mithril-aggregator 2>/dev/null | grep "register_signer" | grep "new_field"
+container_run 0.1.1 mithril-client list
+
+### Update network partially with version 0.1.2
+container_up 0.1.2 mithril-aggregator
+container_up 0.1.2 mithril-signer-1
+container_logs 0.1.2 mithril-signer-1 2>/dev/null | grep "register_signer" | grep "new_field"
+container_logs 0.1.1 mithril-signer-2 2>/dev/null | grep "register_signer" | grep "new_field"
+container_logs 0.1.2 mithril-aggregator 2>/dev/null | grep "register_signer" | grep "new_field"
+container_run 0.1.1 mithril-client list
+container_run 0.1.2 mithril-client list
+
+## API version enforcement
+
+### Update network fully with version 0.2.0
+container_up 0.2.0 mithril-aggregator
+container_up 0.2.0 mithril-signer-1
+container_up 0.2.0 mithril-signer-2
+container_run 0.1.1 mithril-client list
+container_run 0.1.2 mithril-client list
+container_run 0.2.0 mithril-client list
+
+```
+
 ## 2023-01-25
 
 * We have mainly paired on the issue [Implement an EraChecker that checks if an era is active #708](https://github.com/input-output-hk/mithril/issues/708). We have decided to re challenge the static implementation to make testing more straightforward. In the mean time we have also made an attempt at coding a breaking change that will probably happen when we add a new part in the message to sign (the Epoch in this illustrative example). We have used the `Either` pattern implemented by the crate [`either`](https://crates.io/crates/either) to implement both behavior (`Left` is for new era, and `Right` is for legacy era). We have published the modification made to the `mithril-common` and `mithril-aggregator` crates on this branch [ensemble/708-create-era-checker-test-new-era](https://github.com/input-output-hk/mithril/tree/ensemble/708-create-era-checker-test-new-era). We will keep publishing on this branch the `mithril-signer` adaptation and we will use this example as a real test case for the overall implementation of the era. Also it gives us some track record and experience on how to handle breaking changes and what type of modification we should not do (e.g. modifying the entities stored in a non backward compatible fashion so that it could crash the nodes at era transition)
