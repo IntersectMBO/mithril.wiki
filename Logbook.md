@@ -28,6 +28,13 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-27
+
+* We have mainly worked on the problem with almost all signer nodes not able to sign on the `pre-release-preview` network after updating to the [`2304.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2304.0-prerelease) distribution:
+  * After investigation, we may have found the origin of the problem which is described in this issue [Signers are unable to sign with 2304.0-prerelease #716](https://github.com/input-output-hk/mithril/issues/716)
+  * A PR with the proposed fix has been created and will be reviewed and merged early next week: [Fix signer unable to sign with 2304.0 prerelease #717](https://github.com/input-output-hk/mithril/pull/717)
+  * We will postpone the release of the `2304` distribution until the problem is solved
+
 ## 2023-01-26
 
 * There seems to be a problem with the new [`2304.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2304.0-prerelease): Many signers are receiving a `ProtocolInitializerNotRegistered(CoreRegister(UnregisteredInitializer))` error when they are trying to sign. This means that the verification key they are using is not the one that was registered `2` epochs ago (i.e. before activation of the new release). The signer node we are maintaining does not have the problem, and the certificate chain is regularly appended at the moment. However, if we had used the full security parameters there would not have been enough signers to create new multi-signatures and the chain would have been broken. We have not seen such a problem on the `testing-preview` network. We will keep investigating the issue and probably postpone the release of the distribution until we understand the source of the problem
