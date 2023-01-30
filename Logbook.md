@@ -28,6 +28,26 @@ try to fix all links in the wiki at least
 
 # January 2023
 
+## 2023-01-30
+
+* We have reviewed and merged a fix for the [Signers are unable to sign with 2304.0-prerelease #716](https://github.com/input-output-hk/mithril/issues/716): a new pre-release version of the distribution has been created [`2304.1-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2304.1-prerelease). We need to wait a `2` epochs delay before we can confirm that the fix worked as expected, and we will release the distribution then
+
+* We have also reviewed and merged the following PRs:
+  * [Fix API version sent in wrong header #712](https://github.com/input-output-hk/mithril/pull/712)
+  * [Fix clippy warnings from Rust 1.67.0 #714](https://github.com/input-output-hk/mithril/pull/714)
+  * [Update dependencies #715](https://github.com/input-output-hk/mithril/pull/715)
+
+* Also, we have worked on the Era mechanism:
+  * We have paired, reviewed and will merge shortly the issue [Implement an EraChecker that checks if an era is active #708](https://github.com/input-output-hk/mithril/issues/708)
+  * We have started grooming the epic [Implement signer versions deployment monitoring #718](https://github.com/input-output-hk/mithril/issues/718) which relates to monitoring the stake share adoption rate of an era compatible version of the signer nodes
+
+* Finally, we had a team session during which we addressed the following topics:
+  * Need for signing the era activation marker stored in an on chain transaction, so that we can filter it out of the utxos of an address
+  * We will probably use a new secret/verification keypair with the same format as the Genesis keypair
+  * In the long run, it would be nice to add a multi signature for this transaction ( same as hard fork in Cardano node)
+  * We have noticed that the deployment model is not completely defined and that some SPOs are running their test signer nodes on the relay nodes (probably copying their KES keys on the relay node). The next sprint review will be a good time to talk about this topic with the SPOs
+  * We have also talked about the possibility of relying on a different decentralized network than the Cardano node network layer
+
 ## 2023-01-27
 
 * We have mainly worked on the problem with almost all signer nodes not able to sign on the `pre-release-preview` network after updating to the [`2304.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2304.0-prerelease) distribution:
