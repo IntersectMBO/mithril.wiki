@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [February 2023](#february-2023)
 * [January 2023](#january-2023)
 * [December 2022](#december-2022)
 * [November 2022](#november-2022)
@@ -26,7 +27,17 @@ try to fix all links in the wiki at least
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
+# February 2023
+
 # January 2023
+
+## 2023-01-31
+
+* We have followed up with the issue [Signers are unable to sign with 2304.0-prerelease #716](https://github.com/input-output-hk/mithril/issues/716):
+  * We have seen in the aggregator logs that the expected behavior is occurring: no more signer is able to register with an epoch discrepancy during the update of the stake distribution
+  * Some SPOs have updated their node yesterday and should therefore be able to sign as early as tomorrow. Others should be able to sign back on the day after tomorrow
+
+* We have mainly focused our efforts in pairing on the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709): we have created a draft PR [add era reader #720](https://github.com/input-output-hk/mithril/pull/720) that should be merged shortly
 
 ## 2023-01-30
 
