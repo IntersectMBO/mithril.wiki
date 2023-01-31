@@ -37,7 +37,9 @@ try to fix all links in the wiki at least
   * We have seen in the aggregator logs that the expected behavior is occurring: no more signer is able to register with an epoch discrepancy during the update of the stake distribution
   * Some SPOs have updated their node yesterday and should therefore be able to sign as early as tomorrow. Others should be able to sign back on the day after tomorrow
 
-* We have mainly focused our efforts in pairing on the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709): we have created a draft PR [add era reader #720](https://github.com/input-output-hk/mithril/pull/720) that should be merged shortly
+* We have mainly focused our efforts in pairing on the epic [Implement eras behavior switch #707](https://github.com/input-output-hk/mithril/issues/707):
+  * [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709): we have created a draft PR [add era reader #720](https://github.com/input-output-hk/mithril/pull/720) that should be merged shortly
+  * [Implement an EraReader adapter with on chain transaction as source #710](https://github.com/input-output-hk/mithril/issues/710): we have created a draft PR [Implement Era Reader on chain adapter #721](https://github.com/input-output-hk/mithril/pull/721)
 
 ## 2023-01-30
 
