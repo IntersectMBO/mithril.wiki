@@ -35,7 +35,7 @@ try to fix all links in the wiki at least
 
 * We have paired on defining the new relational design of the stores of issue [Define relational design of stores #476](https://github.com/input-output-hk/mithril/issues/476). This is a work in progress and we will produce a database schema as an outcome of our work
 
-* Finally, we have paired on the implementation of the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709)
+* Finally, we have continued pairing on the implementation of the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709) with implementing the dummy and bootstrap adapters and wiring the era reader in the dependencies of the signer and aggregator nodes
 
 # January 2023
 
