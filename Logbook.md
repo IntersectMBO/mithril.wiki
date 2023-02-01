@@ -29,6 +29,14 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-01
+
+* The fix published with the `2304.1-prerelease` distribution has fixed the problem on the `pre-release-preview` network and signer are able to sign back. We have thus released the [`2304.1`](https://github.com/input-output-hk/mithril/releases/tag/2304.1) distribution :tada:. We will keep closely monitoring the `pre-release-preview` and `release-preprod` networks in the following days
+
+* We have paired on defining the new relational design of the stores of issue [Define relational design of stores #476](https://github.com/input-output-hk/mithril/issues/476). This is a work in progress and we will produce a database schema as an outcome of our work
+
+* Finally, we have paired on the implementation of the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709)
+
 # January 2023
 
 ## 2023-01-31
