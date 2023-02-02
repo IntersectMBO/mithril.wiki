@@ -29,6 +29,16 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-02
+
+* We have mainly paired on the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709) that should be completed and merged shortly
+
+* We have also discussed about some edge cases that we have identified concerning seamless updates:
+  * When releasing a new era switch enabled version, we will need to do a hot switch of the API version as well. This is something that is not currently supported. We have created an issue to address this problem: [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727)
+  * When the underlying Cardano cli used by the signer and aggregator nodes is changing its interface, we will need to be able to handle both versions in a soft update (with a switch based on the cardano cli version)
+
+* Finally, we have worked on the issue [Upgrade Cardano node to 1.35.5 #725](https://github.com/input-output-hk/mithril/issues/725) and created a PR that should be merged shortly. It also fixes few bugs related to building develoepr Docker images and timeout management when running the `devnet`
+
 ## 2023-02-01
 
 * The fix published with the `2304.1-prerelease` distribution has fixed the problem on the `pre-release-preview` network and signer are able to sign back. We have thus released the [`2304.1`](https://github.com/input-output-hk/mithril/releases/tag/2304.1) distribution :tada:. We will keep closely monitoring the `pre-release-preview` and `release-preprod` networks in the following days
