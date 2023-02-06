@@ -29,6 +29,27 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-06
+
+* We have paired on the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709) and added the documentation on the updates done on the state machine of the signer. The PR is ready to merge, whcih should be done tomorrow :muscle: 
+
+* We have merged the following PRs:
+  * [Add security policy #728](https://github.com/input-output-hk/mithril/pull/728)
+  * [Update Cardano node to 1.35.5 #726](https://github.com/input-output-hk/mithril/pull/726)
+
+* We also have created the following issues:
+  * [Signer can't sign on testing-preview network #730](https://github.com/input-output-hk/mithril/issues/730): a bug that prevents some signer to sign on the `testing-preview` network with a `ProtocolInitializerNotRegistered(CoreRegister(UnregisteredInitializer))` error. This error created a gap in the certificate chain of the `testing-preview` network which has been re-genesis. We will closely monitor the problem and see if it is reproduced in the following days. Also, we may post-pone the distribution that we have scheduled to prepare this week if we are not able to fix the problem
+  * [Add a new SPO on testing-preview network #729](https://github.com/input-output-hk/mithril/issues/729): this will add a third SPO on the `testing-preview` network which will help debugging and reduce the need for re-genesis
+
+* Finally, we have discussed about the following subjects during our team session:
+  * UtxoHD compatibility with Mithril: at first sight, it appears that it is not a problem for Mithril: we currently don't sign the ledger state that is not deterministically produced on the cardano nodes. However, we will review the specs and dive deeper in order to validate that this doesn't break anything on the snapshot creation/restoration process
+  * Possibilities to create a decentralized setup of the Mithril network:
+    * We just have the constraint that the solution can easily be switched to another with an adapter mechanism for example
+    * Use of [`libp2p`](https://github.com/libp2p/rust-libp2p) Rust implementation to create a peer to peer network (between Mithril signer relays and/or aggregators) that would implement the [`pub/sub gossip`](https://docs.libp2p.io/concepts/pubsub/overview/) protocol. We could also use the [`Kademlia`](https://en.wikipedia.org/wiki/Kademlia) implementation to provide peer to peer discovery of the nodes (this would help to bootstrap an aggregator with data from another aggregator)
+    * Draft an implementation on the Cardano node with mini protocols
+    * Use of IPFS only (if that alleviates the need to maintain a peer to peer network?)
+    * Use a tool like [`wireguard`](https://www.wireguard.com/) to connect the nodes
+
 ## 2023-02-02
 
 * We have mainly paired on the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709) that should be completed and merged shortly
