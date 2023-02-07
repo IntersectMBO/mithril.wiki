@@ -29,9 +29,24 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-07
+
+* We have kept monitoring the issue [Signer can't sign on testing-preview network #730](https://github.com/input-output-hk/mithril/issues/730): the re-genesis of the `testing-preview` worked as expected and new certificates are being produced on `testing-preview` (with the signer that did not had signing troubles). We will see tomorrow if the other signer is back in the signatures. We have not identified yet the source of the problem and we keep investigating
+
+* We have paired on the issue [Define relational design of stores #476](https://github.com/input-output-hk/mithril/issues/476) and we have achieved a first version of the aggregator store relational design:
+
+![Mithril](https://user-images.githubusercontent.com/5566665/217315924-c025b407-e07f-4225-bce7-c95128214a95.jpg)
+
+* We have reviewed the PR [Implement Era Reader on chain adapter #721](https://github.com/input-output-hk/mithril/pull/721) which should be completed and merged tomorrow
+
+* We have merged the following PRs:
+  * [add era reader #720](https://github.com/input-output-hk/mithril/pull/720) which closes the issue mithril #709
+[Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709)
+  * [Add new signer in 'testing-preview' #731](https://github.com/input-output-hk/mithril/pull/731) which closes the issue [Add a new SPO on testing-preview network #729](https://github.com/input-output-hk/mithril/issues/729)
+
 ## 2023-02-06
 
-* We have paired on the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709) and added the documentation on the updates done on the state machine of the signer. The PR is ready to merge, whcih should be done tomorrow :muscle: 
+* We have paired on the issue [Implement an EraReader trait that gathers era activation data #709](https://github.com/input-output-hk/mithril/issues/709) and added the documentation on the updates done on the state machine of the signer. The PR is ready to merge, which should be done tomorrow :muscle: 
 
 * We have merged the following PRs:
   * [Add security policy #728](https://github.com/input-output-hk/mithril/pull/728)
