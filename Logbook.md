@@ -29,6 +29,16 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-08
+
+* We have paired on these subjects:
+  * [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727): this is a little bit more tricky than what we expected. This raises some questions for which we need to find answers. We will keep working on this issue in the following days
+  * [Define relational design of stores #476](https://github.com/input-output-hk/mithril/issues/476): reviewed and closed
+  * [Implement an EraReader adapter with on chain transaction as source #710](https://github.com/input-output-hk/mithril/issues/710): reviewed and merged
+  * [Fix CI flakiness with ImmutableFileObserver(Missing) error #734](https://github.com/input-output-hk/mithril/issues/734): we created this issue as we have noticed high rate of error on the test end to end on the CI. We are working on a fix that will be merged shortly
+
+* Also, we have created a new pre-release for the next distribution [`2306.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2306.0-prerelease). We will test it with the SPOs registerd on our `pre-release-preview` network and we expect a release by end of week
+
 ## 2023-02-07
 
 * We have kept monitoring the issue [Signer can't sign on testing-preview network #730](https://github.com/input-output-hk/mithril/issues/730): the re-genesis of the `testing-preview` worked as expected and new certificates are being produced on `testing-preview` (with the signer that did not had signing troubles). We will see tomorrow if the other signer is back in the signatures. We have not identified yet the source of the problem and we keep investigating
