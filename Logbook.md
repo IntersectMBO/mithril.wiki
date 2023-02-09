@@ -29,6 +29,25 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-09
+
+* We have groomed the epic [Implement signer versions deployment monitoring #718](https://github.com/input-output-hk/mithril/issues/718) and created the following issues:
+  * [Add the signer node version in a header NODE_VERSION #737](https://github.com/input-output-hk/mithril/issues/737)
+  * [Implement an event producer/consumer via channel#738](https://github.com/input-output-hk/mithril/issues/738): we have started pairing on a draft implementation of this issue
+  * [Define the structure of an event #739](https://github.com/input-output-hk/mithril/issues/739)
+  * [Create events and send them on the channel on the producer side #741](https://github.com/input-output-hk/mithril/issues/741)
+  * [Create database and configuration to save the events on the consumer side #740](https://github.com/input-output-hk/mithril/issues/740)
+  * [Create a query to extract the node versions stakes distribution#743](https://github.com/input-output-hk/mithril/issues/743)
+
+* We have monitored the next distribution pre-release [`2306.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2306.0-prerelease): everything is working as expected. We have scheduled the release of the distribution tomorrow
+
+* We have also worked on some fixes/optimizations:
+  * [Fix CI flakiness with ImmutableFileObserver(Missing) error #733](https://github.com/input-output-hk/mithril/pull/733): fixed the flakiness of the CI and merged the PR 
+  * [display better errors #746](https://github.com/input-output-hk/mithril/pull/746): created a PR that enhances error messages displayed by signer and aggregator when they fail. It is ready to be merged
+  * [Enhance errors catching in end to end test #747](https://github.com/input-output-hk/mithril/pull/747): created a PR that uses the status code from shell commands and early stops the end to end tests when this happens. Should be merged tomorrow
+  * [Update dependencies #736](https://github.com/input-output-hk/mithril/pull/736): created a PR to include project dependencies updates and fixes. It will be merged once the new distribution is released
+  * [Update current documentation #735](https://github.com/input-output-hk/mithril/pull/735): created a PR to update `next` documentation to `current`. It will be merged once the new distribution is released
+
 ## 2023-02-08
 
 * We have paired on these subjects:
