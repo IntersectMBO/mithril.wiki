@@ -29,6 +29,20 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-10
+
+* We have released the new distribution [`2306.0`](https://github.com/input-output-hk/mithril/releases/tag/2306.0) which has been successfully deployed on the `release-preprod` network
+
+* We have merged the following PRs:
+  * [display better errors #746](https://github.com/input-output-hk/mithril/pull/746)
+  * [Update current documentation #735](https://github.com/input-output-hk/mithril/pull/735)
+  * [Update dependencies #736](https://github.com/input-output-hk/mithril/pull/736)
+  * [Enhance errors catching in end to end test #747](https://github.com/input-output-hk/mithril/pull/747)
+
+* The following PRs are ready to be reviewed:
+  * [Add always restart Cardano nodes in infra #748](https://github.com/input-output-hk/mithril/pull/748): this will avoid having a crashing cardano node not attempting to restart in one of our Mithril networks
+  * [Fix 'UnregisteredInitializer' error on signer #749](https://github.com/input-output-hk/mithril/pull/749): this PR fixes an error that occurs when a signer tries to sign and is not registered for the next epoch
+
 ## 2023-02-09
 
 * We have groomed the epic [Implement signer versions deployment monitoring #718](https://github.com/input-output-hk/mithril/issues/718) and created the following issues:
