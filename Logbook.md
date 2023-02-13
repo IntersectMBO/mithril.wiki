@@ -29,6 +29,26 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-13
+
+* We have paired on the issue [Define the structure of an event #739](https://github.com/input-output-hk/mithril/issues/739) and closed it. The outcome of the session is the following diagram that describes the design of the event store and of the events themselves:
+
+![Mithril](https://user-images.githubusercontent.com/5566665/218520299-b2339f13-1367-4015-9b36-264df7841976.jpg)
+
+* We have also paired on the issue [Implement an event producer/consumer via channel #738](https://github.com/input-output-hk/mithril/issues/738) to complete the first draft on which we worked last week, and to confirm that we could produce an event and receive it on a different thread
+
+* We have reviewed and merged the following PRs:
+  * [Fix 'UnregisteredInitializer' error on signer #749](https://github.com/input-output-hk/mithril/pull/749)
+  * [Add always restart Cardano nodes in infra #748](https://github.com/input-output-hk/mithril/pull/748)
+
+* During our team session, we have discussed about the following subjects:
+  * Strategy to migrate the store of the aggregator: it seems like a good idea to prepare and maintain a road book to keep track of best practices when administering an aggregator (such as not upgrading to close to era transition e.g.)
+  * Testing Mithril on the `mainnet`:
+    * We could prepare a build of the cardano-cli, host it somewhere, and use it to test the new stake distribution computation
+    * If we keep having `glibc` errors when building the cardano cli on the master branch, we will ask for support from the Cardano team
+    * We have validated that the solution we have designed to stress test the network by implementing a fake cardano cli that will avoid PoolId spoofing is a good option
+  * Displaying the SPO ticker on the explorer: we could do it by querying the API from `cexplorer` for example or retrieve it from the pool metadata when the signer registers (seems much more complicated)
+
 ## 2023-02-10
 
 * We have released the new distribution [`2306.0`](https://github.com/input-output-hk/mithril/releases/tag/2306.0) which has been successfully deployed on the `release-preprod` network
