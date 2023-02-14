@@ -31,9 +31,9 @@ try to fix all links in the wiki at least
 
 ## 2023-02-14
 
-* We have reviewed the current PRs:
+* We have worked on the following PRs:
   * For epic [Implement signer versions deployment monitoring #718](https://github.com/input-output-hk/mithril/issues/718): [[wip] first POC #750](https://github.com/input-output-hk/mithril/pull/750). We have paired on fixing a problem with building a thread safe code that uses a SQLite connection that needs to be read or write. We should merge this PR shortly
-  * For issue [Load era reader adapters from config in signer and aggregator #732](https://github.com/input-output-hk/mithril/issues/732). The PR is almost finished and should be merged tomorrow. We have added a default configuration for the era reader adapter so that we don't need to reconfigure the signer nodes until the era switch based on an on-chain transaction is completed. This PR also includes a modification of the CI so that it can handle multiple eras in the end to end test
+  * For issue [Load era reader adapters from config in signer and aggregator #732](https://github.com/input-output-hk/mithril/issues/732). The PR [Load era reader adapters from config #751](https://github.com/input-output-hk/mithril/pull/751) is almost finished and should be merged tomorrow. We have added a default configuration for the era reader adapter so that we don't need to reconfigure the signer nodes until the era switch based on an on-chain transaction is completed. This PR also includes a modification of the CI so that it can handle multiple eras in the end to end test
 
 ## 2023-02-13
 
