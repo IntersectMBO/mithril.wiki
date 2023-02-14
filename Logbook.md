@@ -29,6 +29,12 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-14
+
+* We have reviewed the current PRs:
+  * For epic [Implement signer versions deployment monitoring #718](https://github.com/input-output-hk/mithril/issues/718): [[wip] first POC #750](https://github.com/input-output-hk/mithril/pull/750). We have paired on fixing a problem with building a thread safe code that uses a SQLite connection that needs to be read or write. We should merge this PR shortly
+  * For issue [Load era reader adapters from config in signer and aggregator #732](https://github.com/input-output-hk/mithril/issues/732). The PR is almost finished and should be merged tomorrow. We have added a default configuration for the era reader adapter so that we don't need to reconfigure the signer nodes until the era switch based on an on-chain transaction is completed. This PR also includes a modification of the CI so that it can handle multiple eras in the end to end test
+
 ## 2023-02-13
 
 * We have paired on the issue [Define the structure of an event #739](https://github.com/input-output-hk/mithril/issues/739) and closed it. The outcome of the session is the following diagram that describes the design of the event store and of the events themselves:
