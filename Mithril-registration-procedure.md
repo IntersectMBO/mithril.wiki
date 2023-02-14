@@ -60,7 +60,7 @@ It is important to look a bit closer to what is the main technical difficulties 
 
 Or in other words, signers need to send a registration request at each Mithril epoch, and a PoP needs to be verified at each epoch. This turns out to be very expensive. A back-of-the-envelop calculation gives us that we will be expecting registration of around 2K people. If we assume blocks every 20s, block execution budget of 50ms, and 1ms verification time of PoP, we need 40 full blocks. Or, in other words, we need 8 minutes of Cardano to run the registration (assuming full usage of main-net exclusively for mithril…). This is clearly not viable. To overcome this, we are exploring the following solution: 
 
-* Not verifying PoP on-chain, and delegate that verification to individual signers when they are creating the `AVK`
+* Not verifying PoP on-chain, and delegate that verification to individual signers when they are creating the `AVK`. This would considerably reduce the cost of the transaction, as the script does not need to do anything, and we only use the ledger as a storage service rather than computation. The latter is offloaded to the mithril participants.
 
 ### Discarding KES
 Another option was to use KES, so that registration needs to be performed only once. The downside of this is twofold:
