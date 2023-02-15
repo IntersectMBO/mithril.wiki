@@ -29,6 +29,14 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-15
+
+* We have merged the following PRs:
+  * [Load era reader adapters from config #751](https://github.com/input-output-hk/mithril/pull/751) which closes issue [Load era reader adapters from config in signer and aggregator #732](https://github.com/input-output-hk/mithril/issues/732)
+  * [create a producer/consumer event channel to monitor signers version #750](https://github.com/input-output-hk/mithril/pull/750) which closes the following issues: [Create events and send them on the channel on the producer side #741](https://github.com/input-output-hk/mithril/issues/741), [Implement an event producer/consumer via channel #738](https://github.com/input-output-hk/mithril/issues/738) and [Create database and configuration to save the events on the consumer side #740](https://github.com/input-output-hk/mithril/issues/740)
+
+* We have created the following issue [Update doc for Era Reader signer config #752](https://github.com/input-output-hk/mithril/issues/752) in order to update the documentation for the SPOs not too early
+
 ## 2023-02-14
 
 * We have worked on the following PRs:
