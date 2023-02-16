@@ -29,6 +29,16 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-16
+
+* We have discussed about:
+  * The event store and the fact that we need to add metadata along with the content of the event. We agreed that this will be done by the event creator that will take another parameter "headers" and that will wrap them with the actual content of the event
+  * The way to implement easily the `SupportedEra` enum with the iuse of macros. The first draft implementation custom made is a bit cumbersome so we have decided to use the macros from the [`strum`](https://crates.io/crates/strum) crate
+
+* We have worked on the following PRs:
+  * [send event message on signer registration #753](https://github.com/input-output-hk/mithril/pull/753): the PR has been reviewed and merged and closes the following issues [Create the signer registration event #742](https://github.com/input-output-hk/mithril/issues/742) and [Add the signer node version in a header NODE_VERSION #737](https://github.com/input-output-hk/mithril/issues/737)
+  * [Add era command in aggregator cli #756](https://github.com/input-output-hk/mithril/pull/756): the PR is in draft as it is not completed yet. It should be ready to merge shortly
+
 ## 2023-02-15
 
 * We have merged the following PRs:
