@@ -33,7 +33,7 @@ try to fix all links in the wiki at least
 
 * We have discussed about:
   * The event store and the fact that we need to add metadata along with the content of the event. We agreed that this will be done by the event creator that will take another parameter "headers" and that will wrap them with the actual content of the event
-  * The way to implement easily the `SupportedEra` enum with the iuse of macros. The first draft implementation custom made is a bit cumbersome so we have decided to use the macros from the [`strum`](https://crates.io/crates/strum) crate
+  * The way to implement easily the `SupportedEra` enum with the use of macros to avoid modification of the code at multiple places each time we add/remove an era. The first draft implementation custom made is a bit cumbersome so we have decided to use the macros from the [`strum`](https://crates.io/crates/strum) crate
 
 * We have worked on the following PRs:
   * [send event message on signer registration #753](https://github.com/input-output-hk/mithril/pull/753): the PR has been reviewed and merged and closes the following issues [Create the signer registration event #742](https://github.com/input-output-hk/mithril/issues/742) and [Add the signer node version in a header NODE_VERSION #737](https://github.com/input-output-hk/mithril/issues/737)
