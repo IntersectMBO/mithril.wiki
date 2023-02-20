@@ -29,6 +29,27 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-20
+
+* We have paired on:
+  * Fixing a bug with the events recorded and created the issue [Fix unsupported unixepoch() function #757](https://github.com/input-output-hk/mithril/issues/757). The fix has been merged in the PR [eplace unixepoch with strftime #758](https://github.com/input-output-hk/mithril/pull/758)
+  * The issue [Create a query to extract the node versions stakes distribution #743](https://github.com/input-output-hk/mithril/issues/743) which required to make some modifications on the event that is recorded at signer registration (to include the stake value as well). This issue should be finished shortly
+
+* We have also reviewed the PR [Add era command in aggregator cli #756](https://github.com/input-output-hk/mithril/pull/756). It should be merged tomorrow
+
+* During our technical team session, we have discussed about:
+  * Cardano-cli `1.36.0` and the issue about the computation of the total stakes:
+    * We are now able to build the node and cli from source. We will implement them in custom Docker images and star running a `mainnet` test Mithril network which will help us check if there are issue when we scale to compute large snasphots
+    * The problem with the stakes total is not critical for us as we don't rely on those fields to compute the total stakes
+  * Signing new types of data new feature:
+    * We will need to update slightly the structure of the certificate chain: there will probably be one certificate for the stake distribution (the first of an epoch, the only required for an epoch) and one certificate for each new message that has beensigned (that will have a specific type) linking to the first of the epoch. This will allow us to avoid breaking changes to introduce new types of data: certificates for these new types will be produced as soon as enough signer run the new version(and are bale to sign) so that a multi signature can be produced
+    * A good example to start working with is signing the Utxo set (which will help us design the interface needed to add a new type of data): we will work on this subject with the wallet team soon to get a better understanding of their needs. In the meantime, we know that we will have to retrieve the Utxo set from the Cardano node:
+      * First with the Cardano cli which is able to produce this set for small networks (e.g. `preview` and `preprod`)
+      * Than with a better suited way of retrieving it for the `mainnet`: we will investigate if it is possible to do it with some internal tools used for accessing the internal database of the Cardano node or with third party tools such as https://github.com/sierkov/daedalus-turbo
+  * Testing strategy:
+    * In to order to get an even better testing strategy, we will try to investigate the possibility of doing model based testing with Mithril protocol implementation
+    * This will help us test some edgy scenarios like network partition. We will see what can Rust bring to the table, probably with the crate [`madsim`](https://crates.io/crates/madsim). We will try to pair on these subjects during the next team sessions
+
 ## 2023-02-16
 
 * We have discussed about:
