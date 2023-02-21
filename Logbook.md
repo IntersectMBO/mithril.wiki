@@ -29,6 +29,15 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-21
+
+* We have worked on the following issues:
+  * [Implement Era cli command in aggregator #755](https://github.com/input-output-hk/mithril/issues/755): Reviewed and merged the PR [Add era command in aggregator cli #756](https://github.com/input-output-hk/mithril/pull/756). We now have the ability to retrieve the list of eras implemented in the nodes and to generateTxDatum that will be stored when submitting a transaction on-chain
+  * [Create a query to extract the node versions stakes distribution #743](https://github.com/input-output-hk/mithril/issues/743): Paired and merged the PR [monitor stake distribution Vs Signer version #759](https://github.com/input-output-hk/mithril/pull/759). This allows us to monitor the penetration of the signer node versions (with stakes shares by epoch for each version) and decide when we can switch eras
+  * [Make dynamic matrix in CI end to end #760](https://github.com/input-output-hk/mithril/issues/760): Created this reviewed that will be merged shortly. It allows us to compute dynamically the test lab matrix of cases depending on the available eras given by the era commands of the aggregator cli)
+
+* We have also met with the **Quviq** team to start elaborating with them a strategy to test the implementation of the Mithril protocol by our nodes (and eventually other implementations in the future) with [Model Based Testing](https://en.wikipedia.org/wiki/Model-based_testing). This will help us get a higher guarantee regarding the safety of the implementation that will keep evolving
+
 ## 2023-02-20
 
 * We have paired on:
