@@ -29,6 +29,16 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-22
+
+* We have reviewed and merged the PR [Add dynamic matrix in CI for end to end tests #761](https://github.com/input-output-hk/mithril/pull/761) that activates the dynamic runs of the end to end tests in the CI depending on the supported eras
+
+* We have noticed some problems with the monitoring on the `testing-preview` network:
+  * We created the bug issue [Fix SQLite query bug #762](https://github.com/input-output-hk/mithril/issues/762) that was patched with the PR [fix sqlite sprintf bug #763](https://github.com/input-output-hk/mithril/pull/763)
+  * We also noticed that the version of SQLite needed to be upgraded on the aggregator. We created the issue [Update SQLite version to 3.40 in aggregator infra#765](https://github.com/input-output-hk/mithril/issues/765) and the PR [Upgrade SQLite to 3.40 in aggregator infra #766](https://github.com/input-output-hk/mithril/pull/766). However, when we merged the PR and ran the terraform application the VM of the `testing-preview` network was recreated and failed to start. This incident resulted in a loss of some data (as we were able to recover from a snapshot taken automatically in the morning). We also achieved to restart the service on the network after some manual intervention. We have created an issue to make the infra more robust [Enhance Mithril infra #767](https://github.com/input-output-hk/mithril/issues/767). Given these circumstances, we have decided to postpone the release of a new distribution
+
+* Finally, we have also paired on preparing the demo for the review that will take place tomorrow and that will showcase the era switch mechanism that allows Mithril hard forks
+
 ## 2023-02-21
 
 * We have worked on the following issues:
