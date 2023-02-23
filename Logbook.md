@@ -208,6 +208,10 @@ container_logs distribution-2 mithril-signer-3 | grep "Current Era"
 
 ```
 
+* We have also:
+  * Paired and merged the PR [make signer warn when coming era is unsupported #768](https://github.com/input-output-hk/mithril/pull/768) that adds a missing warning message when a node is not supporting the upcoming era
+  * Discussed about the issue [Add a pruning mechanism for events #744](https://github.com/input-output-hk/mithril/issues/744) which we have decided to postpone as it is not mandatory at the moment as we are only expecting `<250K` events par year on the `mainnet` which is very low
+
 ## 2023-02-22
 
 * We have reviewed and merged the PR [Add dynamic matrix in CI for end to end tests #761](https://github.com/input-output-hk/mithril/pull/761) that activates the dynamic runs of the end to end tests in the CI depending on the supported eras
