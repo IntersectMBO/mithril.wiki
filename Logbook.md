@@ -208,9 +208,12 @@ container_logs distribution-2 mithril-signer-3 | grep "Current Era"
 
 ```
 
-* We have also:
-  * Paired and merged the PR [make signer warn when coming era is unsupported #768](https://github.com/input-output-hk/mithril/pull/768) that adds a missing warning message when a node is not supporting the upcoming era
+* We have also paired on the following subjects:
+  * Merged the PR [make signer warn when coming era is unsupported #768](https://github.com/input-output-hk/mithril/pull/768) that adds a missing warning message when a node is not supporting the upcoming era
   * Discussed about the issue [Add a pruning mechanism for events #744](https://github.com/input-output-hk/mithril/issues/744) which we have decided to postpone as it is not mandatory at the moment as we are only expecting `<250K` events par year on the `mainnet` which is very low
+  * Closed the epic [Implement signer versions deployment monitoring #718](https://github.com/input-output-hk/mithril/issues/718)
+
+* Finally, we have met with `Quvik` team in order to give them some explanation about the protocol and its current implementation so that they can evaluate what could be the scope of model based testing for Mithril 
 
 ## 2023-02-22
 
