@@ -29,6 +29,185 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-23
+
+* We have worked on the demo path for showcasing the era switch bahavior:
+
+![01-demo-path](https://user-images.githubusercontent.com/5566665/220923424-ae1b10c5-2355-49e6-83f9-d1b58abaf87b.jpg)
+
+```
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Build docker images
+cd mithril/
+
+### Build docker images distribution-1 (Thales era only)
+git switch distribution_1
+rm -f mithril-aggregator/mithril-aggregator && rm -f mithril-signer/mithril-signer && rm -f mithril-client/mithril-client
+make build && cp target/release/mithril-aggregator mithril-aggregator/mithril-aggregator && cp target/release/mithril-signer mithril-signer/mithril-signer && cp target/release/mithril-client mithril-client/mithril-client
+docker image rm mithril/mithril-signer-distribution-1 mithril/mithril-client-distribution-1 mithril/mithril-aggregator-distribution-1 --force
+docker build -t mithril/mithril-aggregator-distribution-1 -f mithril-aggregator/Dockerfile.ci .
+docker build -t mithril/mithril-signer-distribution-1 -f mithril-signer/Dockerfile.ci .
+docker build -t mithril/mithril-client-distribution-1 -f mithril-client/Dockerfile.ci .
+
+### Build docker images distribution-2 (Thales & Pythagoras eras)
+git switch distribution_2
+git rebase distribution_1
+rm -f mithril-aggregator/mithril-aggregator && rm -f mithril-signer/mithril-signer && rm -f mithril-client/mithril-client
+make build && cp target/release/mithril-aggregator mithril-aggregator/mithril-aggregator && cp target/release/mithril-signer mithril-signer/mithril-signer && cp target/release/mithril-client mithril-client/mithril-client
+docker image rm mithril/mithril-signer-distribution-2 mithril/mithril-client-distribution-2 mithril/mithril-aggregator-distribution-2 --force
+docker build -t mithril/mithril-aggregator-distribution-2 -f mithril-aggregator/Dockerfile.ci .
+docker build -t mithril/mithril-signer-distribution-2 -f mithril-signer/Dockerfile.ci .
+docker build -t mithril/mithril-client-distribution-2 -f mithril-client/Dockerfile.ci .
+
+### Build docker images distribution-3 (Pythagoras era only)
+git switch distribution_3
+git rebase distribution_2
+rm -f mithril-aggregator/mithril-aggregator && rm -f mithril-signer/mithril-signer && rm -f mithril-client/mithril-client
+make build && cp target/release/mithril-aggregator mithril-aggregator/mithril-aggregator && cp target/release/mithril-signer mithril-signer/mithril-signer && cp target/release/mithril-client mithril-client/mithril-client
+docker image rm mithril/mithril-signer-distribution-3 mithril/mithril-client-distribution-3 mithril/mithril-aggregator-distribution-3 --force
+docker build -t mithril/mithril-aggregator-distribution-3 -f mithril-aggregator/Dockerfile.ci .
+docker build -t mithril/mithril-signer-distribution-3 -f mithril-signer/Dockerfile.ci .
+docker build -t mithril/mithril-client-distribution-3 -f mithril-client/Dockerfile.ci .
+
+---
+
+# Demo: Run demo 
+cd ../devnet-demo
+
+## Create functions
+function stop_devnet {
+	./devnet-stop.sh
+	docker stop $(docker ps -a -q)
+	rm -rf artifacts/node-bft1/mithril/aggregator
+	rm -rf artifacts/node-pool1/mithril/signer
+	rm -rf artifacts/node-pool2/mithril/signer
+	rm -rf artifacts/node-pool3/mithril/signer
+}
+
+function start_devnet {
+  ./devnet-stop.sh && NODES=cardano EPOCH_LENGTH=60 NUM_POOL_NODES=3 ./devnet-run.sh
+}
+
+function monitor_devnet {
+  watch -c "NODES=cardano ./devnet-query.sh"
+}
+
+function epoch_devnet {
+	CARDANO_NODE_SOCKET_PATH=artifacts/node-bft1/ipc/node.sock ./artifacts/cardano-cli query tip --cardano-mode --testnet-magic 42 | jq '.epoch'
+}
+
+function containers_list {
+  watch -c "docker ps --format '{{.Names}} - {{.Status}}' | sort"
+}
+
+function container_up {
+  DISTRIBUTION_VERSION=$1 ERA_READER_ADAPTER_PARAMS=$(cat era-markers/config.json) docker-compose -f docker-compose-demo.yaml --profile $2 up --remove-orphans --force-recreate -d --no-build
+}
+
+function container_down {
+  docker stop $2-$1
+}
+
+function container_run {
+  DISTRIBUTION_VERSION=$1 ERA_READER_ADAPTER_PARAMS=$(cat era-markers/config.json) docker-compose -f docker-compose-demo.yaml run $2 $3 $4
+}
+
+function container_exec {
+  docker exec -it $2-$1 $3 $4
+}
+
+function container_logs {
+  docker logs -f $2-$1 2>/dev/null
+}
+
+function monitor_versions {
+  watch -c "./sqlite3 -table -batch artifacts/node-bft1/mithril/aggregator/stores/monitoring.sqlite3 < stake_signer_version.sql | head -n 50"
+}
+
+function era_activate_thales {
+	cat > era-markers/markers.json << EOF
+[
+	{"name": "thales", "epoch": 1}
+]
+EOF
+	cat era-markers/markers.json | jq .
+}
+
+function era_announce_pythagoras {
+	cat > era-markers/markers.json << EOF
+[
+	{"name": "thales", "epoch": 1},
+	{"name": "pythagoras", "epoch": null}
+]
+EOF
+	cat era-markers/markers.json | jq .
+}
+
+function era_activate_pythagoras {
+	EPOCH_ERA_SWITCH=$(( $(epoch_devnet) + 1))
+	cat > era-markers/markers.json << EOF
+[
+	{"name": "thales", "epoch": 1},
+	{"name": "pythagoras", "epoch": $EPOCH_ERA_SWITCH}
+]
+EOF
+	cat era-markers/markers.json | jq .
+}
+
+function era_remove_thales {
+	EPOCH_ERA_SWITCH=$(( $(epoch_devnet) - 1))
+	cat > era-markers/markers.json << EOF
+[
+	{"name": "pythagoras", "epoch": $EPOCH_ERA_SWITCH}
+]
+EOF
+	cat era-markers/markers.json | jq .
+}
+
+## Reset demo if needed
+stop_devnet
+
+## Start Cardano network
+start_devnet
+monitor_devnet
+containers_list
+
+## Start network with version distribution-1
+era_activate_thales
+container_up distribution-1 mithril-aggregator
+container_up distribution-1 mithril-signer-1
+container_up distribution-1 mithril-signer-2
+container_up distribution-1 mithril-signer-3
+container_run distribution-1 mithril-aggregator-genesis
+container_logs distribution-1 mithril-signer-1 | grep "Current Era"
+container_logs distribution-1 mithril-signer-2 | grep "Current Era"
+container_logs distribution-1 mithril-signer-3 | grep "Current Era"
+
+## Update network partially with version distribution-2
+container_up distribution-2 mithril-aggregator
+container_up distribution-2 mithril-signer-1
+era_announce_pythagoras
+container_logs distribution-1 mithril-signer-1 | grep "Upcoming Era"
+container_logs distribution-1 mithril-signer-2 | grep "Upcoming Era"
+container_logs distribution-1 mithril-signer-3 | grep "Upcoming Era"
+container_up distribution-2 mithril-signer-2
+container_logs distribution-2 mithril-signer-2 | grep "Upcoming Era"
+container_logs distribution-1 mithril-signer-3 | grep "Upcoming Era"
+era_activate_pythagoras
+container_logs distribution-2 mithril-signer-1 | grep "Current Era"
+container_logs distribution-2 mithril-signer-2 | grep "Current Era"
+container_logs distribution-1 mithril-signer-3 | grep "UnsupportedEraError"
+container_up distribution-2 mithril-signer-3
+container_logs distribution-2 mithril-signer-3 | grep "Current Era"
+
+```
+
 ## 2023-02-22
 
 * We have reviewed and merged the PR [Add dynamic matrix in CI for end to end tests #761](https://github.com/input-output-hk/mithril/pull/761) that activates the dynamic runs of the end to end tests in the CI depending on the supported eras
