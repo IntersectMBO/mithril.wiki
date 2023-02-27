@@ -29,9 +29,27 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-27
+
+* We have paired on the issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665) and a PR has been created 
+[handling errors better #776](https://github.com/input-output-hk/mithril/pull/776) that should be merged shortly
+
+* We have reviewed and merged the following PRs:
+  * [Fix client Docker image crash #770](https://github.com/input-output-hk/mithril/pull/770) which closes the bug [Docker image of client crashes #769](https://github.com/input-output-hk/mithril/issues/769)
+  * [Update dependencies #771](https://github.com/input-output-hk/mithril/pull/771) which fixes some security warnings
+
+* During our team session, we have discussed about:
+  * The issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665) and the best way to catch a failure from a tokio thread and abort all other threads with a `JoinSet`
+  * How we could compute deterministically the Utxo set:
+    * We will not be able to rely on the cardano CLI (as it gives real time results)
+    * We could use the `[kupo`](https://github.com/CardanoSolutions/kupo) chain indexer
+    * We could use the [`oura`](https://github.com/txpipe/oura) chain indexer or directly the [`pallas`](https://github.com/txpipe/pallas) library and its `chainsync` mini protocol implementation
+    * These solutions could work, but would require to store a lot of data and handle the chain rollbacks that happen quite often
+    * Another option is to use the immutable files to read directly the blocks from them and reconstruct the Utxo once the transaction are final (i.e. stored in an immutable). With this solution we would just need to read from the chunk files which format is available [here](https://input-output-hk.github.io/ouroboros-network/pdfs/report/report.pdf#section.8.2) and to use pallas capability to parse blocks from cbor
+
 ## 2023-02-23
 
-* We have worked on the demo path for showcasing the era switch bahavior:
+* We have worked on the demo path for showcasing the era switch behavior:
 
 ![01-demo-path](https://user-images.githubusercontent.com/5566665/220923424-ae1b10c5-2355-49e6-83f9-d1b58abaf87b.jpg)
 
