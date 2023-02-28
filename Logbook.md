@@ -29,6 +29,20 @@ try to fix all links in the wiki at least
 
 # February 2023
 
+## 2023-02-28
+
+* We have kept pairing on the issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665):
+  * We have managed to gracefully kill the aggregator when a critical error is encountered from the runtime
+  * We have kept working on bringing business errors instead of technical errors
+  * The current PR is [handling errors better #776](https://github.com/input-output-hk/mithril/pull/776) should be merged tomorrow
+
+* We have created the issue [Run a mainnet test Mithril network #777](https://github.com/input-output-hk/mithril/issues/777):
+  * A first PR has been created [Prepare run mainnet Mithril test network #778](https://github.com/input-output-hk/mithril/pull/778) that leverages the infrastructure and the CI to run custom versions of Mithril and Cardano on a network. It should be merged tomorrow
+  * A testing `mainnet` network is being synchronized
+  * The next step is to use the new command of the Cardano cli to compute the stake distribution all at once and try to produce the first test snpashots
+
+* Also, we have kept working on the issue [Deploy Era Behavior Switch #752](https://github.com/input-output-hk/mithril/issues/752) by creating all the cryptographic material needed for the deployment
+
 ## 2023-02-27
 
 * We have paired on the issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665) and a PR has been created 
