@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [March 2023](#march-2023)
 * [February 2023](#february-2023)
 * [January 2023](#january-2023)
 * [December 2022](#december-2022)
@@ -26,6 +27,33 @@ try to fix all links in the wiki at least
 * [April 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#april-2022)
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+
+# March 2023
+
+## 2023-03-01
+
+* We have worked on the following topics:
+  * Issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665): Separating the critical errors from th erecoverable ones and implement the same mechanism in the signer
+  * Reviewed and merged the PR [Prepare run mainnet Mithril test network #778](https://github.com/input-output-hk/mithril/pull/778). The workflow is not working yet and we are working on a fix
+  * Issue [Deploy Era Behavior Switch #752](https://github.com/input-output-hk/mithril/issues/752)
+
+* We have also started grooming the new feature "Signing generic data":
+  * Our strategy is to rollout the new aggregator stores with 3 phases:
+    1. Migrate/adapt `stake_pool`, `signer`, `epoch_settings` tables
+    1. Migrate/adapt `certificate`, `signed_entity` and `signed_entity_type`
+    1. Migrate/adapt `open_message`, `signer_registration`, `single_signature`
+  * This progressive rollout will attempt to have the minimum impact to the existing code at first:
+    * This will be a strong foundation on which we will build the new usecases
+    * At first, we will process open messages sequentially, but the system will be evolved to a parallel runtimes setup (one for each type of message)
+  * We will determine what interfaces need to be implemented when signing new types of data (like how to sign a message and from which beacon it can be computed deterministically). With this design, the mechanism of signing/verifying the message will not change with the type of message
+  * We will also determine what optional implementation needs to be done (e.g. adding routes to the aggregator for retrieving proofs, and new features to handle them in the client)
+  * The aggregator REST API will be also modified in order to host new types of data (e.g. list the certificates by type of data)
+  * The explorer will also need to be adjusted to handle this new REST API
+  * The certificate chain needs also to be slightly modified in order to handle these new types of data
+  * We will start with the following types of data:
+    * Sign the stake distribution once per epoch (as the first certificate of the epoch)
+    * Then, sign the immutable snapshots when new immutable files are produced
+  * We will keep working on this grooming tomorrow and we will then create the associated epics and issues
 
 # February 2023
 
