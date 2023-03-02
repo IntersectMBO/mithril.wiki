@@ -3,7 +3,7 @@ Today's meeting covered, partly, the topic of security equivalence of Cardano an
 * Mithril uses the same kind of assumptions as Cardano, but by no means gives the same guarantees as the latter. 
 * Cardano is OK with having a big series of adversarial blocks (it can recover), while in Mithril, a single adversarial block would completely destroy its security properties. 
 * If assumptions are true, this happens with very low probability, but it is important to distinguish this difference, Mithril cannot recover from an adversarial block. 
-* On way to look at it is that even adversarial blocks have constraints on main-net. An adversary cannot fake transactions that change the stake distribution. Contrarily, in mithril, an adversarial block can completely re-invent the stake distribution, given the adversary full control in the future. 
+* On way to look at it is that even adversarial blocks have constraints on main-net. An adversary cannot fake transactions that change the stake distribution. Contrarily, in mithril, an adversarial block can completely re-invent the stake distribution, giving the adversary full control in the future. 
 * Verifying a SNARK is stronger than having someone say they've verified a SNARK, regardless of how much we trust this 'someone'. 
 * One way to go would be to use SNARKs to prove the correct stake distribution transitions (rather than mithril certificate). This would guarantee that the stake distribution is bound by chain rules. However, this seems extremely complex, as we would need to prove validity of everything that changes the stake (including scripts). 
 
