@@ -30,10 +30,21 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-02
+
+* We have worked on the following issues:
+  * [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665): We have paired on fixing a bug that occurred when multiple tests are created in a integration test (because of a shared logger). The PR [handling errors better #776](https://github.com/input-output-hk/mithril/pull/776) is almost complete and should be merged shortly
+  * [Deploy Era Behavior Switch #752](https://github.com/input-output-hk/mithril/issues/752): We encountered a problem with the size of fields inside datum files which are limited to 128 bytes. The era markers that we originally prepared could not fit (as the signature is already 128 bytes long). We made a fix and stored the era markers in one byte field and the signature in another. It worked, but we will try to challenge the implementation shortly. Also the PR [Deploy era reader on chain #775](https://github.com/input-output-hk/mithril/pull/775) is under review and should be merged very shortly. Once this is the case, we will create a new distribution and we will coordinate ourselves with the SPOs to update their signer nodes configuration
+
+* We have also continued grooming the signing of generic data in Mithril networks. We have created the following epic issues:
+  * [Implement relational store in aggregator #779](https://github.com/input-output-hk/mithril/issues/779)
+  * [Design and implement generic actors #780](https://github.com/input-output-hk/mithril/issues/780)
+  * We will work on them sequentially and slice the first tickets out of them next week
+
 ## 2023-03-01
 
 * We have worked on the following topics:
-  * Issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665): Separating the critical errors from th erecoverable ones and implement the same mechanism in the signer
+  * Issue [Add context to errors #665](https://github.com/input-output-hk/mithril/issues/665): Separating the critical errors from th e recoverable ones and implement the same mechanism in the signer
   * Reviewed and merged the PR [Prepare run mainnet Mithril test network #778](https://github.com/input-output-hk/mithril/pull/778). The workflow is not working yet and we are working on a fix
   * Issue [Deploy Era Behavior Switch #752](https://github.com/input-output-hk/mithril/issues/752)
 
