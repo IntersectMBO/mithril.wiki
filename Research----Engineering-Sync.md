@@ -1,3 +1,25 @@
+# 2023-03-01
+Today's meeting covered, partly, the topic of security equivalence of Cardano and Mithril. Often times, we claim that having a Mithril certificate about a certain statement (e.g. there exists 10 valid signatures) gives the same guarantees as verifying that statement on-chain (verifying these 10 signatures in a script). However, that is not the case: 
+* Mithril uses the same kind of assumptions as Cardano, but by no means gives the same guarantees as the latter. 
+* Cardano is OK with having a big series of adversarial blocks (it can recover), while in Mithril, a single adversarial block would completely destroy its security properties. 
+* If assumptions are true, this happens with very low probability, but it is important to distinguish this difference, Mithril cannot recover from an adversarial block. 
+* On way to look at it is that even adversarial blocks have constraints on main-net. An adversary cannot fake transactions that change the stake distribution. Contrarily, in mithril, an adversarial block can completely re-invent the stake distribution, given the adversary full control in the future. 
+* Verifying a SNARK is stronger than having someone say they've verified a SNARK, regardless of how much we trust this 'someone'. 
+* One way to go would be to use SNARKs to prove the correct stake distribution transitions (rather than mithril certificate). This would guarantee that the stake distribution is bound by chain rules. However, this seems extremely complex, as we would need to prove validity of everything that changes the stake (including scripts). 
+
+Another topic of discussion was that of skipping certificates. How can we know that certificate at epoch N+1 was really skipped? How to avoid a committee from claiming that N+1 was skipped, when in reality it isn't. 
+* We could think of extra requirement such as proving that N+1 didn’t exist. However that seems quite hard to pull-off: proving that something does not exist. 
+* On of the possible solutions we are considering for rewards is to have a script paying them off. We could use this to see if rewards for N+1 were actually payed. 
+* Another option to protect an adversary from controlling N+2 on its own would be to bump the security parameteres. 
+
+We also discussed about a dynamic/static analysis of the adversary.
+* dynamic/static analysis. The adversary knows the keys of signers for a long period of time (15 days between registration and end of signing epoch). It might make sense to have a more concrete idea of how much we expect the adversary to be dynamic. This will have a follow up. 
+
+Finally, a comment by Pyrros regarding which type of curves we need and why: 
+* we don't need a full cycle, a 1-chain is fine, with the requirement being that the embedded curve needs to be pairing friendly (i.e we don't require that we can embed the outside curve into the inside one).
+The [pluto/eris](https://github.com/daira/pluto-eris) pair gives us a full cycle (with one of the two being pairing-friendly), but I don't know of anything that's cheaper.
+Having the cycle is nice wrt recursion. Alternatively, having pairings on both curves allows us to do e.g. a snark about e.g BLS
+
 # 2023-02-08
 The topic of discussion was incentives. What are the blockers, what is required from engineering and what from research.
 Needed from engineering/product:
