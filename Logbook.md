@@ -30,6 +30,13 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-03
+
+* We have mainly worked on the issue [Run a mainnet test Mithril network #777](https://github.com/input-output-hk/mithril/issues/777):
+  * Created a PR [Fix test Docker image workflow #781](https://github.com/input-output-hk/mithril/pull/781 that fixes the Docker test images workflow. It should be merged shortly and will allow us to build test Docker images that can be used without having to merge branches into main
+  * Created a PR [:fire: Test mainnet setup #782](https://github.com/input-output-hk/mithril/pull/782) that **must not be merged**. This PR includes a test implementation of the network that runs on the unreleased Cardano node/cli `1.36.0` and that makes use of the new `query stake-snapshot --all-stake-pools` command to compute efficiently the stake distribution. The artifacts built from this PR will be used to create test Docker images that will be ran on a test `mainnet` Mithril network
+  * Tested the new `query stake-snapshot --all-stake-pools` command on the Cardano `mainnet`: it took `1h05min` to compute the stake distribution instead of multiple days :tada: 
+
 ## 2023-03-02
 
 * We have worked on the following issues:
