@@ -30,6 +30,21 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-06
+
+* We have reviewed the following PRs:
+  * [Fix test Docker image workflow #781](https://github.com/input-output-hk/mithril/pull/781) that attempted to fix the test Docker images workflow. The PR was merged, but there were still some glitches that needed to be addressed. This is the case  in the PR [Fix test Docker image workflow #784](https://github.com/input-output-hk/mithril/pull/784)
+  * [Deploy era reader on chain #775](https://github.com/input-output-hk/mithril/pull/775) that deploys the first version of the era reader on chain has been merged
+  * [handling errors better #776](https://github.com/input-output-hk/mithril/pull/776) is approved and mwill be merged tomorrow
+  * [:fire: Test mainnet setup #782](https://github.com/input-output-hk/mithril/pull/782) was used to create artifacts used to build test Docker images that were used to compute the stake distribution of a test network running on the Cardano `mainnet`. The computation of the stake distribution took `~1h`. Some complimentary tests will be cnducted to validate that there is no blocking issue to move forward to `mainnet` deployment
+
+* During our team session, we have talked about the following topics:
+  * A possible new use case for Mithril could be to certify the stake distribution only (which could be helpful for side chains). This is perfectly possible and will be the case when the signing of generic data is implemented. We will need to add a new route that helps retrieve the full stake distribution and a client command to verify the associated certificates
+  * Some other teams also need to use a pub/sub mechanism in a peer to peer context, and as the Cardano network layer is probably not the best option, libp2p seems to be a good candidate. There are still question regarding the vulnerability to some attacks
+  * We have talked about the security audit for Mithril that should probbaly be done only on the cryptographic primitives. We expect a formal approval of this strategy soon
+  * In order to get ready for the release to the `mainnet`, we will prepare an `Operational Plan` for first release, +6 months and +1 year perspective. This will help us define the scope of the resources that we need to have allocated to the project from the release to the end of the ramp up phase
+  * Also, we have investigated the problem that was raised last week regarding the limits of the `bytes` fields size in the transaction datum. A possible long term fix is to implement an encoding in CBOR indefinite bytes (chunks of `64` bytes). We have created an issue for this subject [Enhance Datum generation for Era Markers #786](https://github.com/input-output-hk/mithril/issues/786)
+
 ## 2023-03-03
 
 * We have mainly worked on the issue [Run a mainnet test Mithril network #777](https://github.com/input-output-hk/mithril/issues/777):
