@@ -30,12 +30,21 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-07
+
+* We have worked on the following PRs:
+  * [handling errors better #776](https://github.com/input-output-hk/mithril/pull/776) has been reviewed and merged :tada: 
+  * [Fix test Docker image workflow #784](https://github.com/input-output-hk/mithril/pull/784) has been reviewed and merged
+  * [Fix Datum generation for era markers #788](https://github.com/input-output-hk/mithril/pull/788) which fixes the problem due to the limited size of the `bytes` fields in datum from issue [Enhance Datum generation for Era Markers#786](https://github.com/input-output-hk/mithril/issues/786). The unreleased version `1.36.0` of the Cardano cli does not raise this error with the same datum file that is rejected by `1.35.5`. The fix consists in chunking the `bytes` fields in `128` bytes chunks. This will allow to get full compatibility of the era reader on the Cardano chain. The PR should be merged shortly
+
+* We have also continued grooming the new `generic-data` feature. We have decided to implement the simplification of the multi signer in the epic [Implement relational store in aggregator #779](https://github.com/input-output-hk/mithril/issues/779). We have defined a methodology for implementing the migration/adaptation of the tables in the store of the aggregator. We have created the first issue of the epic [Migrate/adapt stake_pool tables #787](https://github.com/input-output-hk/mithril/issues/787) to validate the methodology. Once this is done, we will create the other issues
+
 ## 2023-03-06
 
 * We have reviewed the following PRs:
   * [Fix test Docker image workflow #781](https://github.com/input-output-hk/mithril/pull/781) that attempted to fix the test Docker images workflow. The PR was merged, but there were still some glitches that needed to be addressed. This is the case  in the PR [Fix test Docker image workflow #784](https://github.com/input-output-hk/mithril/pull/784)
   * [Deploy era reader on chain #775](https://github.com/input-output-hk/mithril/pull/775) that deploys the first version of the era reader on chain has been merged
-  * [handling errors better #776](https://github.com/input-output-hk/mithril/pull/776) is approved and mwill be merged tomorrow
+  * [handling errors better #776](https://github.com/input-output-hk/mithril/pull/776) is approved and will be merged tomorrow
   * [:fire: Test mainnet setup #782](https://github.com/input-output-hk/mithril/pull/782) was used to create artifacts used to build test Docker images that were used to compute the stake distribution of a test network running on the Cardano `mainnet`. The computation of the stake distribution took `~1h`. Some complimentary tests will be cnducted to validate that there is no blocking issue to move forward to `mainnet` deployment
 
 * During our team session, we have talked about the following topics:
