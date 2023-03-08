@@ -30,6 +30,14 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-08
+
+* Following the test that we operated on the unreleased cardano-cli `1.36.0` that does not have the `128` bytes size limitation for the `bytes` fields of datum submitted in a transaction, we have decided to implement a temporary mechanism that chunks automatically the `bytes` fields generated from the `era generate-tx-datum` command of the aggregator cli and to read all the `bytes` fields available in the datum from the Cardano chain era reader adapter. Once the new cardano-cli will be released, we will remove the chunking mechanism. However the full compatibility is guaranteed which is a mandatory requirement for rolling out the feature. Alos we have decided to keep the JSON serialization format instead of switching to CBOR. The PR [Fix Datum generation for era markers #788](https://github.com/input-output-hk/mithril/pull/788) has been reviewed and merged. It fixes the issue [Enhance Datum generation for Era Markers #786](https://github.com/input-output-hk/mithril/issues/786). The era markers have then been deployed to the era addresses of the `testing-preview`, `pre-release-preview` and `release-preprod` networks
+
+* A new distribution pre-release [`2310.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2310.0-prerelease) that activates the Era Switch to the networks. Also a dev blog post [Mithril Era Switch](https://mithril.network/doc/dev-blog/2023/03/02/era-switch-feature) has been released. We expect to release the dsitribution by end of week or early next week
+
+* Additionally, we have reviewed the PR in progress for migrating the stake distribution of the aggregator [add stake_pool provider #789](https://github.com/input-output-hk/mithril/pull/789) that should be merged shortly
+
 ## 2023-03-07
 
 * We have worked on the following PRs:
