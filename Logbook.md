@@ -30,6 +30,18 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-09
+
+* We have worked on the following issues:
+  * [Mithril client fails to restore snapshot. #791](https://github.com/input-output-hk/mithril/issues/791): the bug has been fixed with the merged PR [Fix Docker Client crash #792](https://github.com/input-output-hk/mithril/pull/792). We have updated the documentation to detail the usage of the Docker client image (available in the **next** version currently): [Mithril Client Node](https://mithril.network/doc/manual/developer-docs/nodes/mithril-client) developers doc
+  and [Bootstrap a Cardano Node](https://mithril.network/doc/manual/getting-started/bootstrap-cardano-node) user guide. Also a new issue [Add Docker image in Mithril Client multi-platform test #794](https://github.com/input-output-hk/mithril/issues/794) has been created in order to prevent this problem from occurring again
+  * [Migrate/adapt stake_pool tables #787](https://github.com/input-output-hk/mithril/issues/787): We reviewed and discussed about the PR [add stake_pool provider #789](https://github.com/input-output-hk/mithril/pull/789)
+  * Created the PR [Fix clippy warnings from Rust 1.68.0 #795](https://github.com/input-output-hk/mithril/pull/795) that should be merged shortly
+  * Created the PR [Update dependencies #796](https://github.com/input-output-hk/mithril/pull/796)
+  * [Run a mainnet test Mithril network#777](https://github.com/input-output-hk/mithril/issues/777): we found that there is a problem with the fact that the stake distribution gets recomputed many times on the aggregator when the certificate chain is not (yet) valid. This make the signer registration closed most of the time: the result is that the signer never succeeds in getting registered and the network is stuck. We will work on a fix shortly
+
+* The distribution pre-release `2310.0-prerelease` is working as expected on the `pre-release-network`. We will proceed to the release of the `2310.0` release tomorrow
+
 ## 2023-03-08
 
 * Following the test that we operated on the unreleased cardano-cli `1.36.0` that does not have the `128` bytes size limitation for the `bytes` fields of datum submitted in a transaction, we have decided to implement a temporary mechanism that chunks automatically the `bytes` fields generated from the `era generate-tx-datum` command of the aggregator cli and to read all the `bytes` fields available in the datum from the Cardano chain era reader adapter. Once the new cardano-cli will be released, we will remove the chunking mechanism. However the full compatibility is guaranteed which is a mandatory requirement for rolling out the feature. Alos we have decided to keep the JSON serialization format instead of switching to CBOR. The PR [Fix Datum generation for era markers #788](https://github.com/input-output-hk/mithril/pull/788) has been reviewed and merged. It fixes the issue [Enhance Datum generation for Era Markers #786](https://github.com/input-output-hk/mithril/issues/786). The era markers have then been deployed to the era addresses of the `testing-preview`, `pre-release-preview` and `release-preprod` networks
