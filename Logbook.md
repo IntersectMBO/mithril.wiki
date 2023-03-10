@@ -30,6 +30,21 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-10
+
+* The new distribution [`2310.0`](https://github.com/input-output-hk/mithril/releases/tag/2310.0) has been released :tada: 
+
+* We have merged the following PRs:
+  * [Fix clippy warnings from Rust 1.68.0 #795](https://github.com/input-output-hk/mithril/pull/795)
+  * [Update dependencies #796](https://github.com/input-output-hk/mithril/pull/796)
+  * [Update dev blog post Era Switch #797](https://github.com/input-output-hk/mithril/pull/797)
+
+* We have also continued working on the following issues:
+  * [Migrate/adapt stake_pool tables #787](https://github.com/input-output-hk/mithril/issues/787)
+  * [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727)
+  * [Add Docker image in Mithril Client multi-platform test #794](https://github.com/input-output-hk/mithril/issues/794)
+  * [Run a mainnet test Mithril network #777](https://github.com/input-output-hk/mithril/issues/777)
+
 ## 2023-03-09
 
 * We have worked on the following issues:
