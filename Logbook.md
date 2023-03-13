@@ -30,6 +30,22 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-13
+
+* We have reviewed the work on the issue [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727): in order to handle multiple versions of the Open API, we need to compute a build scirpt that pre-compiles a Rust file responsible for gathering api versions available in eachspec file. This is the first foundation that is used to handle API version depending on the era. Thi s issue is a bit more difficult that what was expected and we will keep working on it tomorrow
+
+* We have made a review and paired on the issue [Migrate/adapt stake_pool tables #787](https://github.com/input-output-hk/mithril/issues/787). We have noticed some weird behavior on the store migration and we will investigate on that matter. In the mean time we have achieed the migration script for the stake store. During this pairing sessionw e have identified that:
+  * We will need to refactor further errors as explained in the created issue [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798)
+  * We will probably need to enhance the dependency injection mechanism that is getting a bit cumbersome. A first PoC has been worked on https://play.rust-lang.org/?version=stable&mode=debug&edition=2021&gist=46d228db0f33adaae9adb899e791474a
+
+* During our team session, we have discussed about the following subjects:
+  * Advertise the usage of Mithril for internal and/or external developers to restore Cardano nodes on `preview` and `preprod`
+  * This will be probably done during the Dapp and SPO calls
+  * Put in place some API usage statistics (basic data regarding API routes calls + snapshots downloads)
+  * New computation of the Stake Distribution is OK and execution delay is acceptable for `mainnet`
+  * We need to work an specifying the Signer node deployment on the Cardano SPO infrastructure for `mainnet`
+  * We also to make sure there is no security impact: signer node should not be able to write in the Cardano database folder and also regarding the access to the KES keys
+
 ## 2023-03-10
 
 * The new distribution [`2310.0`](https://github.com/input-output-hk/mithril/releases/tag/2310.0) has been released :tada: 
