@@ -30,6 +30,16 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-14
+
+* We have noticed that the Cardano nodes running on the `preview` network suddenly were not responding through the socket. The result is that the service has been very erratic on the `testing-preview` and `pre-release-preview` networks today. We hope that a gap in the certificate chain will not occur. The `release-preprod` is working as expected. We will keep monitoring the networks tomorrow. It appears that the way we compute the stake distribution is very problematic: 
+  * We need to compute the stake distribution only once per epoch (this will be addressed in the issue [Create a Stake Distribution service #799](https://github.com/input-output-hk/mithril/issues/799))
+  * The computation of the stake distribution (without the unreleased optimization of the cardano-cli) is taking ~2 hours and is very compute intensive
+
+* We have reviewed and merged the issue [Migrate/adapt stake_pool tables #787](https://github.com/input-output-hk/mithril/issues/787). The migration worked as expected on the `testing-preview` network :tada: Following this issue we have created the issue [Create a Stake Distribution service #799](https://github.com/input-output-hk/mithril/issues/799)
+
+* We have worked on the issue [Add Docker image in Mithril Client multi-platform test #794](https://github.com/input-output-hk/mithril/issues/794) and a PR is ready to be merged [Update Mithril Client multi-platform test workflow #793](https://github.com/input-output-hk/mithril/pull/793). We have noticed that the usage of cache on the digest computation in the client brings many problems with rights on the creation of the cache directory when it does not bring a lot of added value. We will probably remove it in the near future. In the mean time we have implemented the Docker client test with the `--disable-digests-cache` option to overcome this problem on the runners in the CI
+
 ## 2023-03-13
 
 * We have reviewed the work on the issue [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727): in order to handle multiple versions of the Open API, we need to compute a build scirpt that pre-compiles a Rust file responsible for gathering api versions available in eachspec file. This is the first foundation that is used to handle API version depending on the era. Thi s issue is a bit more difficult that what was expected and we will keep working on it tomorrow
