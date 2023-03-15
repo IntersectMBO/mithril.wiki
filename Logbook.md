@@ -30,6 +30,22 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-15
+
+* Following the problems encountered yesterday with the `testing-preview` and `pre-release-preview` networks:
+  * It appears that the machines were OOM
+  * The startup time is very long which did not give enough time for the nodes to register sign a message
+  * We have created the following issues to fix the problem:
+    * [Re-genesis testing-preview #803](https://github.com/input-output-hk/mithril/issues/803): it has been completed
+    * [Fix Stake Distribution done multiple times per epoch #804](https://github.com/input-output-hk/mithril/issues/804): the PR [Avoid compute stake distribution multiple times per epoch #805](https://github.com/input-output-hk/mithril/pull/805) has been merged
+    * [Upgrade VM testing-preview & pre-release-preview #801](https://github.com/input-output-hk/mithril/issues/801): the PR [Upgrade VM testing-preview & pre-release-preview networks #802](https://github.com/input-output-hk/mithril/pull/802) has been merged
+
+* We have also:
+  * Completed the issue [Add Docker image in Mithril Client multi-platform test #794](https://github.com/input-output-hk/mithril/issues/794)
+  * Created and paired on the issue [Fix SQLite connection deadlock #807](https://github.com/input-output-hk/mithril/issues/807) which should be merged tomorrow
+  * Worked on issue [Create a Stake Distribution service #799](https://github.com/input-output-hk/mithril/issues/799)
+  * Worked on issue [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727)
+
 ## 2023-03-14
 
 * We have noticed that the Cardano nodes running on the `preview` network suddenly were not responding through the socket. The result is that the service has been very erratic on the `testing-preview` and `pre-release-preview` networks today. We hope that a gap in the certificate chain will not occur. The `release-preprod` is working as expected. We will keep monitoring the networks tomorrow. It appears that the way we compute the stake distribution is very problematic: 
