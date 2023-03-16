@@ -30,6 +30,21 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-16
+
+* We have worked following PRs:
+  * [Update KES #783](https://github.com/input-output-hk/mithril/pull/783) has been merged
+  * [799/pruning #808](https://github.com/input-output-hk/mithril/pull/808) has been reviewed and merged
+  * [799/refactor sqlite connection #809](https://github.com/input-output-hk/mithril/pull/809) has been reviewed and merged
+  * [799 stake pool service #800](https://github.com/input-output-hk/mithril/pull/800) we have paired on it
+  * [Handle API version with Era Switch #812](https://github.com/input-output-hk/mithril/pull/812) has been created
+
+* The `testing-preview` has created new snapshots after the re-genesis and the network works correctly
+
+* We have created and worked the issue [Qualify new stake distribution computation #810](https://github.com/input-output-hk/mithril/issues/810)
+
+* The `testing-mainnet` network created for issue [Run a mainnet test Mithril network #777](https://github.com/input-output-hk/mithril/issues/777) has now been able to compute stake distribution and to register a signer. We need to wait `2` epochs until we can test the signature of a snapshot
+
 ## 2023-03-15
 
 * Following the problems encountered yesterday with the `testing-preview` and `pre-release-preview` networks:
