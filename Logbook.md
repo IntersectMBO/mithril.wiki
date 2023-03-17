@@ -30,6 +30,21 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-17
+
+* We have reviewed the PR [Handle API version with Era Switch #812](https://github.com/input-output-hk/mithril/pull/812):
+  * The PR is almost ready to merge and close issue [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727)
+  * We have found a way to implement a route that receives different request bodies before/after era switch (see comments at https://github.com/input-output-hk/mithril/pull/812#issue-1627961199)
+  * We have found a way to handle era switch with breaking chages of API version without having access to the on chain era reader: for this we will implement a mechanism that checks which API version is ran by the aggregator (when multiple are available) and uses this version if it is available. We will implement it shortly
+
+* We have also paired on the issue [Create a Stake Distribution service #799](https://github.com/input-output-hk/mithril/issues/799) with the PR [stake pool service #800](https://github.com/input-output-hk/mithril/pull/800). We have completed the implementation of the stake pool service and we will use it in the state machine and the multi-signer
+
+* We have noticed that very few signers are registered on the `pre-release-preview` network since the problem that we had on the machine earlier this week. We will investigate further this issue with the SPOs next week if it keeps happening
+
+* We have also completed the issue [Qualify new stake distribution computation #810](https://github.com/input-output-hk/mithril/issues/810)
+
+* Finally, we have created the genesis certificate for the `testing-mainnet` network and we expect to create the first certificates at the next epoch `401`
+
 ## 2023-03-16
 
 * We have worked following PRs:
