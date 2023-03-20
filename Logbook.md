@@ -30,6 +30,26 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-20
+
+* We have reviewed the issues of the sprint and created the next issues:
+  * [Migrate/adapt epoch_settings table #813](https://github.com/input-output-hk/mithril/issues/813)
+  * [Create signer table #814](https://github.com/input-output-hk/mithril/issues/814)
+  * [Migrate/adapt certificate table #817](https://github.com/input-output-hk/mithril/issues/817)
+  * [Create signed_entity table #816](https://github.com/input-output-hk/mithril/issues/816)
+  * [Migrate/adapt signed_entity_type table#815](https://github.com/input-output-hk/mithril/issues/815)
+
+* We have noticed that an epoch gap occurred on the `pre-release-preview` network this weekend:
+  * The machine went OOM which lead the Cardano node used by the aggregator to be stuck in epoch `144`
+  * We have manually upgraded the machine (which should have happened automatically with the next pre-release)
+  * We have prepared the re-genesis of the network which is scheduled tomorrow with and expected certificate production resumed on Wednesday (issue [Re-genesis pre-release-preview #818](https://github.com/input-output-hk/mithril/issues/818))
+  * The `release-preprod` network which is running the same distribution is not impacted and is running as expected
+  * We have also noticed that the participation arte has dropped suddenly last week. It seems that it is probably due to expiration of the KES keys on the signer nodes. We have created the issue [Panic signer when KES keys expired #820](https://github.com/input-output-hk/mithril/issues/820) in order to panic the signer node with a Critical error when that happens
+
+* Additionally, we have paired on the refactoring of the multi-signer of the aggregator by implementing the Stake Distribution service to refactor the stake distribution usage in it. This is a bit complicated as it breaks a lot of things. We will continue tomorrow
+
+* Finally, we have completed the PR [Handle API version with Era Switch #812](https://github.com/input-output-hk/mithril/pull/812) which will close the issue [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727) which will be merged shortly. We have found a solution to handle the era switch (when a breaking change in the API occurs) by implementing a retry mechanism (with version update)
+
 ## 2023-03-17
 
 * We have reviewed the PR [Handle API version with Era Switch #812](https://github.com/input-output-hk/mithril/pull/812):
