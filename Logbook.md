@@ -30,6 +30,18 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-21
+
+* We have reviewed and merged the PR [Handle API version with Era Switch #812](https://github.com/input-output-hk/mithril/pull/812) which closes the issue [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727) and the epic [Implement eras behavior switch #707](https://github.com/input-output-hk/mithril/issues/707)
+
+* We have mainly paired on the issue [Create a Stake Distribution service #799](https://github.com/input-output-hk/mithril/issues/799) and we are facing some difficulties with the refactoring. We will try to use a slightly different approach tomorrow on how to refactor the multi-signer
+
+* Additionally, we have re-genesis the `pre-release-preview` network which should resume certificate production tomorrow. Also the participation arte has increased since yesterday. However, we are still in the process of understanding what could explain the sudden drop: KES expiration is a good candidate, and we have also noticed some signer nodes that got stuck fro some SPOs. We will keep on investigating the problem
+
+* We have also created the following PRs:
+  * [Enhance Key Registration errors #822](https://github.com/input-output-hk/mithril/pull/822) which should be merged shortly
+  * [Clean Genesis Verification Key #821](https://github.com/input-output-hk/mithril/pull/821) which should be merged shortly
+
 ## 2023-03-20
 
 * We have reviewed the issues of the sprint and created the next issues:
