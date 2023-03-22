@@ -30,6 +30,23 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-22
+
+* We have reviewed the PR [stake pool service #800](https://github.com/input-output-hk/mithril/pull/800) and we have decided to rollback a part of it:
+  * There was too many modifications that made the PR too unstable
+  * We have kept the modifications that did not modify the multi-signer
+  * We will merge it shortly but it will not use the Stake Pool service yet
+  * We have created new issues:
+    * [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) which will facilitate the addition of new dependencies
+    * [Cleanup multi-signer in Aggregator #824](https://github.com/input-output-hk/mithril/issues/824) which will skim as much as possible the multi-signer with unused code and state. A draft PR [Cleanup multi-signer #825](https://github.com/input-output-hk/mithril/pull/825) has been created
+
+* We have completed the issue [Run a mainnet test Mithril network #777](https://github.com/input-output-hk/mithril/issues/777):
+  * We were able to compute a snapshot, certify it and restore it later with the client :tada: 
+  * Database: Compressed ~60GB / Uncompressed ~115GB
+  * Snapshot restored in 1h15 (download in 15 min, restore in 15 min and Cardano node restart in 45 min)
+
+* Finally, we have reviewed the PR [Enhance Key Registration errors #822](https://github.com/input-output-hk/mithril/pull/822) which will be merged shortly
+
 ## 2023-03-21
 
 * We have reviewed and merged the PR [Handle API version with Era Switch #812](https://github.com/input-output-hk/mithril/pull/812) which closes the issue [Handle API Version with Era switch #727](https://github.com/input-output-hk/mithril/issues/727) and the epic [Implement eras behavior switch #707](https://github.com/input-output-hk/mithril/issues/707)
