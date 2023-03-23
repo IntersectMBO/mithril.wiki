@@ -11,7 +11,7 @@ For future directions, SNARK-based solutions are the best way to go, as these ca
 - We can still work on a design, assuming we have these funds, so that once we have to actually solve the problem, we have a potential design.
 - It is best to separate the smart contracts of registration and those of rewards.
 - There is no due date for the incentive mechanism.
--The caveat of pay to pub key is that it gives extra freedom to the aggregator. The problem is that in this paytopubkey we would be using the certificate to pay the rewards.
+- The caveat of pay to pub key is that it gives extra freedom to the aggregator. The problem is that in this paytopubkey we would be using the certificate to pay the rewards.
 
 
 # 2023-03-01
