@@ -5,13 +5,13 @@ We discussed using smart contracts for Mithril incentives. We have two solutions
 
 For future directions, SNARK-based solutions are the best way to go, as these can be verified on-chain (with the new bindings)
 
-- Research team: For practicality, it is better to assume we’ll use the single smart contract solution, until further notice. The problem with decentralisation, is that it is unclear how funds are used. And given that we have to trust someone to handle funds, we might as well trust them to handle the smart contracts.
-- Crypto team: Always better to have a plan of how things could transition in the future.
-- Product team: We don’t have the incentive scheme in place. Open thread with Evangelis. AFAIK, we don’t yet have an incentive scheme. We cannot count on setting up a treasury. Might have legal implications. We should not plan on starting main-net release with smart contracts for incentives. Incentives will be a problem that we’ll solve once we stagnate on SPO participation, and therefore we have ‘proof’ that we need to solve the problem.
-- Crypto team: We can still work on a design, assuming we have these funds, so that once we have to actually solve the problem, we have a potential design.
-- Engineering team: It is best to separate the smart contracts of registration and those of rewards.
-- Product team: There is no due date for the incentive mechanism.
-- Research team: The caveat of pay to pub key is that it gives extra freedom to the aggregator. The problem is that in this paytopubkey we would be using the certificate to pay the rewards.
+- For practicality, it is better to assume we’ll use the single smart contract solution, until further notice. The problem with decentralisation, is that it is unclear how funds are used. And given that we have to trust someone to handle funds, we might as well trust them to handle the smart contracts.
+- Always better to have a plan of how things could transition in the future.
+- We don’t have the incentive scheme in place. Open thread with Evangelis. AFAIK, we don’t yet have an incentive scheme. We cannot count on setting up a treasury. Might have legal implications. We should not plan on starting main-net release with smart contracts for incentives. Incentives will be a problem that we’ll solve once we stagnate on SPO participation, and therefore we have ‘proof’ that we need to solve the problem.
+- We can still work on a design, assuming we have these funds, so that once we have to actually solve the problem, we have a potential design.
+- It is best to separate the smart contracts of registration and those of rewards.
+- There is no due date for the incentive mechanism.
+-The caveat of pay to pub key is that it gives extra freedom to the aggregator. The problem is that in this paytopubkey we would be using the certificate to pay the rewards.
 
 
 # 2023-03-01
