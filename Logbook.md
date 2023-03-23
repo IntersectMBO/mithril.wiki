@@ -36,13 +36,13 @@ try to fix all links in the wiki at least
 
 * We have also reviewed and merged the PR [Enhance Key Registration errors #822](https://github.com/input-output-hk/mithril/pull/822) that closes the issue [Panic signer when KES keys expired #820](https://github.com/input-output-hk/mithril/issues/820)
 
-* We have also worked on the following issues:
+* Additionally, we have worked on the following issues:
   * [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) which should be ready to be merged early next week
   * [Migrate/adapt epoch_setting table #813](https://github.com/input-output-hk/mithril/issues/813) which is ready to be reviewed and that will be merged once the new dependency injection is available
   * [Migrate/adapt signed_entity_type table #815](https://github.com/input-output-hk/mithril/issues/815) onwhich we started to work
   * [Cleanup multi-signer in Aggregator #824](https://github.com/input-output-hk/mithril/issues/824) in which we have removed some dead code as well as some data from the multi-signer state. We will also work on simplifying the `MultiSigner`, replace beacon state with an epoch state and try to remove the current message form the state in the following days
 
-* We have also created the following issues for the next iteration:
+* Finally, we have created the following issues for the next iteration:
   * [Create open_message table #827](https://github.com/input-output-hk/mithril/issues/827)
   * [Migrate/adapt signer_registration table #828](https://github.com/input-output-hk/mithril/issues/828)
   * [Migrate/adapt single_signature table #829](https://github.com/input-output-hk/mithril/issues/829)
