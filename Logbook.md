@@ -30,6 +30,17 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-24
+
+* We have reviewed and merged the PR [Update dependencies #830](https://github.com/input-output-hk/mithril/pull/830)
+
+* We have worked and talked about the following issues:
+  * [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823)
+  * [Cleanup multi-signer in Aggregator #824](https://github.com/input-output-hk/mithril/issues/824)
+  * [Migrate/adapt epoch_setting table #813](https://github.com/input-output-hk/mithril/issues/813)
+  * [Create signed_entity_type table #815](https://github.com/input-output-hk/mithril/issues/815)
+  * [Migrate/adapt signed_entity table #816](https://github.com/input-output-hk/mithril/issues/816)
+
 ## 2023-03-23
 
 * We have reviewed and merged the PR [stake pool service #800](https://github.com/input-output-hk/mithril/pull/800) that closes the issue [Create a Stake Distribution service #799](https://github.com/input-output-hk/mithril/issues/799) :tada: 
