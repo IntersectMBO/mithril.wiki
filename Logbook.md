@@ -30,6 +30,33 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-27
+
+* We have worked on the following issues:
+  * [Cleanup multi-signer in Aggregator #824](https://github.com/input-output-hk/mithril/issues/824) has been reviewed and merged
+  * [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) is almost ready for final review and merge :tada: 
+  * [Migrate/adapt epoch_setting table #813](https://github.com/input-output-hk/mithril/issues/813) has been reviewed. The wiring into the new dependency injector will be done once [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) is merged
+  * [Create signed_entity_type table#815](https://github.com/input-output-hk/mithril/issues/815) is ready for review. The wiring into the new dependency injector will be done once [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) is merged
+  * [Migrate/adapt certificate table#817](https://github.com/input-output-hk/mithril/issues/817) is in progress and should be ready to be reviewed tomorrow
+  * We have fixed a security issue on OpenSSL with merging the PR [Update Rust dependencies #832](https://github.com/input-output-hk/mithril/pull/832)
+
+* A bug has been reported regarding static builds: [Debian package does not install cleanly on older ubuntu versions #834](https://github.com/input-output-hk/mithril/issues/834). We will try to fix it shortly
+
+* During our team sessions we discussed about:
+  * The PR [Add flake.nix #811](https://github.com/input-output-hk/mithril/pull/811):
+    * This will help us build static binaries 
+    * This is normal that the build does not work before it is merged
+    * We lack some documentation: it will be added to the PR and then some explanation on how to use the nix shell will be added on the documentation website
+    * We keep it for Linux and mac OS at the moment. We will work on Windows adaptation later if it makes sense
+    * We will also implement the nix shell in the CI to benefit from the static builds
+  * We have also talked about the new use case which will certify the Cardano stake distribution:
+    * We need to make the difference between the Mithril stake distribution (that needs to be signed prior to being used and that represents only the SPOs running signer nodes) and the Cardano stake distribution (that lists all the SPOs)
+    * We will be able to sign the most recent version of the stake distribution (end of previous epoch)
+    * We will provide a JSON map of the stake distribution (`pool id <-> stake in lovelace` and sign a Merkle tree representation of it):
+      * We need to see which pool id needs to be used (hash or bech32 versions) in order to make sense for the widest usage (or maybe provide both)
+      * We will provide an interface so that some internal developers can start using it and build some PoC
+      * Some use cases could be a very light node that verifies incoming blocks with certified stake distribution or network relays 
+
 ## 2023-03-24
 
 * We have reviewed and merged the PR [Update dependencies #830](https://github.com/input-output-hk/mithril/pull/830)
