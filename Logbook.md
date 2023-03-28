@@ -30,6 +30,20 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-28
+
+* Today, we have kept working on the issues:
+  * [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) is almost completed and expected to be merged tomorrow
+  * [Migrate/adapt certificate table#817](https://github.com/input-output-hk/mithril/issues/817) migration of the certificates has been reviewed and provider development are in progress
+
+* We have also investigated a weird behavior on a SPO signer node which was unable to sign the messages correctly although its block producer Cardano node was working properly and producing new blocks:
+  * The error message received is `core error: 'A provided signature is invalid'`
+  * We noticed that one set of immutable files `02705` was different between the block producer and:
+    * The associated relay on the SPO infrastructure
+    * The block producers and relays of the `testing-preview` and `pre-release-preview` Cardano nodes that we operate
+  * After restarting its block producer, it appears that the node found out that there was a discrepancy with the immutable files and fixed it
+  * We are waiting the feedback from the SPO to check that its signer node is now able to sign snapshots
+
 ## 2023-03-27
 
 * We have worked on the following issues:
