@@ -30,6 +30,21 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-29
+
+* Today, we continued working on the issues:
+  * [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) ready to be merged, but will be merged tomorrow because of an incident on Github Actions
+  * [Migrate/adapt epoch_setting table #813](https://github.com/input-output-hk/mithril/issues/813) will be merged tomorrow after [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) is merged
+  * [Create signed_entity_type table#815](https://github.com/input-output-hk/mithril/issues/815) will be merged tomorrow after [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) is merged
+  * [Migrate/adapt certificate table#817](https://github.com/input-output-hk/mithril/issues/817) will be reviewed and probably merged tomorrow after [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823) is merged
+
+* We have additionally created the new distribution pre-release [`2313.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2313.0-prerelease):
+  * It is deployed on the `pre-release-preview` network and SPOs are currently in the process of upgraing their nodes
+  * We have verified that the client work as expected (including the Docker version) in this run of the workflow: https://github.com/input-output-hk/mithril/actions/runs/4551634889
+  * We expect the distribution to be released by end of the week
+
+* Also, the SPO that had hard times signing the snapshots because of discrepancy on the immutable files is now signing snapshots :tada: 
+
 ## 2023-03-28
 
 * Today, we have kept working on the issues:
