@@ -42,9 +42,9 @@ try to fix all links in the wiki at least
   * [Create open_message table#827](https://github.com/input-output-hk/mithril/issues/827)
   * [Migrate/adapt signer_registration table#828](https://github.com/input-output-hk/mithril/issues/828)
 
-* During the test phase of the issue [Migrate/adapt certificate table #817](https://github.com/input-output-hk/mithril/issues/817), we have noticed that the SQLite version running on the GitHub runners is not the same as the minimum version that we advertise (i.e. `3.40+`). An issue has been created to take care of this problem: [SQLite compatibility in aggregator#837](https://github.com/input-output-hk/mithril/issues/837)
+* During the test phase of the issue [Migrate/adapt certificate table #817](https://github.com/input-output-hk/mithril/issues/817), we have noticed that the SQLite version running on the GitHub runners is not the same as the minimum version that we advertise (i.e. `3.40+`). An issue has been created to address this problem: [SQLite compatibility in aggregator#837](https://github.com/input-output-hk/mithril/issues/837)
 
-* The [`2313.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2313.0-prerelease) is running as expected on `88%` of the stakes and will be released tomorrow
+* The [`2313.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2313.0-prerelease) is running as expected on `88%` of the stakes of the `pre-release-preview` network and will be released tomorrow
 
 ## 2023-03-29
 
