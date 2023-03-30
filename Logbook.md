@@ -30,6 +30,22 @@ try to fix all links in the wiki at least
 
 # March 2023
 
+## 2023-03-30
+
+* We have reviewed and merged the following issues:
+  * [Refactor Dependency Injection in Aggregator #823](https://github.com/input-output-hk/mithril/issues/823)
+  * [Migrate/adapt epoch_setting table #813](https://github.com/input-output-hk/mithril/issues/813)
+  * [Create signed_entity_type table #815](https://github.com/input-output-hk/mithril/issues/815)
+  * [Migrate/adapt certificate table #817](https://github.com/input-output-hk/mithril/issues/817)
+
+* We have also worked on the following issues:
+  * [Create open_message table#827](https://github.com/input-output-hk/mithril/issues/827)
+  * [Migrate/adapt signer_registration table#828](https://github.com/input-output-hk/mithril/issues/828)
+
+* During the test phase of the issue [Migrate/adapt certificate table #817](https://github.com/input-output-hk/mithril/issues/817), we have noticed that the SQLite version running on the GitHub runners is not the same as the minimum version that we advertise (i.e. `3.40+`). An issue has been created to take care of this problem: [SQLite compatibility in aggregator#837](https://github.com/input-output-hk/mithril/issues/837)
+
+* The [`2313.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2313.0-prerelease) is running as expected on `88%` of the stakes and will be released tomorrow
+
 ## 2023-03-29
 
 * Today, we continued working on the issues:
