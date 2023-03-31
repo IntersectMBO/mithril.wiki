@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [April 2023](#april-2023)
 * [March 2023](#march-2023)
 * [February 2023](#february-2023)
 * [January 2023](#january-2023)
@@ -29,6 +30,18 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 # March 2023
+
+## 2023-03-31
+
+* We have released the [`2313.0`](https://github.com/input-output-hk/mithril/releases/tag/2313.0) distribution on the `release-preprod` network :rocket:. The documentation has been rotated as well with the merge of the PR [Update current documentation #842](https://github.com/input-output-hk/mithril/pull/842)
+
+* We have fixed a panic on the aggregator node of the `testing-preview` network because a function was not implemented yet. The problem has been fixed with the merge of the PR [Fix Epoch Setting store panic #841](https://github.com/input-output-hk/mithril/pull/841)
+
+* Additionally, we have kept working on the implementation of the issues:
+  * [Create open_message table #827](https://github.com/input-output-hk/mithril/issues/827): first review done, should be ready to merge early next week
+  * [Migrate/adapt signer_registration table #828](https://github.com/input-output-hk/mithril/issues/828): first review done, should be ready to merge early next week
+
+* Finally, we have proceeded to the rotation of the KES keys for some signers of the `testing-preview` and `release-preprod` networks
 
 ## 2023-03-30
 
