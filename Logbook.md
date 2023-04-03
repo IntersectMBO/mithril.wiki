@@ -29,6 +29,26 @@ try to fix all links in the wiki at least
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
+# April 2023
+
+## 2023-04-01
+
+* We have reviewed and paired on the current issues:
+  * [Create open_message table #827](https://github.com/input-output-hk/mithril/issues/827): it should be merged tomorrow
+  * [Migrate/adapt signer_registration table #828](https://github.com/input-output-hk/mithril/issues/828): it should be merged tomorrow
+
+* We have started grooming the epic [Design and implement generic actors #780](https://github.com/input-output-hk/mithril/issues/780) and we will continue in the following days
+
+* During our team session we talked about:
+  * The problem that a SPO met last week and that prevented him to sign on the `pre-release-preview` network because the immutable files produced by the block producer were corrupted
+  * This lead us to dive deeper into the mechanism of committing blocks to the immutable files and of the security parameter `k` of the Cardano protocol
+  * We talked about the possibility:
+    * To sign a bigger part of the latest immutable files that are currently being built
+    * To deliver a snapshot that does not embed the ledger state and the latest immutable files
+  * Overall, the Cardano node has a security mechanism that avoids using corrupted files so this should not be a problem to embed the latest immutable files
+  * We discussed about the dev SPO that was created on the `preview` Cardano network and that is referenced as root peer: we will try to retire the SPO
+  * Also, we talked about deploying to the `mainnet` and the a priori unnecessary SLA to put in place during the ramp up period
+
 # March 2023
 
 ## 2023-03-31
