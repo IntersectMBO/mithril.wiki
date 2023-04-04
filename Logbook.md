@@ -31,7 +31,17 @@ try to fix all links in the wiki at least
 
 # April 2023
 
-## 2023-04-01
+## 2023-04-04
+
+* Today, we have completed our work on the issues:
+  * [Create open_message table #827](https://github.com/input-output-hk/mithril/issues/827): it has been merged
+  * [Migrate/adapt signer_registration table #828](https://github.com/input-output-hk/mithril/issues/828): it is ready to be merged, but GitHub actions are slowed down today
+
+* We have also continued working on grooming the next phase of signing generic data on top of the Mithril infrastructure
+
+* Additionally, we have prepared the upgrade of the Cardano node to `1.35.6` on the test networks and the `devnet` as described in issue [Upgrade Cardano node to 1.35.6 #843](https://github.com/input-output-hk/mithril/issues/843)
+
+## 2023-04-03
 
 * We have reviewed and paired on the current issues:
   * [Create open_message table #827](https://github.com/input-output-hk/mithril/issues/827): it should be merged tomorrow
