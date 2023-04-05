@@ -31,6 +31,25 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-05
+
+* We have worked on the following PRs:
+  * [Create/Migrate signer_registration store #838](https://github.com/input-output-hk/mithril/pull/838): it has been merged, but there was a problem occurring during the database migration at aggregator startup 
+  * [Remove store retention limit in aggregator infra #845](https://github.com/input-output-hk/mithril/pull/845): a fix to the aforementioned problem which is due to the pruning being incompatible with the use of foreign keys has been merged. The pruning has been deactivated on the test networks and will be handled with cascade delete in the SQLite database and handled at a higher level in the node
+  * [Update Cardano node to 1.35.6 #844](https://github.com/input-output-hk/mithril/pull/844): it has been merged
+
+* We have completed the first version of the design of the architecture that will provide signature for generic types of data for epic [Design and implement generic actors #780](https://github.com/input-output-hk/mithril/issues/780), and we have created the following issues:
+  * [Define the interface of the generic actors #847](https://github.com/input-output-hk/mithril/issues/847)
+  * [Extend SignedEntityType to hold beacon or epoch #848](https://github.com/input-output-hk/mithril/issues/848)
+  * [Implement Tick service in aggregator #849](https://github.com/input-output-hk/mithril/issues/849)
+  * [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850)
+  * [Implement actor for Mithril Stake Distribution #851](https://github.com/input-output-hk/mithril/issues/851)
+  * [Implement actor Full Immutables Snapshot #852](https://github.com/input-output-hk/mithril/issues/852)
+  * [Adapt runtime to use actors in aggregator #853](https://github.com/input-output-hk/mithril/issues/853)
+  * [Adapt runtime to use actors in signer #854](https://github.com/input-output-hk/mithril/issues/854)
+
+* We have discussed about an optimization that we will have to implement before going to `mainnet` and created an issue for it [Signer/Aggregator nodes sign only when Cardano node is synchronized #846](https://github.com/input-output-hk/mithril/issues/846) which alleviate the burden of bootstrapping a Cardano node and a Mithril signer node at the same time
+
 ## 2023-04-04
 
 * Today, we have completed our work on the issues:
