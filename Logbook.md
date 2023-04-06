@@ -41,6 +41,13 @@ try to fix all links in the wiki at least
   * A timeline for the implementation
 ![Mithril (2)](https://user-images.githubusercontent.com/5566665/230437033-4483b0e5-f183-4e08-9ef5-17aab6e21970.jpg)
 
+* Additionally, we have merged the following PRs:
+  * [Update dependencies #855](https://github.com/input-output-hk/mithril/pull/855)
+  * [Fix pruning panic #856](https://github.com/input-output-hk/mithril/pull/856)
+
+* Finally, we have worked on the following issues:
+  * [Migrate/adapt signed_entity table #816](https://github.com/input-output-hk/mithril/issues/816)
+  * [Extend SignedEntityType to hold beacon or epoch #848](https://github.com/input-output-hk/mithril/issues/848)
 
 ## 2023-04-05
 
