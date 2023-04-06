@@ -31,6 +31,17 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-06
+
+* We have worked on the review of this iteration, and prepared:
+  * A high level architecture diagram for signing generic data:
+![Mithril](https://user-images.githubusercontent.com/5566665/230435764-31072b51-ca6c-4e53-9930-5dd1150b0838.jpg)
+  * A summary of the aggregator structure
+![Mithril (1)](https://user-images.githubusercontent.com/5566665/230436703-2a77c5e4-3e30-4404-b36e-67ca1868ae93.jpg)
+  * A timeline for the implementation
+![Mithril (2)](https://user-images.githubusercontent.com/5566665/230437033-4483b0e5-f183-4e08-9ef5-17aab6e21970.jpg)
+
+
 ## 2023-04-05
 
 * We have worked on the following PRs:
