@@ -31,6 +31,25 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-11
+
+* We have worked on preparing the PI2 next steps:
+  * Finalize signing generic data
+  * Releasing to `mainnet` (infrastructure, testing, documentation)
+  * Implementing the signing of Cardano stake distribution
+
+* We have also reviewed and merged the following issues:
+  * [Extend SignedEntityType to hold beacon or epoch #848](https://github.com/input-output-hk/mithril/issues/848): we have paired on the PR [embed beacon in open_message type #857](https://github.com/input-output-hk/mithril/pull/857) and we have merged it with the new design
+  * [Migrate/adapt signed_entity table #816](https://github.com/input-output-hk/mithril/issues/816): we have made the modifications required by the updated aforementioned PR #857, and we have merged it
+
+* We have started working on new issues:
+  * [Create signer table #814](https://github.com/input-output-hk/mithril/issues/814): it should be merged tomorrow
+  * [Implement Tick service in aggregator #849](https://github.com/input-output-hk/mithril/issues/849): it should be merged tomorrow
+
+* We will then work on the following topics in pairing sessions:
+  * [Define the interface of the generic actors #847](https://github.com/input-output-hk/mithril/issues/847)
+  * [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850)
+
 ## 2023-04-06
 
 * We have worked on the review of this iteration, and prepared:
