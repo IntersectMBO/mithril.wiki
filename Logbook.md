@@ -31,6 +31,16 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-12
+
+* We have completed the issue [Implement Tick service in aggregator #849](https://github.com/input-output-hk/mithril/issues/849) by reviewing and merging the PR [Add ticker service #860](https://github.com/input-output-hk/mithril/pull/860)
+
+* We have also paired on the issue [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850) and we started defining the responsibility of the Certifier and the associated trait. We will keep working on it tomorrow 
+
+* Finally, we have paired on defining the scope of the entity services as described in issue [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847). Here is a draft that we have produced for the design of these services, that we will complete tomorrow:
+![Mithril](https://user-images.githubusercontent.com/5566665/231493784-83880447-e353-473a-8f5c-223a95a56339.jpg)
+
+
 ## 2023-04-11
 
 * We have worked on preparing the PI2 next steps:
