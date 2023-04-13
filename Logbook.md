@@ -31,6 +31,17 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-13
+
+* We have prepared the pre-release of the new `2315` distribution: [`2315.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2315.0-prerelease) that is currently tested on the `pre-release-preview` network. Everything is working as expected and we should be able to release the new distribution by end of the week
+
+* We have reviewed and merged the PR [Create/Migrate signer store #861](https://github.com/input-output-hk/mithril/pull/861) which closes the issue [Create signer table #814](https://github.com/input-output-hk/mithril/issues/814)
+
+* Additionally, we have kept pairing on the issues:
+  * [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850): we have completed the definition of the scope of the service and we will continue working on it tomorrow
+  * [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847): we have refined the definition of the interfaces and here is a new draft
+![Mithril](https://user-images.githubusercontent.com/5566665/231797841-7c461fcc-feca-43ea-afea-7d6d08cd0911.jpg)
+
 ## 2023-04-12
 
 * We have completed the issue [Implement Tick service in aggregator #849](https://github.com/input-output-hk/mithril/issues/849) by reviewing and merging the PR [Add ticker service #860](https://github.com/input-output-hk/mithril/pull/860)
