@@ -38,6 +38,10 @@ try to fix all links in the wiki at least
 * Additionally, we have kept pairing on these issues today, and we will continue next week:
   * [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850): The trait that the `Certifier` service must implement is defined. We will start working on its implementation next week. We have also modified the design of the state machine of the aggregator so that it can support the new Certifier service and make dynamic calls to the `SignableBuilder` and `ArtifactableBuilder` given the signed entity type.
   * [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847): We have almost completed the definition of the interfaces and we will complete the schema next week
+  * We have decided to create a new `Signed Entity Service` whose responsibilities will be:
+    * Call the artifacts builder adapters
+    * Create signed entities from artifacts
+    * Store signed entities
 
 ## 2023-04-13
 
