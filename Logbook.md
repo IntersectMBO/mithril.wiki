@@ -31,6 +31,14 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-14
+
+* We have released the new distribution [`2315.0`](https://github.com/input-output-hk/mithril/releases/tag/2315.0) :tada: 
+
+* Additionally, we have kept pairing on these issues today, and we will continue next week:
+  * [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850): The trait that the `Certifier` service must implement is defined. We will start working on its implementation next week. We have also modified the design of the state machine of the aggregator so that it can support the new Certifier service and make dynamic calls to the `SignableBuilder` and `ArtifactableBuilder` given the signed entity type.
+  * [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847): We have almost completed the definition of the interfaces and we will complete the schema next week
+
 ## 2023-04-13
 
 * We have prepared the pre-release of the new `2315` distribution: [`2315.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2315.0-prerelease) that is currently tested on the `pre-release-preview` network. Everything is working as expected and we should be able to release the new distribution by end of the week
