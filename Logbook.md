@@ -39,7 +39,7 @@ try to fix all links in the wiki at least
 
 * Finally, we have paired on the issues:
   * [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850): the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866) has been created. We will keep pairing on it tomorrow
-  * [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847): the PR [Implement Signable & Artifact Builders #865](https://github.com/input-output-hk/mithril/pull/865) has been created as a first draft. We'll also keep pairin gon it tomorrow
+  * [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847): the PR [Implement Signable & Artifact Builders #865](https://github.com/input-output-hk/mithril/pull/865) has been created as a first draft. We'll also keep pairing on it tomorrow
 
 ## 2023-04-14
 
