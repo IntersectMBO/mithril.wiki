@@ -31,6 +31,16 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-15
+
+* We have re-genesis the `testing-preview` network as a gap in the certificate chain occurred this weekend. It appears that there was a discrepancy between the verification keys in the aggregator and in the signer. We will investigate to find out why this problem happened. In the mean time the network has started creating new certificates
+
+* We have reviewed and merged the issue [Migrate/adapt single_signature table #829](https://github.com/input-output-hk/mithril/issues/829), which closes the epic [Implement relational store in aggregator #779](https://github.com/input-output-hk/mithril/issues/779) :tada: 
+
+* Finally, we have paired on the issues:
+  * [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850): the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866) has been created. We will keep pairing on it tomorrow
+  * [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847): the PR [Implement Signable & Artifact Builders #865](https://github.com/input-output-hk/mithril/pull/865) has been created as a first draft. We'll also keep pairin gon it tomorrow
+
 ## 2023-04-14
 
 * We have released the new distribution [`2315.0`](https://github.com/input-output-hk/mithril/releases/tag/2315.0) :tada: 
