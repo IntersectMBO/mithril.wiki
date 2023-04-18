@@ -31,7 +31,16 @@ try to fix all links in the wiki at least
 
 # April 2023
 
-## 2023-04-15
+## 2023-04-18
+
+* We have paired on the following issues:
+  * [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850): we have made good progress and we should be able to merge the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866) tomorrow
+  * [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847): the PR [Implement Signable & Artifact Builders #865](https://github.com/input-output-hk/mithril/pull/865) is ready to merge and implements the Signable and Artifact builders in the signer and aggregator. It will be merged tomorrow
+  * [Implement signing entity service for Mithril Stake Distribution #851](https://github.com/input-output-hk/mithril/issues/851): we have started implementing the Signable builders for this message type. A PR will be created shortly
+
+* We have also discussed about the signer deployment model on the `mainnet`. We are waiting for an analysis from the cryptographers to understand better the risk associated with the cryptographic material that we use (KES keys)
+
+## 2023-04-17
 
 * We have re-genesis the `testing-preview` network as a gap in the certificate chain occurred this weekend. It appears that there was a discrepancy between the verification keys in the aggregator and in the signer. We will investigate to find out why this problem happened. In the mean time the network has started creating new certificates
 
