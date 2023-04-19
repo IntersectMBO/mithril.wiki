@@ -31,6 +31,12 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-19
+
+* We have merged the PR [Implement Signable & Artifact Builders #865](https://github.com/input-output-hk/mithril/pull/865) of the issue [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847). We will keep working on this issue and implement the `Artifact Restorer` shortly
+
+* We have also kept pairing on the issue [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850) for which we have made good progress. We expect to merge the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866) by end of week
+
 ## 2023-04-18
 
 * We have paired on the following issues:
