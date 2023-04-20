@@ -31,6 +31,20 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-20
+
+* We have worked on the demo path:
+1. Introduction 
+1. Architecture design for signing multiple types of data
+1. Explanation of the new relational database design of the aggregator
+1. Showcase of the new database of the aggregator in the `devnet`
+1. Explanation of the new services design of the aggregator
+1. Next steps
+1. Q&A
+1. Conclusion
+
+* We have also paired on the issue [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850) and are almost ready to merge the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866)
+
 ## 2023-04-19
 
 * We have merged the PR [Implement Signable & Artifact Builders #865](https://github.com/input-output-hk/mithril/pull/865) of the issue [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847). We will keep working on this issue and implement the `Artifact Restorer` shortly
