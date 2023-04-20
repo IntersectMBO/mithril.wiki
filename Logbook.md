@@ -45,6 +45,8 @@ try to fix all links in the wiki at least
 
 * We have also paired on the issue [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850) and are almost ready to merge the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866)
 
+* Following a conversation with the cryptographers, we have created an issue for enhancing the security of the signer registration [Verify that the OpCert used for registration is the latest #872](https://github.com/input-output-hk/mithril/issues/872)
+
 ## 2023-04-19
 
 * We have merged the PR [Implement Signable & Artifact Builders #865](https://github.com/input-output-hk/mithril/pull/865) of the issue [Define the interface of the generic entity service #847](https://github.com/input-output-hk/mithril/issues/847). We will keep working on this issue and implement the `Artifact Restorer` shortly
