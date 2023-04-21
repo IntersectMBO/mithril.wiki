@@ -31,6 +31,18 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-21
+
+* We have reviewed and merged the PR [Add flake.nix #811](https://github.com/input-output-hk/mithril/pull/811). We have created a new issue for implementing the nix build in the CI workflow [Build static binaries in CI with nix #874](https://github.com/input-output-hk/mithril/issues/874)
+
+* We have worked on the following PRs:
+  * [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866): we have fixed all the unit tests and the `simple` integration test. Also we have started fixing the remaining integration tests, which will be fixed next week
+  * [Implement Artifact Restorer #875](https://github.com/input-output-hk/mithril/pull/875): we have created the PR that is related to issue [Define the interface of the generic entity service for verification #868](https://github.com/input-output-hk/mithril/issues/868) and that will be reviewed next week
+
+* Additionally, we have noticed a bug that occurs from time to time on the `testing-preview` network as described in issue [Verification key discrepancy between signer and aggregator #873](https://github.com/input-output-hk/mithril/issues/873). We have started the investigation and we will keep investigating next week
+
+* Finally, we have also verified if the KES keys of the SPOs of the Mithril networks should be rotated: this was not needed this week
+
 ## 2023-04-20
 
 * We have worked on the demo path:
