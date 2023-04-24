@@ -33,6 +33,21 @@ try to fix all links in the wiki at least
 
 ## 2023-04-21
 
+* The bug [Verification key discrepancy between signer and aggregator #873](https://github.com/input-output-hk/mithril/issues/873) has occurred during the weekend and it created a gap in the certificate chain of the `testing-preview` network. We had to re-regenesis the network and expect to get it signing back again tomorrow
+
+* We have mainly worked on fixing the tests and the bugs in the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866) of the issue [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850) and making the network sign correctly certificates. We have made good progress as the end to end tests are working: so far there are few unit/integration tests that need to be fixed or that are flaky, and some cleanup that will be done tomorrow. We will be able to merge the PR shortly
+
+* During our team session, we have discussed of the following topics:
+  * How Mithril can help Daedalus Turbo: 
+    * Using another compression algorithm for the archive: good idea, we will try to implement it as described in this issue [Use zstandard compression for snapshot archives #876](https://github.com/input-output-hk/mithril/issues/876)
+    * Incremental snapshots: this is already part of our road-map. The idea is to certify all immutable files independently and to provide range restoration
+    * Using BitTorrent with Mithril: this does not sound relevant as 1/ we would build a second P2P network to synchronize blocks (which Cardano network already does), and 2/ the user downloading an archive to bootstrap a node do not want to share their node/wallet data on such a network (which would considerably limit the efficiency)
+  * Signer deployment model: we will check which team we need to get in touch with to validate our design
+  * Full node verifier: this is a Mithril verifier running inside a full node (i.e. which is aware of the stake distribution). It would be able to process a lighter verification process
+  * Smart contracts: we have decided to design and PoC a smart contract for signer registration. This will be the subject of our next team session
+
+## 2023-04-21
+
 * We have reviewed and merged the PR [Add flake.nix #811](https://github.com/input-output-hk/mithril/pull/811). We have created a new issue for implementing the nix build in the CI workflow [Build static binaries in CI with nix #874](https://github.com/input-output-hk/mithril/issues/874)
 
 * We have worked on the following PRs:
