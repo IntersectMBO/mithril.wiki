@@ -31,7 +31,14 @@ try to fix all links in the wiki at least
 
 # April 2023
 
-## 2023-04-21
+
+## 2023-04-25
+
+* The re-genesis of the `testing-preview` has worked as expected and new certificates are appended to the chain. Also we have understood the origin of the problem of the issue [Verification key discrepancy between signer and aggregator #873](https://github.com/input-output-hk/mithril/issues/873) which has been edited with a solution for a long term fix. We will implement it shortly
+
+* We have mainly reviewed and paired on the issue [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850): we have almost finished the unit tests of the certifier service, and all the other tests (unit, integration, end to end) are green. We expect to merge the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866) tomorrow
+
+## 2023-04-24
 
 * The bug [Verification key discrepancy between signer and aggregator #873](https://github.com/input-output-hk/mithril/issues/873) has occurred during the weekend and it created a gap in the certificate chain of the `testing-preview` network. We had to re-regenesis the network and expect to get it signing back again tomorrow
 
