@@ -31,6 +31,16 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-26
+
+* We have paired and reviewed the following issues:
+  * [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850): the associated PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866) is now ready to be merged :tada:. We will merge it tomorrow as GitHub actions workflows were very busy this afternoon
+  * [Verification key discrepancy between signer and aggregator #873](https://github.com/input-output-hk/mithril/issues/873) a PR is being implemented that will fix the problem
+
+* Also, when closing the issue #850, we will close:
+  * The issue [Extract the single signature registration from multi-signer #643](https://github.com/input-output-hk/mithril/issues/643)
+  * The epic [Simplify the Multi Signer in Aggregator #398](https://github.com/input-output-hk/mithril/issues/398)
+
 
 ## 2023-04-25
 
