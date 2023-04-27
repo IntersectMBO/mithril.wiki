@@ -31,6 +31,22 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-27
+
+* We have made a final review of the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866) and merged it :tada:  The issue [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850) has been closed
+
+* We have also paired and merged the issue:
+  * [Add OpenMessage domain type #878](https://github.com/input-output-hk/mithril/issues/878): the PR [Add open message domain type #879](https://github.com/input-output-hk/mithril/pull/879) has been merged
+  * [Verification key discrepancy between signer and aggregator #873](https://github.com/input-output-hk/mithril/issues/873): the PR [Fix Signer Registration Discrepancy #877](https://github.com/input-output-hk/mithril/pull/877) has been merged
+
+* Additionally, we have created:
+  * A [`Delivery Mainnet Board`](https://github.com/orgs/input-output-hk/projects/26/views/7) that will help us track issue that must be completed on our path to `mainnet` deployment
+  * A [`Bugs Board`](https://github.com/orgs/input-output-hk/projects/26/views/9) that will help us track bugs
+  * A new issue [Use new cardano-cli stake distribution command #880](https://github.com/input-output-hk/mithril/issues/880) that will be implemented after the release of the next version of the Cardano node
+
+* Finally, we have discussed about the difficulties that we have to implement the signable builder trait for the Mithril Stake Distribution in the signer. We think that we will probably need to store signers registrations with their stakes on the signer node. This means that the epoch settings route will need to include the signers registrations for this epoch and the next epoch ; thus they will not be required in the pending certificate (same for the protocol parameters) and they would be kept only for compatibility at first. We have also talked about creating a new era once we have implemented the epic [Design and implement generic signing/verification entity services #780](https://github.com/input-output-hk/mithril/issues/780) in order to cleanup some legacy code
+
+
 ## 2023-04-26
 
 * We have paired and reviewed the following issues:
