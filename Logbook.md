@@ -31,6 +31,21 @@ try to fix all links in the wiki at least
 
 # April 2023
 
+## 2023-04-28
+
+* We have created some new issues:
+  * [Upgrade Cardano node to 1.35.7 #881](https://github.com/input-output-hk/mithril/issues/881)
+  * [Append Next AVK to all protocol messages in Signable Builder Services #888](https://github.com/input-output-hk/mithril/issues/888): this will be implemented next week and will help minimizing the occurrences of a gap in the certificate chain
+
+* We have worked on the following PRs:
+  * [Implement Artifact Restorer #875](https://github.com/input-output-hk/mithril/pull/875): it has been reviewed and merged
+  * [Update Cardano node to 1.35.7 #882](https://github.com/input-output-hk/mithril/pull/882): it has been reviewed and merged
+  * [Update dependencies #883](https://github.com/input-output-hk/mithril/pull/883): it has been reviewed and merged
+  * [Cleanup legacy single signature store #884](https://github.com/input-output-hk/mithril/pull/884): it has been reviewed and merged
+  * [Mithril Stake Distribution Signable builder in aggregator #867](https://github.com/input-output-hk/mithril/pull/867): it has been reviewed and merged
+  * [Greg/852/immutable signable #886](https://github.com/input-output-hk/mithril/pull/886): it has been reviewed and is ready to be merged
+  * [Mithril Stake Distribution Artifact builder in aggregator #887](https://github.com/input-output-hk/mithril/pull/887): it has been reviewed and is ready to be merged
+
 ## 2023-04-27
 
 * We have made a final review of the PR [Certifier service #866](https://github.com/input-output-hk/mithril/pull/866) and merged it :tada:  The issue [Implement Certifier service in aggregator #850](https://github.com/input-output-hk/mithril/issues/850) has been closed
