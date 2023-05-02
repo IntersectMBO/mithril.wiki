@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [May 2023](#may-2023)
 * [April 2023](#april-2023)
 * [March 2023](#march-2023)
 * [February 2023](#february-2023)
@@ -28,6 +29,31 @@ try to fix all links in the wiki at least
 * [April 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#april-2022)
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+
+# May 2023
+
+## 2023-05-02
+
+* We have worked on the following PRs:
+  * [immutable signable #886](https://github.com/input-output-hk/mithril/pull/886): it has been reviewed and merged
+  * [Mithril Stake Distribution Artifact builder in aggregator #887](https://github.com/input-output-hk/mithril/pull/887): it has been reviewed and merged
+  * [Make doc ci reports & fail if there's an error #890](https://github.com/input-output-hk/mithril/pull/890): it has been reviewed and merged
+  * [add signable builder in signer #891](https://github.com/input-output-hk/mithril/pull/891): we have paired, reviewed and merged it
+  * [Make Artifact usable as trait object #889](https://github.com/input-output-hk/mithril/pull/889): it is ready to be reviewed and merged
+  * [Mithril Stake Distribution Signable builder in signer #885](https://github.com/input-output-hk/mithril/pull/885): it is ready to be reviewed and merged
+
+* We have also created a new distribution pre-release: [`2318.0-prerelease`](https://github.com/input-output-hk/mithril/releases/tag/2318.0-prerelease). We have also ran the clients test workflow with success: https://github.com/input-output-hk/mithril/actions/runs/4860119493. We expect to release it by the end of the week
+
+* During our team session, we discussed about the following subjects:
+  * Q&A: we will organize a meeting with the Q&A of the Core tech tribe and conduct a sanity check with them
+  * Delivery board: it is accessible [here](https://github.com/orgs/input-output-hk/projects/26/views/7)
+  * Snapshot the ledger state as a new type of data (for this we will need to be able to compute ledger state deterministically, but it looks feasible)
+  * Relevancy of using BitTorrent or IPFS as a peer to peer (and less expensive) artifact delivery method 
+  * SPO deployment model: we will organize a meeting with the Cardano node team to explain the model we have currently designed:
+    * Security impact of the Mithril Signer/Relay deployment on the SPO standard infrastructure
+    * Performance impact on the Cardano Block Producing node (especially, when the stake distribution is computed)
+  * Infrastructure for `mainnet` and the task we need to accomplish in order to get ready (and support we need from SRE)
+  * Security audit and plans to get ready on time for release
 
 # April 2023
 
