@@ -32,6 +32,24 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-03
+
+* Today, we have created the following items:
+  * [Beta Release Mainnet Milestone](https://github.com/input-output-hk/mithril/milestone/1): a milestone that will help us work toward releasing to the `mainnet`
+  * [Adapt the aggregator REST API to list certificates #892](https://github.com/input-output-hk/mithril/issues/892): groomed the issue
+  * [Adapt the aggregator REST API to list signed entities by signed entity type #893](https://github.com/input-output-hk/mithril/issues/893): groomed the issue
+  * [Handle signed entity types in client #894](https://github.com/input-output-hk/mithril/issues/894): groomed the epic and sub issues
+    * [Create the sub-command for Cardano Immutable Files Full in client #895](https://github.com/input-output-hk/mithril/issues/895)
+    * [Create the sub-command for Mithril Stake Distribution in client #896](https://github.com/input-output-hk/mithril/issues/896)
+    * [Update client documentation #897](https://github.com/input-output-hk/mithril/issues/897): groomed the issue
+    * [Adapt end to end tests to handle new types of data #899](https://github.com/input-output-hk/mithril/issues/899)
+
+* We have also merged the PR [Mithril Stake Distribution Signable builder #885](https://github.com/input-output-hk/mithril/pull/885) which has closed the issue [Implement signable builder for Mithril Stake Distribution #851](https://github.com/input-output-hk/mithril/issues/851)
+
+* Additionally, we have paired on the issue [Implement artifact builder for Full Immutables Snapshot #871](https://github.com/input-output-hk/mithril/issues/871) and created the PR [Cardano Immutable Files Full Artifact builder in aggregator #900](https://github.com/input-output-hk/mithril/pull/900) which is ready to be merged
+
+* Finally, we have monitored the new pre-release [`2318.0-pre-release`](https://github.com/input-output-hk/mithril/releases/tag/2318.0-prerelease): everything is working as expected and we will probably release the new `2318` distribution tomorrow or by end of week at most
+
 ## 2023-05-02
 
 * We have worked on the following PRs:
