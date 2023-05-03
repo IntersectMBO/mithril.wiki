@@ -1,6 +1,26 @@
+# 2023-04-19
+We discussed Mithril participation over the document [Mithril Participation](https://docs.google.com/document/d/1FCEXOJal1K6UTKNwd1jg96rXcgZ4LDNSkINf_t2xdkk/edit#). The following are the 3 assumptions:
+1. AM(x): `x%` of Mithril stake is honest, where `x>50%`. Paper suggests `x` as `60%` or `70%`.
+2. AC(x,y): `x%` of Cardano stake is honest, `y` is the over-represented ratio of adversarial stake that joins Mithril. `y=1` is equivalent to `AM(x)`, `y=inf` means Mithril is not applicable. Assumption suggests `y>=1`. The dishonest stake is calculated as `y(1-x)`.
+3. ACK(x,y,z): `x%` of Cardano stake is honest, first `z%` of Cardano stake that joins Mithril is honest, and `y` is the over-represented ratio of adversarial stake that joins Mithril. Assumption states that `x>50%`, `y>=1`, and `x>=z>=0`.
+
+* As most of Cardano SPOs joın mithril, mithril will catch up with Cardano for better or worse.
+* When Mithril participation increases, it will catch up with the adv stake of Cardano.
+* We need a stronger assumption of honest Cardano stake. 
+* We start with trusted people and allow some others gradually. To stay in the safe zone. 
+* Extra effort for registration. White list, centralized setup will be easier
+* No control on x and y. We have control over z. 
+* Parameters for 128- and 100- bit security:
+	- 3 scenarios: Full abstention represents a worst-case scenario, where an adversarial party is being obstructive and refuses to sign. Half abstention represents a milder scenario where only half of the presumed adversarial nodes are abstaining (representing a scenario where failures to sign are less malicious and uncoordinated). Full participation values represent an almost ideal case where all is working perfectly.
+	- Running multiple parameters at the same time.
+	- The number of trials (to generate a certificate) can be increased
+	- Parameter adaptation may cost a lot, however, parameters may be adapted automatically depending on joiners or new epoch.
+	- What should we aim for, what is the limit, then how we can achieve
+	- We should make Mithril more efficient to tolerate more assumptions
+
 # 2023-03-22
 We discussed using smart contracts for Mithril incentives. We have two solutions:
-1. Trusted party creates the contract. Not good for decentralisation. No contract related to failed certificates.
+1. Trusted party creates the contract. Not good for decentralization. No contract related to failed certificates.
 2. Linked smart contracts. More complexity, we have maintenance issue, unsure if we can make a lot of information available to a smart contract.
 
 For future directions, SNARK-based solutions are the best way to go, as these can be verified on-chain (with the new bindings)
