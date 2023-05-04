@@ -32,6 +32,26 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-04
+
+* We have reviewed and merged the PR [Cardano Immutable Files Full Artifact builder in aggregator #900](https://github.com/input-output-hk/mithril/pull/900) which closes the issue [Implement artifact builder for Full Immutables Snapshot #871](https://github.com/input-output-hk/mithril/issues/871)
+
+* We have also paired on the following issues:
+  * [Adapt runtime to use signable builder service in aggregator #853](https://github.com/input-output-hk/mithril/issues/853): we reviewed and merged the PR [Use Signable Builder Service in aggregator #901](https://github.com/input-output-hk/mithril/pull/901)
+  * [Adapt runtime to use signable builder service in signer #854](https://github.com/input-output-hk/mithril/issues/854): we created the PR [Use Signable Builder Service in signer #903](https://github.com/input-output-hk/mithril/pull/903) which is ready to be reviewed
+
+* Additionally, we had a workshop about making the Signer Registration process on-chain:
+  * We will use the Cardano chain as a decentralized broadcast channel for the signer registration
+  * The signer and aggregator nodes will have to keep track of the latest OpCert counter for SPOs at each epoch (as explained in the issue [Verify that the OpCert used for registration is the latest #872](https://github.com/input-output-hk/mithril/issues/872)) and enforce the latest counter was used at registration epoch
+  * The data will be stored in TxDatum/Metadata of a transaction that will occur through a smart contract (only needed to have a common address for the Utxos)
+  * The storage requirement is at most `2KB` of compressed data per epoch to store: the `Mithril Signer Verification Key`, its `KES Signature` and the associated `Operational Certificate`
+  * This translates to a cost of `~300K Lovelace` which is `~0.10 USD` per epoch, i.e `~1 USD` per month
+  * We will need to have a chain observer (using txpipe crate) to observe transactions taking place for such signer registrations in the Mithril nodes
+  * Here is schema of the design:
+![Mithril](https://user-images.githubusercontent.com/5566665/236271822-0c1fe100-38ab-46d7-b91e-327245820aed.jpg)
+
+* Finally, we have kept monitoring the new pre-release [`2318.0-pre-release`](https://github.com/input-output-hk/mithril/releases/tag/2318.0-prerelease): everything is still working as expected and we will release the new `2318` distribution tomorrow
+
 ## 2023-05-03
 
 * Today, we have created the following items:
