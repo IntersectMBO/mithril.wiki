@@ -32,6 +32,21 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-05
+
+* We have released the new [`2318.0`](https://github.com/input-output-hk/mithril/releases/tag/2318.0) distribution and deployed it on the `release-preprod` network. Everything is behaving as expected and we the network has already appended new certificate to the chain
+
+* We have also created (or updated existing) epics for the `mainnet` release:
+  * [Prepare Mithril Signer deployment model for SPO #862](https://github.com/input-output-hk/mithril/issues/862)
+  * [Deploy mainnet Mithril infrastructure #767](https://github.com/input-output-hk/mithril/issues/767)
+  * [Benchmark performances of Mithril Aggregator #904](https://github.com/input-output-hk/mithril/issues/904)
+  * [Integrate Mithril with SPO tooling #905](https://github.com/input-output-hk/mithril/issues/905)
+  * [Compute Stake Distribution for mainnet #880](https://github.com/input-output-hk/mithril/issues/880)
+
+* Additionally, we have worked on the issue [Adapt runtime to use artifact builder service in aggregator #869](https://github.com/input-output-hk/mithril/issues/869) and created the PR [Use Artifact Builder Service in aggregator #906](https://github.com/input-output-hk/mithril/pull/906) that is ready to be reviewed, and that should be merged shortly
+
+* Finally, we have also verified if the KES keys of the SPOs of the Mithril networks should be rotated: we have rotated the keys and created a new operational certificate for the `signer-2` of the `pre-release-preview` network
+
 ## 2023-05-04
 
 * We have reviewed and merged the PR [Cardano Immutable Files Full Artifact builder in aggregator #900](https://github.com/input-output-hk/mithril/pull/900) which closes the issue [Implement artifact builder for Full Immutables Snapshot #871](https://github.com/input-output-hk/mithril/issues/871)
