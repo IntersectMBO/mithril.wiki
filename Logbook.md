@@ -32,6 +32,15 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-09
+
+* Following the request from a SPO, we have created a [poll](https://discord.com/channels/826816523368005654/1014019542504185876/1105400235003490314) on discord in order to check if the community is OK to modify the nomenclature of the pre-release tags by suffixing with `-pre` instead of `-prerelease`. We will follow up with this poll and create an issue if we decide to implement it
+
+* We have worked on the following issues:
+  * [Adapt runtime to use signable builder service in signer #854](https://github.com/input-output-hk/mithril/issues/854): we have reviewed and merged the associated PR [Use Signable Builder Service in signer #903](https://github.com/input-output-hk/mithril/pull/903), which closes the issue
+  * [Adapt runtime to use artifact builder service in aggregator #869](https://github.com/input-output-hk/mithril/issues/869): we have reviwed, paired and merged the PR [Use Artifact Builder Service in aggregator #906](https://github.com/input-output-hk/mithril/pull/906), which closes the issue
+  * [Handle multiple signed entity types in aggregator runtime #907](https://github.com/input-output-hk/mithril/issues/907): we have created this issue that was missing and we have started working on it
+
 ## 2023-05-05
 
 * We have released the new [`2318.0`](https://github.com/input-output-hk/mithril/releases/tag/2318.0) distribution and deployed it on the `release-preprod` network. Everything is behaving as expected and we the network has already appended new certificate to the chain
