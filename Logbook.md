@@ -32,13 +32,22 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-10
+
+* We have mainly paired on the issue [Handle multiple signed entity types in aggregator runtime #907](https://github.com/input-output-hk/mithril/issues/907) for which we have created the PR [Handle multiple Signed Entity Types in aggregator runtime #908](https://github.com/input-output-hk/mithril/pull/908):
+  * The PR is almost complete, and should be merged tomorrow
+  * The end to end test are green (which means that we are now able to sign multiple types of data end to end :tada:)
+  * We are still in the process of:
+    * Adding missing tests in the runner of the aggregator to make sure we compute correctly the next open message to sign
+    * Fixing some integration tests that need to be adapted to reflect the usage of multiple types of data
+
 ## 2023-05-09
 
 * Following the request from a SPO, we have created a [poll](https://discord.com/channels/826816523368005654/1014019542504185876/1105400235003490314) on discord in order to check if the community is OK to modify the nomenclature of the pre-release tags by suffixing with `-pre` instead of `-prerelease`. We will follow up with this poll and create an issue if we decide to implement it
 
 * We have worked on the following issues:
   * [Adapt runtime to use signable builder service in signer #854](https://github.com/input-output-hk/mithril/issues/854): we have reviewed and merged the associated PR [Use Signable Builder Service in signer #903](https://github.com/input-output-hk/mithril/pull/903), which closes the issue
-  * [Adapt runtime to use artifact builder service in aggregator #869](https://github.com/input-output-hk/mithril/issues/869): we have reviwed, paired and merged the PR [Use Artifact Builder Service in aggregator #906](https://github.com/input-output-hk/mithril/pull/906), which closes the issue
+  * [Adapt runtime to use artifact builder service in aggregator #869](https://github.com/input-output-hk/mithril/issues/869): we have reviewed, paired and merged the PR [Use Artifact Builder Service in aggregator #906](https://github.com/input-output-hk/mithril/pull/906), which closes the issue
   * [Handle multiple signed entity types in aggregator runtime #907](https://github.com/input-output-hk/mithril/issues/907): we have created this issue that was missing and we have started working on it
 
 ## 2023-05-05
