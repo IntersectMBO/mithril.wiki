@@ -32,6 +32,14 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-11
+
+* We have kept pairing on the issue [Handle multiple signed entity types in aggregator runtime #907](https://github.com/input-output-hk/mithril/issues/907) and we have merged the PR [Handle multiple Signed Entity Types in aggregator runtime #908](https://github.com/input-output-hk/mithril/pull/908). We have seen the first certificates and signed entities created on the `testing-preview` network with the first types of data to be signed: `Mithril Stake Distribution` and `Cardano Immutable Files Full Snapshot` :partying_face: 
+
+* We have also worked on the epic [Compute Stake Distribution for mainnet #880](https://github.com/input-output-hk/mithril/issues/880):
+  * [Implement new stake distribution computation in the ChainObserver #919](https://github.com/input-output-hk/mithril/issues/919): issue was crated and the associated PR [Implement new Stake Distribution computation #921](https://github.com/input-output-hk/mithril/pull/921) is ready to be reviewed
+  * [Upgrade Cardano node to 8.0.0 #920](https://github.com/input-output-hk/mithril/issues/920): issue was crated and the associated PR [Upgrade Cardano node to 8.0.0 #922](https://github.com/input-output-hk/mithril/pull/922) is ready to be reviewed
+
 ## 2023-05-10
 
 * We have mainly paired on the issue [Handle multiple signed entity types in aggregator runtime #907](https://github.com/input-output-hk/mithril/issues/907) for which we have created the PR [Handle multiple Signed Entity Types in aggregator runtime #908](https://github.com/input-output-hk/mithril/pull/908):
