@@ -32,6 +32,17 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-12
+
+* We have worked on the following issues:
+  * [Implement new stake distribution computation in the ChainObserver #919](https://github.com/input-output-hk/mithril/issues/919): the PR [Implement new Stake Distribution computation #921](https://github.com/input-output-hk/mithril/pull/921) is ready to be reviewed
+  * [Upgrade Cardano node to 8.0.0 #920](https://github.com/input-output-hk/mithril/issues/920): the end to end test has been accelerated and now takes `~1'30"`, when it used to take `2'30"` :muscle: . However, there are some modifications that need to be implemented in the signer and aggregator state machines so that the current immutable beacon is not used any more to detect state transitions. An issuewill be created shortly with the required update
+  * [Adapt the aggregator REST API to retrieve list/detail of signed entities by signed entity type #893](https://github.com/input-output-hk/mithril/issues/893): the PR [Implement Artifact routes #924](https://github.com/input-output-hk/mithril/pull/924) has been drafted and we will keep working on it next week
+
+* Also, we have created a new PR [Update dependencies #923](https://github.com/input-output-hk/mithril/pull/923) for updating the dependencies of the repository that is ready to be reviewed and merged
+
+* Finally, we have also verified if the KES keys of the SPOs of the Mithril networks should be rotated: this was not needed this week
+
 ## 2023-05-11
 
 * We have kept pairing on the issue [Handle multiple signed entity types in aggregator runtime #907](https://github.com/input-output-hk/mithril/issues/907) and we have merged the PR [Handle multiple Signed Entity Types in aggregator runtime #908](https://github.com/input-output-hk/mithril/pull/908). We have seen the first certificates and signed entities created on the `testing-preview` network with the first types of data to be signed: `Mithril Stake Distribution` and `Cardano Immutable Files Full Snapshot` :partying_face: 
