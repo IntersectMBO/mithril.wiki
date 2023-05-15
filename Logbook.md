@@ -32,6 +32,22 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-15
+
+* We have reviewed and merged the PR [Implement new Stake Distribution computation #921](https://github.com/input-output-hk/mithril/pull/921) which closes the issue [Implement new stake distribution computation in the ChainObserver #919](https://github.com/input-output-hk/mithril/issues/919)
+
+* We have also reviewed, paired and merged the PR [Implement Artifact routes #924](https://github.com/input-output-hk/mithril/pull/924) which closes the issue [Adapt the aggregator REST API to retrieve list/detail of signed entities by signed entity type #893](https://github.com/input-output-hk/mithril/issues/893)
+
+* Additionally, during our team session we have discussed about the following topics:
+  * Cardano cli command performance issue for computing the stake distribution: even though the new command is much faster that the previous computation we used, it still takes `1 h` on the `mainnet` to be computed with `2` cores used at `100%`. This performance should be fixed when we release for the `mainnet` as we want to minimize the performance impact of a Mithril signer on a Cardano block producing node. We will file an issue on the Cardano node repository
+  * We have also talked about the assumption that we can make regarding honest Cardano stakes and we will probably keep a `60-65%` assumption
+  * Regarding KYC for the SPOs, we think that:
+    * SPOs that will be whitelisted at launch, should benefit from a `Pioneer` badge that identifies them as "trusted" parties
+    * We could probably also provide a badge for them to display on their website
+    * We could work with [Pool Tool](https://pooltool.io/), [Cexplorer](https://cexplorer.io/) and [Blockforst](https://blockfrost.io/) to implement tools that provide visibility for the SPOs involved in Mithril
+
+* Finally, we have reviewed and merged the PR [Update dependencies #923](https://github.com/input-output-hk/mithril/pull/923)
+
 ## 2023-05-12
 
 * We have worked on the following issues:
