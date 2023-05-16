@@ -36,8 +36,8 @@ try to fix all links in the wiki at least
 
 * We have worked on the following issues:
   * We have fixed a problem with handling of legacy snasphot routes in the aggregator with the PR [Fix legacy snapshot routes redirect #926](https://github.com/input-output-hk/mithril/pull/926) which was reviwed and merged
-  * We have created and paired on the technical issue [Enhance MessageAdapter for Artifact in aggregator REST API #925](https://github.com/input-output-hk/mithril/issues/925). A PR will be created shortly
-  * We have created and worked on the issue [Adapt the explorer to handle new aggregator /artifact routes #927](https://github.com/input-output-hk/mithril/issues/927), the PR [Add mithril stake distribution to explorer #928](https://github.com/input-output-hk/mithril/pull/928) has been created, reviewed and merged. The new version of the explorer is now live on https://mithril.network/explorer
+  * We have created and paired on the technical issue [Enhance MessageAdapter for Artifact in aggregator REST API #925](https://github.com/input-output-hk/mithril/issues/925). The PR [rename signed entity service #929](https://github.com/input-output-hk/mithril/pull/929) has been created and we will keep working on it tomorrow
+  * We have created and worked on the issue [Adapt the explorer to handle new aggregator /artifact routes #927](https://github.com/input-output-hk/mithril/issues/927), the PR [Add mithril stake distribution to explorer #928](https://github.com/input-output-hk/mithril/pull/928) has been created, reviewed and merged. The new version of the explorer is now live on https://mithril.network/explorer :rocket: 
 
 * We have also prepared the demo path for the iteration:
 1. Introduction
