@@ -32,6 +32,21 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-16
+
+* We have worked on the following issues:
+  * We have fixed a problem with handling of legacy snasphot routes in the aggregator with the PR [Fix legacy snapshot routes redirect #926](https://github.com/input-output-hk/mithril/pull/926) which was reviwed and merged
+  * We have created and paired on the technical issue [Enhance MessageAdapter for Artifact in aggregator REST API #925](https://github.com/input-output-hk/mithril/issues/925). A PR will be created shortly.
+  * We have created and worked on the issue [Adapt the explorer to handle new aggregator /artifact routes #927](https://github.com/input-output-hk/mithril/issues/927)
+
+* We have also prepared the demo path for the iteration:
+1. Introduction
+1. Explanation of the framework for signing multiple types of data
+1. Showcase of a Mithril network signing 2 types of data on a `devnet`
+1. Next steps
+1. Q&A
+1. Conclusion
+
 ## 2023-05-15
 
 * We have reviewed and merged the PR [Implement new Stake Distribution computation #921](https://github.com/input-output-hk/mithril/pull/921) which closes the issue [Implement new stake distribution computation in the ChainObserver #919](https://github.com/input-output-hk/mithril/issues/919)
