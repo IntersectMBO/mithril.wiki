@@ -1,3 +1,14 @@
+# 2023-05-03
+In this meeting, we discussed Mithril security and participation, covering the following details:
+* Making a security assumption depends on getting the knowledge of the honest stake of Cardano.
+* We need to specify reasonable assumptions and boundaries for Mithril.
+* In order to control `z` parameter for the assumption ACK(x,y,z), we may use some trusted/known SPOs. However, trusting 3rd party won't be a good solution. 
+* No SPOs running by IO or Cardano Foundation. (**Update:** We learned that actually, we have some SPOs.)
+* Measuring the reliability is possible but forgery is not for SPOs.
+  * We may use a reliability matrix to evaluate the SPOs.
+* Further discussion is needed to set some metrics and measuring strategies. 
+
+
 # 2023-04-19
 We discussed Mithril participation over the document [Mithril Participation](https://docs.google.com/document/d/1FCEXOJal1K6UTKNwd1jg96rXcgZ4LDNSkINf_t2xdkk/edit#). The following are the 3 assumptions:
 1. AM(x): `x%` of Mithril stake is honest, where `x>50%`. Paper suggests `x` as `60%` or `70%`.
