@@ -32,6 +32,14 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-17
+
+* We have paired on the issue [Enhance MessageAdapter for Artifact in aggregator REST API#925](https://github.com/input-output-hk/mithril/issues/925) and the PR [rename signed entity service #929](https://github.com/input-output-hk/mithril/pull/929) is almost ready to be merged
+
+* We have created a fix for the backward compatibility of the stake distribution computation with the new cardano cli command in the PR [Fix stake distribution computation for zero stake pools #931](https://github.com/input-output-hk/mithril/pull/931) which has been reviewed and merged: the zero stake pools must be removed from the computation or it could lead to a discrepancy of the AVK between new and legacy computations
+
+* We have also created the issue [Enhance terraform infrastructure #930](https://github.com/input-output-hk/mithril/issues/930)
+
 ## 2023-05-16
 
 * We have worked on the following issues:
