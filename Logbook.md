@@ -47,6 +47,206 @@ try to fix all links in the wiki at least
 1. Q&A
 1. Conclusion
 
+![Mithril](https://github.com/input-output-hk/mithril/assets/5566665/b94322ea-0312-4025-83a2-b3c3f0cf458c)
+
+```
+# Demo: Sign multiple types of data
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Checkout correct branch
+cd mithril/
+git switch jpraynaud/920-upgrade-cardano-node-8.0.0 
+git cherry-pick 180f137b4ad5be6fdaaaebbfb7dc09049e1f24e9
+cargo build --release
+
+## Build docker images
+cd mithril/
+docker rmi $(docker images -q) --force
+docker rm -vf $(docker ps -a -q)
+
+### Build docker images distribution-1 (Thales era only)
+rm -f mithril-aggregator/mithril-aggregator && rm -f mithril-signer/mithril-signer && rm -f mithril-client/mithril-client
+make build && cp target/release/mithril-aggregator mithril-aggregator/mithril-aggregator && cp target/release/mithril-signer mithril-signer/mithril-signer && cp target/release/mithril-client mithril-client/mithril-client
+docker image rm mithril/mithril-signer-demo mithril/mithril-client-demo mithril/mithril-aggregator-demo --force
+docker build -t mithril/mithril-aggregator-demo -f mithril-aggregator/Dockerfile.ci .
+docker build -t mithril/mithril-signer-demo -f mithril-signer/Dockerfile.ci .
+docker build -t mithril/mithril-client-demo -f mithril-client/Dockerfile.ci .
+
+---
+
+# Demo: Run demo 
+cd ../devnet-demo
+
+## Create functions
+function stop_devnet {
+	./devnet-stop.sh
+	docker stop $(docker ps -a -q)
+	rm -rf artifacts/node-bft1/mithril/aggregator
+	rm -rf artifacts/node-pool1/mithril/signer
+	rm -rf artifacts/node-pool2/mithril/signer
+	rm -rf artifacts/node-pool3/mithril/signer
+}
+
+function start_devnet {
+  ./devnet-stop.sh && NODES=cardano SLOT_LENGTH=0.35 EPOCH_LENGTH=120 NUM_POOL_NODES=3 ./devnet-run.sh
+}
+
+function monitor_devnet {
+  watch -c "NODES=cardano ./devnet-query.sh"
+}
+
+function epoch_devnet {
+	CARDANO_NODE_SOCKET_PATH=artifacts/node-bft1/ipc/node.sock ./artifacts/cardano-cli query tip --cardano-mode --testnet-magic 42 | jq '.epoch'
+}
+
+function containers_list {
+  watch -c "docker ps --format '{{.Names}} - {{.Status}}' | sort"
+}
+
+function container_up {
+  DISTRIBUTION_VERSION=$1 ERA_READER_ADAPTER_PARAMS=$(cat era-markers/config.json) docker-compose -f docker-compose-demo.yaml --profile $2 up --remove-orphans --force-recreate -d --no-build
+}
+
+function container_down {
+  docker stop $2-$1
+}
+
+function container_run {
+  DISTRIBUTION_VERSION=$1 ERA_READER_ADAPTER_PARAMS=$(cat era-markers/config.json) docker-compose -f docker-compose-demo.yaml run $2 $3 $4
+}
+
+function container_exec {
+  docker exec -it $2-$1 $3 $4
+}
+
+function container_logs {
+  docker logs -f $2-$1 2>/dev/null
+}
+
+function monitor_versions {
+  watch -c "./sqlite3 -table -batch artifacts/node-bft1/mithril/aggregator/stores/monitoring.sqlite3 < stake_signer_version.sql | head -n 50"
+}
+
+function era_activate_thales {
+	cat > era-markers/markers.json << EOF
+[
+	{"name": "thales", "epoch": 1}
+]
+EOF
+	cat era-markers/markers.json | jq .
+}
+
+function era_announce_pythagoras {
+	cat > era-markers/markers.json << EOF
+[
+	{"name": "thales", "epoch": 1},
+	{"name": "pythagoras", "epoch": null}
+]
+EOF
+	cat era-markers/markers.json | jq .
+}
+
+function era_activate_pythagoras {
+	EPOCH_ERA_SWITCH=$(( $(epoch_devnet) + 1))
+	cat > era-markers/markers.json << EOF
+[
+	{"name": "thales", "epoch": 1},
+	{"name": "pythagoras", "epoch": $EPOCH_ERA_SWITCH}
+]
+EOF
+	cat era-markers/markers.json | jq .
+}
+
+function era_remove_thales {
+	EPOCH_ERA_SWITCH=$(( $(epoch_devnet) - 1))
+	cat > era-markers/markers.json << EOF
+[
+	{"name": "pythagoras", "epoch": $EPOCH_ERA_SWITCH}
+]
+EOF
+	cat era-markers/markers.json | jq .
+}
+
+function query_aggregator_db {
+	sqlite3 ./artifacts/node-bft1/mithril/aggregator/stores/aggregator.sqlite3 $1
+}
+
+function query_aggregator_db_file {
+	sqlite3 -table ./artifacts/node-bft1/mithril/aggregator/stores/aggregator.sqlite3 < $1
+}
+
+function watch_query_aggregator_db_file {
+	watch -c "sqlite3 -table ./artifacts/node-bft1/mithril/aggregator/stores/aggregator.sqlite3 < $1"
+}
+
+function list_certificates {
+	curl -s http://localhost:8080/aggregator/certificates | jq '.[0:5]'
+}
+
+function get_certificate {
+	curl -s http://localhost:8080/aggregator/certificate/$1 | jq .
+}
+
+function list_artifact_cardano_immutable_files_full_snapshots {
+	curl -s http://localhost:8080/aggregator/artifact/snapshots | jq '.[0:5]'
+}
+
+function get_artifact_cardano_immutable_files_full_snapshot {
+	curl -s http://localhost:8080/aggregator/artifact/snapshot/$1 | jq .
+}
+
+function list_artifact_mithril_stake_distributions {
+	curl -s http://localhost:8080/aggregator/artifact/mithril-stake-distributions | jq '.[0:5]'
+}
+
+function get_artifact_mithril_stake_distribution {
+	curl -s http://localhost:8080/aggregator/artifact/mithril-stake-distribution/$1 | jq .
+}
+
+## Reset demo if needed
+stop_devnet
+
+## Start Cardano network
+start_devnet
+
+## Start Mithril network
+era_activate_thales
+container_up demo mithril-aggregator
+container_up demo mithril-signer-1
+container_up demo mithril-signer-2
+container_up demo mithril-signer-3
+container_run demo mithril-aggregator-genesis
+containers_list
+container_logs demo mithril-signer-1 
+
+## Query Aggregator database
+query_aggregator_db ".tables"
+query_aggregator_db ".schema"
+query_aggregator_db_file entity_types.sql
+watch_query_aggregator_db_file watch.sql
+
+## List Signed Artifacts / Mithril Stake Distribution
+list_artifact_mithril_stake_distributions
+LAST_MITHRIL_STAKE_DISTRIBUTION=$(list_artifact_mithril_stake_distributions | jq -r '.[0'])
+get_artifact_mithril_stake_distribution  $(echo $LAST_MITHRIL_STAKE_DISTRIBUTION | jq -r '.hash')
+get_certificate $(echo $LAST_MITHRIL_STAKE_DISTRIBUTION | jq -r '.certificate_hash')
+
+## List Signed Artifacts / Cardano Immutable Files Full Snapshot
+list_artifact_cardano_immutable_files_full_snapshots
+LAST_CARDANO_IMMUTABLE_FILES_FULL_SNAPSHOT=$(list_artifact_cardano_immutable_files_full_snapshots | jq -r '.[0'])
+get_artifact_cardano_immutable_files_full_snapshot $(echo $LAST_CARDANO_IMMUTABLE_FILES_FULL_SNAPSHOT | jq -r '.digest')
+get_certificate $(echo $LAST_CARDANO_IMMUTABLE_FILES_FULL_SNAPSHOT | jq -r '.certificate_hash')
+
+```
+
 ## 2023-05-15
 
 * We have reviewed and merged the PR [Implement new Stake Distribution computation #921](https://github.com/input-output-hk/mithril/pull/921) which closes the issue [Implement new stake distribution computation in the ChainObserver #919](https://github.com/input-output-hk/mithril/issues/919)
