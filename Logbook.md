@@ -32,6 +32,19 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-22
+
+* We have reviewed and merged the PR [rename signed entity service #929](https://github.com/input-output-hk/mithril/pull/929) which closes the issue [Enhance MessageAdapter for Artifact in aggregator REST API #925](https://github.com/input-output-hk/mithril/issues/925)
+
+* The issue [Remove certificate hash from Snapshot #932](https://github.com/input-output-hk/mithril/issues/932) has been created and we will attempt to work on it during this iteration
+
+* We have also paired on the issues:
+  * [Create the sub-command for Cardano Immutable Files Full in client #895](https://github.com/input-output-hk/mithril/issues/895): we started adapting the client to handle mutiple commands and a PR will be created shortly
+  * [Upgrade Cardano node to 8.0.0 #920](https://github.com/input-output-hk/mithril/issues/920): we have worked on the modification of the 
+aggregator state machine required for this update, and started implement it
+![Mithril](https://github.com/input-output-hk/mithril/assets/5566665/0210024e-6fa8-4427-a510-5a66b5d8cbb4)
+
+ 
 ## 2023-05-17
 
 * We have paired on the issue [Enhance MessageAdapter for Artifact in aggregator REST API#925](https://github.com/input-output-hk/mithril/issues/925) and the PR [rename signed entity service #929](https://github.com/input-output-hk/mithril/pull/929) is almost ready to be merged
