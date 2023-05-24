@@ -32,6 +32,17 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-24
+
+* We have reviewed and merged the following issues:
+  * [Enhance state machines Aggregator/Signer #933](https://github.com/input-output-hk/mithril/issues/933): the PR [Update state machines runtime in Aggregator/Signer #934](https://github.com/input-output-hk/mithril/pull/934) has been reviewed and merged
+  * [Upgrade Cardano node to 8.0.0#920](https://github.com/input-output-hk/mithril/issues/920): the PR [Upgrade Cardano node to 8.0.0 #922](https://github.com/input-output-hk/mithril/pull/922) has been reviewed and merged
+  * [Replace current_beacon with current_epoch in aggregator runtime #935](https://github.com/input-output-hk/mithril/issues/935): the issue has been created
+
+* We have also continued pairing on the issue [Create the sub-command for Cardano Immutable Files Full in client #895](https://github.com/input-output-hk/mithril/issues/895) and worked on the refactoring of the commands. A PR will be created shortly.
+
+* Finally, we have created a new distribution pre-release [`2321.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2321.0-pre) that has been deployed on the `pre-release-preview` network
+
 ## 2023-05-23
 
 * We have continued pairing on the issue [Create the sub-command for Cardano Immutable Files Full in client #895](https://github.com/input-output-hk/mithril/issues/895) which requires a refactoring of the client. We will create the associated PR tomorrow. In the mean time, we have pushed the WIP work on this [branch](https://github.com/input-output-hk/mithril/compare/main...ensemble/895/mithril_client_snapshot_commands)
