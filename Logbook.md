@@ -34,6 +34,22 @@ try to fix all links in the wiki at least
 
 ## 2023-05-26
 
+* We have noticed that there was a breaking change of the ledger state between Cardano node versions `1.35.7` and `8.0.0` which makes the node replay all blocks to rebuild the ledger state when being restored from an archive that was created by another version of the Cardano node. In order to mitigate the problem, we have created the following issues:
+  * [Make Cardano node version part of the Mithril network configuration #947](https://github.com/input-output-hk/mithril/issues/947)
+  * [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948)
+  * We also think that the Cardano node update should warn from such breaking changes
+
+* We have noticed some flakiness on the CI end to end tests, we are investigating the problem and we will work on a fix shortly
+
+* We have created the following optimization issues:
+  * [Log node version at startup in Aggregator/Signer #944](https://github.com/input-output-hk/mithril/issues/944)
+  * [Aggregator REST API should run if Cardano node is down #945](https://github.com/input-output-hk/mithril/issues/945)
+  * [Certificate dates in metadata are not on the same timezone #946](https://github.com/input-output-hk/mithril/issues/946)
+
+* We have created a PR [Fix curl commands for latest snapshot digest in docs #943](https://github.com/input-output-hk/mithril/pull/943) that fixes some commands of the documentation that were not working since our latest pre-release
+
+* Finally, we have also verified if the KES keys of the SPOs of the Mithril networks should be rotated: this was not needed this week
+
 ## 2023-05-25
 
 * We have noticed some problems on the [`2321.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2321.0-pre) pre-release :
