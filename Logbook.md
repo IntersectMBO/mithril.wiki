@@ -39,7 +39,9 @@ try to fix all links in the wiki at least
   * [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948)
   * We also think that the Cardano node update should warn from such breaking changes
 
-* We have noticed some flakiness on the CI end to end tests, we are investigating the problem and we will work on a fix shortly
+* We have noticed some flakiness on the CI end to end tests, we are investigating the problem and we will create a fix shortly
+
+* We have worked on the issue [Adapt the aggregator REST API to list certificates #892](https://github.com/input-output-hk/mithril/issues/892) and a draft PR [Add Certificate list route to aggregator REST API #949](https://github.com/input-output-hk/mithril/pull/949) has been created
 
 * We have created the following optimization issues:
   * [Log node version at startup in Aggregator/Signer #944](https://github.com/input-output-hk/mithril/issues/944)
