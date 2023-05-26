@@ -32,6 +32,8 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-26
+
 ## 2023-05-25
 
 * We have noticed some problems on the [`2321.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2321.0-pre) pre-release :
@@ -41,6 +43,8 @@ try to fix all links in the wiki at least
   * We have decided to postpone the release `2321` until the service is operating properly
   * We have created the issue [Switch to Pythagoras era #941](https://github.com/input-output-hk/mithril/issues/941) and created the associated PR [Create new Pythagoras era #942](https://github.com/input-output-hk/mithril/pull/942)
   * Also it appears that from time to time, the open message queue is stuck and that the new immutable files are not detected properly. A restart of the aggregator fixes the problem. We are investigating this problem and we will also create an issue.
+
+* We have also created a PR to update the Mithril log on our websites [Update Mithril logo #940](https://github.com/input-output-hk/mithril/pull/940)
 
 ## 2023-05-24
 
