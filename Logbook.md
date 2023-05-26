@@ -56,7 +56,7 @@ try to fix all links in the wiki at least
 
 * We have noticed some problems on the [`2321.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2321.0-pre) pre-release :
   * A breaking change has been introduced without creating a new era (bump of Open API version): this has lead to the signers running previous version to be prevented from communicating with the aggregator on the `pre-release-preview` network
-  * In order to fix the problem, a fix has been created shortly with the [`2321-.1-pre`](https://github.com/input-output-hk/mithril/releases/tag/2321.1-pre), and the signers running the previous versions were back up again shortly after deployment
+  * In order to fix the problem, a fix has been created shortly with the [`2321.1-pre`](https://github.com/input-output-hk/mithril/releases/tag/2321.1-pre), and the signers running the previous versions were back up again shortly after deployment
   * Another issue has been identified: the signature of a new type should also have been included in a new era. Given the current protocol parameters of the network, until 3 signers are running the new version the open message certifying the Mithril Stake Distribution at the beginning of epochs got stuck and blocked the queue of open messages. A manual intervention has enabled the network to resume certifying.
   * We have decided to postpone the release `2321` until the service is operating properly
   * We have created the issue [Switch to Pythagoras era #941](https://github.com/input-output-hk/mithril/issues/941) and created the associated PR [Create new Pythagoras era #942](https://github.com/input-output-hk/mithril/pull/942)
