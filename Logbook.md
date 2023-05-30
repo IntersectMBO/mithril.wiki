@@ -32,6 +32,25 @@ try to fix all links in the wiki at least
 
 # May 2023
 
+## 2023-05-30
+
+* We have released the new distribution [`2321.1`](https://github.com/input-output-hk/mithril/releases/tag/2321.1) on the `release-preprod` network, and we will monitor that everything works as expected in the coming days (especially at next epoch transition)
+
+* We have merged the following PRs:
+  * [Fix curl commands for latest snapshot digest in docs #943](https://github.com/input-output-hk/mithril/pull/943)
+  * [Update Mithril logo #940](https://github.com/input-output-hk/mithril/pull/940)
+
+* Additionally, we have paired on the issues:
+  * [Create the sub-command for Cardano Immutable Files Full in client #895](https://github.com/input-output-hk/mithril/issues/895): the PR is almost ready and should be created shorlty
+  * [Add export path in Client CLI #512](https://github.com/input-output-hk/mithril/issues/512): done in the same PR
+  * [Adapt end to end tests to handle new types of data #899](https://github.com/input-output-hk/mithril/issues/899): partially done in the same PR
+  * [Update client documentation #897](https://github.com/input-output-hk/mithril/issues/897): partially done in the same PR
+  * [Update architecture documentations for new types of data #898](https://github.com/input-output-hk/mithril/issues/898): partially done in the same PR
+
+* Finally, we have also reviewed the issues:
+  * [Adapt the aggregator REST API to list certificates #892](https://github.com/input-output-hk/mithril/issues/892): we reviewed and applied some review comments on the PR [Add Certificate list route to aggregator REST API #949](https://github.com/input-output-hk/mithril/pull/949). It should be ready for being merged tomorrow
+  * [Switch to Pythagoras era #941](https://github.com/input-output-hk/mithril/issues/941): we will postpone this issue as we probably need a broader scope for it (and alos it is not any more required to release `2321` distribution)
+
 ## 2023-05-26
 
 * We have noticed that there was a breaking change of the ledger state between Cardano node versions `1.35.7` and `8.0.0` which makes the node replay all blocks to rebuild the ledger state when being restored from an archive that was created by another version of the Cardano node. In order to mitigate the problem, we have created the following issues:
