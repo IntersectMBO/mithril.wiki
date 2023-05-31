@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [June 2023](#june-2023)
 * [May 2023](#may-2023)
 * [April 2023](#april-2023)
 * [March 2023](#march-2023)
@@ -31,6 +32,14 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 # May 2023
+
+## 2023-05-31
+
+* We have reviewed and merged:
+  * PR [Add Certificate list route to aggregator REST API #949](https://github.com/input-output-hk/mithril/pull/949) which closes the issue [Adapt the aggregator REST API to list certificates #892](https://github.com/input-output-hk/mithril/issues/892)
+  * PR [Update dependencies & rotate current doc #950](https://github.com/input-output-hk/mithril/pull/950)
+
+* We have also kept pairing on the issue [Create the sub-command for Cardano Immutable Files Full in client #895](https://github.com/input-output-hk/mithril/issues/895): we have created the PR [Ensemble/895/mithril client snapshot commands #951](https://github.com/input-output-hk/mithril/pull/951) which will be merged shortly
 
 ## 2023-05-30
 
