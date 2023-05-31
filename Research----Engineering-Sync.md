@@ -1,3 +1,17 @@
+## 2023-05-17
+* Vangelis should be able to show something in the next meeting regarding incentives.
+* Open question on whether the implemented version of Ouroboros has some implicit assumption that is higher than 51%. There are no implementation properties that require a higher assumption, and therefore no argument we can piggyback on.
+* We will have to justify a gap in any case, but now it seems the gap is from 51% to whatever we commit to in Mithril. i.e. it won’t be smaller
+* Internal document (ouroboros praos/genesis parametrisation notes) seems to indicate that we assume 2/3 honest nodes
+* This assumption might be for other properties to hold, rather than the security of Ouroboros.
+* Sidechains team is also encountering similar problems (what assumptions to make on Cardano Stake in order to choose the side chains committee size)
+* If we assume only 51%, all numbers for mithril are read. We need to make assumptions on SPOs that register in Mithril
+* Seems that 250_000_000ADA is handled by SPOs run by IOG — Confirmed in Cardano Explorer.
+* For a first iteration, we could design a use case where we make assumptions on the honesty of the registered Stake, rather than the whole network (for example, running a DeFi dApp - > e.g. Melt are building lending protocol, and they are having troubles with scaling in Cardano. L2 problems are trust assumptions, maybe using Mithril with the stake running the L2 can be something to explore)
+* Catalyst -> We already have only a portion of the stake participating in it, and it might be easier to make assumptions on that.
+* A summary of the above two points, is that we might find use cases that already make assumptions on some committees, and leverage that assumption to create mithril certificates.
+* We can leave the decision on how much a user trusts the protocol by listing SPOs.
+
 # 2023-05-03
 In this meeting, we discussed Mithril security and participation, covering the following details:
 * Making a security assumption depends on getting the knowledge of the honest stake of Cardano.
