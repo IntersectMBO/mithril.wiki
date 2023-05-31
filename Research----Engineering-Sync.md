@@ -1,4 +1,4 @@
-## 2023-05-17
+# 2023-05-17
 * Vangelis should be able to show something in the next meeting regarding incentives.
 * Open question on whether the implemented version of Ouroboros has some implicit assumption that is higher than 51%. There are no implementation properties that require a higher assumption, and therefore no argument we can piggyback on.
 * We will have to justify a gap in any case, but now it seems the gap is from 51% to whatever we commit to in Mithril. i.e. it won’t be smaller
