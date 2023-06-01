@@ -31,6 +31,21 @@ try to fix all links in the wiki at least
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
+# June 2023
+
+## 2023-06-01
+
+* We have paired, reviewed and merged the PR [mithril client snapshot commands #951](https://github.com/input-output-hk/mithril/pull/951) which closes the issues:
+  * [Create the sub-command for Cardano Immutable Files Full in client #895](https://github.com/input-output-hk/mithril/issues/895) 
+  * [Add export path in Client CLI #512](https://github.com/input-output-hk/mithril/issues/512)
+
+* We have also created the following issues for the next iteration(s):
+  * [Aggregator does not detect certificate chain epoch gap #952](https://github.com/input-output-hk/mithril/issues/952)
+  * [Aggregator does not always detect new immutable file #953](https://github.com/input-output-hk/mithril/issues/953)
+  * [End to end tests are flaky #954](https://github.com/input-output-hk/mithril/issues/954)
+  * [Fix Mithril Client multi-platform test with new client interface #956](https://github.com/input-output-hk/mithril/issues/956)
+  * [Sign Cardano Stake Distribution new type of data #955](https://github.com/input-output-hk/mithril/issues/955)
+
 # May 2023
 
 ## 2023-05-31
