@@ -35,6 +35,8 @@ try to fix all links in the wiki at least
 
 ## 2023-06-02
 
+* We have noticed that the CI is broken and fails on Rust tests following upgrade to version `1.70.0`. The issue [CI tests fail with Rust 1.70.0 #958](https://github.com/input-output-hk/mithril/issues/958) has been created and we will fix the problem shortly
+
 * We have worked on the issue [Enhance terraform infrastructure #930](https://github.com/input-output-hk/mithril/issues/930) and a PR [Enhance terraform infrastructure #957](https://github.com/input-output-hk/mithril/pull/957) has been created
 
 * Finally, we have also verified if the KES keys of the SPOs of the Mithril networks should be rotated: the operational certificate has been renewed for the `Mithril Signer 2` in the `release-preprod` network
