@@ -33,6 +33,12 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-02
+
+* We have worked on the issue [Enhance terraform infrastructure #930](https://github.com/input-output-hk/mithril/issues/930) and a PR [Enhance terraform infrastructure #957](https://github.com/input-output-hk/mithril/pull/957) has been created
+
+* Finally, we have also verified if the KES keys of the SPOs of the Mithril networks should be rotated: the operational certificate has been renewed for the `Mithril Signer 2` in the `release-preprod` network
+
 ## 2023-06-01
 
 * We have paired, reviewed and merged the PR [mithril client snapshot commands #951](https://github.com/input-output-hk/mithril/pull/951) which closes the issues:
