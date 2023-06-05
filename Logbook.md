@@ -33,6 +33,22 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-05
+
+* We have reviewed and merged the [Upgrade Rust 1.70.0 #959](https://github.com/input-output-hk/mithril/pull/959) that closes the issue [CI tests fail with Rust 1.70.0 #958](https://github.com/input-output-hk/mithril/issues/958)
+
+* We have created and groomed the following issues:
+  * [Refactoring client #960](https://github.com/input-output-hk/mithril/issues/960)
+  * [Design recommended deployment model for SPOs on mainnet and preview/preprod #961](https://github.com/input-output-hk/mithril/issues/961)
+  * [Check performance impact of new stake distribution command on the mainnet #962](https://github.com/input-output-hk/mithril/issues/962)
+
+* During our team session, we talked about:
+  * Stake Distribution new computation and performances: we asked if the fix on the performance will be released with the new Cardano `8.1.0` and this will be the case :tada: (see https://github.com/input-output-hk/ouroboros-consensus/pull/92#issuecomment-1576848835)
+  * New P2P configuration seems to not be completely deployed on the mainnet: this requires a different configuration for `mainnet` vs `preview`/`preprod`. We are waiting for a confirmation from the Cardano team
+  * Rolling update strategy: we discussed about how we could test breaking changes with a rolling update strategy early in the testing process. An idea is to use an on demand test in the Github Actions that would run a end to end test with multiple signers of 2 different distributions and would make sure that the aggregator is able to produce certificates/artifacts (with specific protocol parameters to make sure all signers contribute in order to produce a valid multi signature). Another option that we explored is a blue-green strategy, but given the epoch duration it does not look very efficient to test rapidly the upgrades
+  * Hosting of `mainnet` Aggregator: the best option seems to keep ops on dev side at first with same SLO/SLA as for test networks, and work hand in hand with ops to implement best practices for monitoring/alerting and prepare for higher SLO
+  * We also talked about testing the implementation of a client compiled in WASM that would run in the browser (but we need to test that this is possible with the current cryptographic backend)
+
 ## 2023-06-02
 
 * We have noticed that the CI is broken and fails on Rust tests following upgrade to version `1.70.0`. The issue [CI tests fail with Rust 1.70.0 #958](https://github.com/input-output-hk/mithril/issues/958) has been created and we will fix the problem shortly
