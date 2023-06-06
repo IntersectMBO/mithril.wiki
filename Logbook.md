@@ -33,6 +33,16 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-06
+
+* We have paired, reviewed and merged on the PR [refactoring client #963](https://github.com/input-output-hk/mithril/pull/963) which closes on task of the issue [Refactoring client #960](https://github.com/input-output-hk/mithril/issues/960)
+
+* We have also paired on the [Create the sub-command for Mithril Stake Distribution in client #896](https://github.com/input-output-hk/mithril/issues/896) for which a PR will be created shortly
+
+* We have also worked and reviewed the PR [Enhance terraform infrastructure #957](https://github.com/input-output-hk/mithril/pull/957). We will merge it shortly
+
+* We have also done a test of performance of the computation of the stake distribution on the `mainnet` following the improvements done by the Cardano team and that will be released with the new `8.1.0` versio: we have noticed a drastic improvement that made the computation much faster to execute (`<1s` when it used to take `~1h`) :tada: This closes the issue [Check performance impact of new stake distribution command on the mainnet #962](https://github.com/input-output-hk/mithril/issues/962) and epic [Compute Stake Distribution for mainnet #880](https://github.com/input-output-hk/mithril/issues/880). We will rollout the Cardano `8.1.0` version on the Mithril networks as soon as it is released
+
 ## 2023-06-05
 
 * We have reviewed and merged the [Upgrade Rust 1.70.0 #959](https://github.com/input-output-hk/mithril/pull/959) that closes the issue [CI tests fail with Rust 1.70.0 #958](https://github.com/input-output-hk/mithril/issues/958)
