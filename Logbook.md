@@ -33,6 +33,17 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-07
+
+* We have paired on the PR [Stake distribution client subcommand #966](https://github.com/input-output-hk/mithril/pull/966) that relates to issue [Create the sub-command for Mithril Stake Distribution in client #896](https://github.com/input-output-hk/mithril/issues/896). The PR will be ready to merge shortly
+
+* We have also worked on the issues:
+  * [Enhance terraform infrastructure #930](https://github.com/input-output-hk/mithril/issues/930): PR is ready to be reviewed
+  * [Fix Mithril Client multi-platform test with new client interface #956](https://github.com/input-output-hk/mithril/issues/956): PR has been created
+  * [Aggregator does not always detect new immutable file #953](https://github.com/input-output-hk/mithril/issues/953): PR has been created
+  * [End to end tests are flaky #954](https://github.com/input-output-hk/mithril/issues/954): under investigation
+  * [Refactor MithrilStakeDistribution entity #967](https://github.com/input-output-hk/mithril/issues/967): created and we will work on it tomorrow
+
 ## 2023-06-06
 
 * We have paired, reviewed and merged on the PR [refactoring client #963](https://github.com/input-output-hk/mithril/pull/963) which closes on task of the issue [Refactoring client #960](https://github.com/input-output-hk/mithril/issues/960)
