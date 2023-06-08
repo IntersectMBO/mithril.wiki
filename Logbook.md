@@ -33,6 +33,20 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-08
+
+* We have paired and merged the PR [Stake distribution client subcommand #966](https://github.com/input-output-hk/mithril/pull/966) that closes the issue [Create the sub-command for Mithril Stake Distribution in client #896](https://github.com/input-output-hk/mithril/issues/896) :tada:. We have also merged the PR [ete msd command #968](https://github.com/input-output-hk/mithril/pull/968) which closes the issue [Adapt end to end tests to handle new types of data #899](https://github.com/input-output-hk/mithril/issues/899)
+
+* The issue [Aggregator does not always detect new immutable file #953](https://github.com/input-output-hk/mithril/issues/953) has also been closed following the merge of the PRs [Fix retrieve open message from correct epoch #964](https://github.com/input-output-hk/mithril/pull/964) and [Fix clean epoch Certifier service #970](https://github.com/input-output-hk/mithril/pull/970)
+
+* We have also reviewed and validated the PR [Enhance terraform infrastructure #957](https://github.com/input-output-hk/mithril/pull/957) which will be merged tomorrow
+
+* The issue [Upgrade Cardano node to 8.1.1 #973](https://github.com/input-output-hk/mithril/issues/973) was created following the pre-release of the Cardano node `8.1.0`. We will work on it shortly.
+
+* Additionally, we have kept working on the issue [Fix Mithril Client multi-platform test with new client interface #956](https://github.com/input-output-hk/mithril/issues/956). We are fixing somerights problem on the Docker images when they restore/verify artifacts
+
+* Finally, we have started workingon the issue [Design recommended deployment model for SPOs on mainnet and preview/preprod #961](https://github.com/input-output-hk/mithril/issues/961). We have opted for a design with a relay instead of a proxy and we will use the `socat` tool that is largely distributed with Linux: this will help us keep a very light setup procedure for the `mainnet`
+
 ## 2023-06-07
 
 * We have paired on the PR [Stake distribution client subcommand #966](https://github.com/input-output-hk/mithril/pull/966) that relates to issue [Create the sub-command for Mithril Stake Distribution in client #896](https://github.com/input-output-hk/mithril/issues/896). The PR will be ready to merge shortly
