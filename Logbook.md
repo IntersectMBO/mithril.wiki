@@ -33,6 +33,17 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-09
+
+* We have reviewed and merged the following PRs:
+ * [refacto digester #972](https://github.com/input-output-hk/mithril/pull/972): this closes the issue [Refactoring client #960](https://github.com/input-output-hk/mithril/issues/960)
+ * [Enhance ImmutableDigesterError::NotEnoughImmutable error #971](https://github.com/input-output-hk/mithril/pull/971): this closes the issue [Enhance ImmutableDigesterError::NotEnoughImmutable error#969](https://github.com/input-output-hk/mithril/issues/969)
+ * [Enhance terraform infrastructure #957](https://github.com/input-output-hk/mithril/pull/957) which closes the issue [Enhance terraform infrastructure #930](https://github.com/input-output-hk/mithril/issues/930). All the networks have been upgraded
+
+* Additionally, we have noticed that the issue [Aggregator does not always detect new immutable file #953](https://github.com/input-output-hk/mithril/issues/953) is not fixed after applying the fix: it has been reopened and we will investigate further on the problem shortly
+
+* Finally, we have also verified if the KES keys of the SPOs of the Mithril networks should be rotated: this was not needed this week
+
 ## 2023-06-08
 
 * We have paired and merged the PR [Stake distribution client subcommand #966](https://github.com/input-output-hk/mithril/pull/966) that closes the issue [Create the sub-command for Mithril Stake Distribution in client #896](https://github.com/input-output-hk/mithril/issues/896) :tada:. We have also merged the PR [ete msd command #968](https://github.com/input-output-hk/mithril/pull/968) which closes the issue [Adapt end to end tests to handle new types of data #899](https://github.com/input-output-hk/mithril/issues/899)
