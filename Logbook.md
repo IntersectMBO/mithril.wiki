@@ -39,6 +39,7 @@ try to fix all links in the wiki at least
   * [Fix Mithril Client multi-platform test workflow #965](https://github.com/input-output-hk/mithril/pull/965) which closes the issue [Fix Mithril Client multi-platform test with new client interface #956](https://github.com/input-output-hk/mithril/issues/956)
   * [add blog article about new client API #975](https://github.com/input-output-hk/mithril/pull/975): this PR and the PR below close the issue [Update client documentation #897](https://github.com/input-output-hk/mithril/issues/897) and the epic [Handle signed entity types in client #894](https://github.com/input-output-hk/mithril/issues/894)
   * [Update Mithril Client documentation #974](https://github.com/input-output-hk/mithril/pull/974)
+  * [update client architecture documentation #976](https://github.com/input-output-hk/mithril/pull/976) which closes the issue [Update architecture documentations for new types of data #898](https://github.com/input-output-hk/mithril/issues/898) and epic [Design and implement generic signing/verification entity services #780](https://github.com/input-output-hk/mithril/issues/780) :partying_face: 
 
 * We have kept working on the following issues:
   * [Certificate dates in metadata are not on the same timezone #946](https://github.com/input-output-hk/mithril/issues/946): we are assessing the problems linked to the way dates are handled and we will create a PR that fixes the problem. We will probably have to re-genesis the certificate chains with these modifications
