@@ -33,12 +33,25 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-12
+
+* We have reviewed and merged the following PRs:
+  * [Fix Mithril Client multi-platform test workflow #965](https://github.com/input-output-hk/mithril/pull/965) which closes the issue [Fix Mithril Client multi-platform test with new client interface #956](https://github.com/input-output-hk/mithril/issues/956)
+  * [add blog article about new client API #975](https://github.com/input-output-hk/mithril/pull/975): this PR and the PR below close the issue [Update client documentation #897](https://github.com/input-output-hk/mithril/issues/897) and the epic [Handle signed entity types in client #894](https://github.com/input-output-hk/mithril/issues/894)
+  * [Update Mithril Client documentation #974](https://github.com/input-output-hk/mithril/pull/974)
+
+* We have kept working on the following issues:
+  * [Certificate dates in metadata are not on the same timezone #946](https://github.com/input-output-hk/mithril/issues/946): we are assessing the problems linked to the way dates are handled and we will create a PR that fixes the problem. We will probably have to re-genesis the certificate chains with these modifications
+  * [End to end tests are flaky #954](https://github.com/input-output-hk/mithril/issues/954): We have noticed that there exists a discrepancy between the epoch used to sign the messages in the signers and the epoch that is used to verify the signature received on the aggregator. A draft PR that partially fixes the problem has been created [Fix flaky end to end tests #977](https://github.com/input-output-hk/mithril/pull/977)
+
+* We have also created the issue [Reactivate Publish Results job in CI #978](https://github.com/input-output-hk/mithril/issues/978)
+
 ## 2023-06-09
 
 * We have reviewed and merged the following PRs:
- * [refacto digester #972](https://github.com/input-output-hk/mithril/pull/972): this closes the issue [Refactoring client #960](https://github.com/input-output-hk/mithril/issues/960)
- * [Enhance ImmutableDigesterError::NotEnoughImmutable error #971](https://github.com/input-output-hk/mithril/pull/971): this closes the issue [Enhance ImmutableDigesterError::NotEnoughImmutable error#969](https://github.com/input-output-hk/mithril/issues/969)
- * [Enhance terraform infrastructure #957](https://github.com/input-output-hk/mithril/pull/957) which closes the issue [Enhance terraform infrastructure #930](https://github.com/input-output-hk/mithril/issues/930). All the networks have been upgraded
+  * [refacto digester #972](https://github.com/input-output-hk/mithril/pull/972): this closes the issue [Refactoring client #960](https://github.com/input-output-hk/mithril/issues/960)
+  * [Enhance ImmutableDigesterError::NotEnoughImmutable error #971](https://github.com/input-output-hk/mithril/pull/971): this closes the issue [Enhance ImmutableDigesterError::NotEnoughImmutable error#969](https://github.com/input-output-hk/mithril/issues/969)
+  * [Enhance terraform infrastructure #957](https://github.com/input-output-hk/mithril/pull/957) which closes the issue [Enhance terraform infrastructure #930](https://github.com/input-output-hk/mithril/issues/930). All the networks have been upgraded
 
 * Additionally, we have noticed that the issue [Aggregator does not always detect new immutable file #953](https://github.com/input-output-hk/mithril/issues/953) is not fixed after applying the fix: it has been reopened and we will investigate further on the problem shortly
 
