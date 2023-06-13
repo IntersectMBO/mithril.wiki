@@ -33,6 +33,44 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-13
+
+* We have worked on the following issues:
+  * [Aggregator does not always detect new immutable file #953](https://github.com/input-output-hk/mithril/issues/953): the problem does not occur anymore on the `testing-preview` network. We keep watching if it happens again, if this is the case we will keep investigating or we will close the issue
+  * [End to end tests are flaky #954](https://github.com/input-output-hk/mithril/issues/954): after investigation, we have noticed that the aggregator is verifying single signature against the AVK of the previous epoch than the one that is expected. We are still trying to fix the problem
+  * [Certificate dates in metadata are not on the same timezone #946](https://github.com/input-output-hk/mithril/issues/946): we have started working on the issue and we will likely align the usage of all datetimes with a PR to be created shortly. This will be a breaking change and will require a re-genesis of the certificate chains
+  * [Refactor MithrilStakeDistribution entity #967](https://github.com/input-output-hk/mithril/issues/967): we have worked on this issue and a PR will be created shortly
+  * [Design recommended deployment model for SPOs on mainnet and preview/preprod #961](https://github.com/input-output-hk/mithril/issues/961): the idea that we had to use a relay seems to be harder to implement than what we expected and we will likely implement proxy instead (which will require an update of the signer)
+
+* We have also started brainstorming on the epic [Benchmark performances of Mithril Aggregator #904](https://github.com/input-output-hk/mithril/issues/904):
+  * We need to run aggregator on one machine and the signers on another
+  * We probably need more traces
+  * How can we simulate 3K signers?
+    * We could spoof real SPOs from a Cardano network, but it would create bias with the signer registration and would be hard to implement
+    * A better idea is to use a fake Cardano cli:
+      * It would behave deterministically on multiple machines (epoch, and immutable files could be based on time)
+      * We would create in advance the cryptographic materials needed to register the signers
+      * The stake distribution would be computed from this pre-generated signers
+    * We can test:
+      * Real signers: memory usage would be higher but the network would behave as in real life (with faster epoch)
+      * Simulated signers: another program that would simulate the calls to the aggregator in a less realistic way, but with a finer control on some calls
+      * We will probably experiment with both (depending on the needs/time)
+      * A nice to have feature is to increase the numbers of signers during the test (in order to gradually reach the limit of the system)
+  * What do we measure?
+    * Is the service fulfilled?
+      * Check if the certificates/artifacts are created at expected pace
+      * Is the aggregator working properly when clients are retrieving artifacts/certificates
+    * Spot bottlenecks?
+      * Monitor aggregator physical resources (load, memory, i/o)
+      * Monitor real curves under stress vs expected nominal curves
+      * Keep logs and resources records out in a centralized repository for further analysis
+      * Explore the tools that we will probably have to develop in order to analyze and extract information along the way
+  * Other questions:
+    * How to automate the stress tests (fully or partially)?
+    * When to run the stress tests?
+    * How to keep the tests up to date with new developments features of the networks?
+ 
+
 ## 2023-06-12
 
 * We have reviewed and merged the following PRs:
