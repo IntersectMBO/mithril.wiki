@@ -33,6 +33,146 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-14
+
+* We have kept working on the issues:
+  * [Refactor MithrilStakeDistribution entity #967](https://github.com/input-output-hk/mithril/issues/967): a PR will be created shortly
+  * [Certificate dates in metadata are not on the same timezone #946](https://github.com/input-output-hk/mithril/issues/946): a PR will be created shortly
+  * [End to end tests are flaky #954](https://github.com/input-output-hk/mithril/issues/954): we are still experimenting and investigating in order to understand where the flakiness comes from
+  * [Aggregator does not always detect new immutable file #953](https://github.com/input-output-hk/mithril/issues/953): we have closed the issue once again as the problem does not occur anymore
+
+* We have also created a bug issue on the client that has been discovered while preparing the demo path: [Client snapshot download command fails with option --download-dir #979](https://github.com/input-output-hk/mithril/issues/979)
+
+* Finally, we have worked on the demo path that we will shocase tomorrow: `Sign & restore multiple types of data on the devnet`
+```
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Checkout correct branch
+cd mithril/
+git checkout 2bc2a383765c9ae98b6fcfa8896d4b1de203b09d
+
+## Build docker images
+cd mithril/
+docker rmi $(docker images -q) --force
+docker rm -vf $(docker ps -a -q)
+
+### Build docker images distribution-1 (Thales era only)
+rm -f mithril-aggregator/mithril-aggregator && rm -f mithril-signer/mithril-signer && rm -f mithril-client/mithril-client
+make build && cp target/release/mithril-aggregator mithril-aggregator/mithril-aggregator && cp target/release/mithril-signer mithril-signer/mithril-signer && cp target/release/mithril-client mithril-client/mithril-client
+docker image rm mithril/mithril-signer-demo mithril/mithril-client-demo mithril/mithril-aggregator-demo --force
+docker build -t mithril/mithril-aggregator-demo -f mithril-aggregator/Dockerfile.ci .
+docker build -t mithril/mithril-signer-demo -f mithril-signer/Dockerfile.ci .
+docker build -t mithril/mithril-client-demo -f mithril-client/Dockerfile.ci .
+
+---
+
+# Demo: Run demo 
+cd ../devnet-demo
+
+## Create functions
+function stop_devnet {
+	./devnet-stop.sh
+	docker stop $(docker ps -a -q)
+	rm -rf artifacts/node-bft1/mithril/aggregator
+	rm -rf artifacts/node-pool1/mithril/signer
+	rm -rf artifacts/node-pool2/mithril/signer
+	rm -rf artifacts/node-pool3/mithril/signer
+}
+
+function start_devnet {
+  ./devnet-stop.sh && NODES=cardano SLOT_LENGTH=0.35 EPOCH_LENGTH=120 NUM_POOL_NODES=3 ./devnet-run.sh
+}
+
+function monitor_devnet {
+  watch -c "NODES=cardano ./devnet-query.sh"
+}
+
+function epoch_devnet {
+	CARDANO_NODE_SOCKET_PATH=artifacts/node-bft1/ipc/node.sock ./artifacts/cardano-cli query tip --cardano-mode --testnet-magic 42 | jq '.epoch'
+}
+
+function containers_list {
+  watch -c "docker ps --format '{{.Names}} - {{.Status}}' | sort"
+}
+
+function container_up {
+  DISTRIBUTION_VERSION=$1 ERA_READER_ADAPTER_PARAMS=$(cat era-markers/config.json) docker-compose -f docker-compose-demo.yaml --profile $2 up --remove-orphans --force-recreate -d --no-build
+}
+
+function container_down {
+  docker stop $2-$1
+}
+
+function container_run {
+  DISTRIBUTION_VERSION=$1 ERA_READER_ADAPTER_PARAMS=$(cat era-markers/config.json) docker-compose -f docker-compose-demo.yaml run $2 $3 $4 $5 $6 $7 $8 $9
+}
+
+function container_exec {
+  docker exec -it $2-$1 $3 $4
+}
+
+function container_logs {
+  docker logs -f $2-$1 2>/dev/null
+}
+
+function era_activate_thales {
+	cat > era-markers/markers.json << EOF
+[
+	{"name": "thales", "epoch": 1}
+]
+EOF
+	cat era-markers/markers.json | jq .
+}
+
+## Reset demo if needed
+stop_devnet
+
+## Start Cardano network
+start_devnet
+
+## Start Mithril network
+era_activate_thales
+container_up demo mithril-aggregator
+container_up demo mithril-signer-1
+container_up demo mithril-signer-2
+container_up demo mithril-signer-3
+container_run demo mithril-aggregator-genesis
+containers_list
+
+## Query Aggregator database
+watch_query_aggregator_db_file watch.sql
+
+## Client
+## Config
+AGGREGATOR_ENDPOINT=http://localhost:8080/aggregator
+
+### Commands Help
+container_run demo mithril-client --help
+container_run demo mithril-client snapshot --help
+container_run demo mithril-client mithril-stake-distribution --help
+
+## Snapshot Command
+SNAPSHOT_DIGEST=$(curl -sL $AGGREGATOR_ENDPOINT/artifact/snapshots | jq -r '.[0].digest')
+container_run demo mithril-client snapshot list
+container_run demo mithril-client snapshot list --json > _ && cat _ | jq .
+container_run demo mithril-client snapshot show $SNAPSHOT_DIGEST
+container_run demo mithril-client snapshot show $SNAPSHOT_DIGEST --json > _ && cat _ | jq .
+rm -rf ./download/db && container_run demo mithril-client snapshot download $SNAPSHOT_DIGEST --download-dir=/data/download
+tree ./download/db
+
+## Mithril Stake Distribution Command
+MSD_HASH=$(curl -sL $AGGREGATOR_ENDPOINT/artifact/mithril-stake-distributions | jq -r '.[0].hash')
+container_run demo mithril-client mithril-stake-distribution list
+container_run demo mithril-client mithril-stake-distribution list --json > _ && cat _ | jq .
+container_run demo mithril-client mithril-stake-distribution download $MSD_HASH --download-dir=/data/download
+cat download/mithril_stake_distribution-$MSD_HASH.json | jq .
+```
+
 ## 2023-06-13
 
 * We have worked on the following issues:
