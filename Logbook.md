@@ -33,6 +33,28 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-15
+
+* We have kept working on the issues:
+  * [Certificate dates in metadata are not on the same timezone #946](https://github.com/input-output-hk/mithril/issues/946): we have decided to work with datetimes generated only by the Rust code in order to get consistent UTC datetimes. We will create an ADR to explicit this choice shortly
+  * [Refactor MithrilStakeDistribution entity #967](https://github.com/input-output-hk/mithril/issues/967): we fixed some tests that were broken and we will have a PR ready for review shortly
+  * [End to end tests are flaky #954](https://github.com/input-output-hk/mithril/issues/954): a first source of flakiness has been identified and is in the process of being fixed. We ahev also identified that there exists couple of other source of flakiness that we will also try to fix
+
+* Also we have reviewed and merged the follwoing PRs:
+  * [Fix aggregator SIGNING state dead-loop #985](https://github.com/input-output-hk/mithril/pull/985): this closes the issue [Aggregator does not always detect new immutable file #953](https://github.com/input-output-hk/mithril/issues/953) :tada: 
+  * [Fix snapshot download command error with --download-dir option in client #981](https://github.com/input-output-hk/mithril/pull/981): this closes the issue [Client snapshot download command fails with option --download-dir #979](https://github.com/input-output-hk/mithril/issues/979)
+
+* Additionally, we have created the following issues:
+  * [Refactoring client #982](https://github.com/input-output-hk/mithril/issues/982)
+  * [Clean pending_snapshot directory of aggregator #983](https://github.com/input-output-hk/mithril/issues/983)
+  * [Add a retry mechanism for artifact creation in aggregator #984](https://github.com/input-output-hk/mithril/issues/984)
+  * [Add Cloudflare protection of infrastructure #986](https://github.com/input-output-hk/mithril/issues/986)
+  * [Add infrastructure monitoring #987](https://github.com/input-output-hk/mithril/issues/987)
+  * [Deploy mainnet infrastructure #988](https://github.com/input-output-hk/mithril/issues/988)
+  * [Handle Secrets management #989](https://github.com/input-output-hk/mithril/issues/989)
+
+* Finally, we have discussed about the performance benchmark of the aggregator, and it seems that the end to end test that we are using could be a good starting point to provide a convenient first simple stress test tool. We will investigate on this further shortly 
+
 ## 2023-06-14
 
 * We have kept working on the issues:
