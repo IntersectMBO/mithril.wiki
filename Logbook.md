@@ -33,6 +33,17 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-16
+
+* We have worked on the following issues:
+  * [Refactor MithrilStakeDistribution entity #967](https://github.com/input-output-hk/mithril/issues/967): the PR [Greg/967/stake distribution artifact #980](https://github.com/input-output-hk/mithril/pull/980) has been created and is under review. It will be merged shortly
+  * [Certificate dates in metadata are not on the same timezone #946](https://github.com/input-output-hk/mithril/issues/946): the PR [Uniformise datetime usage #994](https://github.com/input-output-hk/mithril/pull/994) has been drafted
+  * [End to end tests are flaky #954](https://github.com/input-output-hk/mithril/issues/954): we are still working on fixing the multiplke sources of flakiness
+
+* The following issues have been created:
+  * [Aggregator does not exit on critical error#993](https://github.com/input-output-hk/mithril/issues/993): a critical bug has been created that blocks the production of certificates. We will fix it very shortly
+  * [PoC Stress test tool with E2E test#991](https://github.com/input-output-hk/mithril/issues/991): a simple version of the stress test tool from the existing end to end test to be tested in a PoC
+
 ## 2023-06-15
 
 * We have kept working on the issues:
