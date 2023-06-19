@@ -33,6 +33,17 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-19
+
+* We have reviewed and approved the PR [stake distribution artifact #980](https://github.com/input-output-hk/mithril/pull/980) which should be merged shortly
+
+* We have talked about the issue [Certificate dates in metadata are not on the same timezone #946](https://github.com/input-output-hk/mithril/issues/946) and the difficulty that arose from migrating the database version table. We have decided to attempt to do it and postpone if it is to causing too much troubles
+
+* During our team session, we have worked on the issue [Design & implement basic stress test tool for aggregator #991](https://github.com/input-output-hk/mithril/issues/991):
+  * We have designed a load test architecture:
+![Mithril](https://github.com/input-output-hk/mithril/assets/5566665/35ede8f2-70f7-4bb8-8329-c8af6f7970ed)
+  * We have started implementing some functionalities in the branch [ensemble/991-stress-test-aggregator](https://github.com/input-output-hk/mithril/tree/ensemble/991-stress-test-aggregator). We will continue working on it on Friday
+
 ## 2023-06-16
 
 * We have worked on the following issues:
