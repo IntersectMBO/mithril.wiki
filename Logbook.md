@@ -33,6 +33,20 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-20
+
+* We have reviewed and merged the following PRs:
+  * [Upgrade Cardano node to 8.1.1 #997](https://github.com/input-output-hk/mithril/pull/997): this closes the issue [Upgrade Cardano node to 8.1.1 #973](https://github.com/input-output-hk/mithril/issues/973)
+  * [fix hanging critical error #996](https://github.com/input-output-hk/mithril/pull/996): this closes the critical bug issue [Aggregator does not exit on critical error #993](https://github.com/input-output-hk/mithril/issues/993)
+  * [Add log with node version at startup in aggregator/signer #995]: this closes the issue [Log node version at startup in Aggregator/Signer #944](https://github.com/input-output-hk/mithril/issues/944)
+
+* We also have created the following PRs that will be reviewed shortly:
+  * [Uniformise datetime usage #994](https://github.com/input-output-hk/mithril/pull/994)
+  * [refactoring client #998](https://github.com/input-output-hk/mithril/pull/998)
+  * [Signer deployment model #999](https://github.com/input-output-hk/mithril/pull/999)
+
+* We have groomed the issue [Refactoring client#982](https://github.com/input-output-hk/mithril/issues/982) and we will start working on it shortly and created the issue [Update OpenAPI spec examples #1000](https://github.com/input-output-hk/mithril/issues/1000)
+
 ## 2023-06-19
 
 * We have reviewed and approved the PR [stake distribution artifact #980](https://github.com/input-output-hk/mithril/pull/980) which should be merged shortly
