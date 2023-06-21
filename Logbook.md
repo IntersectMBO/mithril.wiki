@@ -33,6 +33,17 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-21
+
+* We have reviewed the following PRs:
+  * [Signer deployment model #999](https://github.com/input-output-hk/mithril/pull/999): the PR has been merged and it closes the issue [Design recommended deployment model for SPOs on mainnet and preview/preprod #961](https://github.com/input-output-hk/mithril/issues/961)
+  * [Uniformise datetime usage #994](https://github.com/input-output-hk/mithril/pull/994): the PR is ready to be merged and will be merged tomorrow (as it is a breaking change)
+  * [refactoring client #998](https://github.com/input-output-hk/mithril/pull/998): the PR should be completed shortly
+
+* The production signer deployment model is now ready to be tested by some SPO: we will create a post on the discord channel inviting them to test the unstable version of the signer on the `pre-release-preview` network 
+
+* We have also created the issue [Add recompute-certificates-hash command to aggregator #1001](https://github.com/input-output-hk/mithril/issues/1001): this feature will help us avoid breaking changes such as those introduced in [Uniformise datetime usage #994](https://github.com/input-output-hk/mithril/pull/994) that requires a re-genesis of the certificate chain. We will postpone the new distribution until the feature is implemented (expected by EOW)
+
 ## 2023-06-20
 
 * We have reviewed and merged the following PRs:
