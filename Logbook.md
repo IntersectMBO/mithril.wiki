@@ -33,6 +33,19 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-22
+
+* We have reviewed and merged the PRs:
+  * [Uniformise datetime usage #994](https://github.com/input-output-hk/mithril/pull/994): this PR closes the issue [Dates format is not standardized #946](https://github.com/input-output-hk/mithril/issues/946). The `testing-preview` network has been re-genesis has there were breaking changes on the certificate chain
+  * [Fix rfc3339 datetime migration #1005](https://github.com/input-output-hk/mithril/pull/1005): this PR is a fix on the migration from the PR #994 that inverted 2 fields when reimporting them in the signed entity table
+  * [nix: bump crane to fix build. Add basic hydraJobs. #1002](https://github.com/input-output-hk/mithril/pull/1002)
+
+* We have also groomed and sliced the issue [Factorize protocol crypto operations# 669](https://github.com/input-output-hk/mithril/issues/669) on which we will pair next week
+
+* Finally, we have kept working on the issues:
+  * [Refactoring client #982](https://github.com/input-output-hk/mithril/issues/982)
+  * [End to end tests are flaky #954](https://github.com/input-output-hk/mithril/issues/954)
+
 ## 2023-06-21
 
 * We have reviewed the following PRs:
