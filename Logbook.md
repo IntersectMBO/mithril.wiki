@@ -33,6 +33,14 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-23
+
+* We have paired on troubleshooting the `testing-preview` aggregator that is unable to sign following the merge of the issue [Dates format is not standardized #946](https://github.com/input-output-hk/mithril/issues/946) and the re-genesis of the certificate chain that followed. We have understood the problem and created a critical bug for it in the issue [Computation of master certificate of an epoch is incorrect #1006](https://github.com/input-output-hk/mithril/issues/1006). The aggregator should be able to sign back tomorrow
+
+* We have also reviewed the work on the issue [Refactoring client #982](https://github.com/input-output-hk/mithril/issues/982)
+
+* Additionally , we have verified if the KES keys of the SPOs of the Mithril networks should be rotated: this was not needed this week
+
 ## 2023-06-22
 
 * We have reviewed and merged the PRs:
