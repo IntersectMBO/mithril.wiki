@@ -33,6 +33,15 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-26
+
+* We have worked on the following PRs:
+  * [Update dependencies #1009](https://github.com/input-output-hk/mithril/pull/1009): It has been merged and fixed some vulnerability of `openssl`, another got opened. We will create another PR shortly
+  * [Fix master certificate retrieval #1007](https://github.com/input-output-hk/mithril/pull/1007): merged, and closes the critical bug [Computation of master certificate of an epoch is incorrect #1006](https://github.com/input-output-hk/mithril/issues/1006)
+  * [Simplify aggregator integration tests #1003](https://github.com/input-output-hk/mithril/pull/1003): merged and brings some enhancement to the integration tests of the aggregator
+  * [refactoring client #998](https://github.com/input-output-hk/mithril/pull/998): merged and closes the issue [Refactoring client #982](https://github.com/input-output-hk/mithril/issues/982)
+  * [Fix flaky end to end tests #977](https://github.com/input-output-hk/mithril/pull/977): merged and closes the issue [End to end tests are flaky #954](https://github.com/input-output-hk/mithril/issues/954)
+
 ## 2023-06-23
 
 * We have paired on troubleshooting the `testing-preview` aggregator that is unable to sign following the merge of the issue [Dates format is not standardized #946](https://github.com/input-output-hk/mithril/issues/946) and the re-genesis of the certificate chain that followed. We have understood the problem and created a critical bug for it in the issue [Computation of master certificate of an epoch is incorrect #1006](https://github.com/input-output-hk/mithril/issues/1006). The aggregator should be able to sign back tomorrow
