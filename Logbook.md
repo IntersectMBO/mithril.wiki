@@ -33,6 +33,17 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-27
+
+* We have reviewed and merged the following PRs:
+  * [Clean pending_snapshot directory of aggregator #1011](https://github.com/input-output-hk/mithril/pull/1011): this closes issue [Clean pending_snapshot directory of aggregator #983](https://github.com/input-output-hk/mithril/issues/983)
+  * [Fix darwin nix build #1008](https://github.com/input-output-hk/mithril/pull/1008): this fixes the problem that we had since yesterday where some hydra builds were not working
+
+* We have also kept working on the issues:
+  * [refactor download code in client#1010](https://github.com/input-output-hk/mithril/issues/1010): the PR [refactor client snapshot download #1012](https://github.com/input-output-hk/mithril/pull/1012) has been created and is ready to be reviewed. It will be merged shortly
+  * [Add recompute-certificates-hash command to aggregator #1001](https://github.com/input-output-hk/mithril/issues/1001): a PR will be created shortly, and once it is merged, we will be able to create a new distribution
+  * [Add infrastructure monitoring #987](https://github.com/input-output-hk/mithril/issues/987)
+
 ## 2023-06-26
 
 * We have worked on the following PRs:
