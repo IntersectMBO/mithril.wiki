@@ -42,7 +42,7 @@ try to fix all links in the wiki at least
   * [retry when artifact creation failed #1019](https://github.com/input-output-hk/mithril/pull/1019): the PR has been created and will be reviewed shortly
   * [Signer deployment model dev blog post #1016](https://github.com/input-output-hk/mithril/tree/ensemble/991-stress-test-aggregator): the PR has been created and will be reviewed shortly
 
-*Additionally, we have worked on the following issues:
+* Additionally, we have worked on the following issues:
   * [Design & implement basic stress test tool for aggregator #991](https://github.com/input-output-hk/mithril/issues/991): pairing on this issue and pushed some updates on the branch https://github.com/input-output-hk/mithril/tree/ensemble/991-stress-test-aggregator. We will keep on working on this first draft ofthe benchmark tool next week
   * [testing-preview network does not create certificates #1015](https://github.com/input-output-hk/mithril/issues/1015): this bug has been created and investigated. We understand what prevents the network from signing but we are still investigating why this occurred. A re-genesis of the network has been done and we expect to have it resume the production of certificates tomorrow
   * [Add infrastructure monitoring #987](https://github.com/input-output-hk/mithril/issues/987): a PR is in progress
