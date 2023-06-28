@@ -33,6 +33,21 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-28
+
+* We have reviewed the following PRs:
+  * [refactor client snapshot download #1012](https://github.com/input-output-hk/mithril/pull/1012): the PR has been merged which closes the issue 
+  * [Update dependencies #1014](https://github.com/input-output-hk/mithril/pull/1014): the PR has been merged and fixes a vulnerability of `openssl` in Rust
+  * [Aggregator Recompute cert hash command #1013](https://github.com/input-output-hk/mithril/pull/1013): the PR needs some changes which have been implemented and will be reviewed tomorrow. We expect the PR to be merged tomorrow as well
+  * [retry when artifact creation failed #1019](https://github.com/input-output-hk/mithril/pull/1019): the PR has been created and will be reviewed shortly
+  * [Signer deployment model dev blog post #1016](https://github.com/input-output-hk/mithril/tree/ensemble/991-stress-test-aggregator): the PR has been created and will be reviewed shortly
+
+*Additionally, we have worked on the following issues:
+  * [Design & implement basic stress test tool for aggregator #991](https://github.com/input-output-hk/mithril/issues/991): pairing on this issue and pushed some updates on the branch https://github.com/input-output-hk/mithril/tree/ensemble/991-stress-test-aggregator. We will keep on working on this first draft ofthe benchmark tool next week
+  * [testing-preview network does not create certificates #1015](https://github.com/input-output-hk/mithril/issues/1015): this bug has been created and investigated. We understand what prevents the network from signing but we are still investigating why this occurred. A re-genesis of the network has been done and we expect to have it resume the production of certificates tomorrow
+  * [Add infrastructure monitoring #987](https://github.com/input-output-hk/mithril/issues/987): a PR is in progress
+  * [Adapt infrastructure to use Mithril Relay #1018](https://github.com/input-output-hk/mithril/issues/1018): a PR is in progress
+
 ## 2023-06-27
 
 * We have reviewed and merged the following PRs:
