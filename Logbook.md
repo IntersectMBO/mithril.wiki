@@ -33,6 +33,22 @@ try to fix all links in the wiki at least
 
 # June 2023
 
+## 2023-06-29
+
+* We have worked on the following PRs:
+  * [Signer deployment model dev blog post #1016](https://github.com/input-output-hk/mithril/pull/1016): the PR has been reviewed and merged. It closed the issue [Announce the new signer deployment model in a dev blog post #1017](https://github.com/input-output-hk/mithril/issues/1017)
+  * [Aggregator Recompute cert hash command #1013](https://github.com/input-output-hk/mithril/pull/1013): the PR has been reviewed and merged, and closed the issue [Add recompute-certificates-hash command to aggregator #1001](https://github.com/input-output-hk/mithril/issues/1001)
+  * [Implement Mithril Relay in infra #1021](https://github.com/input-output-hk/mithril/pull/1021): the PR has been reviewed and merged, and closed the issue [Adapt infrastructure to use Mithril Relay #1018](https://github.com/input-output-hk/mithril/issues/1018) 
+  * [retry when artifact creation failed #1019](https://github.com/input-output-hk/mithril/pull/1019): the PR has been reviewed and merged. It closed the issue [refactor download code in client #1010](https://github.com/input-output-hk/mithril/issues/1010)
+  * [Update openapi spec examples #1020](https://github.com/input-output-hk/mithril/pull/1020): the PR has been reviewed and merged, and closed the issue [Update OpenAPI spec examples #1000](https://github.com/input-output-hk/mithril/issues/1000)
+  * [Use cargo-nextest to run test on CI and reenable tests report #1022](https://github.com/input-output-hk/mithril/pull/1022): the PR has been created and will be reviwed shortly
+
+* We have also paired on the [Factorize protocol crypto operations #669](https://github.com/input-output-hk/mithril/issues/669): a PR will be created shortly
+
+* Additionally, we have created the bug issue [E2E tests are flaky in CI #1023](https://github.com/input-output-hk/mithril/issues/1023)
+
+* Finally, we have prepared the next iteration :muscle: 
+
 ## 2023-06-28
 
 * We have reviewed the following PRs:
