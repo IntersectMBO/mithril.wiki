@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [July 2023](#july-2023)
 * [June 2023](#june-2023)
 * [May 2023](#may-2023)
 * [April 2023](#april-2023)
@@ -32,6 +33,20 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 # June 2023
+
+## 2023-06-30
+
+* We have reviewed the following PRs:
+  * [Sqlite upgrade and bundling #1024](https://github.com/input-output-hk/mithril/pull/1024): it has been merged and is the first step of the issue [SQLite compatibility in aggregator #837](https://github.com/input-output-hk/mithril/issues/837)
+  * [nix: bump nixpkgs to get newer rustc #1025](https://github.com/input-output-hk/mithril/pull/1025): it has been merged and should fix the failing jobs in the Hydra CI
+
+* Additionally, we have worked on the following issues:
+  * [Add infrastructure monitoring #987](https://github.com/input-output-hk/mithril/issues/987): a PR has been created and is still in draft
+  * [Aggregator does not detect certificate chain epoch gap #952](https://github.com/input-output-hk/mithril/issues/952): a PR will be created shortly
+  * [testing-preview network does not create certificates #1015](https://github.com/input-output-hk/mithril/issues/1015): the origin of the problem comes probably from the verification key store legacy implementation. We will migrate it to a database provider to fix the problem shortly
+  * [Factorize protocol crypto operations #669](https://github.com/input-output-hk/mithril/issues/669): a PR will be created shortly
+
+ * Finally, we have also verified if the KES keys of the SPOs of the Mithril networks should be rotated: the operational certificate has been renewed for the `Mithril Signer 1`, `Mithril Signer 2`, `Mithril Signer 3` in the `testing-preview` network
 
 ## 2023-06-29
 
