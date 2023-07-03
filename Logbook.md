@@ -32,6 +32,16 @@ try to fix all links in the wiki at least
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
+# July 2023
+
+## 2023-07-03
+
+* We have worked on the following issues:
+  * [testing-preview network does not create certificates #1015](https://github.com/input-output-hk/mithril/issues/1015): after investigation, it appears that this problem that occurs sporadically is due to the current implementation of the verification key storer. We are working on a fix and a PR should be created tomorrow
+  * [Add infrastructure monitoring #987](https://github.com/input-output-hk/mithril/issues/987): the prometheus endpoint is now able to scrape metrics from Cardano nodes. We are currently implementing logs gathering with promtail and loki. The draft PR has been updated and it should be ready to be reviewed tomorrow
+  * [Remove certificate hash from Artifact #932](https://github.com/input-output-hk/mithril/issues/932): a PR has been created, but we need to do some refactoring on the message adapters to avoid using Serialize/DeSerialize traits when it is not mandatory. It should be ready for review tomorrow
+  * We have also started preparing the next distribution: we have made a test on a dev network to make sure that the re-computation of the hashes of the certificate chain is working properly on real networks data. This is the case: this will avoid to re-genesis the certificate chain. We will continue preparing the distribution tomorrow
+
 # June 2023
 
 ## 2023-06-30
