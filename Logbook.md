@@ -42,6 +42,12 @@ try to fix all links in the wiki at least
   * [nix: increase cargo verbosity to avoid hitting max-silent-time #1029](https://github.com/input-output-hk/mithril/pull/1029): reviewed and merged the PR that should fix the timeouts on some hydra ci builds when Rust compilation takes longer than usual
   * [Remove certificate hash from Artifact #1027](https://github.com/input-output-hk/mithril/pull/1027): we have reviewed and worked on this PR. It should be merged shortly
 
+* We have also kept working on the issues:
+  * [Factorize protocol crypto operations #669](https://github.com/input-output-hk/mithril/issues/669): we have continued pairing on the issue. We will continue shortly and create a PR shortly
+  * [Aggregator does not detect certificate chain epoch gap #952](https://github.com/input-output-hk/mithril/issues/952): a PR will be created shortly
+
+* We have also created the new distribution pre-release [`2327.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2327.0-pre) that we expect to release by end of week
+
 ## 2023-07-03
 
 * We have worked on the following issues:
