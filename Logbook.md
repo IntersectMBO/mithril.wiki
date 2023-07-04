@@ -34,6 +34,14 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-04
+
+* We have worked on the following PRs:
+  * [Add infrastructure monitoring #1026](https://github.com/input-output-hk/mithril/pull/1026): reviewed and merged the PR, which closes the issue [Add infrastructure monitoring #987](https://github.com/input-output-hk/mithril/issues/987)
+  * [Signer verification key discrepancy #1028](https://github.com/input-output-hk/mithril/pull/1028): reviewed and merged the PR, which closes the bug issue [testing-preview network does not create certificates #1015](https://github.com/input-output-hk/mithril/issues/1015). We will keep monitoring that the problem does not occur again
+  * [nix: increase cargo verbosity to avoid hitting max-silent-time #1029](https://github.com/input-output-hk/mithril/pull/1029): reviewed and merged the PR that should fix the timeouts on some hydra ci builds when Rust compilation takes longer than usual
+  * [Remove certificate hash from Artifact #1027](https://github.com/input-output-hk/mithril/pull/1027): we have reviewed and worked on this PR. It should be merged shortly
+
 ## 2023-07-03
 
 * We have worked on the following issues:
