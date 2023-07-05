@@ -34,6 +34,22 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-05
+
+* We have worked on the following PRs:
+  * [Fix documentation #1032](https://github.com/input-output-hk/mithril/pull/1032): this PR has been reviewed and merged, and it fixes some mistakes in the documentation (especially a configuration error of the new Mithril relay that was reported by a SPO)
+  * [Fix failing end to end test in Hydra CI #1031](https://github.com/input-output-hk/mithril/pull/1031): this PR fixes a test that consistently failed only on the nix CI. It has been reviewed and merged
+  * [Remove certificate hash from Artifact #1027](https://github.com/input-output-hk/mithril/pull/1027): this PR has been reviewed and merged, it closes the issue [Remove certificate hash from Artifact #932](https://github.com/input-output-hk/mithril/issues/932)
+
+* We have kept working on the issues:
+  * [Factorize protocol crypto operations #669](https://github.com/input-output-hk/mithril/issues/669): we paired on the issue, a PR will be available shortly (commits have been published on the branch https://github.com/input-output-hk/mithril/tree/ensemble/669/factorize-crypto-operation)
+  * [Aggregator does not detect certificate chain epoch gap #952](https://github.com/input-output-hk/mithril/issues/952): a PR will be created shortly
+  * [Design & implement basic stress test tool for aggregator #991](https://github.com/input-output-hk/mithril/issues/991): we paired on this issue and we will keep pairing tomorrow. We are still in an exploratory mode. We have committed on the branch https://github.com/input-output-hk/mithril/tree/ensemble/991-stress-test-aggregator
+
+* Additionally, we have monitored the pre-release of the distribution [`2327.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2327.0-pre): everything looks good, we will keep monitoring tomorrow and expect the release to occur by end of week)
+
+* Finally, we have created the issue [Add created_at in Mithril Stake Distribution messages #1030](https://github.com/input-output-hk/mithril/issues/1030)
+
 ## 2023-07-04
 
 * We have worked on the following PRs:
