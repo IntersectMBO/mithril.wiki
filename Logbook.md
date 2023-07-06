@@ -45,7 +45,7 @@ try to fix all links in the wiki at least
   * [Factorize protocol crypto operations #669](https://github.com/input-output-hk/mithril/issues/669): we have almost finished implementing the single signer builder, after we completed tests on the multi signer builder. We have scheduled a last pairing session early next week
   * [Design & implement basic stress test tool for aggregator #991](https://github.com/input-output-hk/mithril/issues/991): we have completed a first load test on the signer registration with more than 100 signers. We will conitnue working on this PoC shortly
   
-* Finally, we have released the new `2327.0`(https://github.com/input-output-hk/mithril/releases/edit/2327.0) release :tada, and we have updated the current version of the documentation with the PR [Update current documentation #1038](https://github.com/input-output-hk/mithril/pull/1038) which has been merged
+* Finally, we have released the new `2327.0`(https://github.com/input-output-hk/mithril/releases/edit/2327.0) release :tada:, and we have updated the current version of the documentation with the PR [Update current documentation #1038](https://github.com/input-output-hk/mithril/pull/1038) which has been merged
 
 ## 2023-07-05
 
