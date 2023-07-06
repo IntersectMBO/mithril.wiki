@@ -34,6 +34,19 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-06
+
+* We have worked on the following PRs:
+  * [Fix QA issues #1034](https://github.com/input-output-hk/mithril/pull/1034): reviewed and merged the PR. It closes the newly created issue [Q&A followup fixes #1035](https://github.com/input-output-hk/mithril/issues/1035)
+  * [Update dependencies #1036](https://github.com/input-output-hk/mithril/pull/1036): reviewed and merged the PR. It is an attempt to fix some vulnerabilities that were triggered in GitHub dependabot alert. We have also created a new issue [Check vulnerabilities in CI #1037](https://github.com/input-output-hk/mithril/issues/1037) that will help us know what vulnerabilities are fixed inside a PR
+  * [check epoch when validating certificate chain #1033](https://github.com/input-output-hk/mithril/pull/1033): we have reviewed the PR which is almost ready to be merged (will be after fiew typos are fixed)
+  
+* We have also team paired on the following issues:
+  * [Factorize protocol crypto operations #669](https://github.com/input-output-hk/mithril/issues/669): we have almost finished implementing the single signer builder, after we completed tests on the multi signer builder. We have scheduled a last pairing session early next week
+  * [Design & implement basic stress test tool for aggregator #991](https://github.com/input-output-hk/mithril/issues/991): we have completed a first load test on the signer registration with more than 100 signers. We will conitnue working on this PoC shortly
+  
+* Finally, we have released the new `2327.0`(https://github.com/input-output-hk/mithril/releases/edit/2327.0) release :tada, and we have updated the current version of the documentation with the PR [Update current documentation #1038](https://github.com/input-output-hk/mithril/pull/1038) which has been merged
+
 ## 2023-07-05
 
 * We have worked on the following PRs:
