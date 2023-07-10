@@ -1,7 +1,71 @@
+## 2023/06/28
+* **Signing immutable files of other data structures**
+	* It is implemented. 
+	* We are only signing `AVK` separately. 
+	* For the future: implementing the Cardano stake distribution and creating incremental versions of the immutable files.
+	* Should talk to Mark to understand what files could be signed for a light client.
+	* Also want to send the `UTxO` set, which is interesting for light clients.
+
+* **Parameters (participation)**
+	* We are moving to main-net, with very few SPOs and low expectations. Also, we need to figure out the parameter thing (problem of the participation). 
+	* We’ll probably do some regenesis at the beginning until we reach a reasonable amount of participants.
+	* Regarding the protocol parameters, we were thinking about whether it makes sense to create several certificates for a single epoch (with different parameters, so different chances of happening).
+	* This depends on what assumptions we want to make. Good to discuss with Reza.
+
+* **Full-node verifier**
+	* Should talk to Mark (he is working more closely in the Leios work) to learn whether the full-node verifier is planned to be used in the near future. 
+
+* **SNARKs on Mithril**
+	* Going through a different direction, which is closer to compact certificates (Algorand work), but this would make the primitive more SNARK-friendly so that it could be leveraged there. 
+	* Also, we might be able to get savings on certificate sizes even before SNARKs. We might end up with a `k` value probability below `150`.
+	* For main-net release no changes are expected.
+	* Design should be pretty simple and have better SNARK compatibility definitely not for main-net, but as an improvement.
+
+
+## 2023/05/31
+In this meeting we hosted Vangelis, and he introduced the game theoretic model that they (Pyrros & Aggelos & Vangelis) have been working on for incentive schemes.
+
+* The main focus of the work: Incentivize people to perform a task that has some cost to them or some users that are lazy - *game theoretic model*
+* The work is still in progress.
+* Preliminary results are obtained.
+
+**Simple game theoretic model**
+
+*Parameters*
+* Population of $n$ users
+* Cost per epoch: $\alpha$
+* Reward given to a user per epoch: $r$
+* Probability of winning: $p_i$
+* Inherent value to user $i$ for the successful production of a Mithril certificate: $v_i$ (For simplicity $v_i = 0$)
+* Minimum num of signers to generate a certificate: $k$
+
+*Available actions for users*
+* Binary decision space: {A: abstain, P: participate}
+* Each user cares for her expected utility 
+* Malicious behavior is not taken into account yet.
+	* Users could temper with the software
+	* Selected users could choose not to generate a signature...
+
+**Nash equilibrium:** describes situations where no user has a unilateral incentive to deviate and choose a different action.
+
+* Bad equilibrium: everyone is abstaining. This is an unrealistic scenario.
+* Solving a Nash equilibrium: *(See the presentation for more details.)*
+	* Two sets of users: $\lambda$ participants where $0 \leq \lambda \leq n$ and $n - \lambda$ abstainers.
+* We need to solve a system of $n$ inequalities.
+* It is not trivial since it's not linear.
+* Symmetric case: all signers have the same probability of winning, $p_i = p$: Not a realistic case for Mithril, but is a useful start.
+* As long as the reward is sufficiently high compared to the cost, we have exactly 2 Nash equilibria:
+	* The all-abstain is always an equilibrium
+	* The all-in (everybody participates) is also an equilibrium
+* If we have an estimate for the cost, it tells us how to tune the rewards so as to incentivize all rational players
+* Further implications: We can adjust the equilibrium:
+	* Symmetric case: At least $\lambda$ people to be incentivized to participate.
+	* Non-symmetric case: Incentivize the users with the highest owned stake (incentivizing the top $m$ users in terms of the stake owned). This will result in more complex formulas.
+
 # 2023-05-17
 * Vangelis should be able to show something in the next meeting regarding incentives.
 * Open question on whether the implemented version of Ouroboros has some implicit assumption that is higher than 51%. There are no implementation properties that require a higher assumption, and therefore no argument we can piggyback on.
-* We will have to justify a gap in any case, but now it seems the gap is from 51% to whatever we commit to in Mithril. i.e. it won’t be smaller
+* We will have to justify a gap in any case, but now it seems the gap is from 51% to whatever we commit to in Mithril. i.e., it won’t be smaller
 * Internal document (ouroboros praos/genesis parametrisation notes) seems to indicate that we assume 2/3 honest nodes
 * This assumption might be for other properties to hold, rather than the security of Ouroboros.
 * Sidechains team is also encountering similar problems (what assumptions to make on Cardano Stake in order to choose the side chains committee size)
