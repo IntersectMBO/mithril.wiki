@@ -34,6 +34,17 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-10
+
+* We have worked on the following PRs:
+  * [check epoch when validating certificate chain #1033](https://github.com/input-output-hk/mithril/pull/1033): the PR has been reviewed and merged. This closes the issue [Aggregator does not detect certificate chain epoch gap #952](https://github.com/input-output-hk/mithril/issues/952)
+  * [Update Signer Deployment Models Firewall documentation #1042](https://github.com/input-output-hk/mithril/pull/1042): the PR has been reviewed and merged. It closes the issues [Add instructions to set firewall using iptables #1040](https://github.com/input-output-hk/mithril/issues/1040) and [Update ufw command to set firewall on Mithril Signer installation instructions #1041](https://github.com/input-output-hk/mithril/issues/1041)
+  * [Add monitoring persistent storage #1039](https://github.com/input-output-hk/mithril/pull/1039): the PR has been reviewed and merged, and it adds persistent storage for monitoring data
+  * [Add monitoring loki endpoint #1046](https://github.com/input-output-hk/mithril/pull/1046): a draft PR has been created in order to expose an external endpoint for gathering logs in Grafana
+  * [CI: Build linux binaries using ubuntu 20-04 and add vulnerabilities check](https://github.com/input-output-hk/mithril/pull/1043): this PR has been drafted and is related to the issues [Build static binaries in CI #874](https://github.com/input-output-hk/mithril/issues/874) and [Check vulnerabilities in CI #1037](https://github.com/input-output-hk/mithril/issues/1037)
+
+* We have also paired on the issue [Factorize protocol crypto operations #669](https://github.com/input-output-hk/mithril/issues/669): we have created the PR [Factorize crypto operation #1045](https://github.com/input-output-hk/mithril/pull/1045) that will be reviewed and merged shortly :muscle: 
+
 ## 2023-07-06
 
 * We have worked on the following PRs:
