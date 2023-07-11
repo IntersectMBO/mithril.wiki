@@ -34,6 +34,20 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-11
+
+* We have worked on the following PRs:
+  * [fix flaky end-to-end tests #1050](https://github.com/input-output-hk/mithril/pull/1050): the PR has been reviewed and merged and fixes the bug issue [E2E tests are flaky in CI #1023](https://github.com/input-output-hk/mithril/issues/1023) :muscle: 
+  * [Add created_at field in Mithril Stake Distribution messages #1047](https://github.com/input-output-hk/mithril/pull/1047): the PR has been reviewed and merged. It closes the issue [Add created_at in Mithril Stake Distribution messages #1030](https://github.com/input-output-hk/mithril/issues/1030)
+  * [CI: Build linux binaries using ubuntu 20-04 and add vulnerabilities check #1043](https://github.com/input-output-hk/mithril/pull/1043): the PR has been reviewed and validated. It will be merged tomorrow
+  * [Add monitoring loki endpoint #1046](https://github.com/input-output-hk/mithril/pull/1046): the PR has been reviewed and is ready to be merged
+  * [Factorize crypto operation #1045](https://github.com/input-output-hk/mithril/pull/1045): the PR needs final review and will be merged shortly
+  * [Add SPO On-boarding Guide #1051](https://github.com/input-output-hk/mithril/pull/1051): the PR needs some fixes and will be ready to be merged tomorrow
+
+* The following issues have been created:
+  * [Prepare SPO on-boarding guide #1049](https://github.com/input-output-hk/mithril/issues/1049)
+  * [Add a run-only option in end to end test #1048](https://github.com/input-output-hk/mithril/issues/1048)
+
 ## 2023-07-10
 
 * We have worked on the following PRs:
