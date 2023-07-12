@@ -34,6 +34,17 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-12
+
+* Today, we have worked on these PRs:
+  * [Add monitoring loki endpoint #1046](https://github.com/input-output-hk/mithril/pull/1046): the PR has been closed and the loki endpoint has been added to the Grafan instance
+  * [CI: Build linux binaries using ubuntu 20-04 and add vulnerabilities check #1043](https://github.com/input-output-hk/mithril/pull/1043): the PR has been merged and this closes the issues [Build static binaries in CI #874](https://github.com/input-output-hk/mithril/issues/874), [Check vulnerabilities in CI #1037](https://github.com/input-output-hk/mithril/issues/1037), [SQLite compatibility in aggregator #837](https://github.com/input-output-hk/mithril/issues/837) and should also close the bug [Debian package does not install cleanly on older ubuntu versions #834](https://github.com/input-output-hk/mithril/issues/834) :muscle: 
+  * [Factorize crypto operation #1045](https://github.com/input-output-hk/mithril/pull/1045): the PR has been reviewed and merged. This closes the issue [Factorize protocol crypto operations #669](https://github.com/input-output-hk/mithril/issues/669)
+  * [Add SPO On-boarding Guide #1051](https://github.com/input-output-hk/mithril/pull/1051): the PR has been reviewed and merged. The associated issue [Prepare SPO on-boarding guide #1049](https://github.com/input-output-hk/mithril/issues/1049) is now closed
+  * [Add run-only option in mithril-end-to-end test #1052](https://github.com/input-output-hk/mithril/pull/1052):we paired on this PR that will be merged shortly
+
+* We have also created the issue [Enhance 'Run a Mithril Signer node (SPO)' guide #1055](https://github.com/input-output-hk/mithril/issues/1055) in order to enhance the documentation of the setup of a signer node: we received feedback from some SPOs who were having troubles understanding the steps to accomplish with the setup 
+
 ## 2023-07-11
 
 * We have worked on the following PRs:
