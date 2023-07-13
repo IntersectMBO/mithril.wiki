@@ -34,6 +34,18 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-13
+
+* Today we have mostly paired on the issue [Design & implement basic stress test tool for aggregator#991](https://github.com/input-output-hk/mithril/issues/991):
+  * We have fixed some problems when trying to run the load tester on devs computers
+  * We have groomed the issue after the first exploratory phase, and we have defined the final expectations for the first version of the stress test
+  * We will resume implementing the tool next week
+
+* We have also worked on the following PRs:
+  * [Aggregator refactoring: services and dependencies container #1057](https://github.com/input-output-hk/mithril/pull/1057): the PR has been reviewed and merged, this closes the issue [Refactor aggregator dependency injection and services #1058](https://github.com/input-output-hk/mithril/issues/1058)
+  * [Add run-only option in mithril-end-to-end test #1052](https://github.com/input-output-hk/mithril/pull/1052): the PR has been reviwed and merged. This closes the issue [Add a run-only option in end to end test #1048](https://github.com/input-output-hk/mithril/issues/1048)
+  * [Add min libc version to distribution release note #1056](https://github.com/input-output-hk/mithril/pull/1056): the PR has been reviewed and merged, and it adds a clear mention of the supported `glibc` versions in the release notes in GitHub
+
 ## 2023-07-12
 
 * Today, we have worked on these PRs:
