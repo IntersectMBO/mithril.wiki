@@ -42,6 +42,7 @@ try to fix all links in the wiki at least
   * The scenario execution is now cleaner and displays logs and loaders during execution
   * We have worked on a general wait function for calls on aggregator REST API as it a recurrent need in the scenario
   * We have discussed about how to compute the stake distribution for the generated signers: we have agreed that during the signer key registration preparation step, we will also generate the associated stake distribution in the expected JSON format. This stake distribution will be used as is by the mock cardano cli
+  * We have created the draft PR [Aggregator Stress Test #1062](https://github.com/input-output-hk/mithril/pull/1062)
 
 * We have also worked on:
   * Fixing new clippy warnings with the release of Rust `1.71.0` with the PR [Upgrade Rust 1.71.0 #1060](https://github.com/input-output-hk/mithril/pull/1060) which has been closed and merged
