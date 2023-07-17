@@ -34,6 +34,19 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-17
+
+* We have spent most of the day pairing on the issue [Design & implement basic stress test tool for aggregator#991](https://github.com/input-output-hk/mithril/issues/991):
+  * We have consolidated the foundations of the stress tester in a separated binary directory
+  * We have implemented custom arguments (with working default values)
+  * The scenario execution is now cleaner and displays logs and loaders during execution
+  * We have worked on a general wait function for calls on aggregator REST API as it a recurrent need in the scenario
+  * We have discussed about how to compute the stake distribution for the generated signers: we have agreed that during the signer key registration preparation step, we will also generate the associated stake distribution in the expected JSON format. This stake distribution will be used as is by the mock cardano cli
+
+* We have also worked on:
+  * Fixing new clippy warnings with the release of Rust `1.71.0` with the PR [Upgrade Rust 1.71.0 #1060](https://github.com/input-output-hk/mithril/pull/1060) which has been closed and merged
+  * Preparing the `mainnet` infrastructure in the new GCP project. We will resume once we have enough rights to givemandatory roles to the service account
+
 ## 2023-07-13
 
 * Today we have mostly paired on the issue [Design & implement basic stress test tool for aggregator#991](https://github.com/input-output-hk/mithril/issues/991):
