@@ -34,6 +34,25 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-18
+
+* Today, we have groomed the issue [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668). We have decided to split it in 3 steps:
+  * Step 1: PoC on `ProtocolVerificationKey` type with `JsonHex` (de)serialization only
+  * Step 2: PoC on `ProtocolVerificationKey` type with `JsonHex` and `CborHex` (de)serializations (if it does not introduce too many complications)
+  * Step 3: Apply new (de)serialization to all other crypto types
+
+* We have also paired on the issue [Design & implement basic stress test tool for aggregator #991](https://github.com/input-output-hk/mithril/issues/991):
+  * Finalized step 1: with the dynamic creation of a valid stake distribution, and used it in the cardano cli mock
+  * Finalized step 4: with the successful signer registration of `100` signers :muscle: 
+  * Finalized step 5: with controlling the epoch from the mock cardano cli
+  * We have updated the draft PR [Aggregator Stress Test #1062](https://github.com/input-output-hk/mithril/pull/1062)
+  * We will keep pairing on this issue in the following days
+
+* We have also worked on the followign PRs:
+  * [Tech writing review #1061](https://github.com/input-output-hk/mithril/pull/1061): the PR has been reviewed and merged, and the onboarding guide for SPO has been aligned with Cardano docs standards
+  * [Add mainnet verification keys & address in infrastructure #1063](https://github.com/input-output-hk/mithril/pull/1063): the PR is ready for review
+  * [Add mainnet configuration in documentation #1065](https://github.com/input-output-hk/mithril/pull/1065): the draft PR has been created and will be ready for review shortly
+
 ## 2023-07-17
 
 * We have spent most of the day pairing on the issue [Design & implement basic stress test tool for aggregator#991](https://github.com/input-output-hk/mithril/issues/991):
