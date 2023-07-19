@@ -34,6 +34,21 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-19
+
+* Today, we have made two pairing sessions on the issue [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668). We have tried 2 different approache:
+  * Using a custom `serde` attribute `with` to use a specific for serializing a `ProtocolVerificationKey` as `verification_key` instead of its serialized string version
+  * And another that wraps the native STM `StmVerificationKeyPoP` in the `ProtocolVerificationKey` type that would be more than just an alias
+  * Both approaches have advantages and drawbacks: we will keep working in an exploratory mode to find the optimal approach that will be then implemented on the other concerned types
+  * We have pushed our work on this [ensemble/668/refacto_crypto_entities]( https://github.com/input-output-hk/mithril/compare/main...ensemble/668/refacto_crypto_entities) branch
+ 
+* We have also created the pre-release for the new distribution [`2329.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2329.0-pre). It has been successfully deployed on the `pre-release-preview` network. This is also the release candidate for the **first Mithril distribution that runs on Cardano `mainnet`** that is scheduled to be launched in beta by end of week
+
+* Finally, we have worked on the following PRs:
+  * [Add mainnet verification keys & address in infrastructure #1063](https://github.com/input-output-hk/mithril/pull/1063): the PR was reviewed and merged
+  * [Add release-mainnet deployment to CD #1066](https://github.com/input-output-hk/mithril/pull/1066): the PR was reviewed and merged
+  * [Tech writing review #1064](https://github.com/input-output-hk/mithril/pull/1064): the PR was reviewed and merged
+
 ## 2023-07-18
 
 * Today, we have groomed the issue [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668). We have decided to split it in 3 steps:
