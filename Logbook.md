@@ -47,6 +47,8 @@ try to fix all links in the wiki at least
   * [nix: improve caching strategy to share deps among artifacts. #1069](https://github.com/input-output-hk/mithril/pull/1069): reviewed and merged
   * [Enhance Run a Mithril Signer as an SPO guide #1071](https://github.com/input-output-hk/mithril/pull/1071): draft PR was created
 
+* Finally, we have monitored the [`2329.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2329.0-pre) pre-release which is working as expected. We should be able to release it and open the beta `mainnet` network tomorrow :muscle: 
+
 ## 2023-07-19
 
 * Today, we have made two pairing sessions on the issue [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668). We have tried 2 different approache:
