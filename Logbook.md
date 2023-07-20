@@ -34,6 +34,19 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-20
+
+* Today we have paired on the following issues:
+  * [Design & implement basic stress test tool for aggregator #991](https://github.com/input-output-hk/mithril/issues/991): we have made good progress and are now able to register signatures from simulated signers in the scenario implementation. We have noticed few problems with the number of signers (generation of the crypto materials) and with the handling of the signer registration that currently works only with a low runtime update frequency. We will keep working on this issue shortly
+  * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668): we also have made good progress and are close to having a first running version of the PoC we are working on with the `ProtocolVerificationKey` type. We will keep working on it shortly
+
+* We have also worked on the following PRs:
+  * [Fix crates versions not shown in release notes #1070](https://github.com/input-output-hk/mithril/pull/1070): reviewed and merged
+  * [Minor editing tweaks to 'Welcome' #1068](https://github.com/input-output-hk/mithril/pull/1068): reviewed and merged
+  * [Tech writing review #1067](https://github.com/input-output-hk/mithril/pull/1067): reviewed and merged
+  * [nix: improve caching strategy to share deps among artifacts. #1069](https://github.com/input-output-hk/mithril/pull/1069): reviewed and merged
+  * [Enhance Run a Mithril Signer as an SPO guide #1071](https://github.com/input-output-hk/mithril/pull/1071): draft PR was created
+
 ## 2023-07-19
 
 * Today, we have made two pairing sessions on the issue [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668). We have tried 2 different approache:
