@@ -34,6 +34,25 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-21 :rocket: 
+
+* Today, we have officially launched the **Mithril Protocol’s Mainnet Beta** :muscle: :tada:. The aggregator of the `release-mainnet` network is up and running and runs the newly releasedd [`2329.0`](https://github.com/input-output-hk/mithril/releases/tag/2329.0) distribution. The first step is to get signer registrations before we can genesis its certificate chain. This is likely to occur as early next week. We have defined an expected timeline for the network to start producing certificates (as explained in this [dev blog post](https://mithril.network/doc/dev-blog/2023/07/21/mainnet-beta-launch)):
+
+![mainnet-launch-timeline](https://github.com/input-output-hk/mithril/assets/5566665/a9982dc2-9bf2-4522-a8cd-479410d6ef1c)
+
+* We have talked about some scenario that could happen on the `mainnet`, such as having signers registered but not signing 2 epochs later. Depending on the protocol parameters and their shares in the total stakes registered, this could prevent the network to sign properly (specially when the number of signers registered is low). We all agreed that this must be considered as an edge case that is part of the risk of running the protocol on the `mainnet`.However, if this occurs, we will probably have to re-genesis the chain and/or update protocol parameters. This lead us to decide that we will work on the redaction of specific maintenance procedure that will be compiled in a **Runbook**. Also, we will work on designing a mechanism that facilitates the retirement of a signer from the network in a fashion close to what is done on the Cardano network
+
+* Some SPO have reported a bug for which the issue [Shared library error in CI binaries #1073](https://github.com/input-output-hk/mithril/issues/1073) has been created. It appears that the problem can be easily fixed by embedding the openssl in the binary builds (with a configuration in the `Cargo.toml`). We will implement this fix and probably create a fix for the `2329` distribution
+
+* Additionally, we have worked on the following PRs:
+  * [refacto crypto entities #1075](https://github.com/input-output-hk/mithril/pull/1075): pairing on the PR that needs to be reviewed before being merged
+  * [Remove legacy store adapters & fix prune of stake pool & epoch settings #1076](https://github.com/input-output-hk/mithril/pull/1076): the PR was created and will be reviewed shortly
+  * [Add release-mainnet configuration in documentation and explorer #1065](https://github.com/input-output-hk/mithril/pull/1065): the PR was reviewed and merged
+  * [Update current documentation #1072](https://github.com/input-output-hk/mithril/pull/1072): the PR was reviewed and merged
+  * [Add dev blog post for mainnet Beta launch #1074](https://github.com/input-output-hk/mithril/pull/1074): the PR was reviewed and merged
+
+* Finally, we have verified if the KES keys of the SPOs of the Mithril networks should be rotated: this was not needed this week
+
 ## 2023-07-20
 
 * Today we have paired on the following issues:
