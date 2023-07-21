@@ -47,7 +47,7 @@ try to fix all links in the wiki at least
   * [nix: improve caching strategy to share deps among artifacts. #1069](https://github.com/input-output-hk/mithril/pull/1069): reviewed and merged
   * [Enhance Run a Mithril Signer as an SPO guide #1071](https://github.com/input-output-hk/mithril/pull/1071): draft PR was created
 
-* Finally, we have monitored the [`2329.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2329.0-pre) pre-release which is working as expected. We should be able to release it and open the beta `mainnet` network tomorrow :muscle: 
+* Finally, we have monitored the [`2329.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2329.0-pre) pre-release which is working as expected. The multi platform client [test](https://github.com/input-output-hk/mithril/actions/runs/5620191558) has been launched and was successful. We should be able to release it and open the beta `mainnet` network tomorrow :muscle: 
 
 ## 2023-07-19
 
