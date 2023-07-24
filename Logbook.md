@@ -34,6 +34,17 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-24
+
+* Today we have worked on the following PRs:
+  * [Aggregator Stress Test #1062](https://github.com/input-output-hk/mithril/pull/1062): we have paired on this PR during the team session and we have completed 2 new steps in the stress test scenario
+  * [Ensemble/668/refacto crypto entities #1075](https://github.com/input-output-hk/mithril/pull/1075): we have reviewed and merged the PR. Unfortunately, it created panics on the `testing-preview` which is now down. We try to fix the problem in order to avoid a regenesis of the network :fire: 
+  * [Bundle openssl with released binaries #1079](https://github.com/input-output-hk/mithril/pull/1079): the PR was reviewed and merged, and attempts to fix the bug issue [Shared library error in CI binaries #1073](https://github.com/input-output-hk/mithril/issues/1073). We will check with some SPO to confirm that the problem is fixed on their end
+  * [Remove legacy store adapters & fix prune of stake pool & epoch settings #1076](https://github.com/input-output-hk/mithril/pull/1076): the PR was reviewed and will be merged shortly
+  * [Add sign sub-command in aggregator genesis command #1082](https://github.com/input-output-hk/mithril/pull/1082): the PR is pending approval and will be merged shortly
+  * [nix: improve caching strategy to share deps among artifacts. #1069](https://github.com/input-output-hk/mithril/pull/1069): the PR was reviewed and merged
+  * [Enhance Run a Mithril Signer as an SPO guide #1071](https://github.com/input-output-hk/mithril/pull/1071): the PR is still in draft and we will keep working on it
+
 ## 2023-07-21 :rocket: 
 
 * Today, we have officially launched the **Mithril Protocol’s Mainnet Beta** :muscle: :tada:. The aggregator of the `release-mainnet` network is up and running and runs the newly releasedd [`2329.0`](https://github.com/input-output-hk/mithril/releases/tag/2329.0) distribution. The first step is to get signer registrations before we can genesis its certificate chain. This is likely to occur as early next week. We have defined an expected timeline for the network to start producing certificates (as explained in this [dev blog post](https://mithril.network/doc/dev-blog/2023/07/21/mainnet-beta-launch)):
