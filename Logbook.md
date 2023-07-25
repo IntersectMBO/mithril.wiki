@@ -34,6 +34,30 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-25
+
+* Today, we have created the genesis certificate for the `release-mainnet` network :partying_face: :muscle:. We expect the first certificates to be produced at the end of the week
+
+* We have closed the following issues:
+  * [Debian package does not install cleanly on older ubuntu versions #834](https://github.com/input-output-hk/mithril/issues/834)
+  * [Handle Secrets management #989](https://github.com/input-output-hk/mithril/issues/989)
+  * [Prepare mainnet Mithril infrastructure #767](https://github.com/input-output-hk/mithril/issues/767)
+
+* And we have created the following issues:
+  * [Aggregator panics with new (de)serialization of ProtocolVerificationKey #1083](https://github.com/input-output-hk/mithril/issues/1083): a critical bug that prevented `testing-preview` aggregator from working
+  * [Create Production Infrastructure Runbook #1085](https://github.com/input-output-hk/mithril/issues/1085)
+
+* Additionally, we have worked on the following PRs:
+  * [Aggregator Stress Test #1062](https://github.com/input-output-hk/mithril/pull/1062): we paired on this PR and fixed the problem that prevented the load tester to work for more than 50 signers. We have optimized and refactored the code to have a cleaner bootstrap sequence. Also we need to fix a bug that blocks signature registrations when more than 256 signers are used. We will keep working on it tomorrow
+  * [Enhance Run a Mithril Signer as an SPO guide #1071](https://github.com/input-output-hk/mithril/pull/1071): the PR is pending review
+  * [Remove legacy store adapters & fix prune of stake pool & epoch settings #1076](https://github.com/input-output-hk/mithril/pull/1076): the PR is ready to be merged
+  * [Add sign sub-command in aggregator genesis command #1082](https://github.com/input-output-hk/mithril/pull/1082): the PR is ready to be merged
+  * [Update Mainnet Beta Launch dev blog post #1084](https://github.com/input-output-hk/mithril/pull/1084): the PR is ready to be merged
+  * [Add network production runbooks for Aggregator #1086](https://github.com/input-output-hk/mithril/pull/1086): a draft PR with the runbook written for creating the genesis certificate in production
+  * [TW review #1087]: the PR is ready to be merged
+  * [fix verification key (de)serialization #1088](https://github.com/input-output-hk/mithril/pull/1088): the PR that should fix the crashing aggregator on `testing-preview`. Once this is merged, we will be able to merge all the other pending PRs
+  * [Enhance Mithril relay configuration #1089](https://github.com/input-output-hk/mithril/pull/1089): the PR is ready to be reviewed
+
 ## 2023-07-24
 
 * Today we have worked on the following PRs:
