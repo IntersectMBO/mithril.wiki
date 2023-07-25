@@ -54,7 +54,7 @@ try to fix all links in the wiki at least
   * [Add sign sub-command in aggregator genesis command #1082](https://github.com/input-output-hk/mithril/pull/1082): the PR is ready to be merged
   * [Update Mainnet Beta Launch dev blog post #1084](https://github.com/input-output-hk/mithril/pull/1084): the PR is ready to be merged
   * [Add network production runbooks for Aggregator #1086](https://github.com/input-output-hk/mithril/pull/1086): a draft PR with the runbook written for creating the genesis certificate in production
-  * [TW review #1087]: the PR is ready to be merged
+  * [TW review #1087](https://github.com/input-output-hk/mithril/pull/1087): the PR is ready to be merged
   * [fix verification key (de)serialization #1088](https://github.com/input-output-hk/mithril/pull/1088): the PR that should fix the crashing aggregator on `testing-preview`. Once this is merged, we will be able to merge all the other pending PRs
   * [Enhance Mithril relay configuration #1089](https://github.com/input-output-hk/mithril/pull/1089): the PR is ready to be reviewed
 
