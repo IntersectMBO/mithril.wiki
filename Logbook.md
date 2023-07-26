@@ -34,6 +34,35 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-26
+
+* Today we have worked on the following PRs:
+  * [fix verification key (de)serialization #1088](https://github.com/input-output-hk/mithril/pull/1088): the PR was reviewed and merged, and fixed a critical bug
+  * [Aggregator Stress Test #1062](https://github.com/input-output-hk/mithril/pull/1062): we paired on this PR and made good progress. We are now able to handle seamlessly 1000 signer registration in seconds. We'll keep 
+  * [TW review #1087](https://github.com/input-output-hk/mithril/pull/1087): the PR was reviewed and merged
+  * [Update Mainnet Beta Launch dev blog post #1084](https://github.com/input-output-hk/mithril/pull/1084): the PR was reviewed and merged
+  * [Enhance Mithril relay configuration #1089](https://github.com/input-output-hk/mithril/pull/1089): the PR was reviewed and merged
+  * [Remove legacy store adapters & fix prune of stake pool & epoch settings #1076](https://github.com/input-output-hk/mithril/pull/1076): the PR was reviewed and merged
+  * [Add sign sub-command in aggregator genesis command #1082](https://github.com/input-output-hk/mithril/pull/1082): the PR was reviewed and merged
+  * [Update dependencies #1093](https://github.com/input-output-hk/mithril/pull/1093): the PR was reviewed and merged
+  * [Enhance Run a Mithril Signer as an SPO guide #1071](https://github.com/input-output-hk/mithril/pull/1071): the PR has been reviewed and is almost ready to be merged
+  * [Upgrade Cardano node to 8.1.2 #1092](https://github.com/input-output-hk/mithril/pull/1092): the PR has been reviewed and ready to be merged
+
+* We have also created the following issues:
+  * [Upgrade Cardano node to 8.1.2 #1090](https://github.com/input-output-hk/mithril/issues/1090)
+  * [Post deployment mainnet infrastructure #1091](https://github.com/input-output-hk/mithril/issues/1091)
+  * [Make Multi Signer stateless in Aggregator #1094](https://github.com/input-output-hk/mithril/issues/1094)
+  * [Provide progress information with --json option in Client #1095](https://github.com/input-output-hk/mithril/issues/1095)
+  * [Expose Prometheus metrics for Mithril Signer/Relay/Aggregator #1096](https://github.com/input-output-hk/mithril/issues/1096)
+  * [Create explorer page with registered signers #1097](https://github.com/input-output-hk/mithril/issues/1097)
+  * [Design Signer Retirement mechanism #1098](https://github.com/input-output-hk/mithril/issues/1098)
+  * [Document complete footprint of signer #1099](https://github.com/input-output-hk/mithril/issues/1099)
+  * [Implement a resume download mechanism for client #1100](https://github.com/input-output-hk/mithril/issues/1100)
+  * [Add a rollback workflow in CI for testing-preview #1101](https://github.com/input-output-hk/mithril/issues/1101)
+  * [Get rid of unwrap/panic in database providers in aggregator #1102](https://github.com/input-output-hk/mithril/issues/1102)
+  * [Add a non 404 status code on the aggregator endpoint #1103](https://github.com/input-output-hk/mithril/issues/1103)
+  * [Resolve flaky test in the stm library on the CI #3853 #1104](https://github.com/input-output-hk/mithril/issues/1104)
+
 ## 2023-07-25
 
 * Today, we have created the genesis certificate for the `release-mainnet` network :partying_face: :muscle:. We expect the first certificates to be produced at the end of the week
