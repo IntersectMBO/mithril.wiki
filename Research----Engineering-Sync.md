@@ -1,3 +1,14 @@
+## 2023/07/12
+* The paper about the game theoretic approach to incentive mechanism will be shared by Pyrros soon.
+	* Reward distribution is not straightforward.
+	* We should discuss 
+		* How to implement the stake distribution,
+		* Bridging between theory and practice,
+		* What should be the reward.
+	* good progress on the non-symmetric case.
+* The parameters given in the paper will be used for the release.
+* Implementing SNARKs for Mithril: the system is almost shaped; IO started an audition to select the most suitable curve model.
+
 ## 2023/06/28
 * **Signing immutable files of other data structures**
 	* It is implemented. 
