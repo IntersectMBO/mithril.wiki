@@ -34,6 +34,21 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-27
+
+* Today, we have mainly paired on the issue [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668) during 2 separate sessions:
+  * We have added the new `ProtocolSingleSignature` implementation and replaced the`HexEncode` type where needed
+  * We have refactored the `types` module in the `crypto_helper` module of the `mithril-common` crate
+  * We have started implementing a type factorization for elegantly wrapping the STM native types into new generic `ProtocolKey<T>` types. This will avoid a lot of boilerplate code and a good framework for refactoring all the other types of this refactoring
+  * The PR [single signature #1107](https://github.com/input-output-hk/mithril/pull/1107) has been reviewed and merged
+  * We will keep working on this ticket next week
+
+* We have also worked on these issues:
+  * [Enhance Run a Mithril Signer node (SPO) guide #1055](https://github.com/input-output-hk/mithril/issues/1055): the PR [Enhance Run a Mithril Signer as an SPO guide #1071](https://github.com/input-output-hk/mithril/pull/1071) has been reviewed and merged
+  * [Simplify logs on the Signer/Aggregator #1106](https://github.com/input-output-hk/mithril/issues/1106): the issue has been created and labelled with a new `UX/DevX` label
+
+* Finally, we have prepared the sprint planning for the next iteration
+
 ## 2023-07-26
 
 * Today we have worked on the following PRs:
