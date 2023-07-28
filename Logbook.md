@@ -34,6 +34,22 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-28
+
+* Today we have worked on the following PRs:
+  * [Upgrade Cardano node to 8.1.2 #1092](https://github.com/input-output-hk/mithril/pull/1092): the PR has been reviewed and merged and closes the issue [Upgrade Cardano node to 8.1.2 #1090](https://github.com/input-output-hk/mithril/issues/1090)
+  * [Common protocol key type for serialization of Stm types #1108](https://github.com/input-output-hk/mithril/pull/1108): we paired and merged this PR
+  * [Factorize hardcoded keys #1109](https://github.com/input-output-hk/mithril/pull/1109): we paired on this PR which is ready to be reviewed
+  * [Download last snapshot if latest is mentioned as digest in Snapshot download command #1110](https://github.com/input-output-hk/mithril/pull/1110): we paired on this PR which is still in draft
+
+* We have created an issue related to a minor bug of the explorer [The release-mainnet network does not show up in the explorer #1111](https://github.com/input-output-hk/mithril/issues/1111)
+
+* We have also noticed soem flakiness in the CI end to end tests. We will investigate further next week
+
+* Additionally, We have also discussed about a new feature that would allow warm-up of the cache used by the signers to compute the hash of the immutable files. This could happen during the 2 epochs period during which the signer is not eligible yet to sign
+
+* We have also checked that no KES keys needed to be rotated on the test SPOs that we run on the test networks
+
 ## 2023-07-27
 
 * Today, we have mainly paired on the issue [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668) during 2 separate sessions:
