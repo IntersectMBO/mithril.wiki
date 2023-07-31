@@ -34,6 +34,23 @@ try to fix all links in the wiki at least
 
 # July 2023
 
+## 2023-07-31
+
+* As expected, the `release-mainnet` has produced its first multi-signatures and certificates on the `mainnet` yesterday :tada: :muscle: :rocket: !!!
+
+* We have noticed a bug on the `release-preprod` network which is no longer producing certificates as detailed in this bug issue [release-preprod network stopped producing certificates #1114](https://github.com/input-output-hk/mithril/issues/1114). The problem has been mitigated and 2 certificates have been produced for the epoch 85. However, we are still investigating some troubles with the Cradano nodes not synchronizing properly
+
+* We have worked on the  following PRs:
+  * [Aggregator Stress Test #1062](https://github.com/input-output-hk/mithril/pull/1062): we have mob programmed on the PR and made good progress on signing immutable files and verifying that the certificate & artifacts are produced. We'll keep working on it this week during another session
+  * [Factorize hardcoded keys #1109](https://github.com/input-output-hk/mithril/pull/1109): the PR was reviewed and merged
+  * [Update Mainnet Beta Launch dev blog post #1113](https://github.com/input-output-hk/mithril/pull/1113): The PR has been reviewed and merged
+  * [TW review of mithril-aggregator.md #1117](https://github.com/input-output-hk/mithril/pull/1117): the PR is ready to be reviewed and will be merged shortly
+
+* Additionally, we have created the following issues:
+  * [Add HATEOAS links to aggregator API endpoings #1112](https://github.com/input-output-hk/mithril/issues/1112) (was created by a SPO)
+  * [Make client download and extract the archive simultaneously #1115](https://github.com/input-output-hk/mithril/issues/1115)
+  * [Warmup cache for immutables signature in signer #1116](https://github.com/input-output-hk/mithril/issues/1116)
+
 ## 2023-07-28
 
 * Today we have worked on the following PRs:
