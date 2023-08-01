@@ -13,6 +13,7 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+* [August 2023](#august-2023)
 * [July 2023](#july-2023)
 * [June 2023](#june-2023)
 * [May 2023](#may-2023)
@@ -31,6 +32,25 @@ try to fix all links in the wiki at least
 * [April 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#april-2022)
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+
+# August 2023
+
+## 2023-08-01
+
+* Today we have worked on the following PRs:
+  * [Protocol key for Multi and Genesis signature #1124](https://github.com/input-output-hk/mithril/pull/1124): we have partially paired on this PR which has been reviewed and merged
+  * [Update README #1118](https://github.com/input-output-hk/mithril/pull/1118): the PR has been reviewed and merged. This closes the epic [Release mainnet Mithril network #918](https://github.com/input-output-hk/mithril/issues/918)
+  * [TW review of mithril-aggregator.md #1117](https://github.com/input-output-hk/mithril/pull/1117): the PR has been reviewed and merged
+  * [TW review of mithril-signer.md #1120](https://github.com/input-output-hk/mithril/pull/1120): the PR has been reviewed and merged
+  * [TW review of mithril-client.md #1121](https://github.com/input-output-hk/mithril/pull/1121): the PR has been reviewed and merged
+  * [Getting started: capitalization edits #1119](https://github.com/input-output-hk/mithril/pull/1119): the PR has been reviewed and merged
+  * [Update current documentation #1123](https://github.com/input-output-hk/mithril/pull/1123): the PR has been reviewed and merged
+  * [Simplify epoch type by implementing Deref & TryInto<i64> #1126](https://github.com/input-output-hk/mithril/pull/1126): the PR has been created and is ready to be reviewed
+
+* We have also worked on the following issues:
+  * [release-preprod network stopped producing certificates #1114](https://github.com/input-output-hk/mithril/issues/1114): a quick fix has been implemented , and a long term fix (Cardano node upgrade to `8.1.2`) will be delivered with the next distribution
+  * [Signer can't sign with Invalid signature for party error #1125](https://github.com/input-output-hk/mithril/issues/1125): the issue was created following the report of a problem by a SPO on the `mainnet`. The problem was identified and a fix has been implemented. We are waiting for a confirmation that the fix works with the next snapshots produced by the network. We have also crated a new [**Troubleshooting**](https://github.com/input-output-hk/mithril/labels/troubleshooting%20%3Asos%3A) label for issues of this type that will help us build a knowledge base
+  * [Ingest mainnet metrics/logs in Grafana #1122](https://github.com/input-output-hk/mithril/issues/1122): a PR will be created shortly
 
 # July 2023
 
