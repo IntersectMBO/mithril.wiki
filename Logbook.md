@@ -35,6 +35,20 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-02
+
+* Today we have worked on the following PRs:
+  * [Aggregator Stress Test - Phase 1 #1062](https://github.com/input-output-hk/mithril/pull/1062): we have paired on the PR and merged it. It closes the phase 1 of the issue [Design & implement stress test tool for aggregator #991](https://github.com/input-output-hk/mithril/issues/991)
+  * [Simplify epoch type by implementing Deref & TryInto<i64> #1126](https://github.com/input-output-hk/mithril/pull/1126): the PR has been reviewed and merged
+  * [Ingest metrics/logs in Grafana #1128](https://github.com/input-output-hk/mithril/pull/1128): the PR is ready to be reviewed
+
+* We have also worked on the following issues:
+  * [Create explorer page with registered signers #1097](https://github.com/input-output-hk/mithril/issues/1097): we have groomed the issue, and we have also started implementing the new route of the aggregator, and we will attempt to include it in the next distribution
+  * [Record statistics about downloaded snapshot in aggregator #1127](https://github.com/input-output-hk/mithril/issues/1127): we have created and groomed the issue
+  * [Simplify logs on the Signer/Aggregator #1106](https://github.com/input-output-hk/mithril/issues/1106): we have groomed the issue
+  * [Use zstandard compression for snapshot archives #876](https://github.com/input-output-hk/mithril/issues/876): we have groomed the issue
+  * [Signer can't sign with Invalid signature for party error#1125](https://github.com/input-output-hk/mithril/issues/1125): we have closed the issue
+
 ## 2023-08-01
 
 * Today we have worked on the following PRs:
