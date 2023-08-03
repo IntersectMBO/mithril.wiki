@@ -35,6 +35,18 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-03
+
+* Today we have created a new pre-relase distribution [`2331.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2331.0-pre) that we are currently testing and that we expect to be released early next week
+
+* Additionally, we have worked on the following PRs:
+  * [Ingest metrics/logs in Grafana #1128](https://github.com/input-output-hk/mithril/pull/1128): the PR has been reviewed and merged, this closes issue [Ingest mainnet metrics/logs in Grafana #1122](https://github.com/input-output-hk/mithril/issues/1122)
+  * [Add signers registered route to aggregator #1129](https://github.com/input-output-hk/mithril/pull/1129): the PR has been created, reviewed and merged :muscle: 
+  * [Speedup node bootstrap after client download #1132](https://github.com/input-output-hk/mithril/pull/1132): the PR has been partially reviwed and should be merged shortly
+  * [ECS-3077 Apply style guide, tighten some sentences. #1130](https://github.com/input-output-hk/mithril/pull/1130): the PR has been created and partially reviewed. It should be merged shortly
+
+* Finally, We have created the new issue [Add a clean file to extracted database in client #1131](https://github.com/input-output-hk/mithril/issues/1131): with this issue, the client will add a `clean` file to the extracted database folder, and thus allow the Cardano node to startup much rapidly by skipping the immutable files validation (which is not mandatory). Early tests have shown a drastic improvement in the startup time from more than `1h` to less than `5min` :partying_face: :muscle: 
+
 ## 2023-08-02
 
 * Today we have worked on the following PRs:
