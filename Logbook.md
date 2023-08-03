@@ -45,7 +45,9 @@ try to fix all links in the wiki at least
   * [Speedup node bootstrap after client download #1132](https://github.com/input-output-hk/mithril/pull/1132): the PR has been partially reviwed and should be merged shortly
   * [ECS-3077 Apply style guide, tighten some sentences. #1130](https://github.com/input-output-hk/mithril/pull/1130): the PR has been created and partially reviewed. It should be merged shortly
 
-* Finally, We have created the new issue [Add a clean file to extracted database in client #1131](https://github.com/input-output-hk/mithril/issues/1131): with this issue, the client will add a `clean` file to the extracted database folder, and thus allow the Cardano node to startup much rapidly by skipping the immutable files validation (which is not mandatory). Early tests have shown a drastic improvement in the startup time from more than `1h` to less than `5min` :partying_face: :muscle: 
+* We have also created the new issue [Add a clean file to extracted database in client #1131](https://github.com/input-output-hk/mithril/issues/1131): with this issue, the client will add a `clean` file to the extracted database folder, and thus allow the Cardano node to startup much rapidly by skipping the immutable files validation (which is not mandatory). Early tests have shown a drastic improvement in the startup time from more than `1h` to less than `5min` :partying_face: :muscle: 
+
+* Finally, we have worked with the Hydra team to prepare a workshop where Mithril andHydar will be showcased
 
 ## 2023-08-02
 
