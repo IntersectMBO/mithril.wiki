@@ -35,6 +35,26 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-04
+
+* Today we have created the following issues:
+  * [Client fails to unpack some snapshot archive #1137](https://github.com/input-output-hk/mithril/issues/1137): we have discovered a problem on the archives that are produced by the `release-mainnet` network. We have been investigating the problem: we are able to reproduce the problem locally and are trying to understand the origin of the corruption of the archive. We will keep investigating next week
+  * [Display a summary of signers before the full list #1133](https://github.com/input-output-hk/mithril/issues/1133)
+
+* We have also worked on the following PRs:
+  * [Speedup node bootstrap after client download #1132](https://github.com/input-output-hk/mithril/pull/1132): reviewed and merged
+  * [ECS-3077 Apply style guide, tighten some sentences. #1130](https://github.com/input-output-hk/mithril/pull/1130): ready to be reviewed
+  * [TW review of references.md #1134](https://github.com/input-output-hk/mithril/pull/1134): ready to be reviewed
+  * [ECS-3078 review certificates.md, the description of the certificate c… #1135](https://github.com/input-output-hk/mithril/pull/1135): ready to be reviewed
+  * [ECS-3079 Review simulation document, apply style guide, some suggesti… #1136](https://github.com/input-output-hk/mithril/pull/1136): weady to be reviewed
+
+* We had planned to create a new pre-release for the `2331` distribution, but we decide to postpone it during the investigation of the bug with the corrupted archives. We will probably create this new pre-release early next week, which will not impact the expected date of release
+
+* Additionally, we have groomed the issues:
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798)
+  * [Add a rollback workflow in CI for testing-preview #1101](https://github.com/input-output-hk/mithril/issues/1101)
+  * [Make client download and extract the archive simultaneously #1115](https://github.com/input-output-hk/mithril/issues/1115)
+
 ## 2023-08-03
 
 * Today we have created a new pre-relase distribution [`2331.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2331.0-pre) that we are currently testing and that we expect to be released early next week
