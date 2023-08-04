@@ -55,6 +55,8 @@ try to fix all links in the wiki at least
   * [Add a rollback workflow in CI for testing-preview #1101](https://github.com/input-output-hk/mithril/issues/1101)
   * [Make client download and extract the archive simultaneously #1115](https://github.com/input-output-hk/mithril/issues/1115)
 
+* Finally, we have checked if KES keys needed to be rotated on the test networks, which was not the case 
+
 ## 2023-08-03
 
 * Today we have created a new pre-relase distribution [`2331.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2331.0-pre) that we are currently testing and that we expect to be released early next week
