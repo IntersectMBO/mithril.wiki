@@ -35,6 +35,19 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-07
+
+* Today we have worked on the following PRs:
+  * [Add snapshot archive verification #1138](https://github.com/input-output-hk/mithril/pull/1138): the PR is ready to be reviewed and includes a fix for the bug [Client fails to unpack some snapshot archive #1137](https://github.com/input-output-hk/mithril/issues/1137)
+  * [Add network production runbooks for Aggregator #1086](https://github.com/input-output-hk/mithril/pull/1086): the PR is almost ready to be reviewed, and should be merged shortly
+  * [Implement prometheus monitor for end to end tests #1139](https://github.com/input-output-hk/mithril/pull/1139): the draft PR has been created and will be ready for reviwe shortly
+  * [ECS-3077 Apply style guide, tighten some sentences. #1130](https://github.com/input-output-hk/mithril/pull/1130): the PR has been reviewed and will be merged shortly
+  * [TW review of references.md #1134](https://github.com/input-output-hk/mithril/pull/1134): the PR has been reviewed and will be merged shortly
+  * [ECS-3078 review certificates.md, the description of the certificate c… #1135](https://github.com/input-output-hk/mithril/pull/1135): the PR has been reviewed and will be merged shortly
+  * [ECS-3079 Review simulation document, apply style guide, some suggesti… #1136](https://github.com/input-output-hk/mithril/pull/1136): the PR has been reviewed and will be merged shortly
+
+* Also, we have created the issue [Stabilize snapshot archive production in aggregator #1140](https://github.com/input-output-hk/mithril/issues/1140) that will provide along term fix to the creation of corrupted snapshot archives
+
 ## 2023-08-04
 
 * Today we have created the following issues:
