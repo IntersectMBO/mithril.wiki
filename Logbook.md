@@ -35,6 +35,34 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-08
+
+* Today we have created a new distribution pre-release [`2331.1-pre`](https://github.com/input-output-hk/mithril/releases/tag/2331.1-pre). We have deployed it to the `pre-release-preview` network, and it works as expected. We will release it tomorrow
+
+* We have also worked on the following PRs:
+  * [Add snapshot archive verification #1138](https://github.com/input-output-hk/mithril/pull/1138): the PR has been reviewed and merged. It fixes the bug issue [Client fails to unpack some snapshot archive #1137](https://github.com/input-output-hk/mithril/issues/1137)
+  * [Clean ssh keys of infrastructure #1142](https://github.com/input-output-hk/mithril/pull/1142): the PR has been reviewed and merged
+  * [Implement prometheus monitor for end to end tests #1139](https://github.com/input-output-hk/mithril/pull/1139): the PR is ready to be reviewed. It will be merged shortly
+  * [Add network production runbooks for Aggregator #1086](https://github.com/input-output-hk/mithril/pull/1086): the PR is in draft and will be ready to be reviewed shortly
+  * [Better unpack error in client #1148](https://github.com/input-output-hk/mithril/pull/1148): the PR is ready to be reviewed and will be merged shortly
+  * Documentation PRs:
+    * [TW review of references.md #1134](https://github.com/input-output-hk/mithril/pull/1134): the PR has been reviewed and merged
+    * [TW review of: aggregator.md & signer.md #1145](https://github.com/input-output-hk/mithril/pull/1145): the PR has been reviewed and merged
+    * [ECS-3077 Apply style guide, tighten some sentences. #1130](https://github.com/input-output-hk/mithril/pull/1130): the PR has been reviewed and merged
+    * [ECS-3078 review certificates.md, the description of the certificate c… #1135](https://github.com/input-output-hk/mithril/pull/1135): the PR has been reviewed and merged
+    * [ECS-3079 Review simulation document, apply style guide, some suggesti… #1136](https://github.com/input-output-hk/mithril/pull/1136): the PR has been reviewed and merged
+    * [ECS-3111 Apply style guide, minor changes. #1143](https://github.com/input-output-hk/mithril/pull/1143): the PR has been reviewed and merged
+    * [ECS-3112 Review architecture.md, apply style guide. #1144](https://github.com/input-output-hk/mithril/pull/1144): the PR has been reviewed and merged
+    * [ECS-3115 Review client.md, apply IOG style guide. #1146](https://github.com/input-output-hk/mithril/pull/1146): the PR has been reviewed and merged
+
+* Additionally, we have worked on the following issues:
+  * [Create explorer page with registered signers#1097](https://github.com/input-output-hk/mithril/issues/1097): a new PR for the updated explorer will be created shortly
+  * [Stabilize snapshot archive production in aggregator#1140](https://github.com/input-output-hk/mithril/issues/1140): we have groomed the issue
+  * [Make mithril-client crate a library#1141](https://github.com/input-output-hk/mithril/issues/1141): the issue was created and groomed
+  * [Some end to end tests are flaky in the CI#1147](https://github.com/input-output-hk/mithril/issues/1147): the issue has been created
+
+* Finally, we have discussed about the explorer for which many ideas have been raised lately. We think that we should probably use these ideas to design a v2. We will probably need support from UI designer for this
+
 ## 2023-08-07
 
 * Today we have worked on the following PRs:
