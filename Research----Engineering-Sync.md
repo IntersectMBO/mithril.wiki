@@ -1,3 +1,23 @@
+## 2023/07/26
+**New version of Mithril**
+* There are still a few things to figure out.
+* In mid-September, we'll have a much better draft, so we should wait until then, not to waste time, just in case there are any changes.
+* The new version of Mithril uses a different proofs system which provides a more efficient aggregation but the performance in the prover side is poor. 
+* This proof system is not as small as bulletproofs; it is still tens of KBs but not big as it is now.
+* It is light in crypto and basically uses hash functions.
+* We are optimistic in terms of the speed of the system.
+* The main focus is that how small we can get with a realistic communication cost.
+* We are certain that we can get these types of certificates to be very small if we set the eligibility to be 1 for every SPO on every round and also be mindful of the communication cost. 
+* We avoid the case of the 3000 certificates being thrown to an aggregator every single round in order to get good proof sizes.
+* A further investigation is needed about what the curve of tradeoffs looks like, starting from everyone sends with the best possible certificate size and scaling down what we have now.
+* Integration of the SNARK system to this new version is either implementing SNARKS with this new system or getting back to the current version of Mithril. Both cases will have very similar characteristics. 
+
+**Incentive mechanism**
+* Vangelis shared a draft with Reza. He may be available for the meeting on the 24th of August.
+* The current focus is to get an approximation of what the stake dist of Mithril looks like.
+
+
+
 ## 2023/07/12
 * The paper about the game theoretic approach to incentive mechanism will be shared by Pyrros soon.
 	* Reward distribution is not straightforward.
