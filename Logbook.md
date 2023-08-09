@@ -35,6 +35,28 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-09
+
+* Today, we have released the new [`2331.1`](https://github.com/input-output-hk/mithril/releases/tag/2331.1) distribution, and deployed it to the `release-mainnet` and `release-preprod` networks :muscle: 
+
+* We have also worked on the following PRs:
+  * [Upgrade explorer to next 13 #1149](https://github.com/input-output-hk/mithril/pull/1149): the PR has been reviewed and merged. This also closes the bug issue [The release-mainnet network does not show up in the explorer #1111](https://github.com/input-output-hk/mithril/issues/1111)
+  * [Implement prometheus monitor for end to end tests #1139](https://github.com/input-output-hk/mithril/pull/1139): the PR has been reviewed and merged
+  * [Reorganize docs folder #1150](https://github.com/input-output-hk/mithril/pull/1150): the PR has been reviewed and merged
+  * [Better unpack error in client #1148](https://github.com/input-output-hk/mithril/pull/1148): the PR has been reviewed and merged
+  * [Add network production runbooks for Aggregator #1086](https://github.com/input-output-hk/mithril/pull/1086): the PR will be ready to be reviewed and merged tomorrow
+
+* Additionally, we have created the following issues:
+  * [Add target networks blocks in release notes #1151](https://github.com/input-output-hk/mithril/issues/1151)
+  * [Use the /signers/registered route to verify if a signer is registered #1152](https://github.com/input-output-hk/mithril/issues/1152)
+  * [Core verifier feature #1153](https://github.com/input-output-hk/mithril/issues/1153)
+  * [Logbook update for core verifier #1154](https://github.com/input-output-hk/mithril/issues/1154)
+
+* Finally, we have worked on the demo path: (https://miro.com/app/board/o9J_lKq5Szc=/?moveToWidget=3458764561204820777&cot=14)
+  1. Mithril Mainnet Beta Release: figures and showcase 
+  1. Even Faster Bootstrap: showcase
+  1. Aggregator Stress Test: design and showcase
+
 ## 2023-08-08
 
 * Today we have created a new distribution pre-release [`2331.1-pre`](https://github.com/input-output-hk/mithril/releases/tag/2331.1-pre). We have deployed it to the `pre-release-preview` network, and it works as expected. We will release it tomorrow
