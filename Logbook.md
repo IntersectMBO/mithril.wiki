@@ -53,9 +53,9 @@ try to fix all links in the wiki at least
   * [Logbook update for core verifier #1154](https://github.com/input-output-hk/mithril/issues/1154)
 
 * Finally, we have worked on the demo path: (https://miro.com/app/board/o9J_lKq5Szc=/?moveToWidget=3458764561204820777&cot=14)
-  1. Mithril Mainnet Beta Release: figures and showcase 
-  1. Even Faster Bootstrap: showcase
-  1. Aggregator Stress Test: design and showcase
+  1. **Mithril Mainnet Beta Release**: figures and showcase 
+  1. **Even Faster Bootstrap**: showcase
+  1. **Aggregator Stress Test**: design and showcase
 
 ## 2023-08-08
 
