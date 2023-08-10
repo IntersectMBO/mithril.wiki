@@ -35,6 +35,17 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-10
+
+* Today we have worked on the following issues:
+  * [Create Production Infrastructure Runbook #1085](https://github.com/input-output-hk/mithril/issues/1085): the issue has been closed with the merge of the PR [Add network production runbooks for Aggregator #1086](https://github.com/input-output-hk/mithril/pull/1086)
+  * [Create explorer page with registered signers #1097](https://github.com/input-output-hk/mithril/issues/1097): good progress have been made and a PR should be created tomorrow
+  * [Design & implement stress test tool for aggregator - phase 1 #991](https://github.com/input-output-hk/mithril/issues/991): the issue has been closed
+  * [Design & implement stress test tool for aggregator - phase 2 #1155](https://github.com/input-output-hk/mithril/issues/1155): the issue has been created
+  * [Update stm README - Core verifier #1156](https://github.com/input-output-hk/mithril/issues/1156): the issue has been created
+
+* We have also worked on the demo preparation and the sprint planning preparation
+
 ## 2023-08-09
 
 * Today, we have released the new [`2331.1`](https://github.com/input-output-hk/mithril/releases/tag/2331.1) distribution, and deployed it to the `release-mainnet` and `release-preprod` networks :muscle: 
