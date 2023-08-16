@@ -35,6 +35,15 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-16
+
+* Today we have worked on the following issues:
+  * [ECS-3156 Review glossary. Adjust capitalization and bolding. #1158 ](https://github.com/input-output-hk/mithril/pull/1158):the PR has been reviewed and merged.
+  * [fnv/core verifier #939](https://github.com/input-output-hk/mithril/pull/939): the PR has been reviewed and merged.
+  * [Download latest snapshot & stake distribution if latest is mentioned in Mithril Client commands #1110](https://github.com/input-output-hk/mithril/pull/1110): the PR has been reviewed and merged.
+  * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668): Works have started, and good progress was made, for the Operational Certificates.
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): Works have started, and good progress was made, on the first task (making our common result and error alias of their anyhow equivalent).
+
 ## 2023-08-11
 
 * Today we have worked on the following issues:
