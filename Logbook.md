@@ -40,6 +40,7 @@ try to fix all links in the wiki at least
 * Today we have worked on the following issues:
   * [Create explorer page with registered signers #1097](https://github.com/input-output-hk/mithril/issues/1097): After some polishing and the addition of a Stake component the PR have been merged.
   * [fnv/core verifier #939](https://github.com/input-output-hk/mithril/pull/939): We provided some help on a issue with hashes of the aggregate signatures making some tests fails.
+  * [ECS-3156 Review glossary. Adjust capitalization and bolding. #1158 ](https://github.com/input-output-hk/mithril/pull/1158):the PR has been created and is awaiting reviews.
 
 ## 2023-08-10
 
