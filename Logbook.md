@@ -44,6 +44,9 @@ try to fix all links in the wiki at least
   * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668): Works have started, and good progress was made, for the Operational Certificates.
   * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): Works have started, and good progress was made, on the first task (making our common result and error alias of their anyhow equivalent).
 
+* Also the following issue have been reported:
+  * [Failed to restore recent snapshot with strange error #1160](https://github.com/input-output-hk/mithril/issues/1160): investigation have started but this will probably be difficult to solve.
+
 ## 2023-08-11
 
 * Today we have worked on the following issues:
