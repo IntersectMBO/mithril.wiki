@@ -1,5 +1,12 @@
 
-[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook)
+[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1)
+
+* [December 2022](#december-2022)
+* [November 2022](#november-2022)
+* [October 2022](#october-2022)
+* [September 2022](#september-2022)
+* [August 2022](#august-2022)
+* [July 2022](#july-2022)
 
 # December 2022
 
