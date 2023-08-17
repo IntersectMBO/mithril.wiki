@@ -1,5 +1,5 @@
 
-[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook)
+[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2)
 
 # June 2022
 
