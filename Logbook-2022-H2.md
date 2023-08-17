@@ -1,3 +1,4 @@
+
 [Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook)
 
 # December 2022
