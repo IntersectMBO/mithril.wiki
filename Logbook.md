@@ -41,7 +41,7 @@ try to fix all links in the wiki at least
   * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668): [A PR](https://github.com/input-output-hk/mithril/pull/1161) have been submited and reviewed, it will be merged soon.
   * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): [A PR](https://github.com/input-output-hk/mithril/pull/1162) has been submitted, reviewed and merged for the first task (making our common result and error alias of their anyhow equivalent).
 
-We also splitted the logbook, extracting the second part of 2022 into a new page: https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2
+We also splitted the logbook, extracting the second half of 2022 into a new page: https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2
 
 ## 2023-08-16
 
