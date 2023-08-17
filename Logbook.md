@@ -13,25 +13,40 @@ try to fix all links in the wiki at least
 
 * Move (and link) recurring sections to relevant dedicated pages.
 
+## History
+
 * [August 2023](#august-2023)
 * [July 2023](#july-2023)
+
+### [2023-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1)
+
 * [June 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1#june-2023)
 * [May 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1#may-2023)
 * [April 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1#april-2023)
 * [March 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1#march-2023)
 * [February 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1#february-2023)
 * [January 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1#january-2023)
+
+### [2022-H2](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2)
+
 * [December 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#december-2022)
 * [November 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#november-2022)
 * [October 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#october-2022)
 * [September 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#september-2022)
 * [August 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#august-2022)
 * [July 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#july-2022)
+
+### [2022-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1)
+
 * [June 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#june-2022)
 * [May 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#may-2022)
 * [April 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#april-2022)
 * [March 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1#march-2022)
+
+### 2021
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+
+## 
 
 # August 2023
 
