@@ -35,6 +35,12 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-17
+
+* Today we have worked on the following issues:
+  * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668): [A PR](https://github.com/input-output-hk/mithril/pull/1161) have been submited and reviewed, it will be merged soon.
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): [A PR](https://github.com/input-output-hk/mithril/pull/1162) has been submitted, reviewed and merged for the first task (making our common result and error alias of their anyhow equivalent).
+
 ## 2023-08-16
 
 * Today we have worked on the following issues:
