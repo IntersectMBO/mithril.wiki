@@ -21,7 +21,7 @@ try to fix all links in the wiki at least
 * [March 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1#march-2023)
 * [February 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1#february-2023)
 * [January 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1#january-2023)
-* [December 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#2022-12-22-santa)
+* [December 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#december-2022)
 * [November 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#november-2022)
 * [October 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#october-2022)
 * [September 2022](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2#september-2022)
