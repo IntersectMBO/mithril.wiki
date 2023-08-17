@@ -8,6 +8,8 @@
 * [August 2022](#august-2022)
 * [July 2022](#july-2022)
 
+[Older Entries](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1)
+
 # December 2022
 
 ## 2022-12-22 :santa: 
