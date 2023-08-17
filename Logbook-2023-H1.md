@@ -1,6 +1,13 @@
 
 [Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook)
 
+* [June 2023](#june-2023)
+* [May 2023](#may-2023)
+* [April 2023](#april-2023)
+* [March 2023](#march-2023)
+* [February 2023](#february-2023)
+* [January 2023](#january-2023)
+
 # June 2023
 
 ## 2023-06-30
