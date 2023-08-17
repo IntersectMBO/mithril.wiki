@@ -8,6 +8,8 @@
 * [February 2023](#february-2023)
 * [January 2023](#january-2023)
 
+[Older Entries](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2)
+
 # June 2023
 
 ## 2023-06-30
