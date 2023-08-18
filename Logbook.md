@@ -54,7 +54,7 @@ try to fix all links in the wiki at least
 
 * Today we have worked on the following issues:
   * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668):
-    * [A PR for the Protocol key for verification key signature](https://github.com/input-output-hk/mithril/pull/1164) have been submitted, reviewed and merged.
+    * [A PR for the verification key signature](https://github.com/input-output-hk/mithril/pull/1164) have been submitted, reviewed and merged.
     * Advancement has also be made for two other types (GenesisSecretKey and GenesisVerificationKey), a PR should be submitted next Monday. With those two types we will be at 8/13 types converted.
   * [Simplify logs on the Signer/Aggregator#1106](https://github.com/input-output-hk/mithril/issues/1106): The main work is finished, the [related PR](https://github.com/input-output-hk/mithril/pull/1165) is awaiting review.
 
