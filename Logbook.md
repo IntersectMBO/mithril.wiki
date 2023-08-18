@@ -50,13 +50,23 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-18
+
+* Today we have worked on the following issues:
+  * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668):
+    * [A PR for the Protocol key for verification key signature](https://github.com/input-output-hk/mithril/pull/1164) have been submitted and reviewed and merged.
+    * Advancement has also be made for two other types (GenesisSecretKey and GenesisVerificationKey), a PR should be submitted next Monday. With those two types we will be at 8/13 types converted.
+  * [Simplify logs on the Signer/Aggregator#1106](https://github.com/input-output-hk/mithril/issues/1106): The main work is finished, the [related PR](https://github.com/input-output-hk/mithril/pull/1165) is awaiting review.
+
+Also we merged a PR for the routine task of [upgrading our dependencies](https://github.com/input-output-hk/mithril/pull/1163).
+
 ## 2023-08-17
 
 * Today we have worked on the following issues:
-  * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668): [A PR](https://github.com/input-output-hk/mithril/pull/1161) have been submited and reviewed and merged.
+  * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668): [A PR](https://github.com/input-output-hk/mithril/pull/1161) have been submitted and reviewed and merged.
   * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): [A PR](https://github.com/input-output-hk/mithril/pull/1162) has been submitted, reviewed and merged for the first task (making our common result and error alias of their anyhow equivalent).
 
-We also splitted the logbook, extracting the second half of 2022 [into a new page](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2), and extracting the first half of 2023 [into a new page](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1) too.
+We also split the logbook, extracting the second half of 2022 [into a new page](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2), and extracting the first half of 2023 [into a new page](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1) too.
 
 ## 2023-08-16
 
