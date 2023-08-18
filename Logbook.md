@@ -54,9 +54,10 @@ try to fix all links in the wiki at least
 
 * Today we have worked on the following issues:
   * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668):
-    * [A PR for the verification key signature](https://github.com/input-output-hk/mithril/pull/1164) have been submitted, reviewed and merged.
+    * [A PR for the verification key signature #1164](https://github.com/input-output-hk/mithril/pull/1164) have been submitted, reviewed and merged.
+    * A regression was identified on testing-preview after merging [#1164](https://github.com/input-output-hk/mithril/pull/1164), a fix have been made with [#1166](https://github.com/input-output-hk/mithril/pull/1166) but we need to monitor the environment to see if this indeed solve the issue.
     * Advancement has also be made for two other types (GenesisSecretKey and GenesisVerificationKey), a PR should be submitted next Monday. With those two types we will be at 8/13 types converted.
-  * [Simplify logs on the Signer/Aggregator#1106](https://github.com/input-output-hk/mithril/issues/1106): The main work is finished, the [related PR](https://github.com/input-output-hk/mithril/pull/1165) is awaiting review.
+  * [Simplify logs on the Signer/Aggregator#1106](https://github.com/input-output-hk/mithril/issues/1106): The main work is finished, the [related PR #1165](https://github.com/input-output-hk/mithril/pull/1165) is awaiting review.
 
 Also we merged a PR for the routine task of [upgrading our dependencies](https://github.com/input-output-hk/mithril/pull/1163).
 
