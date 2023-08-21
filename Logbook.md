@@ -50,6 +50,19 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-21
+
+Today was marked by massive slowdown of the `upload-artifact` and `download-artifact` that we use a lot in our CI pipelines, making our CI barely usable (ie: a workflow that usually [take 5 minutes](https://github.com/input-output-hk/mithril/actions/runs/5905764734) is at [7 hours of running time](https://github.com/input-output-hk/mithril/actions/runs/5923989912) right as I'm writting those lines).
+The problem is github side, as other users have reported [the same issue](https://github.com/actions/upload-artifact/issues/427), so we can do nothing but wait.
+
+* Today we have worked on the following issues:
+  * Simplify logs on the Signer/Aggregator [#1106](https://github.com/input-output-hk/mithril/issues/1106): The [related PR #1165](https://github.com/input-output-hk/mithril/pull/1165) has been reviewed and merged.
+  * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668):
+    * A PR, [#1167](https://github.com/input-output-hk/mithril/pull/1167), have been made for two more types (GenesisSecretKey and GenesisVerificationKey) and is reviewed and is awaiting to be merged.
+    * Work have begun for the Aggregate Verification Key, a PR should be submitted tomorrow.
+
+Also a PR [[#1165](https://github.com/input-output-hk/mithril/pull/1168)] have been submitted by Yvan Sraka that should stabilize the hydra CI build (those have been flaky for some weeks). Many thanks to him for his time.
+
 ## 2023-08-18
 
 * Today we have worked on the following issues:
