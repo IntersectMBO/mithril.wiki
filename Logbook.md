@@ -50,6 +50,16 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-22
+
+Github actions are back to normal.
+
+* Today we have worked on the following issues:
+  * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668):
+    * The PR for GenesisSecretKey and GenesisVerificationKey [#1167](https://github.com/input-output-hk/mithril/pull/1167), has been merged.
+    * A PR for Aggregate Verification keys [#1170](https://github.com/input-output-hk/mithril/pull/1170) has been submitted, reviewed and merged.
+  * [Use the /signers/registered route to verify if a signer is registered#1152](https://github.com/input-output-hk/mithril/issues/1152): A PR [[#1169](https://github.com/input-output-hk/mithril/pull/1169)] has been submitted, reviewed and merged. The updated documentation is available [here](https://mithril.network/doc/manual/getting-started/run-signer-node#verify-your-signer-is-registered).
+
 ## 2023-08-21
 
 Today was marked by massive slowdown of the `upload-artifact` and `download-artifact` that we use a lot in our CI pipelines, making our CI barely usable (ie: a workflow that usually [take 5 minutes](https://github.com/input-output-hk/mithril/actions/runs/5905764734) is at [7 hours of running time](https://github.com/input-output-hk/mithril/actions/runs/5923989912) right as I'm writting those lines).
