@@ -50,6 +50,15 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-23
+
+* Today we have worked on the following issues:
+  * [Refactor (de)serialization of crypto entities #668](https://github.com/input-output-hk/mithril/issues/668):
+    * A PR for the Era Markers keys [#1171](https://github.com/input-output-hk/mithril/pull/1171) has been submitted, reviewed and merged.
+    * With this PR all key strings, except the protocol message (a special case that we need to discuss with the whole dev team), have been converted to a wrapped concrete types, so the issue [#668](https://github.com/input-output-hk/mithril/issues/668) has been closed.
+  * [Provide progress information with --json option in Client#1095](https://github.com/input-output-hk/mithril/issues/1095): A PR [[#1172](https://github.com/input-output-hk/mithril/pull/1172)] has been submitted and reviewed.
+It will be merged tomorrow then we will ask from feedback from the Lace desktop team to see if it answer their needs.
+
 ## 2023-08-22
 
 Github actions are back to normal.
