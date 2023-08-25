@@ -50,11 +50,17 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-25
+
+* Today we have worked on the following issues:
+  * [Use zstandard compression for snapshot archives#876](https://github.com/input-output-hk/mithril/issues/876): More work on [the POC](https://github.com/dlachaumepalo/download-extract-poc) has been made, we explored ZStandard dictionary & multithreading (only the later seems to have value in our case) + we also added a "stream" scenario in order to keep the capacity to report the download/unpack progress.
+The POC findings are summarized in the following file: https://github.com/dlachaumepalo/download-extract-poc/blob/main/perf.md
+
 ## 2023-08-24
 
 * Today we have worked on the following issues:
   * [Provide progress information with --json option in Client#1095](https://github.com/input-output-hk/mithril/issues/1095): The PR [[#1172](https://github.com/input-output-hk/mithril/pull/1172)] has been merged.
-  * [Use zstandard compression for snapshot archives#876](https://github.com/input-output-hk/mithril/issues/876): A straight to the point POC has been made to test zstandard usage in rust and its ability to be streamed.
+  * [Use zstandard compression for snapshot archives#876](https://github.com/input-output-hk/mithril/issues/876): [A straight to the point POC](https://github.com/dlachaumepalo/download-extract-poc) has been made to test zstandard usage in rust and its ability to be streamed.
 
 ## 2023-08-23
 
