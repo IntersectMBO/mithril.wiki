@@ -54,6 +54,7 @@ try to fix all links in the wiki at least
 
 * Today we have worked on the following issues:
   * [Use zstandard compression for snapshot archives#876](https://github.com/input-output-hk/mithril/issues/876): More work on [the POC](https://github.com/dlachaumepalo/download-extract-poc) has been made, we explored ZStandard dictionary & multithreading (only the later seems to have value in our case) + we also added a "stream" scenario in order to keep the capacity to report the download/unpack progress.
+
 The POC findings are summarized in the following file: https://github.com/dlachaumepalo/download-extract-poc/blob/main/perf.md
 
 ## 2023-08-24
