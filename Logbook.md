@@ -50,6 +50,11 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-28
+
+* Today we have worked on the following PRs:
+  * 
+
 ## 2023-08-25
 
 * Today we have worked on the following issues:
