@@ -59,9 +59,11 @@ try to fix all links in the wiki at least
   * [Aggregator stress test refactoring #1186](https://github.com/input-output-hk/mithril/pull/1186): the PR has been created and is ready to be reviewed
 
 * We have also worked on the following issues:
+  * [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948): we have noticed that it's a bit tricky to retrieve the Cardano node version from the Cardano cli. This means that we need to add an access to the Cardano node binary from the aggregator. A PR will be created shortly
   * [Add certificates list in explorer #1184](https://github.com/input-output-hk/mithril/issues/1184): the issue was created
   * [Add SPO tickers in explorer#1185](https://github.com/input-output-hk/mithril/issues/1185): the issue was created
-  * [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948): we have noticed that it's a bit tricky to retrieve the Cardano node version from the Cardano cli. This means that we need to add an access to the Cardano node binary from the aggregator
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): the issue was created
+  * [Update ed25519-dalek to 2.0.0#1188](https://github.com/input-output-hk/mithril/issues/1188): the issue was created
 
 * During our team session, we have also paired on the issue [Design & implement stress test tool for aggregator - phase 2#1155](https://github.com/input-output-hk/mithril/issues/1155). The first step is to refactor the code to make it more readable and usable in a first PR. Then we will create the traffic load from random clients, and finally we will work on a more fine-grained request sender (and statistics its gathers)
 
