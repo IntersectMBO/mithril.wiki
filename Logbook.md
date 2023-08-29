@@ -63,7 +63,7 @@ try to fix all links in the wiki at least
   * [Add SPO tickers in explorer#1185](https://github.com/input-output-hk/mithril/issues/1185): the issue was created
   * [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948): we have noticed that it's a bit tricky to retrieve the Cardano node version from the Cardano cli. This means that we need to add an access to the Cardano node binary from the aggregator
 
-* During our team session, we have also paired on the issue [Design & implement stress test tool for aggregator - phase 2#1155](https://github.com/input-output-hk/mithril/issues/1155). The first step is to refactor the code to make it more readable and usable in a first PR. Then we will create the traffic load from random clients. and finally we will work on a more fine-grained request sender (and statistics its gathers)
+* During our team session, we have also paired on the issue [Design & implement stress test tool for aggregator - phase 2#1155](https://github.com/input-output-hk/mithril/issues/1155). The first step is to refactor the code to make it more readable and usable in a first PR. Then we will create the traffic load from random clients, and finally we will work on a more fine-grained request sender (and statistics its gathers)
 
 ## 2023-08-28
 
