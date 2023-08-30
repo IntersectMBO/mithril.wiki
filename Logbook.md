@@ -50,6 +50,19 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-30
+
+* Today we have worked on the following issues:
+  * [[FR] - Retrieve Cardano node version with Cardano CLI #224](https://github.com/input-output-hk/cardano-cli/issues/224): the issue was created in the Cardano cli repository, and relates to issue [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948)
+  * [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948): we are struggling with the retrieval of the Cardano node version, and the attempts that we have made to circumvent the problem have not been successful. We have thus created an issue on the Cardano cli repository to retrieve this information from the `cardano-cli` directly. In the mean time, we will implement a turnaround with a declarative value of the Cardano node set when the aggregator is launched and that follows the current version deployed by our terraform deployment scripts. A draft PR has been created [add get_version in chain observer #1190](https://github.com/input-output-hk/mithril/pull/1190)
+  * [Update ed25519-dalek to 2.0.0 #1188](https://github.com/input-output-hk/mithril/issues/1188): the PR [Upgrade ed25519-dalek to v2 #1189](https://github.com/input-output-hk/mithril/pull/1189) has been created and reviewed. We are waiting for another review form the cryptographers before merging it
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): we have paired on this issue and we will pair again tomorrow
+  * [Use zstandard compression for snapshot archives #876](https://github.com/input-output-hk/mithril/issues/876): we have paired on this issue and we will keep pairing tomorrow
+  * [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185): we have groomed the issue
+  * [Add a non 404 status code on the aggregator endpoint#1103](https://github.com/input-output-hk/mithril/issues/1103): we have groomed the issue
+  * [Create a test network on Sanchonet #1173](https://github.com/input-output-hk/mithril/issues/1173): we have groomed the issue
+
+
 ## 2023-08-29
 
 * Today we have worked on the following PRs:
