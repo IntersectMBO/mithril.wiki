@@ -58,7 +58,7 @@ try to fix all links in the wiki at least
   * [Update ed25519-dalek to 2.0.0 #1188](https://github.com/input-output-hk/mithril/issues/1188): the PR [Upgrade ed25519-dalek to v2 #1189](https://github.com/input-output-hk/mithril/pull/1189) has been created and reviewed. We are waiting for another review form the cryptographers before merging it
   * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): we have paired on this issue and we will pair again tomorrow
   * [Use zstandard compression for snapshot archives #876](https://github.com/input-output-hk/mithril/issues/876): we have paired on this issue and we will keep pairing tomorrow
-  * [Failed to restore recent snapshot with strange error #1160](https://github.com/input-output-hk/mithril/issues/1160): [Fix disk space warning not displayed in client #1192](https://github.com/input-output-hk/mithril/pull/1192)
+  * [Failed to restore recent snapshot with strange error #1160](https://github.com/input-output-hk/mithril/issues/1160): the PR [Fix disk space warning not displayed in client #1192](https://github.com/input-output-hk/mithril/pull/1192) has been created and is ready for review
   * [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185): we have groomed the issue
   * [Add a non 404 status code on the aggregator endpoint#1103](https://github.com/input-output-hk/mithril/issues/1103): we have groomed the issue
   * [Create a test network on Sanchonet #1173](https://github.com/input-output-hk/mithril/issues/1173): we have groomed the issue
