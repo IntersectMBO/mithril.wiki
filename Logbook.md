@@ -50,6 +50,17 @@ try to fix all links in the wiki at least
 
 # August 2023
 
+## 2023-08-31
+
+* Today we have worked on the following issues:
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): we have paired on this issue and we have worked on defining a methodology to rollout the refactorign on all the nodes. A first PR has been created and merged [Add common error: CodecError #1193](https://github.com/input-output-hk/mithril/pull/1193) in that manner. We are assessing the list of modifications to be done and we will create a series of atomic PRs in order to proceed to the update
+  * [Use zstandard compression for snapshot archives #876](https://github.com/input-output-hk/mithril/issues/876): we have paired on this issue and a PR will be created shortly
+  * [Design & implement stress test tool for aggregator - phase 2#1155](https://github.com/input-output-hk/mithril/issues/1155): we have paired on this issue and a draft PR has been created [Stress test aggregator phase 2 #1194](https://github.com/input-output-hk/mithril/pull/1194). We will keep working on it shortly
+  * [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948): a new PR will be created shortly
+  * [Add Cloudflare protection of infrastructure#986](https://github.com/input-output-hk/mithril/issues/986): we have found a way to circumvent the problem of ownership of GCP bucket that represents domain names with a service account. A PR will be created shortly
+  * [Post deployment mainnet infrastructure#1091](https://github.com/input-output-hk/mithril/issues/1091): we have created the dashboards for all the networks in the new Grafana instance, and we have explored reporting and alerting. Also logs/metrics ingestion have been created in the GitHub environments and will be used with the next release deployment
+  * [Failed to restore recent snapshot with strange error #1160](https://github.com/input-output-hk/mithril/issues/1160): the issue has been closed following the merge of the PR [Fix disk space warning not displayed in client #1192](https://github.com/input-output-hk/mithril/pull/1192). It looks like a false positive, but we will keep an eye on it and verify that it does not occur again 
+
 ## 2023-08-30
 
 * Today we have worked on the following issues:
