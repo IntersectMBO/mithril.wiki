@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [September 2023](#september-2023)
 * [August 2023](#august-2023)
 * [July 2023](#july-2023)
 
@@ -47,6 +48,25 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# September 2023
+
+## 2023-09-01
+
+* Today we have worked on the following PRs:
+  * [Use zstandard compression for snapshot archives #1195](https://github.com/input-output-hk/mithril/pull/1195): the PR has been reviewed and merged, which closes the issue [Use zstandard compression for snapshot archives #876](https://github.com/input-output-hk/mithril/issues/876)
+  * [Upgrade ed25519-dalek to v2 #1189](https://github.com/input-output-hk/mithril/pull/1189): the PR has been merged and closes the issue [Update ed25519-dalek to 2.0.0 #1188](https://github.com/input-output-hk/mithril/issues/1188)
+  * [Fix Mithril network compatibility in unstable release #1196](https://github.com/input-output-hk/mithril/pull/1196): the PR has been created, reviewed and merged
+
+* We have also created a new pre-release [`2335.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2335.0-pre) distribution that has been deployed on `pre-release-preview`. We expect to release the distribution early next week
+
+* Additionally, we have worked on the following issues:
+  * [Create Cardano node upgrade runbook #1197](https://github.com/input-output-hk/mithril/issues/1197): the issue was crated
+  * [Rename SecretKey types to SigningKey #1198](https://github.com/input-output-hk/mithril/issues/1198): the issue was crated
+  * [Add unpacked database size in snapshot artifact #1199](https://github.com/input-output-hk/mithril/issues/1199): the issue was crated
+  * [Add snapshot compression parameters in infrastructure deployments #1200](https://github.com/input-output-hk/mithril/issues/1200): the issue was crated
+
+* Finally, we have check ed if some KES keyes needed to be rotated, but this was not the case on any Mithril network
 
 # August 2023
 
