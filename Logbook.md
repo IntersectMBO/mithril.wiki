@@ -51,6 +51,16 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-04
+
+* Today we have paired on the issues:
+  * [Design & implement stress test tool for aggregator - phase 2 #1155](https://github.com/input-output-hk/mithril/issues/1155):
+    * The PR [Stress test aggregator phase 2 #1194](https://github.com/input-output-hk/mithril/pull/1194) has been updated with the first draft version of the fake clients traffic. We wil keep working on it shortly
+    * We have discussed about the implementation of another complementary stress test with only client traffic at large scale: this would be done on a dedicated stress test aggregator and the stress tester would be a SaaS solution that we still need to select
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): we have refined the list of the modules to refactor and paired on the first modules: `api_version` which is refactored in the PR [Add anyhow context for api_version #1201](https://github.com/input-output-hk/mithril/pull/1201) which is ready to be merged, and a PR that will be created shortly for the `beacon_provider`
+  * [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948): work is in progress, and a new PR will be created shortly
+  * [Add Cloudflare protection of infrastructure #986](https://github.com/input-output-hk/mithril/issues/986): the terraform infrastructure modification is almost ready and a PR will be created shortly
+
 ## 2023-09-01
 
 * Today we have worked on the following PRs:
