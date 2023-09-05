@@ -51,6 +51,18 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-05
+
+* Today, we have released the new [`2335.0`](https://github.com/input-output-hk/mithril/releases/tag/2335.0) distribution, which has been deployed on the aggregators of the `release-mainnet` and `release-preprod` networks
+
+* We have also worked on the following PRs:
+  * [Add anyhow context for api_version #1201](https://github.com/input-output-hk/mithril/pull/1201): the PR has been reviewed and merged
+  * [Implement anyhow context for beacon_provider #1202](https://github.com/input-output-hk/mithril/pull/1202): we have paired on the PR which has been reviewed and merged
+  * [Implement anyhow context for certificate chain #1205](https://github.com/input-output-hk/mithril/pull/1205): we have paired on the PR which is under review and will be merged shortly
+  * [Update current documentation for distribution 2335.0 #1204](https://github.com/input-output-hk/mithril/pull/1204): the PR has been reviewed and merged
+  * [Add Cardano Node version to the artifacts #1203](https://github.com/input-output-hk/mithril/pull/1203): we have paired on the PR which is under review and will be merged shortly
+  * [Add aggregator CDN support in infrastructure #1206](https://github.com/input-output-hk/mithril/pull/1206): the PR has been created and is ready for review
+
 ## 2023-09-04
 
 * Today we have paired on the issues:
