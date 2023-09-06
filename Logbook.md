@@ -51,6 +51,19 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-10-05
+
+* Today we have worked on the following PRs:
+  * [Add Cardano Node version to the artifacts #1203](https://github.com/input-output-hk/mithril/pull/1203): the PR has been reviewed and merged. This closes the issue [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948)
+  * [Stress test aggregator phase 2 #1194](https://github.com/input-output-hk/mithril/pull/1194): we have paired, reviewed and merged this PR. This closed the issue [Design & implement stress test tool for aggregator - phase 2 #1155](https://github.com/input-output-hk/mithril/issues/1155)
+  * [Implement anyhow context for certificate chain #1205](https://github.com/input-output-hk/mithril/pull/1205): the PR has been reviewed and merged
+  * [add database migration for snapshots #1209](https://github.com/input-output-hk/mithril/pull/1209): the PR has been reviewed and will be merged shortly
+  * [Add snapshot archive compression in explorer #1210](https://github.com/input-output-hk/mithril/pull/1210): the PR is pending review and wil be merged shortly
+
+* We have also created the following issues:
+  * [Client traffic creates performance bottleneck in aggregator#1207](https://github.com/input-output-hk/mithril/issues/1207): the issue has been created
+  * [Allow clients to check and download immutable DB incrementally #1208](https://github.com/input-output-hk/mithril/issues/1208): the epic has been created
+
 ## 2023-09-05
 
 * Today, we have released the new [`2335.0`](https://github.com/input-output-hk/mithril/releases/tag/2335.0) distribution, which has been deployed on the aggregators of the `release-mainnet` and `release-preprod` networks
