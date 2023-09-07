@@ -51,7 +51,108 @@ try to fix all links in the wiki at least
 
 # September 2023
 
-## 2023-10-05
+## 2023-09-07
+
+* Today we have worked on the following PRs:
+  * [add database migration for snapshots #1209](https://github.com/input-output-hk/mithril/pull/1209): the PR was merged
+  * [Add snapshot archive compression algorithm in explorer #1210](https://github.com/input-output-hk/mithril/pull/1210): the PR was created, reviewed and merged
+  * [display cardano node version in client #1211](https://github.com/input-output-hk/mithril/pull/1211): the PR has been created, reviewed and merged. This closes the issue [Make Cardano node version part of the Mithril network configuration #947](https://github.com/input-output-hk/mithril/issues/947)
+  * [cardano node version doc #1216](https://github.com/input-output-hk/mithril/pull/1216): the PR was created, reviewed and merged
+  * [Enhance aggregator stress tester performances #1214](https://github.com/input-output-hk/mithril/pull/1214): the PR was created, reviewed and merged
+  * [compare for avk #1217](https://github.com/input-output-hk/mithril/pull/1217): the PR has been created, reviewed and merged
+  * [Implement anyhow context in mithril-common database #1212]: the PR has been created, reviewed and merged
+  * [Implement anyhow context in mithril-aggregator database #1213](https://github.com/input-output-hk/mithril/pull/1213): the draft PR has been created 
+
+* We have also worked on the demo path:
+  1. Presentation of the mainnet beta summary of signers registered into the protocol
+  1. Showcase of the new registered signers page on the explorer
+  1. Presentation of the new `2335.0` distribution
+  1. Presentation and showcase of the enhancements of the client
+  1. Presentation and showcase of the enhancements of the snapshots
+
+```bash
+# Demo: Mithril Clients and Snapshots Enhancements
+
+---
+
+# Setup demo
+
+## Download Previous Mithril Client
+wget https://github.com/input-output-hk/mithril/releases/download/2331.1/mithril-2331.1-linux-x64.tar.gz
+tar -xzf mithril-2331.1-linux-x64.tar.gz mithril-client
+rm -f mithril-2331.1-linux-x64.tar.gz
+chmod u+x mithril-client
+mv mithril-client mithril-client-2331
+./mithril-client-2331 --version
+
+## Download source
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Build new version from source
+cd mithril/
+cargo build --release -p mithril-client
+cp target/release/mithril-client ../
+cd ..
+./mithril-client --version
+
+---
+
+# Demo
+
+## Watch 'data' directory
+watch -n 2 -c "ls -al ./data"
+
+## Watch 'data/db' directory
+watch -n 2 -c "du -h ./data/db"
+
+### Connect to release-preprod
+export NETWORK=preprod
+export AGGREGATOR_ENDPOINT=https://aggregator.release-preprod.api.mithril.network/aggregator
+export GENESIS_VERIFICATION_KEY=$(wget -q -O - https://raw.githubusercontent.com/input-output-hk/mithril/main/mithril-infra/configuration/release-preprod/genesis.vkey)
+export SNAPSHOT_DIGEST=$(curl -sL $AGGREGATOR_ENDPOINT/artifact/snapshots | jq -r '.[0].digest')
+
+## Previous version need to identify latest snapshot first, and then download it
+./mithril-client-2331 snapshot list
+echo $SNAPSHOT_DIGEST
+rm -rf ./data && time ./mithril-client-2331 snapshot download $SNAPSHOT_DIGEST --download-dir=./data
+rm -rf ./data && time ./mithril-client-2331 snapshot download latest --download-dir=./data
+
+## New version has the 'latest' snapshot digest magic value
+./mithril-client snapshot show latest
+rm -rf ./data && time ./mithril-client snapshot download latest --download-dir=./data
+
+## New version has machine readable progress information
+rm -rf ./data && ./mithril-client snapshot download latest --json --download-dir=./data
+
+## Previous version does not stream download/unpacking
+rm -rf ./data && time ./mithril-client-2331 snapshot download $SNAPSHOT_DIGEST --download-dir=./data
+
+## New version stream download/unpacking
+rm -rf ./data && time ./mithril-client snapshot download latest --download-dir=./data
+
+## Connect to pre-release-preview
+export NETWORK=preview
+export AGGREGATOR_ENDPOINT=https://aggregator.pre-release-preview.api.mithril.network/aggregator
+export GENESIS_VERIFICATION_KEY=$(wget -q -O - https://raw.githubusercontent.com/input-output-hk/mithril/main/mithril-infra/configuration/pre-release-preview/genesis.vkey)
+
+## Show latest snapshot information in the new version
+./mithril-client snapshot show latest
+
+## Connect to testing-preview
+export NETWORK=preview
+export AGGREGATOR_ENDPOINT=https://aggregator.testing-preview.api.mithril.network/aggregator
+export GENESIS_VERIFICATION_KEY=$(wget -q -O - https://raw.githubusercontent.com/input-output-hk/mithril/main/mithril-infra/configuration/testing-preview/genesis.vkey)
+
+## Show latest snapshot information in the new version, and unpack with zstandard
+./mithril-client snapshot show latest
+rm -rf ./data && time ./mithril-client snapshot download latest --download-dir=./data
+```
+
+* Finally, we have worked on the sprint planning for the next iteration
+
+## 2023-09-06
 
 * Today we have worked on the following PRs:
   * [Add Cardano Node version to the artifacts #1203](https://github.com/input-output-hk/mithril/pull/1203): the PR has been reviewed and merged. This closes the issue [Add aggregator Cardano node version in snapshot artifact #948](https://github.com/input-output-hk/mithril/issues/948)
@@ -65,6 +166,10 @@ try to fix all links in the wiki at least
   * [Allow clients to check and download immutable DB incrementally #1208](https://github.com/input-output-hk/mithril/issues/1208): the epic has been created
 
 ## 2023-09-05
+
+* Today, we have released the new [`2335.0`](https://github.com/input-output-hk/mithril/releases/tag/2335.0) distribution, which has been deployed on the aggregators of the `release-mainnet` and `release-preprod` networks
+
+* We have also worked on the following PRs:
 
 * Today, we have released the new [`2335.0`](https://github.com/input-output-hk/mithril/releases/tag/2335.0) distribution, which has been deployed on the aggregators of the `release-mainnet` and `release-preprod` networks
 
@@ -101,7 +206,7 @@ try to fix all links in the wiki at least
   * [Add unpacked database size in snapshot artifact #1199](https://github.com/input-output-hk/mithril/issues/1199): the issue was crated
   * [Add snapshot compression parameters in infrastructure deployments #1200](https://github.com/input-output-hk/mithril/issues/1200): the issue was crated
 
-* Finally, we have check ed if some KES keyes needed to be rotated, but this was not the case on any Mithril network
+* Finally, we have check ed if some KES keys needed to be rotated, but this was not the case on any Mithril network
 
 # August 2023
 
