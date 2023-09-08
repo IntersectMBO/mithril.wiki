@@ -51,6 +51,18 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-08
+
+* Today we have worked on the following PRs:
+  * [[Implement anyhow context for adapters #1221](https://github.com/input-output-hk/mithril/pull/1221): the PR has been created and is ready for review
+  * [Implement anyhow context in mithril-aggregator database #1213](https://github.com/input-output-hk/mithril/pull/1213): the PR has been created and is ready for review
+  * [Use compression parameters in the terraform deployments #1222](https://github.com/input-output-hk/mithril/pull/1222): the draft PR has been created
+
+* We have also created the following issues:
+  * [Mithril networks infrastructure maintenance #1218](https://github.com/input-output-hk/mithril/issues/1218)
+  * [Release new distribution 2337 #1219](https://github.com/input-output-hk/mithril/issues/1219)
+  * [Benchmark aggregator performances #1220](https://github.com/input-output-hk/mithril/issues/1220)
+
 ## 2023-09-07
 
 * Today we have worked on the following PRs:
