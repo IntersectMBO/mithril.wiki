@@ -1,3 +1,26 @@
+## 2023/09/06
+**New Version of Mithril**
+- The design looks to be finalized, but we don't have performance estimates yet. 
+- It looks to be on track, and at the next meeting, we will have more information.
+- Shortly, the new version is: Instead of just looking for signatures that independently have a hash value that is small, we look for signatures that have a small hash value altogether.
+- It will probably provide a small constant time improvement. 
+- It doesn't change anything in the interface. 
+- It won't be a backward-compatible version.
+
+**Incentive mechanism**
+- From a pure engineering point of view, incentivization doesn't seem so urgent.
+- We might want to reach out for a different solution from a practical standpoint, like finding a social incentive mechanism.
+- Now, Leos relies on Mithril. If we start incentivizing Mithril, we will be paying the Leos users, and we also ask Leos users to pay, which makes no sense because it should be an improvement.
+- It might be possible to use the theoretic output in the future for the aggregator. However, some adaptation may be required. 
+
+**SNARKS**
+- We contacted Tanja Lange about a year back about researching curve choices for proof systems. 
+- Her suggestion was a custom BN curve. 
+- The rest of the IOG might be gravitating towards Plonk. 
+- We are unsure about the curve choice, but it might be better for Mithril to follow it rather than go off on the side.
+- As long as the curve choice does not complicate things too much, it should be possible to follow that choice. 
+- The Mithril redesign, some things might need checking up. But it might not be too bad. 
+
 ## 2023/07/26
 **New version of Mithril**
 * There are still a few things to figure out.
