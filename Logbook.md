@@ -51,6 +51,17 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-11
+
+* Today we have worked on the following PRs:
+  * [Add aggregator CDN support in infrastructure #1206](https://github.com/input-output-hk/mithril/pull/1206): we reviewed the PR which should be merged shortly
+  * [Use compression parameters in the terraform deployments #1222](https://github.com/input-output-hk/mithril/pull/1222): the PR has been created and is under review
+  * [Implement anyhow context in mithril-aggregator database #1213](https://github.com/input-output-hk/mithril/pull/1213): the PR has been reviewed and some modifications will be done to it
+  * [Implement anyhow context for adapters #1221](https://github.com/input-output-hk/mithril/pull/1221): the PR has been reviewed and merged
+  * [Use anyhow in Era framework #1223](https://github.com/input-output-hk/mithril/pull/1223): the PR has been created, reviewed and merged
+  * [Use anyhow in Cardano crypto helper #1224](https://github.com/input-output-hk/mithril/pull/1224): the PR has been created and is pending review
+  * [refacto message parts #1225](https://github.com/input-output-hk/mithril/pull/1225): the PR has been created and is pending review
+
 ## 2023-09-08
 
 * Today we have worked on the following PRs:
