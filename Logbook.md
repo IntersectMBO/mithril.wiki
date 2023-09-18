@@ -51,6 +51,25 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-18
+
+* Today we have worked on the following PRs:
+  * [Use compression parameters in the terraform deployments #1222](https://github.com/input-output-hk/mithril/pull/1222): the PR has been merged and this closes the issue [Add snapshot compression parameters in infrastructure deployments #1200](https://github.com/input-output-hk/mithril/issues/1200)
+  * [Add aggregator CDN support in infrastructure #1206](https://github.com/input-output-hk/mithril/pull/1206) the PR has been merged and this closes the issue [Add Cloudflare protection of infrastructure #986](https://github.com/input-output-hk/mithril/issues/986)
+  * [Implement anyhow context in mithril-aggregator database #1213](https://github.com/input-output-hk/mithril/pull/1213): the PR has been reviewed and merged
+  * [Implement anyhow context for signable_builder #1226](https://github.com/input-output-hk/mithril/pull/1226): the PR has been reviewed and merged
+  * [Implement anyhow for common store #1227](https://github.com/input-output-hk/mithril/pull/1227): the PR has been reviewed and merged
+  * [Implement anyhow context for digesters #1228](https://github.com/input-output-hk/mithril/pull/1228): the PR is ready for review and will be merged shortly
+  * [Implement anyhow context for common/protocol #1229](https://github.com/input-output-hk/mithril/pull/1229): the PR is ready for review and will be merged shortly
+  * [Implement anyhow context for artifact builder #1232](https://github.com/input-output-hk/mithril/pull/1232): the PR is ready for review and will be merged shortly
+  * [Upgrade dependencies #1231](https://github.com/input-output-hk/mithril/pull/1231): the PR is ready for review and will be merged shortly
+
+* We have also created the following issues:
+  * [Activate Cloudflare protection of infrastructure #1230](https://github.com/input-output-hk/mithril/issues/1230)
+  * [Parallelize certificate chain verification in client #1233](https://github.com/input-output-hk/mithril/issues/1233)
+  * [Enhance machine readable logs in client #1234](https://github.com/input-output-hk/mithril/issues/1234)
+  * [Remove unstable tag in unstable release #1235](https://github.com/input-output-hk/mithril/issues/1235)
+
 ## 2023-09-11
 
 * Today we have worked on the following PRs:
