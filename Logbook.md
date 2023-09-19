@@ -60,7 +60,7 @@ try to fix all links in the wiki at least
     * [Implement anyhow context for artifact builder #1232](https://github.com/input-output-hk/mithril/pull/1232): the PR was reviewed and merged
     * [Use anyhow in common/crypto_helper #1224](https://github.com/input-output-hk/mithril/pull/1224): the PR was reviewed and merged
     * [Implement anyhow context for aggregator configuration #1236](https://github.com/input-output-hk/mithril/pull/1236): the PR has been created and is pending review
-  * [Upgrade dependencies #1231]: the PR has been reviewed and merged
+  * [Upgrade dependencies #1231]9https://github.com/input-output-hk/mithril/pull/1231): the PR has been reviewed and merged
   * [Record statistics about downloaded snapshot in aggregator #1127](https://github.com/input-output-hk/mithril/issues/1127): we paired on this issue to fix some tests, and a PR should be created shortly
   * [Client traffic creates performance bottleneck in aggregator #1207](https://github.com/input-output-hk/mithril/issues/1207): we are still investigating the source of the problem. We will attempt to create a fix shortly
 
