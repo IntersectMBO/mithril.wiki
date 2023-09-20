@@ -51,6 +51,18 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-20
+
+* Today we have worked on the following issues:
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): we have worked on the following PRs:
+    * [Implement anyhow context for aggregator configuration #1236](https://github.com/input-output-hk/mithril/pull/1236): the PR was reviewed and merged
+    * [Implement anyhow context: dependency_injection #1237](https://github.com/input-output-hk/mithril/pull/1237): the PR was reviewed and merged
+    * [Implement anyhow context in aggregator runtime #1240](https://github.com/input-output-hk/mithril/pull/1240): the PR has been created and is pending review
+    * [Implement anyhow context in aggregator/services #1242](https://github.com/input-output-hk/mithril/pull/1242): : the PR has been created and is pending review
+  * [Record statistics about downloaded snapshot in aggregator #1127](https://github.com/input-output-hk/mithril/issues/1127): the PR [download statistics #1239](https://github.com/input-output-hk/mithril/pull/1239) has been reviewed and will be ready to be merged shortly
+  * [Upgrade dependencies #1238](https://github.com/input-output-hk/mithril/issues/1238): the PR [Upgrade dependencies #1231](https://github.com/input-output-hk/mithril/pull/1231) has been reviewed and merged
+  * [Release new 2337 distribution #1219](https://github.com/input-output-hk/mithril/issues/1219) : the PR [Upgrade client version to 0.4.0 #1241](https://github.com/input-output-hk/mithril/pull/1241) has been reviewed and merged
+
 ## 2023-09-19
 
 * Today we have worked on the following issues:
