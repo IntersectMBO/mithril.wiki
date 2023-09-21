@@ -51,6 +51,19 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-21
+
+* Today we have worked on the following issues:
+  * [Record statistics about downloaded snapshot in aggregator #1127](https://github.com/input-output-hk/mithril/issues/1127): this issue has been closed
+    * [download statistics #1239](https://github.com/input-output-hk/mithril/pull/1239): the PR was reviewed and merged
+    * [Fix record download statistics #1244](https://github.com/input-output-hk/mithril/pull/1244): the PR was reviewed and merged, it fixed the previous PR which was not working properly as events were not recorded in the agggregator
+  * [Release new 2337 distribution #1219](https://github.com/input-output-hk/mithril/issues/1219): a new distribution pre-release [`2337.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2337.0-pre) has been created and deployed to the `pre-release-preview` network. It has also been announced on Discord, and it should be released early next week
+  * [Errors refactoring#798](https://github.com/input-output-hk/mithril/issues/798):
+    * [Implement anyhow context in aggregator runtime #1240](https://github.com/input-output-hk/mithril/pull/1240): the PR has been reviewed and merged
+    * [Implement anyhow context in aggregator/services #1242](https://github.com/input-output-hk/mithril/pull/1242): the PR has been reviewed and merged
+    * [Implement anyhow context in aggregator/signer_register #1243](https://github.com/input-output-hk/mithril/pull/1243): the PR is under review and will be merged shortly
+    * [refactored aggregator client errors #1245](https://github.com/input-output-hk/mithril/pull/1245): the PR is pending review and will  be merged shortly
+
 ## 2023-09-20
 
 * Today we have worked on the following issues:
