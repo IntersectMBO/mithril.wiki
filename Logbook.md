@@ -63,6 +63,7 @@ try to fix all links in the wiki at least
     * [Implement anyhow context in aggregator/services #1242](https://github.com/input-output-hk/mithril/pull/1242): the PR has been reviewed and merged
     * [Implement anyhow context in aggregator/signer_register #1243](https://github.com/input-output-hk/mithril/pull/1243): the PR is under review and will be merged shortly
     * [refactored aggregator client errors #1245](https://github.com/input-output-hk/mithril/pull/1245): the PR is pending review and will  be merged shortly
+  * [Implement anyhow context in aggregator/snapshotter #1246](https://github.com/input-output-hk/mithril/pull/1246): the PR is pending review and will  be merged shortly
 
 ## 2023-09-20
 
