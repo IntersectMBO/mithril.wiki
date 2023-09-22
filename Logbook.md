@@ -51,6 +51,19 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-22
+
+* Today we have worked on the following issues:
+  * [Release new 2337 distribution #1219](https://github.com/input-output-hk/mithril/issues/1219): everything is working as expected and we should release the `2337` distribution early next week
+  * [Errors refactoring#798](https://github.com/input-output-hk/mithril/issues/798):
+    * [Implement anyhow context in aggregator/signer_register #1243](https://github.com/input-output-hk/mithril/pull/1243): the PR has been reviewed and merged
+    * [Implement anyhow context in aggregator/snapshotter #1246](https://github.com/input-output-hk/mithril/pull/1246): the PR has been reviewed and merged
+    * [refactored aggregator client errors #1245](https://github.com/input-output-hk/mithril/pull/1245): the PR has been reviewed and merged
+    * [Use anyhow in aggregator multi-signer #1247](https://github.com/input-output-hk/mithril/pull/1247): the PR has been reviewed and merged
+    * [refactor common sqlite errors #1249](https://github.com/input-output-hk/mithril/pull/1249): the PR has been reviewed and merged
+    * [Add anyhow context mithril-client/aggregator-client #1250](https://github.com/input-output-hk/mithril/pull/1250): the PR is being reviewed and will be merged shortly
+  * [Implement anyhow context in aggregator/snapshotter #1246](https://github.com/input-output-hk/mithril/pull/1246): the PR [Fix aggregator stress test bottleneck with client traffic #1251](https://github.com/input-output-hk/mithril/pull/1251) which is pending review
+
 ## 2023-09-21
 
 * Today we have worked on the following issues:
