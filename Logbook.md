@@ -51,6 +51,37 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-23
+
+* Today we have worked on the following issues:
+  * [Release new 2337 distribution #1219](https://github.com/input-output-hk/mithril/issues/1219): the [`2337.0`](https://github.com/input-output-hk/mithril/releases/tag/2337.0) has been released and deployed to the `release-mainnet` and `release-preprod` networks. A fix has been created for the terraform composite deployment action with the PR [Fix terraform composite action #1259](https://github.com/input-output-hk/mithril/pull/1259) which has been merged, and the documentation has been rotated with the PR [Update current documentation #1258](https://github.com/input-output-hk/mithril/pull/1258) which has been merged
+  * [Errors refactoring#798](https://github.com/input-output-hk/mithril/issues/798):
+    * [Add anyhow context mithril-client/aggregator-client #1250](https://github.com/input-output-hk/mithril/pull/1250): the PR has been reviewed and merged
+    * [Add anyhow context in mithril-client/commands #1252](https://github.com/input-output-hk/mithril/pull/1252): the PR has been reviewed and merged
+    * [Add anyhow context in mithril-client/dependencies #1253](https://github.com/input-output-hk/mithril/pull/1253): the PR has been reviewed and merged
+    * [Use anyhow in signer single-signer #1255](https://github.com/input-output-hk/mithril/pull/1255): the PR has been reviewed and merged
+    * [Add anyhow context for mithril-client/services #1256](https://github.com/input-output-hk/mithril/pull/1256): the PR has been reviewed and will be merged shortly
+    * [remove store error #1257](https://github.com/input-output-hk/mithril/pull/1257): the PR is being reviewed and will be merged shortly
+  * [Client traffic creates performance bottleneck in aggregator #1207](https://github.com/input-output-hk/mithril/issues/1207): the PR [Fix aggregator stress test bottleneck with client traffic #1251](https://github.com/input-output-hk/mithril/pull/1251) has been reviewed and merged, which closes this issue
+
+* We have also groomed the following issues:
+  * [Spike: Run client in browser WASM PoC #1254](https://github.com/input-output-hk/mithril/issues/1254)
+  * [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185)
+
+* Finally, during our team session, we have discussed about the following topics:
+  * Compiling the STM and client libraries to WASM, and make them run in the browser as one step toward implementation of a light wallet feature for Mithril
+  * Compute the Utxo set from Mithril signer and aggregator nodes:
+    * We will make multiple attempt that will probably be rolled-out at different times
+    * We need to get a qualification method to verify that we compute the Utxo set the same way with the different methods
+    * We need to summarize our attempts in a table that will help us read out the pros/cons of each method (e.g. new dependency needed, complexity of computation, depends on a feature of Cardano node not available yet, handling future versions of the protocol/blocks, max frequency of computation)
+    * A touchy question is related to the finality of the data vs the need for end users to get access to fresh information about their Utxos
+    * Possibilities we will try to explore are: 
+      1. Use the immutable files and read the blocks from them to compute the Utxo set at given block number
+      1. Use the ledger events caught from a modified version of the Cardano node and stored in a file
+      1. Use an indexer (e.g. `kupo` or `oura`)
+      1. Read the ledger database
+  * Prepare an all in one package distribution to deploy Hydra state channels in "one click" that would use Mithril to bootstrap the Cardano nodes 
+
 ## 2023-09-22
 
 * Today we have worked on the following issues:
