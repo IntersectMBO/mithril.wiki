@@ -51,11 +51,25 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-24
+
+* Today we have worked on the following issues:
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798):
+    * [Add anyhow context for mithril-client/services #1256](https://github.com/input-output-hk/mithril/pull/1256): the PR has been reviewed and merged
+    * [remove store error #1257](https://github.com/input-output-hk/mithril/pull/1257): the PR has been reviewed and merged
+    * [Get rid of string error comparison in tests #1260](https://github.com/input-output-hk/mithril/pull/1260): we have paired on the PR that has been reviewed and merged
+  * [Spike: Run client in browser WASM PoC# 1254](https://github.com/input-output-hk/mithril/issues/1254): we have started working on the PoC
+  * [Benchmark aggregator performances #1220](https://github.com/input-output-hk/mithril/issues/1220): we have started implementing a tool to run multiple stress tests and gather statistics about them
+
+* We have also worked on some enhancement PRs:
+  * [Fix explorer display units #1261](https://github.com/input-output-hk/mithril/pull/1261): the PR has been reviewed and merged
+  * [Enhance signer setup guide for SPO #1263](https://github.com/input-output-hk/mithril/pull/1263): the PR is under review and will be merged shortly
+
 ## 2023-09-23
 
 * Today we have worked on the following issues:
   * [Release new 2337 distribution #1219](https://github.com/input-output-hk/mithril/issues/1219): the [`2337.0`](https://github.com/input-output-hk/mithril/releases/tag/2337.0) has been released and deployed to the `release-mainnet` and `release-preprod` networks. A fix has been created for the terraform composite deployment action with the PR [Fix terraform composite action #1259](https://github.com/input-output-hk/mithril/pull/1259) which has been merged, and the documentation has been rotated with the PR [Update current documentation #1258](https://github.com/input-output-hk/mithril/pull/1258) which has been merged
-  * [Errors refactoring#798](https://github.com/input-output-hk/mithril/issues/798):
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798):
     * [Add anyhow context mithril-client/aggregator-client #1250](https://github.com/input-output-hk/mithril/pull/1250): the PR has been reviewed and merged
     * [Add anyhow context in mithril-client/commands #1252](https://github.com/input-output-hk/mithril/pull/1252): the PR has been reviewed and merged
     * [Add anyhow context in mithril-client/dependencies #1253](https://github.com/input-output-hk/mithril/pull/1253): the PR has been reviewed and merged
@@ -86,7 +100,7 @@ try to fix all links in the wiki at least
 
 * Today we have worked on the following issues:
   * [Release new 2337 distribution #1219](https://github.com/input-output-hk/mithril/issues/1219): everything is working as expected and we should release the `2337` distribution early next week
-  * [Errors refactoring#798](https://github.com/input-output-hk/mithril/issues/798):
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798):
     * [Implement anyhow context in aggregator/signer_register #1243](https://github.com/input-output-hk/mithril/pull/1243): the PR has been reviewed and merged
     * [Implement anyhow context in aggregator/snapshotter #1246](https://github.com/input-output-hk/mithril/pull/1246): the PR has been reviewed and merged
     * [refactored aggregator client errors #1245](https://github.com/input-output-hk/mithril/pull/1245): the PR has been reviewed and merged
