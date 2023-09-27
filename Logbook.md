@@ -51,7 +51,23 @@ try to fix all links in the wiki at least
 
 # September 2023
 
-## 2023-09-24
+## 2023-09-27
+
+* Today, we have worked on the following issues:
+  * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798): the issue has been closed :tada: 
+    * [Add anyhow in integration & e2e tests #1264](https://github.com/input-output-hk/mithril/pull/1264): the PR has been reviewed and merged
+    * [Add errors standards ADR #1266](https://github.com/input-output-hk/mithril/pull/1266): the PR has been reviewed and merged. The ADR is available at https://mithril.network/doc/adr/6
+  * [Use source attribute in errors #1265](https://github.com/input-output-hk/mithril/issues/1265): the issue has been closed with the merge of the PR [Use source attribute in wrapped errors #1268](https://github.com/input-output-hk/mithril/pull/1268)
+  * [Create a SPO checklist for KES keys update #1267](https://github.com/input-output-hk/mithril/issues/1267): the PR [Enhance signer setup guide for SPO #1263](https://github.com/input-output-hk/mithril/pull/1263) has been reviewed and merged, which closes the issue
+  * [Spike: Run client in browser WASM PoC #1254](https://github.com/input-output-hk/mithril/issues/1254): we have paired on this exploratory issue. We have been able to build and run a very light binary embedding the STM library and verifying the validity of a Mithril multi-signature in a browser :partying_face:. A draft PR [first setup #1269](https://github.com/input-output-hk/mithril/pull/1269) has been created and will be enhanced shortly with a README file detailing a process to reproduce the WASM compilation and run of the binary
+  * [Add a non 404 status code on the aggregator endpoint #1103](https://github.com/input-output-hk/mithril/issues/1103): the draft PR [Add a JSON message response on /aggregator endpoint calls #1270](https://github.com/input-output-hk/mithril/pull/1270) has been created and should be merged shortly
+  * [Benchmark aggregator performances#1220](https://github.com/input-output-hk/mithril/issues/1220): the draft PR [Benchmark aggregator performances #1271](https://github.com/input-output-hk/mithril/pull/1271) has been created and we will keep working on it this week
+
+* Finally, we have created the following issues:
+  * [Use source attribute in errors #1265](https://github.com/input-output-hk/mithril/issues/1265)
+  * [Create a SPO checklist for KES keys update #1267](https://github.com/input-output-hk/mithril/issues/1267)
+
+## 2023-09-26
 
 * Today we have worked on the following issues:
   * [Errors refactoring #798](https://github.com/input-output-hk/mithril/issues/798):
@@ -65,7 +81,7 @@ try to fix all links in the wiki at least
   * [Fix explorer display units #1261](https://github.com/input-output-hk/mithril/pull/1261): the PR has been reviewed and merged
   * [Enhance signer setup guide for SPO #1263](https://github.com/input-output-hk/mithril/pull/1263): the PR is under review and will be merged shortly
 
-## 2023-09-23
+## 2023-09-25
 
 * Today we have worked on the following issues:
   * [Release new 2337 distribution #1219](https://github.com/input-output-hk/mithril/issues/1219): the [`2337.0`](https://github.com/input-output-hk/mithril/releases/tag/2337.0) has been released and deployed to the `release-mainnet` and `release-preprod` networks. A fix has been created for the terraform composite deployment action with the PR [Fix terraform composite action #1259](https://github.com/input-output-hk/mithril/pull/1259) which has been merged, and the documentation has been rotated with the PR [Update current documentation #1258](https://github.com/input-output-hk/mithril/pull/1258) which has been merged
