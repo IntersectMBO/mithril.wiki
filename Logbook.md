@@ -51,6 +51,15 @@ try to fix all links in the wiki at least
 
 # September 2023
 
+## 2023-09-29
+
+* Today we have paired on the following issues:
+  * [Spike: Run client in browser WASM PoC #1254](https://github.com/input-output-hk/mithril/issues/1254): we have recreated a PoC in a different branch in order to use a more recent template for the WASM client (we were having compilation and run issues with previous one). A new branch [ensemble/1254/poc_wasm_client](https://github.com/input-output-hk/mithril/tree/ensemble/1254/poc_wasm_client) has been created in that manner. We have achieved the validation of a full certificate chain from one certificate up to the genesis certificate :tada: 
+ (relying on the browser to retrieve the certificates form the aggregator, and with validation of the cryptographic part only of the certificate). We will polish the PoC next week in order to make it usable in a demo
+  * [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185): Development are in progress, and a branch has been created [ensemble/1185/add-spo-tickers-in-explorer](https://github.com/input-output-hk/mithril/tree/ensemble/1185/add-spo-tickers-in-explorer). A PR will be created next week
+
+* Also, we have checked if some KES keys needed to be rotated, but this was not the case on any Mithril network
+
 ## 2023-09-28
 
 * Here are the issues we have worked on today:
