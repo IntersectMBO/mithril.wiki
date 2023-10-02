@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [October 2023](#october-2023)
 * [September 2023](#september-2023)
 * [August 2023](#august-2023)
 * [July 2023](#july-2023)
@@ -48,6 +49,22 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# October 2023
+
+## 2023-10-02
+
+* Today, we have worked on the following issues:
+  * [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185): Changes have been published to the branch [ensemble/1185/add-spo-tickers-in-explorer](https://github.com/input-output-hk/mithril/tree/ensemble/1185/add-spo-tickers-in-explorer), and a new PR will be created shortly
+  * [Spike: Run client in browser WASM PoC #1254](https://github.com/input-output-hk/mithril/issues/1254): A new branch has been created that cleans up the previous work [ensemble/1254-poc-wasm-client](https://github.com/input-output-hk/mithril/tree/ensemble/1254-poc-wasm-client), it adds display in the browser of certificate chain verification steps. We will keep working on it tomorrow
+  * [Mithril Light Wallet Feature Draft]: the redaction of the issue is in progress, and will be completed shortly. Once completed, a discussion will be created.
+  * [Benchmark aggregator performances]: some benchmarks have been run following the implementation of a temporary fix for [ProtocolKeyRegistration creates performance bottleneck in aggregator#1187](https://github.com/input-output-hk/mithril/issues/1187). The ingestion throughput of single signatures is much better and comparable to the ingestion throughput of signer registrations, However, the aggregator stress tests fail at the same client concurrency levels, which seem to indicate a problem with locks on the database connection. We will investigate further this bottleneck and create a new issue if needed
+
+* During our team session, we have talked about the foloowing subjects:
+  * How to compute UTxO set for mainnet and verify it when the `--whole-utxo` option of the `query utxo` command fails on the mainnet: we can either work with the `dbsync` version to retrieve the full set, or work with some sampling and verification based on the `query utxo` on specific address which seems to work
+  * Mithril relay default configuration: we will create a security advisory following the fix that updates the recommended listening port of the relay
+  * Shallow node: we have discussed about implementing a shallow version of the Cardano node. The principle is that it would be bootstrapped by a mithril client. It would be called (via socket) by the Cardano node (forked version) when missing blocks are detected and would provide these certified information back to the Cardano node
+  * UTxO certification for light wallet use case: we have talked about the current design proposition that will be released shortly. Also we have discussed about the current difficulty of signing data that is not finalized on the Cardano chain. An idea that we had (and that we will attempt to investigate further with researchers) is that the data signed by a Mithril quorum under full security protocol parameters should be sufficient to reduce the number of blocks needed to make sure the chain is final.
 
 # September 2023
 
