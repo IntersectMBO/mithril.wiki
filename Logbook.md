@@ -52,6 +52,15 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-03
+
+* Today, we have worked on the following issues:
+  * [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185): Changes have been published to the branch [ensemble/1185/add-spo-tickers-in-explorer](https://github.com/input-output-hk/mithril/tree/ensemble/1185/add-spo-tickers-in-explorer), and a new PR will be created shortly
+  * [Spike: Run client in browser WASM PoC #1254](https://github.com/input-output-hk/mithril/issues/1254): We have pushed updates on the branch [ensemble/1254-poc-wasm-client](https://github.com/input-output-hk/mithril/tree/ensemble/1254-poc-wasm-client): The page that verifies a Mithril certificate is now configurable via the query string and it has been linked in the explorer. The issue has been closed.
+  * [Mithril Light Wallet Feature Draft]: We have completed the redaction of the first draft of the discussion [Implement Mithril in a light wallet #1273](https://github.com/input-output-hk/mithril/discussions/1273)
+  * [Upgrade dependencies #1274](https://github.com/input-output-hk/mithril/issues/1274): the PR [Upgrade dependencies #1275](https://github.com/input-output-hk/mithril/pull/1275) is pending review and will be merged shortly
+  * [Fix devnet Mithril Docker images #1272](https://github.com/input-output-hk/mithril/issues/1272): the issue has been created
+
 ## 2023-10-02
 
 * Today, we have worked on the following issues:
