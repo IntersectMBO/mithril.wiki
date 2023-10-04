@@ -52,6 +52,27 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-04
+
+* Today we have worked on the following issues:
+  * [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185): we have paired on this issue
+    * [Add signers ticker automatic import process + /signers/tickers route to aggregator http server #1276](https://github.com/input-output-hk/mithril/pull/1276): the PR has been reviewed and merged
+    * [Deploy infrastructure for SPO tickers #1279](https://github.com/input-output-hk/mithril/pull/1279): the PR has been reviewed and merged
+    * A new PR will be created shortly with the modifications of the explorer so that it can use the new tickers list route that has been deployed
+  * [Configure status page and alerting #1277](https://github.com/input-output-hk/mithril/issues/1277): a status page has been created at https://mithril.cronitorstatus.com/ and some alerting has been setup. Also the PR [Add Mithril networks status page in website footer #1278](https://github.com/input-output-hk/mithril/pull/1278) has been reviewed and merged: it adds a link to the status page on our website
+  * [Upgrade dependencies #1274](https://github.com/input-output-hk/mithril/issues/1274): the PR [Upgrade dependencies #1275](https://github.com/input-output-hk/mithril/pull/1275) has been reviewed and merged. This closes the issue and security alerts that we had received on the project
+
+* Additionally, we have started investigating some compilation problems that we have faced while building the STM library in WASM. We will keep working on that shortly
+
+* Finally, we have worked on the demo path:
+  1. Update on Mithril Mainnet Beta
+  1. What's new in distribution `2337`
+  1. Even faster Cardano node bootstrap
+  1. Showcase of the SPO tickers displayed in the explorer
+  1. Showcase of the proposal for Mithril in a light wallet
+  1. Showcase of a light Mithril client running in a browser
+  1. Showcase of the benchmark tool for the aggregator
+
 ## 2023-10-03
 
 * Today, we have worked on the following issues:
