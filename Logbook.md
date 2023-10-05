@@ -52,6 +52,19 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-05
+
+* We have paired on the issue [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185): a new PR that updates the explorer to display the SPO tickers has been reviewed and will be merged shortly. This will close the issue
+
+* The PR [Update flake.lock #1281](https://github.com/input-output-hk/mithril/pull/1281) has been reviewed and merged. It fixes a problem with the Rust compiler version used by the nix CI
+
+* We have created the following issues:
+  * [Update Rust compiler in nix CI #1282](https://github.com/input-output-hk/mithril/issues/1282)
+  * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283)
+  * [Build mithril-common and mithril-client in WASM PoC #1284](https://github.com/input-output-hk/mithril/issues/1284)
+
+* We have also worked on the demo preparation and the sprint planning for the next iteration
+
 ## 2023-10-04
 
 * Today we have worked on the following issues:
