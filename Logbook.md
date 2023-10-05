@@ -58,6 +58,8 @@ try to fix all links in the wiki at least
 
 * The PR [Update flake.lock #1281](https://github.com/input-output-hk/mithril/pull/1281) has been reviewed and merged. It fixes a problem with the Rust compiler version used by the nix CI
 
+* The PR [Upgrade Rust 1.73.0 #1285](https://github.com/input-output-hk/mithril/pull/1285) has been created that fixes clippy warnings raised with the new version of Rust `1.73.0`. It will be reviewed and merged shortly
+
 * We have created the following issues:
   * [Update Rust compiler in nix CI #1282](https://github.com/input-output-hk/mithril/issues/1282)
   * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283)
