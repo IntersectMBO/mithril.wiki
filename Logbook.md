@@ -52,6 +52,26 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-09
+
+* Today, we have groomed the following issues of the iteration:
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141)
+  * [Build mithril-common and mithril-client in WASM PoC #1284](https://github.com/input-output-hk/mithril/issues/1284)
+  * [Enhance machine readable logs in client #1234](https://github.com/input-output-hk/mithril/issues/1234)
+  * [Remove unstable tag in unstable release #1235](https://github.com/input-output-hk/mithril/issues/1235)
+  * [Display a summary of signers before the full list in explorer #1133](https://github.com/input-output-hk/mithril/issues/1133)
+
+* Also, we have worked on:
+  * [Cache /signers/tickers calls in explorer #1286](https://github.com/input-output-hk/mithril/pull/1286): the PR has been reviewed and merged. It closes the issue [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185)
+  * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): we have started working on the issue and retrieved the blocks and transactions from the immutable files. We have pushed the first draft on the branch [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable). We will keep working on it tomorrow
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): we have started working on it. A PR will be created shortly
+  * [Make mithril-client crate a library#1141](https://github.com/input-output-hk/mithril/issues/1141): we have started working on it. A PR will be created shortly
+  * [Update Rust compiler in nix CI #1282](https://github.com/input-output-hk/mithril/issues/1282): the issue is closed, and we now know how to update the `nix` CI for upgrading the Rust compiler
+
+* During our team session, we have discussed about:
+  * Decentralization and P2P: in order to start investigating and prototyping the decentralization of the protocol, we will start by working on a P2P Mithril relay. The idea is to replace the current Mithril relay (running squid under the hood) with a new `mithril-relay` node that will be responsible to broadcast single signatures to a P2P network (and also to a legacy HTTP aggregator endpoint). In order to do that we will start working on a PoC next week and try to implement `libp2p` pub/sub queues (and maybe KV store) as well as peer discovery. We want in particular to create a node that could be (re)used by a Hydra node
+  * Light Wallet use-case: we have discussed about how to sign transaction history of the Cardano chain (and/or UTxO set), and how to make the aggregator aware of the transactions attached to an address and produce a cryptographic proof of this history
+
 ## 2023-10-05
 
 * We have paired on the issue [Add SPO tickers in explorer #1185](https://github.com/input-output-hk/mithril/issues/1185): a new PR that updates the explorer to display the SPO tickers has been reviewed and will be merged shortly. This will close the issue
