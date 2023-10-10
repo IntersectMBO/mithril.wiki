@@ -52,6 +52,18 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-10
+
+* Today we have worked on the following issues:
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): we have paired on this issue. Draft commits have been pushed to the branch [ensemble/1141/client_api_snapshot_functions](https://github.com/input-output-hk/mithril/tree/ensemble/1141/client_api_snapshot_functions). A PR will be created shortly
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187):  Draft commits have been pushed to the branch [djo/1187/aggregator_keyreg_bottleneck](https://github.com/input-output-hk/mithril/tree/djo/1187/aggregator_keyreg_bottleneck). A PR will be created shortly
+  * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): Draft commits have been pushed to the branch [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable)
+
+* We have also worked on the following PRs:
+  * [Upgrade dependencies #1289](https://github.com/input-output-hk/mithril/pull/1289): the PR has been reviewed and merged
+  * [Prettier formatter for explorer #1288](https://github.com/input-output-hk/mithril/pull/1288): the PR has been reviewed and merged
+  * [Fix mithril-stm WASM build #1290](https://github.com/input-output-hk/mithril/pull/1290): the PR is pending review and will be merged shortly
+
 ## 2023-10-09
 
 * Today, we have groomed the following issues of the iteration:
