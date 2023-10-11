@@ -52,6 +52,14 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-11
+
+* Today, we have been working on these issues:
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) has been created and is pending review. We should merge it shortly
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): we have paired on the design of the new `EpochDataService` that will provide the computations at each epoch of the common data that do not need to be recomputed until the next epoch. Updates have been pushed to the branch [djo/1187/aggregator_keyreg_bottleneck](https://github.com/input-output-hk/mithril/tree/djo/1187/aggregator_keyreg_bottleneck). A PR will be created shortly
+  * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): We are now able to compute a deterministic mapping of addresses and transaction hashes from the immutbale files. Updates have been pushed to the branch [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable)
+  * [Mithril networks infrastructure maintenance #1218](https://github.com/input-output-hk/mithril/issues/1218): empty legacy buckets in GCP have been cleaned
+
 ## 2023-10-10
 
 * Today we have worked on the following issues:
