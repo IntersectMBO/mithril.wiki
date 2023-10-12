@@ -55,7 +55,7 @@ try to fix all links in the wiki at least
 ## 2023-10-12
 
 * Today we have worked on the following issues:
- * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) has been reviewed and we have paired on modifications that are needed before it is merged
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) has been reviewed and we have paired on modifications that are needed before it is merged
   * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): we have kept working on the issue, and we have paired to understand a crash that occurred when running the end to end tests. Updates have been pushed to the branch [djo/1187/aggregator_keyreg_bottleneck]
   * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): we have kept working on computing the history of transactions for addresses, and we have started testing at scale on the test networks. Updates have been pushed to the branch [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable)
 
