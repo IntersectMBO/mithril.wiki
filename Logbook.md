@@ -52,6 +52,33 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-12
+
+* Today we have worked on the following issues:
+ * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) has been reviewed and we have paired on modifications that are needed before it is merged
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): we have kept working on the issue, and we have paired to understand a crash that occurred when running the end to end tests. Updates have been pushed to the branch [djo/1187/aggregator_keyreg_bottleneck]
+  * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): we have kept working on computing the history of transactions for addresses, and we have started testing at scale on the test networks. Updates have been pushed to the branch [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable)
+
+* We have also merged the PR [Fix mithril-stm WASM build #1290](https://github.com/input-output-hk/mithril/pull/1290) that fixes the compilation problem of the STM library in WASM
+
+* Finally, during our team session, we have mainly discussed about the P2P network for Mithril. We have investigated a draft of a possible design for introducing P2P networking and the possible technologies that we could use to support this design. We have decided to start by implementing a PoC for a Mithril relay:
+  * Time box the implementation of a first prototype in Rust with [libp2p](https://libp2p.io/)
+  * The idea is to get acquainted with the library and the constraints of operating a P2P network for Mithril
+  * We intend to get a working demo, and also to point out the important questions/difficulties we will need to sort out to release it on the `mainnet`
+  * Some of these questions are:
+    * Do we need to authenticate messages sent on the network (with KES signatures e.g.)?
+    * How do we have security and reliability for the network?
+    * How do we handle the peers discovery (self discovery or by using a symmetric approach to Cardano relays)?
+  * Here is a draft of the plan we have in mind:
+    1. Setup a Mithril relay in Rust that acts as a proxy (replaces the current Squid implementation)
+    1. Make the Mithril relay catch signatures sent from the signers and publish them on a P2P network
+    1. Add a consumer of the signatures in the aggregator
+    1. Assess a problems/difficulties (identified during the implementation phase)
+    1. Conduct a risk analysis and get feedback from networking experts
+    1. Prepare a testnet deployment with testing SPOs and with multiple aggregators producing certificates
+    1. Work on other features: client and aggregator use peer discovery to select an aggregator, ...
+  * We will create an issue and start working on it next week
+
 ## 2023-10-11
 
 * Today, we have been working on these issues:
