@@ -52,6 +52,15 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-13
+
+* Today we have worked on the following issues:
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): we have paired on the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291). We have encountered some difficulties with the building of the library in the CI that we attempted to fix
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): we have kept working on the issue, and we have paired to adjust some of the design. We have almost achieved the final skimming of the multi-signer in the aggregator in the mean time. Updates have been pushed to the branch [djo/1187/aggregator_keyreg_bottleneck]
+  * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): we have kept refactoring the code and testing at scale on the test networks. Updates have been pushed to the branch [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable)
+  * [Mithril networks infrastructure maintenance #1218](https://github.com/input-output-hk/mithril/issues/1218): the PR [Infrastructure VM upgrade runbook #1293](https://github.com/input-output-hk/mithril/pull/1293) has been reviwed and merged. This closes the issue
+  * [Rename public key published in releases #1292](https://github.com/input-output-hk/mithril/issues/1292): the PR [Rename GPG public key in releases #1294](https://github.com/input-output-hk/mithril/pull/1294) is pending review and will be merged shortly
+
 ## 2023-10-12
 
 * Today we have worked on the following issues:
