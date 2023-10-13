@@ -61,6 +61,8 @@ try to fix all links in the wiki at least
   * [Mithril networks infrastructure maintenance #1218](https://github.com/input-output-hk/mithril/issues/1218): the PR [Infrastructure VM upgrade runbook #1293](https://github.com/input-output-hk/mithril/pull/1293) has been reviwed and merged. This closes the issue
   * [Rename public key published in releases #1292](https://github.com/input-output-hk/mithril/issues/1292): the PR [Rename GPG public key in releases #1294](https://github.com/input-output-hk/mithril/pull/1294) is pending review and will be merged shortly
 
+* We have also rotated the KES keys of our SPOs running on the `release-preprod` network
+
 ## 2023-10-12
 
 * Today we have worked on the following issues:
