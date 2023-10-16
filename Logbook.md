@@ -52,6 +52,21 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-16
+
+* We have worked on these issues:
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): we have paired on the compilation problems that we encountered in the CI when Windows is targeted. We have been able to find a solution, and the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) will be cleaned-up and reviewed. We expect to merge it shortly
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): the draft PR [Aggregator keyreg bottleneck #1295] has been created and we will make a first review shortly
+  * [Rename public key published in releases #1292](https://github.com/input-output-hk/mithril/issues/1292): the PR [Rename GPG public key in releases #1294](https://github.com/input-output-hk/mithril/pull/1294) has been reviwed and merged, which closes the issue
+  * [Publish multiple packages to crates.io #1298](https://github.com/input-output-hk/mithril/issues/1298): the PR [Publish multiple packages to crates.io #1299](https://github.com/input-output-hk/mithril/pull/1299) is pending review and will be merged shortly
+  * [Fix devnet Mithril Docker images #1272](https://github.com/input-output-hk/mithril/issues/1272): we have created the PR [Fix missing aggregator configuration in devnet #1297](https://github.com/input-output-hk/mithril/pull/1297) which has been reviewed and merged
+
+* Additionally, we have created the following issues:
+  * [P2P Networking PoC #1300](https://github.com/input-output-hk/mithril/issues/1300)
+  * [Publish multiple packages to crates.io #1298](https://github.com/input-output-hk/mithril/issues/1298)
+
+* Finally, we have published a security advisory [Mithril relay could expose Cardano block producer internal IP when updated](https://github.com/input-output-hk/mithril/security/advisories/GHSA-9m3h-72xj-x2gq). We have also created a dev blog post: [Mithril Relay Security Advisory](https://mithril.network/doc/dev-blog/2023/10/10/relay-security-advisory) and announced it on the discord channel
+
 ## 2023-10-13
 
 * Today we have worked on the following issues:
