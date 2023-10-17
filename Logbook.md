@@ -52,6 +52,14 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-17
+
+* Today, we have worked on these issues:
+  * [P2P Networking PoC #1300](https://github.com/input-output-hk/mithril/issues/1300): we have mob programmed on this issue and we have pushed the first draft on the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc). We will keep mob programming on this issue this week
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): we have reviewed the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) and we have decided to postpone the release to crates.io as we need to make deep modifications before we have a stable API available for developers
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): we have some difficulties in stabilizing the end to end tests following the refactoring in the PR [Aggregator keyreg bottleneck #1295](https://github.com/input-output-hk/mithril/pull/1295). We will pair tomorrow on attempt to debug it tomorrow
+  * [Publish multiple packages to crates.io #1298](https://github.com/input-output-hk/mithril/issues/1298): the PR [Publish multiple packages to crates.io #1299](https://github.com/input-output-hk/mithril/pull/1299) is ready to be reviewed, and it will be merged shortly
+
 ## 2023-10-16
 
 * We have worked on these issues:
