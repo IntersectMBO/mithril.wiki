@@ -52,6 +52,19 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-18
+
+* Today, we have been working on these issues:
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): we have worked on the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) that should be ready to merge tomorrow
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): we have paired on stabilizing the end to end tests, and the PR [Aggregator keyreg bottleneck #1295](https://github.com/input-output-hk/mithril/pull/1295) is now ready to be reviewed. We will merge it shortly
+  * [Publish multiple packages to crates.io #1298](https://github.com/input-output-hk/mithril/issues/1298): the PR [Publish multiple packages to crates.io #1299](https://github.com/input-output-hk/mithril/pull/1299) has been merged, which closes the issue
+
+* We have also merged the following PRs:
+  * [Upgrade dependencies #1304](https://github.com/input-output-hk/mithril/pull/1304)
+  * [Update contributing guidelines #1305](https://github.com/input-output-hk/mithril/pull/1305)
+
+* Finally, we have updated the discussions about [Implementing Mithril in a light wallet #1273](https://github.com/input-output-hk/mithril/discussions/1273)
+
 ## 2023-10-17
 
 * Today, we have worked on these issues:
