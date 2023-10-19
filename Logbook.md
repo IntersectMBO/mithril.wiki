@@ -52,6 +52,20 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-19
+
+* Today, we have been working on these issues:
+  * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): the issue has been created following incidents, and we are investigating them
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): we have almost finalized the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) that should be ready to merge tomorrow
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): we have almost finalized the PR [Aggregator keyreg bottleneck #1295](https://github.com/input-output-hk/mithril/pull/1295) that should be merged tomorrow
+  * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): we have fixed a bug that occurs when transaction are partially invalids and tested at scale on the preprod network. Updates have been pushed to the branch [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable)
+  * [CoreVerifier setup does not compute total_stake correctly #1306](https://github.com/input-output-hk/mithril/issues/1306): the issue has been created and a draft PR has been created [total_stake calculation corrected #1308](https://github.com/input-output-hk/mithril/pull/1308) that will be merged shortly
+  * [Fix devnet Mithril Docker images #1272](https://github.com/input-output-hk/mithril/issues/1272): the PR [Refactor Dockerfile.ci to slim containers #1302](https://github.com/input-output-hk/mithril/pull/1302) has been reviewed and merged
+  * [Display a summary of signers before the full list in explorer #1133](https://github.com/input-output-hk/mithril/issues/1133): the PR [Explorer certificates list & signers summary #1309](https://github.com/input-output-hk/mithril/pull/1309) is pending review and will be merged shortly
+  * [Add certificates list in explorer#1184](https://github.com/input-output-hk/mithril/issues/1184): the PR [Explorer certificates list & signers summary #1309](https://github.com/input-output-hk/mithril/pull/1309) is pending review and will be merged shortly
+
+* Additionally, we have created a new distribution pre-release [`2342.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2342.0-pre) and has been deployed on the `pre-release-preview` network
+
 ## 2023-10-18
 
 * Today, we have been working on these issues:
