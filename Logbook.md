@@ -52,6 +52,20 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-20
+
+* Today, we have been working on these issues:
+  * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): we have investigated the issue and we have been able to spot the performance bottleneck that was likely the source of the unreliability. A PR is being created for replacing the way the Mutex to the connection is handled  which has proven locally to improve the performances, and that will be merged next week. Also a draft PR for optimizing SQL queries has been created [add soft limit in certificate query #1314](https://github.com/input-output-hk/mithril/pull/1314). We'll keep investigating and fixing the problem net week
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): we hae fixed most of the issues in the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) that will merged next week
+  * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): the PR [Aggregator keyreg bottleneck #1295](https://github.com/input-output-hk/mithril/pull/1295) has been merged, which closes the issue
+  * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): we have pushed some optimizations to the branch [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable)
+  * [Display a summary of signers before the full list in explorer #1133](https://github.com/input-output-hk/mithril/issues/1133): the PR [Explorer certificates list & signers summary #1309](https://github.com/input-output-hk/mithril/pull/1309) is ready to be merged
+  * [Add certificates list in explorer#1184](https://github.com/input-output-hk/mithril/issues/1184): the PR is ready to be merged
+  * [Epic: Light Wallet implementation PoC #1313](https://github.com/input-output-hk/mithril/issues/1313): the epic has been created
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the issue has been created
+
+* We have also checked if some KES keys needed to be rotated on our test SPOs, which was not the case
+
 ## 2023-10-19
 
 * Today, we have been working on these issues:
