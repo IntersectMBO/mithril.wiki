@@ -54,9 +54,25 @@ try to fix all links in the wiki at least
 
 ## 2023-10-20
 
+* Today, we have released the new distribution [`2342.0`](https://github.com/input-output-hk/mithril/releases/tag/2342.0) and deployed it on the `release-mainnet` and `release-preprod` networks :tada: 
+
+* We have also worked on the following issues:
+  * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): the PR [Handle sqlite access using a ConnectionWithFullMutex #1316](https://github.com/input-output-hk/mithril/pull/1316) has been reviewed and will be merged shortly. Once this is done, we will be able to measure the performance improvements on the `testing-preview` network. We will continue with fixing the missing LIMIT in the queries
+  * [P2P Networking PoC #1300](https://github.com/input-output-hk/mithril/issues/1300): we have mob programmed on this issue, and we have pushed updates on the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc). We will keep mob programming on this issue this week
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): We have fixed some compilation problems on the CI with the doctests and we expect to merge the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) tomorrow
+  * [CoreVerifier setup does not compute total_stake correctly #1306](https://github.com/input-output-hk/mithril/issues/1306): the PR [total_stake calculation corrected #1308](https://github.com/input-output-hk/mithril/pull/1308) has been reviewed and will be merged shortly
+
+* Additionally, we have groomed the issues:
+  * [Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311)
+  * [Build mithril-common and mithril-client in WASM PoC #1284](https://github.com/input-output-hk/mithril/issues/1284)
+  * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312)
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147)
+
+## 2023-10-20
+
 * Today, we have been working on these issues:
-  * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): we have investigated the issue and we have been able to spot the performance bottleneck that was likely the source of the unreliability. A PR is being created for replacing the way the Mutex to the connection is handled  which has proven locally to improve the performances, and that will be merged next week. Also a draft PR for optimizing SQL queries has been created [add soft limit in certificate query #1314](https://github.com/input-output-hk/mithril/pull/1314). We'll keep investigating and fixing the problem net week
-  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): we hae fixed most of the issues in the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) that will merged next week
+  * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): we have investigated the issue and we have been able to spot the performance bottleneck that was likely the source of the unreliability. A PR is being created for replacing the way the Mutex to the connection is handled  which has proven locally to improve the performances, and that will be merged next week. Also a draft PR for optimizing SQL queries has been created [add soft limit in certificate query #1314](https://github.com/input-output-hk/mithril/pull/1314). We'll keep investigating and fixing the problem next week
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): we have fixed most of the issues in the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) that will merged next week
   * [ProtocolKeyRegistration creates performance bottleneck in aggregator #1187](https://github.com/input-output-hk/mithril/issues/1187): the PR [Aggregator keyreg bottleneck #1295](https://github.com/input-output-hk/mithril/pull/1295) has been merged, which closes the issue
   * [Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): we have pushed some optimizations to the branch [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable)
   * [Display a summary of signers before the full list in explorer #1133](https://github.com/input-output-hk/mithril/issues/1133): the PR [Explorer certificates list & signers summary #1309](https://github.com/input-output-hk/mithril/pull/1309) is ready to be merged
