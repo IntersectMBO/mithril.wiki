@@ -61,6 +61,8 @@ try to fix all links in the wiki at least
   * [P2P Networking PoC #1300](https://github.com/input-output-hk/mithril/issues/1300): we have mob programmed on this issue, and we have pushed updates on the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc). We will keep mob programming on this issue this week
   * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): We have fixed some compilation problems on the CI with the doctests and we expect to merge the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) tomorrow
   * [CoreVerifier setup does not compute total_stake correctly #1306](https://github.com/input-output-hk/mithril/issues/1306): the PR [total_stake calculation corrected #1308](https://github.com/input-output-hk/mithril/pull/1308) has been reviewed and will be merged shortly
+  * [Display a summary of signers before the full list in explorer #1133](https://github.com/input-output-hk/mithril/issues/1133): the PR [Explorer certificates list & signers summary #1309](https://github.com/input-output-hk/mithril/pull/1309) has been reviewed and merged. This closes the issue
+  * [Add certificates list in explorer #1184](https://github.com/input-output-hk/mithril/issues/1184): the PR [Explorer certificates list & signers summary #1309](https://github.com/input-output-hk/mithril/pull/1309) has been reviewed and merged. This closes the issue
 
 * Additionally, we have groomed the issues:
   * [Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311)
