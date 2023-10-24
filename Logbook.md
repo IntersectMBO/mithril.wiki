@@ -52,6 +52,14 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-21
+
+* Today, we have worked on the following issues:
+  * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): the PR [Handle sqlite access using a ConnectionWithFullMutex #1316](https://github.com/input-output-hk/mithril/pull/1316) has been merged, and we have run some performance tests that indicate that a significant performance optimization as detailed in the [issue](https://github.com/input-output-hk/mithril/issues/1310#issuecomment-1777138731). We will attempt to fix the still not optimal performances on the `/certificates` route in particular
+  * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): We merged the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) which close the issue
+  * [Light Wallet: Build mithril-common and mithril-client in WASM PoC #1284](https://github.com/input-output-hk/mithril/issues/1284): we have paired on the issue and we have achieved to roughly compile both the `mithril-common` and `mithril-client` crates in WASM. We are currently working on running the client in the browser and we will keep on pairing tomorrow
+  * [CoreVerifier setup does not compute total_stake correctly #1306](https://github.com/input-output-hk/mithril/issues/1306): the PR [total_stake calculation corrected #1308](https://github.com/input-output-hk/mithril/pull/1308) has been merged, which closes the issue
+
 ## 2023-10-20
 
 * Today, we have released the new distribution [`2342.0`](https://github.com/input-output-hk/mithril/releases/tag/2342.0) and deployed it on the `release-mainnet` and `release-preprod` networks :tada: 
