@@ -52,7 +52,7 @@ try to fix all links in the wiki at least
 
 # October 2023
 
-## 2023-10-21
+## 2023-10-25
 
 * Today, we have worked on the following issues:
   * [Light Wallet: Build mithril-common and mithril-client in WASM PoC #1284](https://github.com/input-output-hk/mithril/issues/1284): we have paired on the issue. We have succeeded in building and running the `mithril-client` library in WASM: the client is able to verify the Certificate chain in a browser. In order to make the client work, we have slightly modified the aggregator router so that it exposes an allowed header for the Mithril API version: this was causing CORS errors and a fix has been deployed on the `testing-preview` network with the PR [Fix aggregator HTTP server CORS #1318](https://github.com/input-output-hk/mithril/pull/1318)
