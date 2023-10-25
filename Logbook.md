@@ -55,6 +55,13 @@ try to fix all links in the wiki at least
 ## 2023-10-21
 
 * Today, we have worked on the following issues:
+  * [Light Wallet: Build mithril-common and mithril-client in WASM PoC #1284](https://github.com/input-output-hk/mithril/issues/1284): we have paired on the issue. We have succeeded in building and running the `mithril-client` library in WASM: the client is able to verify the Certificate chain in a browser. In order to make the client work, we have slightly modified the aggregator router so that it exposes an allowed header for the Mithril API version: this was causing CORS errors and a fix has been deployed on the `testing-preview` network with the PR [Fix aggregator HTTP server CORS #1318](https://github.com/input-output-hk/mithril/pull/1318)
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have started discussing about the design part of the issue, and we will continue to work on it tomorrow
+  * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): we have reviewed the PR [add soft limit in certificate query #1314](https://github.com/input-output-hk/mithril/pull/1314). We will merge shortly, make some performance tests, and we will see how to duplicate this to other tables that likely need some optimization on the get all query.
+
+## 2023-10-21
+
+* Today, we have worked on the following issues:
   * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): the PR [Handle sqlite access using a ConnectionWithFullMutex #1316](https://github.com/input-output-hk/mithril/pull/1316) has been merged, and we have run some performance tests that indicate that a significant performance optimization as detailed in the [issue](https://github.com/input-output-hk/mithril/issues/1310#issuecomment-1777138731). We will attempt to fix the still not optimal performances on the `/certificates` route in particular
   * [Make mithril-client crate a library #1141](https://github.com/input-output-hk/mithril/issues/1141): We merged the PR [rework client to export mithril API #1291](https://github.com/input-output-hk/mithril/pull/1291) which close the issue
   * [Light Wallet: Build mithril-common and mithril-client in WASM PoC #1284](https://github.com/input-output-hk/mithril/issues/1284): we have paired on the issue and we have achieved to roughly compile both the `mithril-common` and `mithril-client` crates in WASM. We are currently working on running the client in the browser and we will keep on pairing tomorrow
