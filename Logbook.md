@@ -52,6 +52,13 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-26
+
+* Today, we have worked on the following issues:
+  * [P2P Networking PoC #1300](https://github.com/input-output-hk/mithril/issues/1300): we have mob programmed on this issue, and we have pushed updates on the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc). We have made progress and we will keep pair programming on it next week
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have almots finished the design part of the issue, and we will start implementing it tomorrow
+  * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): we have merged the PR [add soft limit in certificate query #1314](https://github.com/input-output-hk/mithril/pull/1314). We have run new [performances test](https://github.com/input-output-hk/mithril/issues/1310#issuecomment-1780761721) that indicate that there is no improvement. We have also paired on making some tests to better understand where the bottleneck stands with the `/certiifcates` route and we have understood that the problem likely comes from the retrieval of the certificates that makes back and forth (de)serialization of the Certificates (including the signatures) which canclearly be optimized. We will attempt to fix the problem shortly
+
 ## 2023-10-25
 
 * Today, we have worked on the following issues:
