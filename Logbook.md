@@ -52,12 +52,22 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-27
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have finished the design part of the issue. We have also created the PR [Rename mithril-client to mithril-client-cli #1320](https://github.com/input-output-hk/mithril/pull/1320) which has been merged
+  * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): we re-run the test done yesterday as the PR was not deployed on the `testing-preview` network. We have noticed a drop of performances as explained in the [issue](https://github.com/input-output-hk/mithril/issues/1310#issuecomment-1780761721). We will keep working on it next week
+  * [Client regressions in snapshot list and download #1321](https://github.com/input-output-hk/mithril/issues/1321): the issue was created and the PR [Client regressions in snapshot list and download #1323](https://github.com/input-output-hk/mithril/pull/1323) which is under review (and will be merged next week)
+  * [Client Docker package is incorrect #1322](https://github.com/input-output-hk/mithril/issues/1322): the issue has been created
+
+* We have also checked if some KES keys needed to be rotated on our test SPOs: none needed to be rotated
+
 ## 2023-10-26
 
 * Today, we have worked on the following issues:
   * [P2P Networking PoC #1300](https://github.com/input-output-hk/mithril/issues/1300): we have mob programmed on this issue, and we have pushed updates on the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc). We have made progress and we will keep pair programming on it next week
-  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have almots finished the design part of the issue, and we will start implementing it tomorrow
-  * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): we have merged the PR [add soft limit in certificate query #1314](https://github.com/input-output-hk/mithril/pull/1314). We have run new [performances test](https://github.com/input-output-hk/mithril/issues/1310#issuecomment-1780761721) that indicate that there is no improvement. We have also paired on making some tests to better understand where the bottleneck stands with the `/certiifcates` route and we have understood that the problem likely comes from the retrieval of the certificates that makes back and forth (de)serialization of the Certificates (including the signatures) which canclearly be optimized. We will attempt to fix the problem shortly
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have almost finished the design part of the issue, and we will start implementing it tomorrow
+  * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): we have merged the PR [add soft limit in certificate query #1314](https://github.com/input-output-hk/mithril/pull/1314). We have run new [performances test](https://github.com/input-output-hk/mithril/issues/1310#issuecomment-1780761721) that indicate that there is no improvement. We have also paired on making some tests to better understand where the bottleneck stands with the `/certificates` route and we have understood that the problem likely comes from the retrieval of the certificates that makes back and forth (de)serialization of the Certificates (including the signatures) which can clearly be optimized. We will attempt to fix the problem shortly
 
 ## 2023-10-25
 
