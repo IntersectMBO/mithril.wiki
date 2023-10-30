@@ -52,6 +52,14 @@ try to fix all links in the wiki at least
 
 # October 2023
 
+## 2023-10-30
+
+* Today, we have worked on the following issues:
+  * [P2P Networking PoC #1300](https://github.com/input-output-hk/mithril/issues/1300): We have mob programmed on this issue and we have pushed updates on [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc). We are now able to make the tests work with 1 relay and 1 peer, and we have created a CLI that works with 1 relay and multiple peers. We will keep working on it this week
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have paired on this issue, and we will create a draft PR shortly
+  * [Client regressions in snapshot list and download #1321](https://github.com/input-output-hk/mithril/issues/1321): the PR [Client regressions in snapshot list and download #1323](https://github.com/input-output-hk/mithril/pull/1323) was reviewed and merged. This closes the issue
+  * [Fix devnet Mithril Docker images #1272](https://github.com/input-output-hk/mithril/issues/1272): the PR [Enhance Mithril nodes devnet Docker images #1324](https://github.com/input-output-hk/mithril/pull/1324) has been created, reviewed and merged. This closes the issue
+
 ## 2023-10-27
 
 * Today, we have worked on the following issues:
