@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [November 2023](#november-2023)
 * [October 2023](#october-2023)
 * [September 2023](#september-2023)
 * [August 2023](#august-2023)
@@ -51,6 +52,14 @@ try to fix all links in the wiki at least
 ## 
 
 # October 2023
+
+## 2023-10-31
+
+* Today, we have been working on these issues:
+  * [P2P Networking PoC #1300](https://github.com/input-output-hk/mithril/issues/1300): We have pushed updates on [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc). The CLI has been refined, the tick of the relay has been made concurrent, and we have investigated on the integration tests that are not working with more that 1 client. We will keep working on it this week
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have paired on this issue, and we will create a draft PR shortly
+
+* We have also spent time preparing the demo of the iteration 
 
 ## 2023-10-30
 
