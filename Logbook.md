@@ -51,6 +51,75 @@ try to fix all links in the wiki at least
 
 ## 
 
+# November 2023
+
+## 2023-11-02
+
+* Today, we have been working on the preparation of the demo with the following path:
+  1. Presentation of the mainnet beta summary of signers registered into the protocol
+  1. Presentation of the new `2342.0` distribution
+  1. Presentation of the Mithril relay security advisory
+  1. Presentation of the improvements on Docker images size
+  1. Showcase of the UI improvements of the Mithril explorer
+  1. Presentation and showcase of the Mithril relay P2P network PoC
+
+```bash
+# Demo: P2P network relay
+
+---
+
+# Setup demo
+
+## Download source (if needed)
+git clone https://github.com/input-output-hk/mithril.git
+#or
+git clone git@github.com:input-output-hk/mithril.git
+
+## Checkout correct branch
+cd mithril/
+git switch ensemble/1300-mithril-relay-p2p-poc
+git checkout 11a85d7ceb
+cargo build --release -p mithril-relay
+cp target/release/mithril-relay ../
+cd ..
+./mithril-relay
+
+---
+# Demo (port are dynamically allocated and must be updated during the demo)
+
+## Create a first relay
+./mithril-relay --node-type=relay
+
+## Create 2 clients which connect in P2P to the first relay
+./mithril-relay --node-type=client --dial-to="/ip4/127.0.0.1/tcp/44719"
+./mithril-relay --node-type=client --dial-to="/ip4/127.0.0.1/tcp/44719"
+
+## Send a dignature to the first relay (all clients should receive the message via P2P pubsub)
+curl --data @signature-1.json -H "Content-type: application/json" -vvv http://127.0.0.1:43259/register-signatures
+
+## Create a second relay which connect to a peer of the P2P network
+./mithril-relay --node-type=relay --dial-to="/ip4/127.0.0.1/tcp/44719"
+
+## Create 2 clients which connect in P2P to the second relay
+./mithril-relay --node-type=client --dial-to="/ip4/127.0.0.1/tcp/46663"
+./mithril-relay --node-type=client --dial-to="/ip4/127.0.0.1/tcp/46663"
+
+## Send a signature to the first relay
+curl --data @signature-2.json -H "Content-type: application/json" -vvv http://127.0.0.1:43259/register-signatures
+
+## Send a signature to the second relay
+curl --data @signature-3.json -H "Content-type: application/json" -vvv http://127.0.0.1:35849/register-signatures
+
+## Kill some peers on the network
+### Kill 2 client processes
+
+## Send a signature to the first relay
+curl --data @signature-4.json -H "Content-type: application/json" -vvv http://127.0.0.1:43259/register-signatures
+```
+* We have also prepared the next iteration
+
+* Additionally, we have verified the KES keys of the test SPOs, and none of them needed to be rotated
+
 # October 2023
 
 ## 2023-10-31
