@@ -53,6 +53,24 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-06
+
+* We have worked on the following issues:
+  * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): We have re-groomed what needs to be done in order to gain performance on the `/certificates` route. The PR [Revert "add soft limit in certificate query" #1328](https://github.com/input-output-hk/mithril/pull/1328) has been created, reviewed and is ready to be merged
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the issue has been created and groomed
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have paired on this issue, and we will create a draft PR shortly
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): we have fixed the integration test that now works with P2P clients. he updates have been pushed to the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc)
+
+* We have also fixed a crash that was occurring at startup on the `devnet`, and the PR [Fix devnet crashing at startup #1329](https://github.com/input-output-hk/mithril/pull/1329) has been created, reviewed and merged. 
+
+* Finally, during our team session, we have discussed about the P2P network PoC:
+  * The goal is to have 2 aggregators producing certificates based on the signatures sent by the signers (via the relay)
+  * We could try to implement also the signer registrations on a different topic of the pubsub
+  * This could lead to complications, especially as the signer retrieves the list of other signers from the network
+  * We have also talked about the protocol parameters which we consider to be network parameters (and that we will probably hard code or put in configuration files)
+  * In terms of peer discovery, we will probably rely on the list of relays (available via cardano-cli and/or ledger state query), and target a specific port number on the host
+  * We will keep working on it in a new team session this week
+
 ## 2023-11-02
 
 * Today, we have been working on the preparation of the demo with the following path:
