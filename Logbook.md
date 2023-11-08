@@ -53,6 +53,16 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-08
+
+* Today, we have worked on the following issues:
+  * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): the PR [Revert "add soft limit in certificate query" #1328](https://github.com/input-output-hk/mithril/pull/1328) has been merged, and another PR will be created shortly from the branch [greg/1310/lower_serialization](https://github.com/input-output-hk/mithril/tree/greg/1310/lower_serialization)
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have paired on this issue, and we will the PR [Redesign mithril client api #1332](https://github.com/input-output-hk/mithril/pull/1332) has been created and is pending review. It will be merged shortly 
+  * [Light Wallet: Compute deterministic Cardano UTxO/transactions set PoC #1283](https://github.com/input-output-hk/mithril/issues/1283): we have completed the implementation of a CLI that imports transaction from immutable files into a SQLite database and queries the UTxOs (all or of an address), and the developments have been pushed to [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable)
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): we have made some improvements on the code, and we have tried to better understand why the test are not working with a dynamic number of peers. The updates have been pushed to the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc)
+
+* We have also created, reviewed and merged the PR [Add Mithril end to end instructions for --skip-cardano-bin-download command #1331](https://github.com/input-output-hk/mithril/pull/1331)
+
 ## 2023-11-07
 
 * Today, we have worked on the following issues:
@@ -67,7 +77,7 @@ try to fix all links in the wiki at least
   * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): We have re-groomed what needs to be done in order to gain performance on the `/certificates` route. The PR [Revert "add soft limit in certificate query" #1328](https://github.com/input-output-hk/mithril/pull/1328) has been created, reviewed and is ready to be merged
   * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the issue has been created and groomed
   * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have paired on this issue, and we will create a draft PR shortly
-  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): we have fixed the integration test that now works with P2P clients. he updates have been pushed to the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc)
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): we have fixed the integration test that now works with P2P clients. The updates have been pushed to the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc)
 
 * We have also fixed a crash that was occurring at startup on the `devnet`, and the PR [Fix devnet crashing at startup #1329](https://github.com/input-output-hk/mithril/pull/1329) has been created, reviewed and merged. 
 
