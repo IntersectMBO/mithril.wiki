@@ -53,6 +53,13 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-09
+
+* Today, we have worked on the following issues:
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): we have mob programmed on this issue, and we have made good improvements. We have been able to implement the P2P network layer for broadcasting signatures in an unstable end to end test. We will keep working on it shortly. The updates have been pushed to the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc)
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): the PR [Redesign mithril client api #1332](https://github.com/input-output-hk/mithril/pull/1332) has been reviewed and is pending minor moodifications. It will be merged shortly 
+  * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): the PR [lower serialization #1333](https://github.com/input-output-hk/mithril/pull/1333) has been created and reviewed. It's pending minor modifications, and it will be merged shortly
+
 ## 2023-11-08
 
 * Today, we have worked on the following issues:
