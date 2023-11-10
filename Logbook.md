@@ -65,7 +65,8 @@ try to fix all links in the wiki at least
 * We have also merged the following PRs:
   * [Fix certificate chain hashes recomputation #1337](https://github.com/input-output-hk/mithril/pull/1337): the PR was reviewed and merged
   * [Enhance end to end readme and fix work_directory default value on MacOS #1338](https://github.com/input-output-hk/mithril/pull/1338): the PR was created and is pending review
-  * 
+
+* Finally, we have checked if any of the test SPOs we are running needed to rotate their KES keys, but this was not the case
 
 
 ## 2023-11-09
