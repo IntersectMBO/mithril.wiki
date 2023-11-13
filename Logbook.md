@@ -53,10 +53,23 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-13
+
+* Today, we have worked on the following subjects:
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): the PR [Redesign mithril client api #1332](https://github.com/input-output-hk/mithril/pull/1332) has been merged :tada:. We will keep working on the issue with the crates.io publication
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the saggregator and signer relays are now implemented into the end to end test :muscle:. The updates have been pushed to the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc)
+  * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): we have worked on the last step of the issue, and we will create a PR shortly
+  * [Fix certificate hashes re-computation in aggregator #1343](https://github.com/input-output-hk/mithril/issues/1343): the PR has been created, and we have started working on it. A draft PR [Fix certificate hashes re-computation in aggregator #1345](https://github.com/input-output-hk/mithril/pull/1345) has been created
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): we have groomed the issue, and we will start working on it shortly
+  * [Remove unstable tag in unstable release #1235](https://github.com/input-output-hk/mithril/issues/1235): the PR [Enhance end to end readme and fix work_directory default value on MacOS #1338](https://github.com/input-output-hk/mithril/pull/1338)has been merged which loses the issue
+  * [Enhance end to end readme and fix work_directory default value on MacOS #1338](https://github.com/input-output-hk/mithril/pull/1338): the PR has been reviewed and merged
+  * [Simplify common deps #1341](https://github.com/input-output-hk/mithril/pull/1341): the PR has been created, reviewed and merged
+  * [Mithril-client-lib: Gate snapshot download & message computation behind a feature #1344](https://github.com/input-output-hk/mithril/pull/1344): the draft PR has been created and will be merged shortly
+
 ## 2023-11-10
 
 * Today, we have worked on the following issues:
-  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): the PR [Redesign mithril client api #1332](https://github.com/input-output-hk/mithril/pull/1332) is ready to be merged. It will be mergednext week
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): the PR [Redesign mithril client api #1332](https://github.com/input-output-hk/mithril/pull/1332) is ready to be merged. It will be merged next week
   * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): the PR [lower serialization #1333](https://github.com/input-output-hk/mithril/pull/1333) has been merged. The PR embedded breaking changes that required a migration that was not planned for the re-computation of the certificate hashes. We have managed to fix the issue manually
   * [Remove unstable tag in unstable release #1235](https://github.com/input-output-hk/mithril/issues/1235): the PR [Enhance end to end readme and fix work_directory default value on MacOS #1338](https://github.com/input-output-hk/mithril/pull/1338) is reviewed and ready to be merged
   * [Refactor mithril-client-cli with mithril-client library #1335](https://github.com/input-output-hk/mithril/issues/1335): the issue was created
