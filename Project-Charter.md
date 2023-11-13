@@ -2,10 +2,10 @@
 
 This file contains the **Mithril Project Charter**, including but not limited to coding standards and best practices when contributing.
 
-# Team Golden Rules
+# Core Team Golden Rules
 1. Systematically tag `breaking change` or `manual-deployment` Issues and/or PRs.
-1. Plan migrations: a/ with other teammates if support is needed and b/run them locally or in a specific environment before merging.
-1. Merging code is  **not** allowed on Friday after 12pm and on Monday-Thursday after 5pm.
+1. Plan migrations: a/ with other teammates if support is needed and b/runthem locally or in a specific environment before merging.
+1. Merging code is  **not allowed** from **Monday to Thursday after 5pm CET, on Friday after 12pm CET and during the week-end**.
 1. When merging a PR, a teammate must make sure that the merge is successfully deployed, and escalate with other teammates if needed.
 1. Teammates should be able to connect to the Mithril networks machines and operate runbooks processes.
 
