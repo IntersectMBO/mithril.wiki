@@ -53,11 +53,21 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-14
+
+* Today, we have worked on the following topics:
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): we have paired on the PR [Mithril client and common crates preparation for publication #1349](https://github.com/input-output-hk/mithril/pull/1349) has been created and is ready for review. We will merge it shortly
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the draft PR [Mithril relay P2P network for signatures PoC #1346](https://github.com/input-output-hk/mithril/pull/1346) has been created. We are currently checking the reliability of the P2P layer in the end to end tests
+  * [🔥 release-mainnet aggregator is unreachable #1310](https://github.com/input-output-hk/mithril/issues/1310): the issue has been closed
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [enhance Aggregator REST API performances #1347](https://github.com/input-output-hk/mithril/pull/1347) has been created, reviewed and merged
+  * [Fix certificate hashes re-computation in aggregator #1343](https://github.com/input-output-hk/mithril/issues/1343): we have paired on the PR [Fix certificate hashes re-computation in aggregator #1345](https://github.com/input-output-hk/mithril/pull/1345) has been created, reviewed and merged. This closes the issue
+  * [Mithril-client-lib: Gate snapshot download & message computation behind a feature #1344](https://github.com/input-output-hk/mithril/pull/1344): the PR has been created and reviewed. It will be merged shortly
+
 ## 2023-11-13
 
 * Today, we have worked on the following subjects:
   * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): the PR [Redesign mithril client api #1332](https://github.com/input-output-hk/mithril/pull/1332) has been merged :tada:. We will keep working on the issue with the crates.io publication
-  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the saggregator and signer relays are now implemented into the end to end test :muscle:. The updates have been pushed to the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc)
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the aggregator and signer relays are now implemented into the end to end test :muscle:. The updates have been pushed to the branch [ensemble/1300-mithril-relay-p2p-poc](https://github.com/input-output-hk/mithril/compare/main...ensemble/1300-mithril-relay-p2p-poc)
   * [🔥 release-mainnet aggregator is unreachable#1310](https://github.com/input-output-hk/mithril/issues/1310): we have worked on the last step of the issue, and we will create a PR shortly
   * [Fix certificate hashes re-computation in aggregator #1343](https://github.com/input-output-hk/mithril/issues/1343): the PR has been created, and we have started working on it. A draft PR [Fix certificate hashes re-computation in aggregator #1345](https://github.com/input-output-hk/mithril/pull/1345) has been created
   * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): we have groomed the issue, and we will start working on it shortly
