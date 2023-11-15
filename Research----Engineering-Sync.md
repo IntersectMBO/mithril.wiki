@@ -1,3 +1,47 @@
+## 2023/10/18
+**ALBA:**
+  - Proposes an "approximate lower bound argument" to streamline proofs and avoid exhaustive signer inclusions.
+  - Focuses on employing sampling and computational tricks for shorter, manageable proofs.
+  - Emphasizes maintaining signature uniqueness (as in Mithril) for argument integrity and flexibility.
+
+**Telescope Scheme:**
+  - Proposed evolution from Mithril with a different proving system.
+  - Involves random checks to maintain a sufficient number of candidates.
+  - Optimization starts with hashing elements to introduce randomness.
+  - Elements paired strategically to reduce proof computational complexity.
+  - Two variations: simple telescope (independently hashing elements) and improved telescope (optimized hashing, fewer distinct values).
+  - Sets a threshold based on the probability of an element being acceptable.
+  - Hashing and pairing create random sampling, refining selected elements exponentially.
+  - Adjusts probability for a balance between initial elements and desired outcome.
+  - Ensures good elements have higher success chances. Bad elements decrease exponentially.
+
+**Key Features of ALBA:**
+  - Smaller `k` value than Compact Certificates, practical advantage in real-world scenarios.
+  - Anticipated snark proofs under 100 KBs, easier production with ALBA system.
+  - Removal of obstacles, like the need for an alligator-based construction, enhances adaptability.
+
+**Proof Size and Communication:**
+  - ALBA proofs are more efficient than Mithril and Compact Certificates in real-world situations.
+  - Potential challenges related to communication overhead during Telescope Scheme.
+  - Need for a substantial number of signatures in the initial phase, impacting communication requirements.
+  - Smaller proof sizes align with on-chain proof verification goals, particularly advantageous for snark proofs.
+  - Revisiting optimizations is required to reduce communication requirements further.
+
+**Efficiency and Integration:**
+  - ALBA's proof size efficiency is beneficial for resource-constrained environments.
+  - Optimization has potential implications for network performance, ensuring effective scaling without compromising efficiency.
+  - Seamless integration with Mithril's decentralized ecosystem and existing protocols is crucial.
+  - Potential impact on transaction throughput within the Mithril network.
+  - Ensuring smooth integration with Mithril's consensus protocol, be it proof-of-work, proof-of-stake, or another model.
+
+**Future Considerations:**
+  - Identifying collaborators and partners within Mithril network to promote ALBA adoption.
+  - Ongoing exploration of the balance between proof size and communication overhead.
+  - Integrating ALBA into Mithril requires further exploration, considering resources, and alignment with goals.
+  - If decided to integrate, the decision on in-house implementation or outsourcing may depend on discussions, resource availability, budget considerations, and specific strategic goals. 
+
+
+
 ## 2023/09/06
 **New Version of Mithril**
 - The design looks to be finalized, but we don't have performance estimates yet. 
