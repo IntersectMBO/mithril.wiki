@@ -53,6 +53,14 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-15
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): the PR [Mithril client and common crates preparation for publication #1349](https://github.com/input-output-hk/mithril/pull/1349) has been merged, which closes the issue :tada: 
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the draft PR [Mithril relay P2P network for signatures PoC #1346](https://github.com/input-output-hk/mithril/pull/1346) has been updated with some code refactoring. We wil mob program on it tomorrow
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): we have worked on the issue for avoiding unwanted (de)serializations. We will create a PR shortly
+  * [Mithril-client-lib: Gate snapshot download & message computation behind a feature #1344](https://github.com/input-output-hk/mithril/pull/1344): the PR has been updated with some fixes due to the usage of features. We need to fix the nix builds before it can be merged
+
 ## 2023-11-14
 
 * Today, we have worked on the following topics:
