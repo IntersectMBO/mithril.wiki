@@ -53,11 +53,29 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-16
+
+* Today we have worked on the issues:
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the draft PR [Mithril relay P2P network for signatures PoC #1346](https://github.com/input-output-hk/mithril/pull/1346) has been updated with some code refactoring and a will be ready to be reviewed shortly. We have prepared the infrastructure and deployment of the P2P network in the branch [ensemble/1300-deploy-relay-p2p-network](https://github.com/input-output-hk/mithril/tree/ensemble/1300-deploy-relay-p2p-network). We will create a PR from it shortly
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): we have worked on the issue for avoiding unwanted (de)serializations. We will create a PR shortly
+  * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312): we are investigating the issue and are running several scenario to reproduce the problem 
+  * [P2P threat modeling and risk analysis #1350](https://github.com/input-output-hk/mithril/issues/1350): the issue has been created
+
+* We have also worked on the sprint planning for the next iteration
+
+* Additionally, we have made some preparatory work for the creation of the next distribution: the PR [Upgrade dependencies #1351](https://github.com/input-output-hk/mithril/pull/1351) that will be merged shortly
+
+* During our team session, we have reviewed the work on the P2P network and we have decided to:
+  * To merge the prototype as soon as it is running properly in the CI and without deploying the relay yet on any network
+  * Create a separate PR for the activation of the relays in the infrastructure and the deployment pipeline
+  * Release the P2P relay on the to be activated `testing-sanchonet` network
+  * Work on a threat model and security risk assertion for the P2P networking layer
+
 ## 2023-11-15
 
 * Today, we have worked on the following issues:
   * [Light Wallet: Release mithril-client library #1311](https://github.com/input-output-hk/mithril/issues/1311): the PR [Mithril client and common crates preparation for publication #1349](https://github.com/input-output-hk/mithril/pull/1349) has been merged, which closes the issue :tada: 
-  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the draft PR [Mithril relay P2P network for signatures PoC #1346](https://github.com/input-output-hk/mithril/pull/1346) has been updated with some code refactoring. We wil mob program on it tomorrow
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the draft PR [Mithril relay P2P network for signatures PoC #1346](https://github.com/input-output-hk/mithril/pull/1346) has been updated with some code refactoring. We will mob program on it tomorrow
   * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): we have worked on the issue for avoiding unwanted (de)serializations. We will create a PR shortly
   * [Mithril-client-lib: Gate snapshot download & message computation behind a feature #1344](https://github.com/input-output-hk/mithril/pull/1344): the PR has been updated with some fixes due to the usage of features. We need to fix the nix builds before it can be merged
 
