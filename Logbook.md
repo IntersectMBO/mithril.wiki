@@ -53,6 +53,15 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-17
+
+* Today we have worked on the following issues:
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the PR [Mithril relay P2P network for signatures PoC #1346](https://github.com/input-output-hk/mithril/pull/1346) has been updated with some code refactoring and odcumentation enhancements. It is pending reviews and should be merged next week
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service #1353](https://github.com/input-output-hk/mithril/pull/1353) has been created, and is pending review. It will be merged shotly
+  * [mithril-client fails to extract archive #1352](https://github.com/input-output-hk/mithril/issues/1352): the bug issue has been created and closed. This was a false positive
+
+* We have also proceeded to the rotation of the KES keys of the 3 SPOs that we operate on the `testing-preview` network, as well as for the SPO that we operate on the `pre-release-preview`
+
 ## 2023-11-16
 
 * Today we have worked on the issues:
