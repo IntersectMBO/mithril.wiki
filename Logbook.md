@@ -53,13 +53,24 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-21
+
+* We have been working on these topics:
+  * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the PR [Mithril relay P2P network for signatures PoC #1346](https://github.com/input-output-hk/mithril/pull/1346) has been merged, which closes the issue
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service #1353](https://github.com/input-output-hk/mithril/pull/1353) has been merged. We have seen **x2** performance improvement on the `/certificates` route, and we will implement the same improvement for the `/artifacts/mithril-stake-distributions` route
+  * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312): we have paired on the implementation of the draft PR [](). It will be merged shortly and will help detect when (and why) a signer has been stopped
+  * [Make Cardano node version custom in CI/CD #1355](https://github.com/input-output-hk/mithril/issues/1355): the PR [Use Cardano node custom version CI/CD #1359](https://github.com/input-output-hk/mithril/pull/1359) has been merged, which closes the issue
+  * [Manually deploy a test Mithril network #1356](https://github.com/input-output-hk/mithril/issues/1356): the PRs [Manual deployment of test Mithril network #1358](https://github.com/input-output-hk/mithril/pull/1358) and [Runbooks for test distributions and deployments #1360](https://github.com/input-output-hk/mithril/pull/1360) have been merged, which closes the issue
+  * [Support P2P relay in infrastructure#1361](https://github.com/input-output-hk/mithril/issues/1361): the issue has been created, and a PR will be created shortly. In the mean time, development have been pushed on the [jpraynaud/1361-deploy-relay-p2p-network](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/1361-deploy-relay-p2p-network)
+
+
 ## 2023-11-20
 
 * Today we have worked on the following topics:
   * [Prototype a P2P relay with libp2p #1326](https://github.com/input-output-hk/mithril/issues/1326): the PR [Mithril relay P2P network for signatures PoC #1346](https://github.com/input-output-hk/mithril/pull/1346) is being reviewed, some minor modifications will be implemented before it is merged
   * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service #1353](https://github.com/input-output-hk/mithril/pull/1353) has been reviewed, and some modifications are in progress
   * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312): we have kept working on the issue, and we have tried to implement a termination log in order to see if the stuck signer have been stopped and not restarted. We will create a draft PR shortly
-  * [Make Cardano node version custom in CI/CD #1355](https://github.com/input-output-hk/mithril/issues/1355): the issue has been created, and a PR has been created [Use Cardano node custom version CI/CD #1359](https://github.com/input-output-hk/mithril/pull/1359) which ispending review. It will be merged shortly
+  * [Make Cardano node version custom in CI/CD #1355](https://github.com/input-output-hk/mithril/issues/1355): the issue has been created, and a PR has been created [Use Cardano node custom version CI/CD #1359](https://github.com/input-output-hk/mithril/pull/1359) which is pending review. It will be merged shortly
   * [Manually deploy a test Mithril network #1356](https://github.com/input-output-hk/mithril/issues/1356): the issue has been created, the PR [Manual deployment of test Mithril network #1358](https://github.com/input-output-hk/mithril/pull/1358) is pending review, and the draft PR [Runbooks for test distributions and deployments #1360](https://github.com/input-output-hk/mithril/pull/1360) will be ready for review shortly
   * [Mithril-client-lib: Gate snapshot download & message computation behind a feature #1344](https://github.com/input-output-hk/mithril/pull/1344): the PR has been updated with a temporary default feature set to `full` which avoids crashing the nix CI. We will try to update the nix CI so that it can handle custom features by crate this week
 
