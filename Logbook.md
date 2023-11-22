@@ -53,6 +53,18 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-22
+
+* Today we have worked on these issues:
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): we have paired on the issue and have pushed our work in progress on the branch [ensemble/1336-mithril-client-wasm](https://github.com/input-output-hk/mithril/tree/ensemble/1336-mithril-client-wasm). We will keep working on it shortly
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service handles signed entities #1366](https://github.com/input-output-hk/mithril/pull/1366) has been created and is pending review
+  * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312): the PR [Add goodbye message for signer node #1362](https://github.com/input-output-hk/mithril/pull/1362) has been reviewed and it will be merged after some modifications
+  * [Support P2P relay in infrastructure #1361](https://github.com/input-output-hk/mithril/issues/1361): the draft PR [Deploy P2P network infrastructure #1363](https://github.com/input-output-hk/mithril/pull/1363) has been created and will be ready to be reviewed shortly
+  * [Mithril-client-lib: Gate snapshot download & message computation behind a feature #1344](https://github.com/input-output-hk/mithril/pull/1344): the PR has been merged
+  * [Fix Mithril relay Rust doc #1364](https://github.com/input-output-hk/mithril/pull/1364): the PR has been created in order to determine how to facilitate the external contributions while benefiting from the CI. It will be merged shortly
+  * [Standardize default environment file path of Signer node configuration for SPOs #1365](https://github.com/input-output-hk/mithril/pull/1365): the PR has been created and reviewed. It is ready to be merged.
+
+
 ## 2023-11-21
 
 * We have been working on these topics:
@@ -61,7 +73,7 @@ try to fix all links in the wiki at least
   * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312): we have paired on the implementation of the draft PR [Add goodbye message for signer node #1362](https://github.com/input-output-hk/mithril/pull/1362) that will help detect when (and why) a signer has been stopped. It will be merged shortly
   * [Make Cardano node version custom in CI/CD #1355](https://github.com/input-output-hk/mithril/issues/1355): the PR [Use Cardano node custom version CI/CD #1359](https://github.com/input-output-hk/mithril/pull/1359) has been merged, which closes the issue
   * [Manually deploy a test Mithril network #1356](https://github.com/input-output-hk/mithril/issues/1356): the PRs [Manual deployment of test Mithril network #1358](https://github.com/input-output-hk/mithril/pull/1358) and [Runbooks for test distributions and deployments #1360](https://github.com/input-output-hk/mithril/pull/1360) have been merged, which closes the issue
-  * [Support P2P relay in infrastructure#1361](https://github.com/input-output-hk/mithril/issues/1361): the issue has been created, and a PR will be created shortly. In the mean time, development have been pushed on the [jpraynaud/1361-deploy-relay-p2p-network](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/1361-deploy-relay-p2p-network)
+  * [Support P2P relay in infrastructure #1361](https://github.com/input-output-hk/mithril/issues/1361): the issue has been created, and a PR will be created shortly. In the mean time, development have been pushed on the [jpraynaud/1361-deploy-relay-p2p-network](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/1361-deploy-relay-p2p-network)
 
 
 ## 2023-11-20
