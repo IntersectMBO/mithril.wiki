@@ -64,7 +64,7 @@ try to fix all links in the wiki at least
   * [Support P2P relay in infrastructure #1361](https://github.com/input-output-hk/mithril/issues/1361): the PR [Deploy P2P network infrastructure #1363](https://github.com/input-output-hk/mithril/pull/1363) has been reviewed and merged. This closes the issue
   * [Fix Mithril relay Rust doc #1364](https://github.com/input-output-hk/mithril/pull/1364): the PR has been merged
   * [Standardize default environment file path of Signer node configuration for SPOs #1365](https://github.com/input-output-hk/mithril/pull/1365): the PR has been merged 
-* [Update current documentation for 2347 distribution #1367](https://github.com/input-output-hk/mithril/pull/1367): the draft PR has been created and will be merged once the `2347` distribution is released
+  * [Update current documentation for 2347 distribution #1367](https://github.com/input-output-hk/mithril/pull/1367): the draft PR has been created and will be merged once the `2347` distribution is released
 
 ## 2023-11-22
 
