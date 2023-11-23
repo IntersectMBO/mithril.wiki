@@ -53,6 +53,19 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-23
+
+* Today, we have created a new pre-release for the `2347` distribution: [2347.0-pre](https://github.com/input-output-hk/mithril/releases/tag/2347.0-pre). It has been successfully deployed on the `pre-release-preview` network and will be tested until next week :tada:   
+
+* We have also worked on the following issues:
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): we have paired on the issue and we have created the draft PR [Release mithril-client WASM library #1368](https://github.com/input-output-hk/mithril/pull/1368). We have a working prototype version of the API in WASM :muscle: . We will keep working on it shortly
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service handles signed entities #1366](https://github.com/input-output-hk/mithril/pull/1366) has been reviewed and some modifications are in progress. It should be ready to review shortly
+  * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312): the PR [Add goodbye message for signer node #1362](https://github.com/input-output-hk/mithril/pull/1362) is still being completed and will be ready to merge shortly
+  * [Support P2P relay in infrastructure #1361](https://github.com/input-output-hk/mithril/issues/1361): the PR [Deploy P2P network infrastructure #1363](https://github.com/input-output-hk/mithril/pull/1363) has been reviewed and merged. This closes the issue
+  * [Fix Mithril relay Rust doc #1364](https://github.com/input-output-hk/mithril/pull/1364): the PR has been merged
+  * [Standardize default environment file path of Signer node configuration for SPOs #1365](https://github.com/input-output-hk/mithril/pull/1365): the PR has been merged 
+* [Update current documentation for 2347 distribution #1367](https://github.com/input-output-hk/mithril/pull/1367): the draft PR has been created and will be merged once the `2347` distribution is released
+
 ## 2023-11-22
 
 * Today we have worked on these issues:
