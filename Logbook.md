@@ -53,6 +53,17 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-24
+
+* Today, we have worked on the following issues:
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service handles signed entities #1366](https://github.com/input-output-hk/mithril/pull/1366) has been updated with modifications and is pending review. It will be merged shortly
+  * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312): the PR [Add goodbye message for signer node #1362](https://github.com/input-output-hk/mithril/pull/1362) has been merged and the issue has been closed
+  * [enhance mithril/cardano node communication #1348](https://github.com/input-output-hk/mithril/pull/1348): the PR has been reviewed and some modifications have been requested. We should merge it shortly
+
+* Also we have checked if some KES keys needed to be rotated on the test SPOs that we run, and this was not the case
+
+* Finally, we have started working on a demo path for the tribe review meeting
+
 ## 2023-11-23
 
 * Today, we have created a new pre-release for the `2347` distribution: [2347.0-pre](https://github.com/input-output-hk/mithril/releases/tag/2347.0-pre). It has been successfully deployed on the `pre-release-preview` network and will be tested until next week :tada:   
