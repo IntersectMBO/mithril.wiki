@@ -62,7 +62,7 @@ try to fix all links in the wiki at least
 
 * Also we have checked if some KES keys needed to be rotated on the test SPOs that we run, and this was not the case
 
-* Finally, we have started working on a demo path for the tribe review meeting
+* Finally, we have started working on a demo path for the tribe review meeting with the P2P relay
 
 ## 2023-11-23
 
