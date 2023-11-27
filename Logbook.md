@@ -53,6 +53,31 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-25
+
+* Today we have released the new [`2347.0`](https://github.com/input-output-hk/mithril/releases/tag/2347.0) distribution, and we published the first version of the [`mithril-client`](https://crates.io/crates/mithril-client) library on crates.io :partying_face: 
+
+* We have also worked on the following issues:
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service handles signed entities #1366](https://github.com/input-output-hk/mithril/pull/1366) has been updated with modifications, it will be merged shortly
+  * [mithril-client verbosity not following usage menu #1325](https://github.com/input-output-hk/mithril/issues/1325): the draft PR [Fix verbosity log levels #1373](https://github.com/input-output-hk/mithril/pull/1373) has been created and will be merged shortly
+  * [Update current documentation for 2347 distribution #1367](https://github.com/input-output-hk/mithril/pull/1367): the PR has been merged
+  * [Announce Mithril client library is released #1371](https://github.com/input-output-hk/mithril/pull/1371): the PR has been merged
+  * [Fix crates.io release credentials #1370](https://github.com/input-output-hk/mithril/pull/1370): the PR has been merged
+  * [Fix mithril-common publication on crates.io #1372](https://github.com/input-output-hk/mithril/pull/1372): the PR has been created and is pending review
+
+* Finally, during our team session, we have discussed about:
+  * How can we bootstrap the P2P network? 
+  * We have screened some options for gathering an accurate list of peers:
+    * Retrieve the list from Cardano Explorer (json file with Cardano relays)
+    * Cardano node itself to retrive the peers list (not sure if it is possible)
+    * Cardano CLI command `query stake-pool` (access to the Cardano relay, but must be called for each SPO)
+    * Use the P2P network itself to broadcast this information about the relay
+  * We have also talked about the distribution of these bootstrap peers list:
+    * DNS Bootstrap with SRV records (interesting, but not the easiest)
+    * Hardcode the list in each distribution (easy and efficient)
+  * Additionally, we have talked about the security and threat model for the P2P network
+
+
 ## 2023-11-24
 
 * Today, we have worked on the following issues:
