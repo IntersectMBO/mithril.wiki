@@ -53,6 +53,16 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-26
+
+* Today, we have worked on the following issues:
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [enhance mithril/cardano node communication #1348] has been reviewed and is almost ready to be merged
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service handles signed entities #1366](https://github.com/input-output-hk/mithril/pull/1366) has been updated with modifications, it will be merged shortly
+  * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312): the issue has been reopened as the problem seems to be due to missing timeouts in the HTTP client of the signer. The PR [Add timeout on signer node HTTP requests #1374](https://github.com/input-output-hk/mithril/pull/1374) has been created and is pending review. It will be merged shortly
+  * [mithril-client verbosity not following usage menu #1325](https://github.com/input-output-hk/mithril/issues/1325): the PR [Fix verbosity log levels #1373](https://github.com/input-output-hk/mithril/pull/1373) has been reviewed and is ready to be merged
+  * [Error message for mithril-client snapshot download #1375](https://github.com/input-output-hk/mithril/issues/1375): the bug issue has been created and is being treated
+  * [Fix mithril-common publication on crates.io #1372](https://github.com/input-output-hk/mithril/pull/1372): the PR has been reviewed and merged
+
 ## 2023-11-25
 
 * Today we have released the new [`2347.0`](https://github.com/input-output-hk/mithril/releases/tag/2347.0) distribution, and we published the first version of the [`mithril-client`](https://crates.io/crates/mithril-client) library on crates.io :partying_face: 
