@@ -53,6 +53,20 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-27
+
+* Today, we have worked on the following issues:
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [enhance mithril/cardano node communication #1348] has been merged and deployed on the `testing-preview` network. It is working smoothly :tada: 
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): we have paired on the issue and we have worked on the draft PR [Release mithril-client WASM library #1368](https://github.com/input-output-hk/mithril/pull/1368). We have a working prototype version of the API in WASM :muscle: but we are having troubles with building on the CI. We will keep working on it shortly
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service handles signed entities #1366](https://github.com/input-output-hk/mithril/pull/1366) has been updated with review comments, it will be merged tomorrow
+  * [Signer runtime is stuck for some SPO #1312](https://github.com/input-output-hk/mithril/issues/1312): the issue has been closed as     
+ the PR [Add timeout on signer node HTTP requests #1374](https://github.com/input-output-hk/mithril/pull/1374) has been merged
+  * [Error message for mithril-client snapshot download #1375](https://github.com/input-output-hk/mithril/issues/1375): the issue has been troubleshooted and closed
+  * [mithril-client verbosity not following usage menu #1325](https://github.com/input-output-hk/mithril/issues/1325): the PR [Fix verbosity log levels #1373](https://github.com/input-output-hk/mithril/pull/1373) has been reviewed and merged, which closes the issue
+  * [Upgrade dependencies #1376](https://github.com/input-output-hk/mithril/pull/1376): the PR has been created and is pending review. It will be merged shortly
+
+* We have also worked on the demo path preparation for tomorrow
+
 ## 2023-11-26
 
 * Today, we have worked on the following issues:
