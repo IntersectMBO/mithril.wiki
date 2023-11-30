@@ -53,6 +53,24 @@ try to fix all links in the wiki at least
 
 # November 2023
 
+## 2023-11-28
+
+* Today, we have worked on the issues:
+  * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service handles signed entities #1366](https://github.com/input-output-hk/mithril/pull/1366) has been merged and we have measured nominal performances on the fixed routes :tada: This closes the issue
+  * [Upgrade dependencies #1376](https://github.com/input-output-hk/mithril/pull/1376): the PR has been reviewed and merged. It fixes the following security advisories [`GHSA-xphf-cx8h-7q9g`](https://github.com/advisories/GHSA-xphf-cx8h-7q9g) and [`GHSA-wf5p-g6vw-rhxx`](https://github.com/advisories/GHSA-wf5p-g6vw-rhxx). Also the Certificate tab of the explorer has been activated
+  * [Fix explorer switch aggregator infinite loop #1378](https://github.com/input-output-hk/mithril/pull/1378): the PR has been created, reviewed and merged. It fixes a problem with the aggregator switch on the explorer which was flooding the aggregator backend
+
+* We have also prepared the sprint planning for the next iteration
+
+* Finally, we have worked on the demo path:
+  1. Update on Mithril Mainnet Beta
+  1. What's new in distribution `2347`
+  1. Focus on newly released Mithril client library
+  1. Focus on improvements of Mithril/Cardano nodes communication by TxPipe
+  1. Showcase live coding of a CLI with the Mithril client library 
+  1. Showcase of Mithril aggregator performance improvements
+  1. Showcase of Mithril relay P2P network
+
 ## 2023-11-27
 
 * Today, we have worked on the following issues:
