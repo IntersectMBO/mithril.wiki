@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [December 2023](#december-2023)
 * [November 2023](#november-2023)
 * [October 2023](#october-2023)
 * [September 2023](#september-2023)
@@ -50,6 +51,17 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# December 2023
+
+## 2023-12-01
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): we have paired on the issue and we have completed the PR [Release mithril-client WASM library #1368](https://github.com/input-output-hk/mithril/pull/1368) which has been reviewed and will be merged shortly
+  * [Manual publication to crates.io with GitHub action #1380](https://github.com/input-output-hk/mithril/issues/1380): the issue has been cretaed and the PR [Implement manual crates publication workflow #1382](https://github.com/input-output-hk/mithril/pull/1382) has been created and is pending review. It will be merged shortly
+  * [Upgrade breaking changes crates #1357](https://github.com/input-output-hk/mithril/issues/1357): we have started investigating the breaking changes introduced in the `sqlite` crate. We will create a draft PR shortly
+
+* We have also checked if any test SPO on our test networks needed to have their KES keys rotated: this was not needed
 
 # November 2023
 
