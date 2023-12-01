@@ -53,7 +53,7 @@ try to fix all links in the wiki at least
 
 # November 2023
 
-## 2023-11-28
+## 2023-11-30
 
 * Today, we have worked on the issues:
   * [Enhance aggregator REST API performances #1327](https://github.com/input-output-hk/mithril/issues/1327): the PR [HTTP message service handles signed entities #1366](https://github.com/input-output-hk/mithril/pull/1366) has been merged and we have measured nominal performances on the fixed routes :tada: This closes the issue
@@ -71,7 +71,7 @@ try to fix all links in the wiki at least
   1. Showcase of Mithril aggregator performance improvements
   1. Showcase of Mithril relay P2P network
 
-## 2023-11-27
+## 2023-11-29
 
 * Today, we have worked on the following issues:
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [enhance mithril/cardano node communication #1348] has been merged and deployed on the `testing-preview` network. It is working smoothly :tada: 
@@ -85,7 +85,7 @@ try to fix all links in the wiki at least
 
 * We have also worked on the demo path preparation for tomorrow
 
-## 2023-11-26
+## 2023-11-28
 
 * Today, we have worked on the following issues:
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [enhance mithril/cardano node communication #1348] has been reviewed and is almost ready to be merged
@@ -95,7 +95,7 @@ try to fix all links in the wiki at least
   * [Error message for mithril-client snapshot download #1375](https://github.com/input-output-hk/mithril/issues/1375): the bug issue has been created and is being treated
   * [Fix mithril-common publication on crates.io #1372](https://github.com/input-output-hk/mithril/pull/1372): the PR has been reviewed and merged
 
-## 2023-11-25
+## 2023-11-27
 
 * Today we have released the new [`2347.0`](https://github.com/input-output-hk/mithril/releases/tag/2347.0) distribution, and we published the first version of the [`mithril-client`](https://crates.io/crates/mithril-client) library on crates.io :partying_face: 
 
