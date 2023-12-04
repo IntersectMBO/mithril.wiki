@@ -62,6 +62,18 @@ try to fix all links in the wiki at least
   * [Make mithril-client examples full crates #1385](https://github.com/input-output-hk/mithril/issues/1385): the PR [Make mithril-client examples full crates #1379](https://github.com/input-output-hk/mithril/pull/1379) has been reviewed and will be merged shortly
   * [Create a test network on Sanchonet #1173](https://github.com/input-output-hk/mithril/issues/1173): the draft PR [Support Sanchonet Cardano network #1384] has been created and we will keep working on it shortly
 
+* During our team session, we discussed about:
+  * Threat modeling for P2P network
+  * How to handle smoothly breaking changes with users of our distributions (Mithril client):
+    * We could have 2 different OpenAPI files (one for signer and another for aggregator)
+    * We will try to implement **Consumer-driven contract testing** strategy in a PoC with Hydra team
+    * Each of our **consumer** will advertise the versions that they are using in (pre)release
+    * During deployment steps of our CI/CD, we will check if there is any of our consumers that has a breaking change
+    * This will help us handle deployment of breaking changes with less friction (especially as the number of projects using the client is growing)
+  * Implementation of the Sanchonet test network
+  * Implementation of the Light Client PoC with the Merkle tree we will likely use and which data we will sign (UTxO or more likely Transactions)
+  * Size/performance concerns for storing transaction/UTxO sets locally on signer/aggregator nodes
+
 ## 2023-12-01
 
 * Today, we have worked on the following issues:
