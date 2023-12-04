@@ -54,11 +54,19 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-04
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): the PR [Release mithril-client WASM library #1368](https://github.com/input-output-hk/mithril/pull/1368) is almost ready to be merged (we just need to fix the CI errors about crates.io publication). We have also paired on implementing the Javascript API for the WASM client and developments have been published to the [ensemble/1336-mithril-client-wasm-api](https://github.com/input-output-hk/mithril/tree/ensemble/1336-mithril-client-wasm-api) branch. We will keep working on it shortly
+  * [Manual publication to crates.io with GitHub action #1380](https://github.com/input-output-hk/mithril/issues/1380): the PR [Implement manual crates publication workflow #1382](https://github.com/input-output-hk/mithril/pull/1382) has been merged. This closes the issue
+  * [Make mithril-client examples full crates #1385](https://github.com/input-output-hk/mithril/issues/1385): the PR [Make mithril-client examples full crates #1379](https://github.com/input-output-hk/mithril/pull/1379) has been reviewed and will be merged shortly
+  * [Create a test network on Sanchonet #1173](https://github.com/input-output-hk/mithril/issues/1173): the draft PR [Support Sanchonet Cardano network #1384] has been created and we will keep working on it shortly
+
 ## 2023-12-01
 
 * Today, we have worked on the following issues:
   * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): we have paired on the issue and we have completed the PR [Release mithril-client WASM library #1368](https://github.com/input-output-hk/mithril/pull/1368) which has been reviewed and will be merged shortly
-  * [Manual publication to crates.io with GitHub action #1380](https://github.com/input-output-hk/mithril/issues/1380): the issue has been cretaed and the PR [Implement manual crates publication workflow #1382](https://github.com/input-output-hk/mithril/pull/1382) has been created and is pending review. It will be merged shortly
+  * [Manual publication to crates.io with GitHub action #1380](https://github.com/input-output-hk/mithril/issues/1380): the issue has been created and the PR [Implement manual crates publication workflow #1382](https://github.com/input-output-hk/mithril/pull/1382) has been created and is pending review. It will be merged shortly
   * [Upgrade breaking changes crates #1357](https://github.com/input-output-hk/mithril/issues/1357): we have started investigating the breaking changes introduced in the `sqlite` crate. We will create a draft PR shortly
 
 * We have also checked if any test SPO on our test networks needed to have their KES keys rotated: this was not needed
