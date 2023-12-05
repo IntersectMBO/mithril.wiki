@@ -54,6 +54,18 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-05
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): the PR [Release mithril-client WASM library #1368](https://github.com/input-output-hk/mithril/pull/1368) has been merged. We have kept pairing on the implementation of the Javascript API for the WASM client and we have created the draft PR [Implement Mithril client WASM API #1389](https://github.com/input-output-hk/mithril/pull/1389). We will keep working on it tomorrow
+  * [Make mithril-client examples full crates #1385](https://github.com/input-output-hk/mithril/issues/1385): the PR [Make mithril-client examples full crates #1379](https://github.com/input-output-hk/mithril/pull/1379) has been merged. This closes the issue
+  * [Create a test network on Sanchonet #1173](https://github.com/input-output-hk/mithril/issues/1173): the draft PR [Support Sanchonet Cardano network #1384] has been updated. We have encountered a problem with the `PallasChainObserver` that is apprently unable to retrieve the epoch number on the Sanchonet network. We have filed a bug issue for this: https://github.com/txpipe/pallas/issues/347
+  * [Upgrade breaking changes crates #1357](https://github.com/input-output-hk/mithril/issues/1357): the developments have been pushed to the branch [greg/1357/upgrade_sqlite](https://github.com/input-output-hk/mithril/tree/greg/1357/upgrade_sqlite). We will create a draft PR shortly 
+  * [Create dummies for SignedEntities #1386](https://github.com/input-output-hk/mithril/pull/1386): the PR has been created and reviewed. It should be merged shortly
+  * [Remove sqlite dependency from mithril-client crate #1390](https://github.com/input-output-hk/mithril/issues/1390): the issue has been created and the PR [Fix mithril-client dependencies #1391](https://github.com/input-output-hk/mithril/pull/1391), which has been created, is pending review and will be merged shortly
+  * [Implement open_message timeout in aggregator #1387](https://github.com/input-output-hk/mithril/issues/1387): the issue has been created and groomed
+  * [Implement configurable signed entity types in aggregator #1388](https://github.com/input-output-hk/mithril/issues/1388): the issue has been created and groomed
+
 ## 2023-12-04
 
 * Today, we have worked on the following issues:
