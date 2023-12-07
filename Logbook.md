@@ -54,6 +54,14 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-07
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): we have kept pairing on the implementation of the JavaScript API for the WASM client and we have updated the draft PR [Implement Mithril client WASM API #1389](https://github.com/input-output-hk/mithril/pull/1389). We will keep working on it tomorrow
+  * [Refactor mithril-client-cli with mithril-client library #1335](https://github.com/input-output-hk/mithril/issues/1335): we have kept working on the issue. A draft PR will be created shortly
+  * [Create a test network on Sanchonet #1173](https://github.com/input-output-hk/mithril/issues/1173): the network has been successfully created its first certificates, and we have been able to restore a Cradano node `8.7.1-pre` from a Mithril snapshot. We will keep working on the issue and setup a SPO for the network
+  * [Light Wallet: Certify Cardano UTxO/transactions set PoC #1393](https://github.com/input-output-hk/mithril/issues/1393): we have pushed the development on the [jpraynaud/1283-gather-blocks-tx-from-immutable](https://github.com/input-output-hk/mithril/tree/jpraynaud/1283-gather-blocks-tx-from-immutable) which now implements the certification of the transaction hashes. We will keep working on it and provide some benchmarks
+
 ## 2023-12-06
 
 * Today, we have worked on the following issues:
