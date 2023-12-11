@@ -54,6 +54,22 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-11
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): have updated the draft PR [Implement Mithril client WASM API #1389](https://github.com/input-output-hk/mithril/pull/1389). We will keep working on it shortly
+  * [Refactor mithril-client-cli with mithril-client library #1335](https://github.com/input-output-hk/mithril/issues/1335): we have paired on this issue. The draft PR [Refactor mithril-client-cli using mithril-client library #1395](https://github.com/input-output-hk/mithril/pull/1395) has been updated and will be ready to be reviewed shortly
+  * [Light Wallet: Certify Cardano UTxO/transactions set PoC #1393](https://github.com/input-output-hk/mithril/issues/1393): we finalized the benchmarks and pubslished the results in the issue
+  * [Implement open_message timeout in aggregator #1387](https://github.com/input-output-hk/mithril/issues/1387): we have started working on the issue, and we will create a PR shortly
+  * [Fix broken links in documentation #1394](https://github.com/input-output-hk/mithril/pull/1394): the PR has been reviewed and merged
+  * [Implement ChainObserver adapter configuration in aggregator #1396](https://github.com/input-output-hk/mithril/issues/1396): the issue has been created
+
+* During our team session, we have discussed about the following topics:
+  * Genesis secret key: we should probably trash it once the genesis certificate has been created (on the `mainnet`). In that case, if we re-genesis the certificate chain, we just create new keys (and need aggregator to be restarted as well)
+  * Activation of Squiddler for the https://mithril.network website in order to detect 404 errors for external references
+  * Signatures of light wallet data: an idea that we have is to store only the transaction hash and a pointer to the location of the transaction in the immutable files (chunk immutable number + location in file) in the local storage. We have also investigated the [quadrable](https://github.com/hoytech/quadrable/tree/master) library that provides a sparse Merkle tree database: we will try to prototype a bridge with Rust
+  * Documentation restructure, we will work on it altogether during our next team session
+
 ## 2023-12-08
 
 * Today, we have worked on the following issues:
