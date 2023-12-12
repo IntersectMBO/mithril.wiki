@@ -54,12 +54,21 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-12
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): the PR [Implement Mithril client WASM API #1389](https://github.com/input-output-hk/mithril/pull/1389) is pending review. It will be merged shortly
+  * [Refactor mithril-client-cli with mithril-client library #1335](https://github.com/input-output-hk/mithril/issues/1335): The draft PR [Refactor mithril-client-cli using mithril-client library #1395](https://github.com/input-output-hk/mithril/pull/1395) has been updated and will be ready to be reviewed shortly
+  * [Implement open_message timeout in aggregator #1387](https://github.com/input-output-hk/mithril/issues/1387): we have kept working on the issue, and we will create a PR shortly. In the mean time developments have been published to the branch [jpraynaud/1387-open-message-timeout](https://github.com/input-output-hk/mithril/tree/jpraynaud/1387-open-message-timeout)
+  * [Upgrade breaking changes crates#1357](https://github.com/input-output-hk/mithril/issues/1357): the issue has been closed
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the issue has been created
+
 ## 2023-12-11
 
 * Today, we have worked on the following issues:
-  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): have updated the draft PR [Implement Mithril client WASM API #1389](https://github.com/input-output-hk/mithril/pull/1389). We will keep working on it shortly
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): we have updated the draft PR [Implement Mithril client WASM API #1389](https://github.com/input-output-hk/mithril/pull/1389). We will keep working on it shortly
   * [Refactor mithril-client-cli with mithril-client library #1335](https://github.com/input-output-hk/mithril/issues/1335): we have paired on this issue. The draft PR [Refactor mithril-client-cli using mithril-client library #1395](https://github.com/input-output-hk/mithril/pull/1395) has been updated and will be ready to be reviewed shortly
-  * [Light Wallet: Certify Cardano UTxO/transactions set PoC #1393](https://github.com/input-output-hk/mithril/issues/1393): we finalized the benchmarks and pubslished the results in the issue
+  * [Light Wallet: Certify Cardano UTxO/transactions set PoC #1393](https://github.com/input-output-hk/mithril/issues/1393): we finalized the benchmarks and published the results in the issue. This closes the issue
   * [Implement open_message timeout in aggregator #1387](https://github.com/input-output-hk/mithril/issues/1387): we have started working on the issue, and we will create a PR shortly
   * [Fix broken links in documentation #1394](https://github.com/input-output-hk/mithril/pull/1394): the PR has been reviewed and merged
   * [Implement ChainObserver adapter configuration in aggregator #1396](https://github.com/input-output-hk/mithril/issues/1396): the issue has been created
