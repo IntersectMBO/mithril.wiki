@@ -54,6 +54,14 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-13
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Release mithril-client WASM library #1336](https://github.com/input-output-hk/mithril/issues/1336): the PR [Implement Mithril client WASM API #1389](https://github.com/input-output-hk/mithril/pull/1389) has been reviewed and merged. This closes the issue
+  * [Refactor mithril-client-cli with mithril-client library #1335](https://github.com/input-output-hk/mithril/issues/1335): The PR [Refactor mithril-client-cli using mithril-client library #1395](https://github.com/input-output-hk/mithril/pull/1395) has been reviewed and is being fixed. It will be merged shortly
+  * [Implement open_message timeout in aggregator #1387](https://github.com/input-output-hk/mithril/issues/1387): we have kept working on the issue, and we will create a PR shortly. In the mean time developments have been published to the branch [jpraynaud/1387-open-message-timeout](https://github.com/input-output-hk/mithril/tree/jpraynaud/1387-open-message-timeout)
+  * [Enhance machine readable logs in client #1234](https://github.com/input-output-hk/mithril/issues/1234): we have started working on this issue. A PR will be created shortly
+
 ## 2023-12-12
 
 * Today, we have worked on the following issues:
