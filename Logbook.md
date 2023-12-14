@@ -54,6 +54,15 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-14
+
+* Today, we have worked on the following issues:
+  * [Refactor mithril-client-cli with mithril-client library #1335](https://github.com/input-output-hk/mithril/issues/1335): The PR [Refactor mithril-client-cli using mithril-client library #1395](https://github.com/input-output-hk/mithril/pull/1395) has been merges. This clsoes the issue
+  * [Implement open_message timeout in aggregator #1387](https://github.com/input-output-hk/mithril/issues/1387): we have kept working on the issue, and developments have been published to the branch [jpraynaud/1387-open-message-timeout](https://github.com/input-output-hk/mithril/tree/jpraynaud/1387-open-message-timeout). We will create a PR shortly
+  * [Enhance machine readable logs in client #1234](https://github.com/input-output-hk/mithril/issues/1234): we have started working on this issue. A PR will be created shortly
+
+* Additionally, we have worked on the sprint planning for the next iteration
+
 ## 2023-12-13
 
 * Today, we have worked on the following issues:
