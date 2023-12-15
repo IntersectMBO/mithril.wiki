@@ -10,19 +10,19 @@ This file contains the **Mithril Project Charter**, including but not limited to
 1. Teammates should be able to connect to the Mithril networks machines and operate runbooks processes.
 
 # External Contributor Process
-1. Create **your fork** of the **main repository** [here](https://github.com/input-output-hk/mithril/fork)
+1. Create **your fork** of the **main repository** [here](https://github.com/input-output-hk/mithril/fork).
 2. Setup **your fork** to run the CI workflow:
->  - Configure Code Security (TODO)
->  - Configure GitHub Actions (TODO)
-3. Create and push a new branch in **your fork** with your code proposal
-4. Create a draft Pull Request in **your fork** from your branch
+>  - Configure Code Security (TODO).
+>  - Configure GitHub Actions (TODO).
+3. Create and push a new branch in **your fork** with your code proposal.
+4. Create a draft Pull Request in **your fork** from your branch.
 5. This will trigger the run of the CI workflows in the GitHub Actions of **your fork**:
->  - You have complete control on the jobs run in **your fork** (e.g. restart them if they fail, ...)
->  - You don't need to wait for approval from the Core team to run the CI
-6. Enrich your Pull Request until it is ready to be reviewed by the Core Team. On new pushes to your branch, new run of the CI workflows will be triggered automatically. Make sure that the CI is all green before moving to the next step.
-7. Create a Pull Request on the **main repository** from your branch
-8. Wait for a member of the Core Team to run the CI for your PR
-9. If the CI is all green, your PR will be reviewed and eventually merged
+>  - You have complete control on the jobs run in **your fork** (e.g. restart them if they fail, ...).
+>  - You don't need to wait for approval from the Core team to run the CI.
+6. Enrich your Pull Request until it is ready to be reviewed by the Core Team. On new pushes to your branch, new run of the CI workflows. will be triggered automatically. Make sure that the CI is all green before moving to the next step.
+7. Create a Pull Request on the **main repository** from your branch.
+8. Wait for a member of the Core Team to run the CI for your PR.
+9. If the CI is all green, your PR will be reviewed and eventually merged.
 
 # Coding Standards
 
