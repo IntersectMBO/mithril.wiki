@@ -12,9 +12,11 @@ This file contains the **Mithril Project Charter**, including but not limited to
 # External Contributor Process
 1. Create **your fork** of the **main repository** [here](https://github.com/input-output-hk/mithril/fork).
 2. Setup **your fork** to run the CI workflow:
->  - Configure GitHub Actions: Enable `Allow all actions and reusable workflows` in **your fork** `Settings / Actions / General / Actions permissions`.
->  - Configure GitHub Actions: Enable `Read and write permissions` in **your fork** `Settings / Actions / General / Workflow permissions`.
->  - Configure Code Security: Enable `Dependency graph` in **your fork** `Settings / Security / Code security and analysis`.
+>  - Configure GitHub Actions: 
+>    - Enable `Allow all actions and reusable workflows` in **your fork** `Settings / Actions / General / Actions permissions`.
+>    - Enable `Read and write permissions` in **your fork** `Settings / Actions / General / Workflow permissions`.
+>  - Configure Code Security: 
+>    - Enable `Dependency graph` in **your fork** `Settings / Security / Code security and analysis`.
 3. Create and push a new branch in **your fork** with your code proposal.
 4. Create a draft Pull Request in **your fork** from your branch.
 5. This will trigger the run of the CI workflows in the GitHub Actions of **your fork**:
