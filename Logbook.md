@@ -54,10 +54,22 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-15
+
+* Today, we have worked on the following issues:
+  * [Implement open_message timeout in aggregator #1387](https://github.com/input-output-hk/mithril/issues/1387): the PR [Implement open_message timeout in aggregator #1401](https://github.com/input-output-hk/mithril/pull/1401) has been created and is pending review. It will be merged shortly
+  * [Enhance machine readable logs in client #1234](https://github.com/input-output-hk/mithril/issues/1234): the PR [Enhance machine readable logs in client #1400](https://github.com/input-output-hk/mithril/pull/1400) has been created and has been reviewed. It will be merged shortly
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the developments have been pushed to the branch [greg/1397/fake_aggregator](https://github.com/input-output-hk/mithril/tree/greg/1397/fake_aggregator). A draft PR will be created shortly
+  * [Implement configurable signed entity types in aggregator #1388](https://github.com/input-output-hk/mithril/issues/1388): we have started working on this issue. A PR will be created next week
+  * [Upgrade dependencies #1399](https://github.com/input-output-hk/mithril/pull/1399): the PR has been created, reviewed and merged
+  * [Add toggle for network deployment in CI #1402](https://github.com/input-output-hk/mithril/pull/1402): the PR has been created and reviewed. It will be merged shortly
+
+* Additionally, we have rotated the KES keys of the SPO we are running on the `release-preprod` network
+
 ## 2023-12-14
 
 * Today, we have worked on the following issues:
-  * [Refactor mithril-client-cli with mithril-client library #1335](https://github.com/input-output-hk/mithril/issues/1335): The PR [Refactor mithril-client-cli using mithril-client library #1395](https://github.com/input-output-hk/mithril/pull/1395) has been merges. This clsoes the issue
+  * [Refactor mithril-client-cli with mithril-client library #1335](https://github.com/input-output-hk/mithril/issues/1335): The PR [Refactor mithril-client-cli using mithril-client library #1395](https://github.com/input-output-hk/mithril/pull/1395) has been merges. This closes the issue
   * [Implement open_message timeout in aggregator #1387](https://github.com/input-output-hk/mithril/issues/1387): we have kept working on the issue, and developments have been published to the branch [jpraynaud/1387-open-message-timeout](https://github.com/input-output-hk/mithril/tree/jpraynaud/1387-open-message-timeout). We will create a PR shortly
   * [Enhance machine readable logs in client #1234](https://github.com/input-output-hk/mithril/issues/1234): we have started working on this issue. A PR will be created shortly
   * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the developments have been pushed to the branch [greg/1397/fake_aggregator](https://github.com/input-output-hk/mithril/tree/greg/1397/fake_aggregator). A draft PR will be created shortly
