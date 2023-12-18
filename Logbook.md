@@ -54,6 +54,24 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-18
+
+* Today, we have worked on the following issues:
+  * [Implement open_message timeout in aggregator #1387](https://github.com/input-output-hk/mithril/issues/1387): the PR [Implement open_message timeout in aggregator #1401](https://github.com/input-output-hk/mithril/pull/1401) has been merged, which closes the issue
+  * [Enhance machine readable logs in client #1234](https://github.com/input-output-hk/mithril/issues/1234): the PR [Enhance machine readable logs in client #1400](https://github.com/input-output-hk/mithril/pull/1400) has been merged. This closes the issue
+  * [Implement configurable signed entity types in aggregator #1388](https://github.com/input-output-hk/mithril/issues/1388): the PR [Support for configurable signed entity types in aggregator #1412](https://github.com/input-output-hk/mithril/pull/1412) has been created. It is pending review reviewed shortly
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the developments have been pushed to the branch [greg/1397/fake_aggregator](https://github.com/input-output-hk/mithril/tree/greg/1397/fake_aggregator). A draft PR will be created shortly
+  * [Add toggle for network deployment in CI #1402](https://github.com/input-output-hk/mithril/pull/1402): the PR has merged
+
+* We have also created and groomed the issues:
+  * [Fix signer node service setup #1404](https://github.com/input-output-hk/mithril/issues/1404)
+  * [Make all infra Cardano nodes use P2P topology #1405](https://github.com/input-output-hk/mithril/issues/1405)
+  * [Upgrade Cardano node to 8.7.2 #1410](https://github.com/input-output-hk/mithril/issues/1410)
+  * [Light Wallet: Implement browser tests with fake aggregator #1407](https://github.com/input-output-hk/mithril/issues/1407)
+  * [Add WASM client step in Mithril Client multi-platform test #1408](https://github.com/input-output-hk/mithril/issues/1408)
+  * [Manual publication to npm registry with GitHub action #1411](https://github.com/input-output-hk/mithril/issues/1411)
+  * [Implement the mithril client WASM package in the explorer #1409](https://github.com/input-output-hk/mithril/issues/1409)
+
 ## 2023-12-15
 
 * Today, we have worked on the following issues:
