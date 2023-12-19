@@ -54,6 +54,15 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-19
+
+* Here are the issues on which we have been working today:
+  * [Implement configurable signed entity types in aggregator #1388](https://github.com/input-output-hk/mithril/issues/1388): the PR [Support for configurable signed entity types in aggregator #1412](https://github.com/input-output-hk/mithril/pull/1412) has been reviewed and merged. It closes the issue
+  * [Simplify Mithril client CLI download command #1406](https://github.com/input-output-hk/mithril/issues/1406): we have paired on the issue and we have created a draft PR [Simplify mithril-client CLI #1413](https://github.com/input-output-hk/mithril/pull/1413) which will be merged shortly
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the developments have been pushed to the branch [greg/1397/fake_aggregator](https://github.com/input-output-hk/mithril/tree/greg/1397/fake_aggregator). A draft PR will be created shortly
+  * [Manual publication to npm registry with GitHub action #1411](https://github.com/input-output-hk/mithril/issues/1411): the PR [Implement manual npm publication workflow #1414](https://github.com/input-output-hk/mithril/pull/1414) has been created and is pending review. It should be merged shortly
+  * [Add toggle for unstable release publication in CI #1415](https://github.com/input-output-hk/mithril/pull/1415): the PR has been created and is pending review. It will be merged shortly
+
 ## 2023-12-18
 
 * Today, we have worked on the following issues:
@@ -61,7 +70,7 @@ try to fix all links in the wiki at least
   * [Enhance machine readable logs in client #1234](https://github.com/input-output-hk/mithril/issues/1234): the PR [Enhance machine readable logs in client #1400](https://github.com/input-output-hk/mithril/pull/1400) has been merged. This closes the issue
   * [Implement configurable signed entity types in aggregator #1388](https://github.com/input-output-hk/mithril/issues/1388): the PR [Support for configurable signed entity types in aggregator #1412](https://github.com/input-output-hk/mithril/pull/1412) has been created. It is pending review reviewed shortly
   * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the developments have been pushed to the branch [greg/1397/fake_aggregator](https://github.com/input-output-hk/mithril/tree/greg/1397/fake_aggregator). A draft PR will be created shortly
-  * [Add toggle for network deployment in CI #1402](https://github.com/input-output-hk/mithril/pull/1402): the PR has merged
+  * [Add toggle for network deployment in CI #1402](https://github.com/input-output-hk/mithril/pull/1402): the PR has been merged
 
 * We have also created and groomed the issues:
   * [Fix signer node service setup #1404](https://github.com/input-output-hk/mithril/issues/1404)
