@@ -54,6 +54,15 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-20
+
+* Today, we have worked on the following issues:
+  * [Manual publication to npm registry with GitHub action #1411](https://github.com/input-output-hk/mithril/issues/1411): the PR [Implement manual npm publication workflow #1414](https://github.com/input-output-hk/mithril/pull/1414) has been merged. It closes the issue
+  * [Add toggle for unstable release publication in CI #1415](https://github.com/input-output-hk/mithril/pull/1415): the PR has been merged. It closes the issue
+  * [Simplify Mithril client CLI download command #1406](https://github.com/input-output-hk/mithril/issues/1406): the PR [Simplify mithril-client CLI #1413](https://github.com/input-output-hk/mithril/pull/1413) is being reviewed, and some modifications will be done before it is merged
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the developments have been pushed to the branch [greg/1397/fake_aggregator](https://github.com/input-output-hk/mithril/tree/greg/1397/fake_aggregator). A draft PR will be created shortly
+  * [Make all infra Cardano nodes use P2P topology #1405](https://github.com/input-output-hk/mithril/issues/1405): the draft PR [Activate Cardano node P2P mode in infrastructure #1417](https://github.com/input-output-hk/mithril/pull/1417) has been created
+
 ## 2023-12-19
 
 * Here are the issues on which we have been working today:
