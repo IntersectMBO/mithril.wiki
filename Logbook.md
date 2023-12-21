@@ -54,6 +54,14 @@ try to fix all links in the wiki at least
 
 # December 2023
 
+## 2023-12-21
+
+* Today, we have been working on the following issues:
+  * [Simplify Mithril client CLI download command #1406](https://github.com/input-output-hk/mithril/issues/1406): the PR [Simplify mithril-client CLI #1413](https://github.com/input-output-hk/mithril/pull/1413) has been merged, which closes the issue
+  * [Make all infra Cardano nodes use P2P topology #1405](https://github.com/input-output-hk/mithril/issues/1405): the PR [Activate Cardano node P2P mode in infrastructure #1417](https://github.com/input-output-hk/mithril/pull/1417) has been reviewed and approved. The modifications and the new Cardano node topologies have been tested on a temporary network. It will be merged shortly
+  * [Light Wallet: Implement browser tests with fake aggregator #1407](https://github.com/input-output-hk/mithril/issues/1407): we have paired on the ceration of the tests that are currently run on an external aggregator which will be replaced by a local aggregator once #1397 is completed
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the developments have been pushed to the branch [greg/1397/fake_aggregator](https://github.com/input-output-hk/mithril/tree/greg/1397/fake_aggregator). A draft PR will be created shortly
+
 ## 2023-12-20
 
 * Today, we have worked on the following issues:
