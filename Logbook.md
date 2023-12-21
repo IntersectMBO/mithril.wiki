@@ -15,12 +15,16 @@ try to fix all links in the wiki at least
 
 ## History
 
-* [December 2023](#december-2023)
-* [November 2023](#november-2023)
-* [October 2023](#october-2023)
-* [September 2023](#september-2023)
-* [August 2023](#august-2023)
-* [July 2023](#july-2023)
+* [January 2023](#january-2024)
+
+### [2023-H2](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2)
+
+* [December 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2#december-2023)
+* [November 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2#november-2023)
+* [October 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2#october-2023)
+* [September 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2#september-2023)
+* [August 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2#august-2023)
+* [July 2023](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2#july-2023)
 
 ### [2023-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1)
 
