@@ -1,5 +1,5 @@
 
-[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1)
+[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2)
 
 * [June 2023](#june-2023)
 * [May 2023](#may-2023)
