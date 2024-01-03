@@ -60,3 +60,13 @@ try to fix all links in the wiki at least
 
 ## 2024-01-03
 
+Today, we have worked on the following issues:
+  * [Fix signer node service setup #1404](https://github.com/input-output-hk/mithril/issues/1404): the PR [Fix signer service recommended configuration #1419](https://github.com/input-output-hk/mithril/pull/1419) has been reviewed and merged. This closes the issue
+  * [Make all infra Cardano nodes use P2P topology #1405](https://github.com/input-output-hk/mithril/issues/1405): the PR [Activate Cardano node P2P mode in infrastructure #1417](https://github.com/input-output-hk/mithril/pull/1417) has been merged, which closes the issue
+  * [Light Wallet: Implement browser tests with fake aggregator #1407](https://github.com/input-output-hk/mithril/issues/1407): the PR [Implement tests for WASM library #1418](https://github.com/input-output-hk/mithril/pull/1418) has been merged. It will be completed once the issue [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397) is done
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the PR [fake aggregator #1422](https://github.com/input-output-hk/mithril/pull/1422) has been created and is pending review
+  * [Implement the mithril client WASM package in the explorer #1409](https://github.com/input-output-hk/mithril/issues/1409): we have paired on this issue in order to fix some problems with using WASM modules with nextjs framework. We will keep working on it shortly
+  * [Upgrade Cardano node to 8.7.2 #1410](https://github.com/input-output-hk/mithril/issues/1410): we are attempting to upgrade the devnet with the new version of the Cardano node
+  * [Rust version 1.75.0: fix cargo clippy warning & update dependencies #1420](https://github.com/input-output-hk/mithril/pull/1420): the PR has been reviewed and merged
+
+
