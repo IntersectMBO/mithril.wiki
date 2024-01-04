@@ -60,6 +60,15 @@ try to fix all links in the wiki at least
 
 ## 2024-01-03
 
+Today, we have been working on the following issues:
+  * [Light Wallet: Implement browser tests with fake aggregator #1407](https://github.com/input-output-hk/mithril/issues/1407): we have started using the not yet merged fake aggregator and checked that we could run successful tests with the WASM client. We will keep working on it shortly
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the PR [fake aggregator #1422](https://github.com/input-output-hk/mithril/pull/1422) has been reviewed and is pending modifications
+  * [Implement the mithril client WASM package in the explorer #1409](https://github.com/input-output-hk/mithril/issues/1409): we have successfully implemented a draft version of the certificate verification in the explorer. It has some consequences on the way we package npm module, and we will attempt to stabilize it next week
+  * [Implement ChainObserver adapter configuration in aggregator #1396](https://github.com/input-output-hk/mithril/issues/1396): the PR [Implement configurable Chain Observer in aggregator #1423](https://github.com/input-output-hk/mithril/pull/1423/files) has been created and is under review. It will be merged shortly
+  * [Upgrade Cardano node to 8.7.2 #1410](https://github.com/input-output-hk/mithril/issues/1410): we are making some attempts to make the devnet work on the last era, but the Cardano nodes get stuck and do not keep on creating new slots/blocks. We are trying to understand the source of the problem and we will keep investigating on this issue
+
+## 2024-01-03
+
 Today, we have worked on the following issues:
   * [Fix signer node service setup #1404](https://github.com/input-output-hk/mithril/issues/1404): the PR [Fix signer service recommended configuration #1419](https://github.com/input-output-hk/mithril/pull/1419) has been reviewed and merged. This closes the issue
   * [Make all infra Cardano nodes use P2P topology #1405](https://github.com/input-output-hk/mithril/issues/1405): the PR [Activate Cardano node P2P mode in infrastructure #1417](https://github.com/input-output-hk/mithril/pull/1417) has been merged, which closes the issue
