@@ -58,6 +58,15 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-08
+
+We have worked on the following issues:
+  * [Implement ChainObserver adapter configuration in aggregator #1396](https://github.com/input-output-hk/mithril/issues/1396): the PR is still pending reviews. It will be merged tomorrow
+  * [Activate babbage era on devnet #1425](https://github.com/input-output-hk/mithril/issues/1425): the issue has been created. We have succeeded in adapting the current devnet with the new Babbage era. The developments have been pushed to the branch [jpraynaud/1425-activate-babbage-devnet](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/1425-activate-babbage-devnet). We have also checked that the developments are compatible with Conway era. We will keep working on it shortly
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): we have paired on the implementation of tests for the Open API specifications conformity. The PR will be updated shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we have reviewed the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) which should be ready to be merged shortly
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR has been created and will be reviewed soon
+
 ## 2024-01-03
 
 Today, we have been working on the following issues:
