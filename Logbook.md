@@ -60,7 +60,7 @@ try to fix all links in the wiki at least
 
 ## 2024-01-09
 
-Today, we have worked on the following issues:
+* Today, we have worked on the following issues:
   * [Implement ChainObserver adapter configuration in aggregator #1396](https://github.com/input-output-hk/mithril/issues/1396): the PR has been megred. This closes the issue
   * [Activate babbage/conway eras on devnet #1425](https://github.com/input-output-hk/mithril/issues/1425): the draft PR [Activate babbage/conway eras in devnet #1427](https://github.com/input-output-hk/mithril/pull/1427) has been created. We have migrated the legacy devnet to the new devlopment and made the end to end test successful (except for the stake delegation part) which is more complicated. We have also prepared a mechanism for switching to the latest hard fork at a specified epoch number. We will keep working on it tomorrow 
   * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): we have kept working on the implementation of tests for the Open API specifications conformity. The PR will be updated shortly
