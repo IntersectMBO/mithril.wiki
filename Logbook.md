@@ -58,6 +58,18 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-09
+
+Today, we have worked on the following issues:
+  * [Implement ChainObserver adapter configuration in aggregator #1396](https://github.com/input-output-hk/mithril/issues/1396): the PR has been megred. This closes the issue
+  * [Activate babbage/conway eras on devnet #1425](https://github.com/input-output-hk/mithril/issues/1425): the draft PR [Activate babbage/conway eras in devnet #1427](https://github.com/input-output-hk/mithril/pull/1427) has been created. We have migrated the legacy devnet to the new devlopment and made the end to end test successful (except for the stake delegation part) which is more complicated. We have also prepared a mechanism for switching to the latest hard fork at a specified epoch number. We will keep working on it tomorrow 
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): we have kept working on the implementation of tests for the Open API specifications conformity. The PR will be updated shortly
+  * [Implement the mithril client WASM package in the explorer #1409](https://github.com/input-output-hk/mithril/issues/1409): the draft PR [Implement mithril client wasm in explorer #1426](https://github.com/input-output-hk/mithril/pull/1426) has been created and will be ready soon
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we have reviewed the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) which is alomst ready to be merged
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is pending review
+
+* We have noticed that the `testing-preview` network was not producing certificates any more for a few days. It happened that there was a communication problem between the signers and the aggregator on the VM (which was fixed by restarting the aggregator container). This implies a re-genesis of the chain which will take place tomorrow and the network should resume signing the day after
+
 ## 2024-01-08
 
 We have worked on the following issues:
