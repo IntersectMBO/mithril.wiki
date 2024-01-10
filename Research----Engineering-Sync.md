@@ -1,3 +1,10 @@
+## 2023/12/13
+- We plan to evaluate the Mithril 2 prototype code and determine the effort needed for implementation.
+- The feedback for the Mithril 2 paper is encouraging; at least, the internal reviews are quite positive. Final results will be known after the new year.
+- The possibility of Leos using Mithril directly involves the need for very quick proofs in single-digit seconds and small certificates. However, there is no concrete plan for leveraging measures.
+- SNARK proofs would probably exceed our time budget because they are easy to verify and very succinct, but achieving the proof time in a few seconds seems difficult.
+
+
 ## 2023/10/18
 **ALBA:**
   - Proposes an "approximate lower bound argument" to streamline proofs and avoid exhaustive signer inclusions.
