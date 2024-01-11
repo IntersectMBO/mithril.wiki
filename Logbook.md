@@ -61,6 +61,20 @@ try to fix all links in the wiki at least
 ## 2024-01-10
 
 * Today, we have worked on the following issues:
+  * [Activate babbage/conway eras on devnet #1425](https://github.com/input-output-hk/mithril/issues/1425): the PR [Activate babbage/conway eras in devnet #1427](https://github.com/input-output-hk/mithril/pull/1427) is pending review and will be merged tomorrow
+  * [Transition Era Reader adapter to CardanoChain in devnet #1428](https://github.com/input-output-hk/mithril/issues/1428): the issue has been created and we have started implementing it. A draft PR will be created shortly
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): we have kept working on the implementation of tests for the Open API specifications conformity. The PR will be updated shortly
+  * [Implement the mithril client WASM package in the explorer #1409](https://github.com/input-output-hk/mithril/issues/1409): we have paired on the PR [Implement mithril client wasm in explorer #1426](https://github.com/input-output-hk/mithril/pull/1426) in order to fix the problems in the CI. The PR has also been reviewed and will be merged tomorrow
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we have kept reviewing the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) which is almost ready to be merged
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is pending review
+
+* Following the re-genesis, the `testing-preview` network has resumed producing certificates today. It appears that the communication problems are probably due to the Mithril relays. We'll keep investigating in the following days
+
+* Finally, we have worked on the sprint planning for the next iteration
+
+## 2024-01-10
+
+* Today, we have worked on the following issues:
   * [Activate babbage/conway eras on devnet #1425](https://github.com/input-output-hk/mithril/issues/1425): the PR [Activate babbage/conway eras in devnet #1427](https://github.com/input-output-hk/mithril/pull/1427) has been updated and is ready to be reviewed. The new version of the devnet is now working with stake delegation, and it has a new hard fork option that defines the epoch at which the latest era is to be activated. The execution time has also been significantly reduced (<1min, -50% drop). Finally, we will implement the transition to the Cardano chain observer for the eras reader which will give us more control for testing the Pallas chain observer
   * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): we have kept working on the implementation of tests for the Open API specifications conformity. The PR will be updated shortly
   * [Implement the mithril client WASM package in the explorer #1409](https://github.com/input-output-hk/mithril/issues/1409): the PR [Implement mithril client wasm in explorer #1426](https://github.com/input-output-hk/mithril/pull/1426) has been created and is pending review. We still need to fix the explorer build in the documentation workflow as it needs to use the WASM package that is produced in the CI
