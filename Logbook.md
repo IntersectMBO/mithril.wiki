@@ -58,7 +58,21 @@ try to fix all links in the wiki at least
 
 # January 2024
 
-## 2024-01-10
+## 2024-01-12
+
+* Today, we have worked on the following issues:
+  * [Activate babbage/conway eras on devnet #1425](https://github.com/input-output-hk/mithril/issues/1425): the PR [Activate babbage/conway eras in devnet #1427](https://github.com/input-output-hk/mithril/pull/1427) has been reviewed and merged
+  * [Transition Era Reader adapter to CardanoChain in devnet #1428](https://github.com/input-output-hk/mithril/issues/1428): the draft PR [Use CardanoChain era reader in end to end test #1431](https://github.com/input-output-hk/mithril/pull/1431) has been created and will be ready to be reviewed shortly
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): we have kept working on the finalization of the implementation. The PR will has been updated and is pending final review. It will be merged next week
+  * [Implement the mithril client WASM package in the explorer #1409](https://github.com/input-output-hk/mithril/issues/1409): the PR [Implement mithril client wasm in explorer #1426](https://github.com/input-output-hk/mithril/pull/1426) has been merged. We know have the Mithril client available directly in the explorer and verifying the certificates in the browser :tada: 
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we have kept reviewing the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) which is almost ready to be merged
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is pending review
+  * [Upgrade Cardano node to 8.7.3 #1410](https://github.com/input-output-hk/mithril/issues/1410): the PR [Upgrade Cardano node to 8.7.3 #1430](https://github.com/input-output-hk/mithril/pull/1430) has been created and is pending review. It will be merged shortly
+  * [Upgrade testing-preview VM in infra #1429](https://github.com/input-output-hk/mithril/pull/1429): the PR has been created in order to upgrade the VM which is missing some CPU power. It will be merged shortly
+
+* The `testing-preview` network has resumed producing certificates without interruption since yesterday. We will keep monitoring it
+
+## 2024-01-11
 
 * Today, we have worked on the following issues:
   * [Activate babbage/conway eras on devnet #1425](https://github.com/input-output-hk/mithril/issues/1425): the PR [Activate babbage/conway eras in devnet #1427](https://github.com/input-output-hk/mithril/pull/1427) is pending review and will be merged tomorrow
