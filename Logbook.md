@@ -58,12 +58,35 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-15
+
+* We have been working on the following issues:
+  * [Transition Era Reader adapter to CardanoChain in devnet #1428](https://github.com/input-output-hk/mithril/issues/1428): the PR [Use CardanoChain era reader in end to end test #1431](https://github.com/input-output-hk/mithril/pull/1431) is pending review and will be merged shortly
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the PR [fake aggregator #1422](https://github.com/input-output-hk/mithril/pull/1422) has been updated and is pending final review. It will be merged shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we have kept reviewing the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) which is almost ready to be merged. We will be to test the UTxO retrieval in the end to end test once the PR [Use CardanoChain era reader in end to end test #1431](https://github.com/input-output-hk/mithril/pull/1431) has bee merged
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is pending review
+  * [Upgrade Cardano node to 8.7.3 #1410](https://github.com/input-output-hk/mithril/issues/1410): the PR [Upgrade Cardano node to 8.7.3 #1430](https://github.com/input-output-hk/mithril/pull/1430) has been merged. However, we have not been able to deploy the `8.7.3` Docker image of the Cardano node which is not published on any registry. We will have to circumvent the problem by modifying the Cardano node Docker image that we use in the infrastructure
+  * [Upgrade testing-preview VM in infra #1429](https://github.com/input-output-hk/mithril/pull/1429): the PR has been merged
+  * [Update ci.yml after the deletion of doc.yml #1432](https://github.com/input-output-hk/mithril/pull/1432): the PR has been created, reviewed and merged
+  * [Fix devnet to run consistently on mac OS #1433](https://github.com/input-output-hk/mithril/pull/1433): the PR has been created, reviewed and merged
+
+* During our team session, we have discussed about the following topics:
+  * Decentralized key registration: 
+    * We will soon work on a 'naive' decentralization through the P2P network layer that we have implemented. In that case, we acknowledge that there is absolutely no guarantee that this will be stable enough to go to production as is
+    * We could possibly make all the signer node aggregate signatures (but not handle the heavy duty task on creating/hosting the artifacts) which could mitigate the adversaries behaviors in P2P signer registration
+    * This will give us knowledge and feedback that we will use to hopefully find solutions to this problem
+    * Also it is a door opener for working on a fully decentralized Mithril network 
+    * We have also imagined an on chain signer registration that would be automated provided some script send few ADAs at regular intervals to an address whose private key is on the signer node (avoiding the burden of manual transactions done every epoch, but there is still an associated cost)
+  * We talked about the new version of the Mithril client available in the browser and that will soon provide transaction verification capability
+  * We have also talked about the new version of the `devnet` and of the end to end test that allows us to thoroughly test the new Pallas chain observer (UTxO retrieval and hard forks compatibility)
+  
+
 ## 2024-01-12
 
 * Today, we have worked on the following issues:
   * [Activate babbage/conway eras on devnet #1425](https://github.com/input-output-hk/mithril/issues/1425): the PR [Activate babbage/conway eras in devnet #1427](https://github.com/input-output-hk/mithril/pull/1427) has been reviewed and merged
   * [Transition Era Reader adapter to CardanoChain in devnet #1428](https://github.com/input-output-hk/mithril/issues/1428): the draft PR [Use CardanoChain era reader in end to end test #1431](https://github.com/input-output-hk/mithril/pull/1431) has been created and will be ready to be reviewed shortly
-  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): we have kept working on the finalization of the implementation. The PR will has been updated and is pending final review. It will be merged next week
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): we have kept working on the finalization of the implementation. The PR has been updated and is pending final review. It will be merged next week
   * [Implement the mithril client WASM package in the explorer #1409](https://github.com/input-output-hk/mithril/issues/1409): the PR [Implement mithril client wasm in explorer #1426](https://github.com/input-output-hk/mithril/pull/1426) has been merged. We know have the Mithril client available directly in the explorer and verifying the certificates in the browser :tada: 
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we have kept reviewing the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) which is almost ready to be merged
   * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is pending review
