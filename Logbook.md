@@ -58,6 +58,18 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-16
+
+* Today, we have been working on the following issues:
+  * [Transition Era Reader adapter to CardanoChain in devnet #1428](https://github.com/input-output-hk/mithril/issues/1428): the PR [Use CardanoChain era reader in end to end test #1431](https://github.com/input-output-hk/mithril/pull/1431) has been enhanced following review and will be merged tomorrow
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the PR [fake aggregator #1422](https://github.com/input-output-hk/mithril/pull/1422) is pending final modifications. It will be merged shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we have kept reviewing the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) which is almost ready to be merged. We will be to test the UTxO retrieval in the end to end test once the PR [Use CardanoChain era reader in end to end test #1431](https://github.com/input-output-hk/mithril/pull/1431) has bee merged
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is pending review
+  * [Upgrade Cardano node to 8.7.3 #1410](https://github.com/input-output-hk/mithril/issues/1410): We are working on the modification of the Docker image we use for the Cardano node to limit dependency to their Docker registry
+  * [Light Wallet: Create new signed entity type for CardanoTransactions #1434](https://github.com/input-output-hk/mithril/issues/1434): the issue has been created and groomed. We have paired on the issue and the PR [Support CardanoTransactions signed entity type #1437](https://github.com/input-output-hk/mithril/pull/1437) has been created and is pending review. It should be merged tomorrow
+  * [Light Wallet: Gather transactions from immutable files and store them in the database #1435](https://github.com/input-output-hk/mithril/issues/1435): the issue has been created and groomed
+  * [Light Wallet: Compute message to sign for CardanoTransactions #1436](https://github.com/input-output-hk/mithril/issues/1436): the issue has been created and groomed
+
 ## 2024-01-15
 
 * We have been working on the following issues:
