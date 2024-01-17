@@ -58,6 +58,20 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-17
+
+* Today, we have been working on the following issues:
+  * [Transition Era Reader adapter to CardanoChain in devnet #1428](https://github.com/input-output-hk/mithril/issues/1428): the PR [Use CardanoChain era reader in end to end test #1431](https://github.com/input-output-hk/mithril/pull/1431) has been merged 
+  * [Light Wallet: Create new signed entity type for CardanoTransactions #1434](https://github.com/input-output-hk/mithril/issues/1434): the PR [Support CardanoTransactions signed entity type #1437](https://github.com/input-output-hk/mithril/pull/1437) has been reviewed and merged
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the PR [fake aggregator #1422](https://github.com/input-output-hk/mithril/pull/1422) is pending final modifications. It will be merged tomorrow
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we have kept reviewing the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) which is almost ready to be merged. We have noticed that the end to end tests are not working with the new devnet, there is likely a problem of UTxO retrieval that is being investigated. The PR will be merged as soon as the problem is fixed
+  * [Upgrade Cardano node to 8.7.3 #1410](https://github.com/input-output-hk/mithril/issues/1410): the PRs [Fix Docker registry for Cardano node #1440](https://github.com/input-output-hk/mithril/pull/1440) and [Fix Cardano configuration in infrastructure #1442](https://github.com/input-output-hk/mithril/pull/1442) have been created, reviewed and merged. We have successfully upgraded the Cardano nodes of the `testing-preview` network
+  * [Light Wallet: Implement browser tests with fake aggregator#1407](https://github.com/input-output-hk/mithril/issues/1407): the PR [Implement fake aggregator in wasm tests #1441](https://github.com/input-output-hk/mithril/pull/1441) has been created and is pending review. It will be merged shortly
+  * [Add warn missing docs in mithril client cli #1439](https://github.com/input-output-hk/mithril/issues/1439): the issue has been created and the PR [Warn missing docs directive missing in Mithril Client Cli #1444](https://github.com/input-output-hk/mithril/pull/1444) is pending review
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is being updated to use missing configuration parameters
+  * [Fix path on command #1438](https://github.com/input-output-hk/mithril/pull/1438): the PR has been created, reviewed and merged
+  * [Remove contact form in the documentation website #1443](https://github.com/input-output-hk/mithril/pull/1443): the PR has been created, reviewed and merged
+
 ## 2024-01-16
 
 * Today, we have been working on the following issues:
