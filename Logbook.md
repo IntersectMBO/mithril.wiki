@@ -60,6 +60,19 @@ try to fix all links in the wiki at least
 
 ## 2024-01-17
 
+* We have worked on the following topics:
+  * [Light Wallet: Gather transactions from immutable files and store them in the database
+#1435](https://github.com/input-output-hk/mithril/issues/1435): we have paired on the issue and we have made good progress. The developments have been published to the branch [ensemble/1435-gather-store-cardano-transactions]()https://github.com/input-output-hk/mithril/tree/ensemble/1435-gather-store-cardano-transactions. We'll keep working on it shortly
+  * [Implement a fake standalone aggregator #1397](https://github.com/input-output-hk/mithril/issues/1397): the PR [fake aggregator #1422](https://github.com/input-output-hk/mithril/pull/1422) has been merged. It closes the issue
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we are still investigating a problem of UTxO retrieval. The PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged as soon as the problem is fixed
+  * [Light Wallet: Implement browser tests with fake aggregator#1407](https://github.com/input-output-hk/mithril/issues/1407): the PR [Implement fake aggregator in wasm tests #1441](https://github.com/input-output-hk/mithril/pull/1441) has is pending final review. It will be merged shortly
+  * [Add warn missing docs in mithril client cli #1439](https://github.com/input-output-hk/mithril/issues/1439): the PR [Warn missing docs directive missing in Mithril Client Cli #1444](https://github.com/input-output-hk/mithril/pull/1444) has been reviewed and merged. It closes the issue
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is being updated to use missing configuration parameters
+  * [Upgrade dependencies #1445](https://github.com/input-output-hk/mithril/pull/1445): the PR has been created and is pending review. It will be merged tomorrow
+  * We have also started preparing the rollout of the pre-release for the new `2403` distribution. It should be ready tomorrow
+
+## 2024-01-17
+
 * Today, we have been working on the following issues:
   * [Transition Era Reader adapter to CardanoChain in devnet #1428](https://github.com/input-output-hk/mithril/issues/1428): the PR [Use CardanoChain era reader in end to end test #1431](https://github.com/input-output-hk/mithril/pull/1431) has been merged 
   * [Light Wallet: Create new signed entity type for CardanoTransactions #1434](https://github.com/input-output-hk/mithril/issues/1434): the PR [Support CardanoTransactions signed entity type #1437](https://github.com/input-output-hk/mithril/pull/1437) has been reviewed and merged
