@@ -58,6 +58,21 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-18
+
+* We have created the new [`2304.1-pre`](https://github.com/input-output-hk/mithril/releases/tag/2403.1-pre) pre-release distribution that has been deployed to the `pre-release-preview` network. We expect to release the distribution early next week :tada: 
+
+* We have also worked on the following topics:
+  * [Light Wallet: Gather transactions from immutable files and store them in the database
+#1435](https://github.com/input-output-hk/mithril/issues/1435): we have kept pairing on the issue and we have made good progress. The developments have been published to the branch [ensemble/1435-gather-store-cardano-transactions]()https://github.com/input-output-hk/mithril/tree/ensemble/1435-gather-store-cardano-transactions. We'll keep working on it shortly
+  * [Light Wallet: Implement browser tests with fake aggregator#1407](https://github.com/input-output-hk/mithril/issues/1407): the PR [Implement fake aggregator in wasm tests #1441](https://github.com/input-output-hk/mithril/pull/1441) has been merged, which closes the issue
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we are still investigating a problem of UTxO retrieval. The PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged as soon as the problem is fixed
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is being updated to use missing configuration parameters
+  * [Upgrade dependencies #1445](https://github.com/input-output-hk/mithril/pull/1445): the PR has been reviewed and merged
+  * [Fix 2803 pre-release distribution #1447](https://github.com/input-output-hk/mithril/pull/1447): the PR has been created, reviewed and merged
+  * [Fix npm authentication to registry in CI #1448](https://github.com/input-output-hk/mithril/pull/1448): the PR has been created, reviewed and merged
+  * [Rotate current documentation #1446](https://github.com/input-output-hk/mithril/pull/1446): the draft PR has been created and will be merged next week
+
 ## 2024-01-17
 
 * We have worked on the following topics:
