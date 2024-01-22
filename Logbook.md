@@ -58,7 +58,19 @@ try to fix all links in the wiki at least
 
 # January 2024
 
-## 2024-01-18
+## 2024-01-22
+
+* Today, we have monitored the [`2304.1-pre`](https://github.com/input-output-hk/mithril/releases/tag/2403.1-pre) pre-release distribution which is working as expected. It will be released tomorrow
+
+* We have also worked on the following issues:
+  * [Light Wallet: Gather transactions from immutable files and store them in the database
+#1435](https://github.com/input-output-hk/mithril/issues/1435): we have kept pairing on the issue and the draft PR [Gather and store Cardano transactions from immutable files #1451](https://github.com/input-output-hk/mithril/pull/1451). It will be merged shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we are still investigating a problem of UTxO retrieval. The PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged as soon as the problem is fixed
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is being updated to use missing configuration parameters
+  * [Rotate current documentation #1446](https://github.com/input-output-hk/mithril/pull/1446): the draft PR has been created and will be merged tomorrow
+  * [Fix mithril-client wasm basic JS code example #1449](https://github.com/input-output-hk/mithril/pull/1449): the PR has been created and reviewed. It will be merged tomorrow
+
+## 2024-01-19
 
 * We have created the new [`2304.1-pre`](https://github.com/input-output-hk/mithril/releases/tag/2403.1-pre) pre-release distribution that has been deployed to the `pre-release-preview` network. We expect to release the distribution early next week :tada: 
 
@@ -73,7 +85,7 @@ try to fix all links in the wiki at least
   * [Fix npm authentication to registry in CI #1448](https://github.com/input-output-hk/mithril/pull/1448): the PR has been created, reviewed and merged
   * [Rotate current documentation #1446](https://github.com/input-output-hk/mithril/pull/1446): the draft PR has been created and will be merged next week
 
-## 2024-01-17
+## 2024-01-18
 
 * We have worked on the following topics:
   * [Light Wallet: Gather transactions from immutable files and store them in the database
