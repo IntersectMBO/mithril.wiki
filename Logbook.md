@@ -60,7 +60,7 @@ try to fix all links in the wiki at least
 
 ## 2024-01-23
 
-* The [`2304.1`](https://github.com/input-output-hk/mithril/releases/tag/2403.1) distribution has been released today :partying_face:, and the new [Mithril client wasm](https://www.npmjs.com/package/@mithril-dev/mithril-client-wasm) npm package has also been officially released
+* The [`2304.1`](https://github.com/input-output-hk/mithril/releases/tag/2403.1) distribution has been released today, and the new [Mithril client wasm](https://www.npmjs.com/package/@mithril-dev/mithril-client-wasm) npm package has also been officially released :partying_face:
 
 * We have also worked on the following issues:
   * [Light Wallet: Gather transactions from immutable files and store them in the database
