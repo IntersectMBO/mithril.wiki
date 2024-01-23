@@ -58,6 +58,21 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-23
+
+* The [`2304.1`](https://github.com/input-output-hk/mithril/releases/tag/2403.1) distribution has been released today :partying_face:, and the new [Mithril client wasm](https://www.npmjs.com/package/@mithril-dev/mithril-client-wasm) npm package has also been officially released
+
+* We have also worked on the following issues:
+  * [Light Wallet: Gather transactions from immutable files and store them in the database
+#1435](https://github.com/input-output-hk/mithril/issues/1435): we have kept pairing on the issue and the PR [Gather and store Cardano transactions from immutable files #1451](https://github.com/input-output-hk/mithril/pull/1451) is now pending reviews. It will be merged tomorrow
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): we are still investigating a problem of UTxO retrieval. The PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged as soon as the problem is fixed
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is being updated to use missing configuration parameters
+  * [Rotate current documentation #1446](https://github.com/input-output-hk/mithril/pull/1446): the PR has been merged
+  * [Fix mithril-client wasm basic JS code example #1449](https://github.com/input-output-hk/mithril/pull/1449): the PR has been merged
+  * [Specify explicitly permissions for prerelease creation #1452](https://github.com/input-output-hk/mithril/pull/1452): the PR has been created, reviewed and merged
+  * [Increment mithril-client-wasm version for npm publish #1453](https://github.com/input-output-hk/mithril/pull/1453): the PR has been created, reviewed and merged
+  * [Add dev blog post to announce Mithril client npm package #1454](https://github.com/input-output-hk/mithril/pull/1454): the PR has been created, reviewed and merged
+
 ## 2024-01-22
 
 * Today, we have monitored the [`2304.1-pre`](https://github.com/input-output-hk/mithril/releases/tag/2403.1-pre) pre-release distribution which is working as expected. It will be released tomorrow
