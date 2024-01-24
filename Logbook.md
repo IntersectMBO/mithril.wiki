@@ -58,6 +58,18 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-24
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Gather transactions from immutable files and store them in the database
+#1435](https://github.com/input-output-hk/mithril/issues/1435): the PR [Gather and store Cardano transactions from immutable files #1451](https://github.com/input-output-hk/mithril/pull/1451) has been merged. It closes the issue
+  * [Light Wallet: Compute message to sign for CardanoTransactions #1436](https://github.com/input-output-hk/mithril/issues/1436): we have paired on this issue, and the draft PR [Compute message to sign for Cardano transactions #1455](https://github.com/input-output-hk/mithril/pull/1455) has been created. It will be merged shortly
+  * [Enhance end to end test for Cardano hard forks #1459](https://github.com/input-output-hk/mithril/pull/1459): the drat PR has been created and will be merged shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the problem of UTxO retrieval is apparently due to the version of the Cardano node: pallas is not fully compatible with `8.7.3`. The PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) is being updated to handle forward compatibility. It will be merged as soon as the problem is fixed
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is being updated to use missing configuration parameters
+  * [improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the draft PR has been created and is pending review
+  
+
 ## 2024-01-23
 
 * The [`2304.1`](https://github.com/input-output-hk/mithril/releases/tag/2403.1) distribution has been released today, and the new [Mithril client wasm](https://www.npmjs.com/package/@mithril-dev/mithril-client-wasm) npm package has also been officially released :partying_face:
