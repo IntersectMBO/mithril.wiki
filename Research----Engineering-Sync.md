@@ -1,3 +1,24 @@
+## 2024/01/10
+**ALBA Discussion**
+* The lottery winning scheme is very similar to the current version:
+    * If we assume that everybody only has one unit of stake then every signer can have just one set element which is their signature. 
+    * Once we add stake to the mix, we will let each signer essentially roll a die for every unit of stake they have. 
+    * The number of wins can be from zero up to the number of stake.
+* We are flexible about the aggregator scheme. We may either choose 
+    * The way that every signer may broadcast their signatures to every node, then everyone becomes an aggregator.
+    * Or, we can follow what we are doing now: a designated aggregator.
+* The estimate for the communication cost: For instance, the cost is multiplied by one if there is only one recipient or it's multiplied by `n` if there are `n` recipients.
+* The aggregator is hoping to get at least $n_p$ set elements delivered to them. After running tests, they expect to create a proof that is around `u` elements long. It's quite possible that the aggregator will throw some elements away which we are hoping we can throw away more elements to make the proof smaller. 
+* It's always possible that there will be more than one certificate, and you can choose amongst them freely.
+* The set element would be the signature and an index pointing to the signer who produced that signature, or just a hash.
+* The only check that needs to be done is to actually verify the signature against some index.
+* We set $\mu$ (expected number of participants) to be higher or low depending on how much communication we can tolerate. If we try and reduce $\mu$, the other parameters become slightly worse. 
+* We do not need the $\phi$ function. 
+* The stake or the weight of some party is going to be some integer value. 
+* We would prefer not to run a linear number of checks for every unit of stake that somebody has.
+* Instead, with a random number put in a binomial distribution, that gives the probability of number of wins for the coins that signer has.
+* As a conclusion, the only part that we need to change is the eligibility check mechanism of the current Mithril implementation.
+
 ## 2023/12/13
 - We plan to evaluate the Mithril 2 prototype code and determine the effort needed for implementation.
 - The feedback for the Mithril 2 paper is encouraging; at least, the internal reviews are quite positive. Final results will be known after the new year.
