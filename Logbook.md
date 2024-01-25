@@ -58,6 +58,18 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-25
+
+* Today, we have worked on the following issues:
+  * [Light Wallet: Compute message to sign for CardanoTransactions #1436](https://github.com/input-output-hk/mithril/issues/1436): we have kept paired on this issue, and the PR [Compute message to sign for Cardano transactions #1455](https://github.com/input-output-hk/mithril/pull/1455) has been reviewed and merged. It closes the issue
+  * [Enhance end to end test for Cardano hard forks #1459](https://github.com/input-output-hk/mithril/pull/1459): the PR [Enhance end to end test for Cardano hard forks #1459](https://github.com/input-output-hk/mithril/pull/1459) has been created and is pending review
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the problem of UTxO retrieval is apparently due to the version of the Cardano node: pallas is not fully compatible with `8.7.3`. The PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) is being updated to handle forward compatibility. It will be merged as soon as the problem is fixed
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is being updated to use missing configuration parameters
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR is being updated to improve missing tests
+  * [Fix missing test data in nix flake build #1461](https://github.com/input-output-hk/mithril/pull/1461): the PR has been created and is pending review. It will be merged shortly
+
+* We have also prepared the sprint planning for the next iteration
+
 ## 2024-01-24
 
 * Today, we have worked on the following issues:
@@ -68,7 +80,6 @@ try to fix all links in the wiki at least
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the problem of UTxO retrieval is apparently due to the version of the Cardano node: pallas is not fully compatible with `8.7.3`. The PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) is being updated to handle forward compatibility. It will be merged as soon as the problem is fixed
   * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is being updated to use missing configuration parameters
   * [improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the draft PR has been created and is pending review
-  
 
 ## 2024-01-23
 
