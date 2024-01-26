@@ -58,6 +58,19 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-26
+
+* We have worked on the following topics:
+  * [Enhance end to end test for Cardano hard forks #1464](https://github.com/input-output-hk/mithril/issues/1464): the PR [Enhance end to end test for Cardano hard forks #1459](https://github.com/input-output-hk/mithril/pull/1459) has been merged. This closes the issue
+  * [Enhance ImmutableFile list computation resilience #1450](https://github.com/input-output-hk/mithril/issues/1450): the PR [Fix building mithril-common with some features and targets combinatory #1463](https://github.com/input-output-hk/mithril/pull/1463) has been created, reviewed and merged. A new PR is in progress
+  * [Add WASM client step in Mithril Client multi-platform test #1408](https://github.com/input-output-hk/mithril/issues/1408): the draft PR has been created [Add mithril-client-wasm tests in multi platform test #1462](https://github.com/input-output-hk/mithril/pull/1462) will be ready for review shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) has been updated to handle forward compatibility, but there are still some backward compatibility problems that are being investigated. It will be merged as soon as the problem is fixed
+  * [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424): the PR is being updated to use missing configuration parameters
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR is being updated to improve missing tests
+  * [Fix missing test data in nix flake build #1461](https://github.com/input-output-hk/mithril/pull/1461): the PR has been reviewed and merged
+
+* We have also rotated the KES keys of all the SPOs running in the `testing-preview` and `pre-release-preview` networks
+
 ## 2024-01-25
 
 * Today, we have worked on the following issues:
