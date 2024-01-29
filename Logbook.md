@@ -58,6 +58,20 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-29
+
+* Today, we have worked on the following issues:
+  * [Enhance ImmutableFile list computation resilience #1450](https://github.com/input-output-hk/mithril/issues/1450): the PR [List immutables resilience #1465](https://github.com/input-output-hk/mithril/pull/1465) has been created, and is being reviewed. It will be mergeds hortly
+  * [Add WASM client step in Mithril Client multi-platform test #1408](https://github.com/input-output-hk/mithril/issues/1408): the draft PR has been created [Add mithril-client-wasm tests in multi platform test #1462](https://github.com/input-output-hk/mithril/pull/1462) will be ready for review shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) has been updated and it fixes the problem of compatibility :tada:. As soon as a new crate version of pallas is released, we will merge the PR
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) is being updated to use missing configuration parameters
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR is being updated to improve missing tests
+  * [Light Wallet: Implement proof generation route in the aggregator #1467](https://github.com/input-output-hk/mithril/issues/1467): the issue was created and we have paired on it. The development have been pushed to the branch [ensemble/1467-transactions-proof-route-aggregator](https://github.com/input-output-hk/mithril/tree/ensemble/1467-transactions-proof-route-aggregator). We will keep pairing on it shortly
+  * [Light Wallet: Implement transactions verification in client library #1468](https://github.com/input-output-hk/mithril/issues/1468): the issue has been created and groomed
+  * [Light Wallet: Implement commands in the client binary #1469](https://github.com/input-output-hk/mithril/issues/1469): the issue has been created and groomed
+  * [Light Wallet: Implement transactions verification in the WASM client #1470](https://github.com/input-output-hk/mithril/issues/1470): the issue has been created and groomed
+  * [Some timing tests fail on ARM #1466](https://github.com/input-output-hk/mithril/issues/1466): the issue has been created by a user from the community. We have started investigating it
+
 ## 2024-01-26
 
 * We have worked on the following topics:
