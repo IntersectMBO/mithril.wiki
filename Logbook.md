@@ -58,10 +58,20 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-30
+
+* Today, we have been working on these topics:
+  * [Light Wallet: Implement proof generation route in the aggregator #1467](https://github.com/input-output-hk/mithril/issues/1467): we have kept pairing on it. The PR [Implement CardanoTransactions proof generation route in aggregator #1473](https://github.com/input-output-hk/mithril/pull/1473) as been created and is pending review. It will be merged shortly
+  * [Enhance ImmutableFile list computation resilience #1450](https://github.com/input-output-hk/mithril/issues/1450): the PR [List immutables resilience #1465](https://github.com/input-output-hk/mithril/pull/1465) has been reviewed and merged. This closes the issue
+  * [Add WASM client step in Mithril Client multi-platform test #1408](https://github.com/input-output-hk/mithril/issues/1408): the PR [Add mithril-client-wasm tests in multi platform test #1462](https://github.com/input-output-hk/mithril/pull/1462) has been reviewed and will be merged shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged when the new crate version of pallas is released
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) is being updated to use missing configuration parameters
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR is being updated to improve missing tests
+
 ## 2024-01-29
 
 * Today, we have worked on the following issues:
-  * [Enhance ImmutableFile list computation resilience #1450](https://github.com/input-output-hk/mithril/issues/1450): the PR [List immutables resilience #1465](https://github.com/input-output-hk/mithril/pull/1465) has been created, and is being reviewed. It will be mergeds hortly
+  * [Enhance ImmutableFile list computation resilience #1450](https://github.com/input-output-hk/mithril/issues/1450): the PR [List immutables resilience #1465](https://github.com/input-output-hk/mithril/pull/1465) has been created, and is being reviewed. It will be merged shortly
   * [Add WASM client step in Mithril Client multi-platform test #1408](https://github.com/input-output-hk/mithril/issues/1408): the draft PR has been created [Add mithril-client-wasm tests in multi platform test #1462](https://github.com/input-output-hk/mithril/pull/1462) will be ready for review shortly
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) has been updated and it fixes the problem of compatibility :tada:. As soon as a new crate version of pallas is released, we will merge the PR
   * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) is being updated to use missing configuration parameters
