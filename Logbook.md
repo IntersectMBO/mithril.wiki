@@ -58,10 +58,27 @@ try to fix all links in the wiki at least
 
 # January 2024
 
+## 2024-01-31
+
+* We have worked on the following issues:
+  * [Light Wallet: Implement proof generation route in the aggregator #1467](https://github.com/input-output-hk/mithril/issues/1467):the PR [Implement CardanoTransactions proof generation route in aggregator #1473](https://github.com/input-output-hk/mithril/pull/1473) has been merged. This closes the issue
+  * [Light Wallet: Implement artifact routes in the aggregator #1478](https://github.com/input-output-hk/mithril/issues/1478): the issue has been created and the PR [Implement CardanoTransactions artifact routes in aggregator #1479](https://github.com/input-output-hk/mithril/pull/1479) has been created and is pending review. It will be merged shortly
+  * [Add WASM client step in Mithril Client multi-platform test #1408](https://github.com/input-output-hk/mithril/issues/1408): the PR [Add mithril-client-wasm tests in multi platform test #1462](https://github.com/input-output-hk/mithril/pull/1462) has been merged which closes the issue
+  * [Upgrade http dependency #1474](https://github.com/input-output-hk/mithril/issues/1474): the issue has been created and the PR [Update dependencies #1476](https://github.com/input-output-hk/mithril/pull/1476) has been created, reviewed and merged. We'll keep working on this issue shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged when the new crate version of pallas is released
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) is being updated to use missing configuration parameters
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR is being updated to improve missing tests
+  * [Fails to download a snapshot on preview #1475](https://github.com/input-output-hk/mithril/issues/1475): the issue has been created, troubleshooted and closed
+  * [Enhance WASM client #1480](https://github.com/input-output-hk/mithril/issues/1480): the issue has been created
+  * [Epic: Conway support for Mithril nodes #1482](https://github.com/input-output-hk/mithril/issues/1482): the epic has been created
+  * [Epic: Light Wallet implementation MVP #1457](https://github.com/input-output-hk/mithril/issues/1457): the epic has been created
+  * [Epic: P2P Signer Registration PoC #1456](https://github.com/input-output-hk/mithril/issues/1456): the epic has been created
+  * [Epic: Expose Prometheus metrics for Mithril nodes #1481](https://github.com/input-output-hk/mithril/issues/1481): the epic has been created
+
 ## 2024-01-30
 
 * Today, we have been working on these topics:
-  * [Light Wallet: Implement proof generation route in the aggregator #1467](https://github.com/input-output-hk/mithril/issues/1467): we have kept pairing on it. The PR [Implement CardanoTransactions proof generation route in aggregator #1473](https://github.com/input-output-hk/mithril/pull/1473) as been created and is pending review. It will be merged shortly
+  * [Light Wallet: Implement proof generation route in the aggregator #1467](https://github.com/input-output-hk/mithril/issues/1467): we have kept pairing on it. The PR [Implement CardanoTransactions proof generation route in aggregator #1473](https://github.com/input-output-hk/mithril/pull/1473) has been created and is pending review. It will be merged shortly
   * [Enhance ImmutableFile list computation resilience #1450](https://github.com/input-output-hk/mithril/issues/1450): the PR [List immutables resilience #1465](https://github.com/input-output-hk/mithril/pull/1465) has been reviewed and merged. This closes the issue
   * [Add WASM client step in Mithril Client multi-platform test #1408](https://github.com/input-output-hk/mithril/issues/1408): the PR [Add mithril-client-wasm tests in multi platform test #1462](https://github.com/input-output-hk/mithril/pull/1462) has been reviewed and will be merged shortly
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged when the new crate version of pallas is released
