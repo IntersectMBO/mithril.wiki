@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [February 2024](#february-2024)
 * [January 2024](#january-2024)
 
 ### [2023-H2](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2)
@@ -55,6 +56,10 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# February 2024
+
+## 2024-02-01
 
 # January 2024
 
