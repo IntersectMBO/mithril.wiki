@@ -61,6 +61,15 @@ try to fix all links in the wiki at least
 
 ## 2024-02-01
 
+* Today, we have worked on these issues:
+  * [Light Wallet: Implement artifact routes in the aggregator #1478](https://github.com/input-output-hk/mithril/issues/1478): the PR [Implement CardanoTransactions artifact routes in aggregator #1479](https://github.com/input-output-hk/mithril/pull/1479) has been reviewed and merged. It closes the issue
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged when the new crate version of pallas is released
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): we have witnessed high rate of failure on the end to end test in the CI lately, and we have started investigating the problem
+  * [Handle cancellation of certificate verification in WASM client #1480](https://github.com/input-output-hk/mithril/issues/1480): the issue has been created, and we have groomed it. A PR is being prepared
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): the issue has been created and needs to be groomed
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) is being updated to add examples in generated descriptions
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR is being reviewed and will be merged shortly
+
 # January 2024
 
 ## 2024-01-31
