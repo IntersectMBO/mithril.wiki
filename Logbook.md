@@ -59,6 +59,16 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-05
+
+* Today, we have worked on the following issues:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): we have kept investigating the flakiness of the CI. It appears that since the new version of the `devnet` has been released, most of the flakiness occurs on the Cardano network which gets stuck after few epochs in flaky way. We have implemented some CPU throttling on the end to end test and we have been able to reproduce the error messages which occur most of the time. We are trying to understand if the source of flakiness could be attributed to the underlying GitHub Actions runners
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged when the new crate version of pallas is released
+  * [Implement transactions verification in client library #1468](https://github.com/input-output-hk/mithril/issues/1468): we have paired on this issue and the developments have been pushed to the branch [ensemble/1468/cardano-tx-in-client-lib](https://github.com/input-output-hk/mithril/compare/main...ensemble/1468/cardano-tx-in-client-lib). A PR will be created shortly
+  * [Handle cancellation of certificate verification in WASM client #1480](https://github.com/input-output-hk/mithril/issues/1480): A PR is being prepared
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) is being updated to add examples in generated descriptions
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR is being reviewed and will be merged shortly
+
 ## 2024-02-01
 
 * Today, we have worked on these issues:
