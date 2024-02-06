@@ -59,6 +59,19 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-06
+
+* We have been working on the following topics:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): We have kept investigating the cause of the flakiness observed with the end to end test Cardano network. We have created a temporary self hosted runner and we are making tests to see if we witness the same failure ratio as with shared runners. We'll keep investigating tomorrow
+  * [Implement transactions verification in client library #1468](https://github.com/input-output-hk/mithril/issues/1468): we have kept pairing on this issue and the developments have been pushed to the branch [ensemble/1468/cardano-tx-in-client-lib](https://github.com/input-output-hk/mithril/compare/main...ensemble/1468/cardano-tx-in-client-lib). A PR will be created and merged shortly
+  * [Create a test network on SanchoNet #1173](https://github.com/input-output-hk/mithril/issues/1173): the PR [Support Sanchonet Cardano network #1384](https://github.com/input-output-hk/mithril/pull/1384) has been updated and the new `testing-sanchonet` has been bootstrapped. We have created a SPO on `sanchonet` network and need to wait for a couple of epochs before the network is able to sign its first certificate
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged when the new crate version of pallas is released
+  * [Handle cancellation of certificate verification in WASM client #1480](https://github.com/input-output-hk/mithril/issues/1480): A PR is under development
+  * [Upgrade http dependency #1474](https://github.com/input-output-hk/mithril/issues/1474): a PR is under development and should be ready soon
+  * [Update Mithril network architecture documentation #1488](https://github.com/input-output-hk/mithril/issues/1488): the issue has been created and we will start to work on it shortly
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) is being updated to add examples in generated descriptions
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR is being reviewed and will be merged shortly
+
 ## 2024-02-05
 
 * Today, we have worked on the following issues:
