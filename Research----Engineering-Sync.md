@@ -1,3 +1,26 @@
+## 2024/01/24
+* The algorithm for the mapping of `(random number, stake) -> (#wins)` is decided, and the notation will be updated for the Telescope scheme.
+* Update on the registration process: 
+    * Without a consensus, it is challenging to guarantee the uniqueness of signatures. 
+    * Individuals may exploit the system to gain an advantage by delaying registration and attempting to register on the spot by signing their own keys. 
+    * To prevent manipulation, we need strict sequencing in evaluating signatures and including a hash of the registration table in the design.
+    * If we use the keys that are registered 2 epocs before, it may fix the problem.
+    * Due to the sequential nature of key sending, there are no collisions in key usage. However, potential issues arising if different key registrations lead to varied eligibility checks. 
+    * In the worst-case scenario, a network split could occur, with one part seeing one thing and the other part seeing something different, making it challenging to sign and create a consensus. 
+    * Even with a few aggregators and numerous signers, the risk exists, especially if one or two aggregators are on the wrong side, potentially preventing the signing for the old epoch. 
+    * On the other hand, we should consider how to prevent a situation where too many individuals, acting as aggregators, present conflicting information, making it difficult to reach a consensus quorum.
+    * Achieving the results may not be possible within the current framework. 
+    * The process might be more of an experiment or artifact, serving as an initial step toward decentralization. 
+    * It might work in a laboratory but may not be effective in the real world. 
+    * We should consider the possibility of defining certain situations where, even without full consensus, agreement on the number of signers and aggregators could be sufficient. 
+    * Having a network-wide mechanism to address discrepancies in each node's registration table would be beneficial. 
+        * The idea of a period where different key registrations are reconciled to resolve discrepancies. 
+        * Alternatively, a more localized approach, running registrations locally and proceeding with signatures promptly.
+    * We can work on a prototype designed for a laboratory setting with potential adversaries. The prototype is functional, especially with a balanced number of signers and aggregators. 
+    * A practical approach to trade-offs in the system's design could be implementing a mini consensus protocol, accepting some small errors in exchange for the benefits of early stopping or fewer rounds.
+    * We could consider the evolution of the key registration process to gradually decentralize it from the centralization we have today. Starting with a few nodes running a simple consensus algorithm and gradually moving to a more sophisticated setup. 
+    * We also need to identify and address potential attack vectors without consensus. 
+
 ## 2024/01/10
 **ALBA Discussion**
 * The lottery winning scheme is very similar to the current version:
