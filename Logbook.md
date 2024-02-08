@@ -59,12 +59,26 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-08
+
+* Today, we have worked on the following topics:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): we are still investigating flakiness that seems to originate form the Cardano devnet
+  * [Implement transactions verification in client library #1468](https://github.com/input-output-hk/mithril/issues/1468): the PR [Add Cardano transactions proofs support to mithril-client #1489](https://github.com/input-output-hk/mithril/pull/1489) been reviewed and merged. This closes the issue
+  * [Create a test network on SanchoNet #1173](https://github.com/input-output-hk/mithril/issues/1173): the PR [Support Sanchonet Cardano network #1384](https://github.com/input-output-hk/mithril/pull/1384) has been reviewed and merged, and the genesis certificate of the network has been bootstrapped. The network should start producing certificates tomorrow. The PR [Add dev blog post announcing testing-sanchonet network #1491](https://github.com/input-output-hk/mithril/pull/1491) has been created and will be merged early next week to announce the availability of the network
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged when the new crate version of pallas is released
+  * [Handle cancellation of certificate verification in WASM client #1480](https://github.com/input-output-hk/mithril/issues/1480): We have paired on this issue and it seems that we can probably delegate the full responsibility of cancellation to the browser itself with the use of an `AbortController`. We will attempt to do this implementation shortly
+  * [Upgrade http dependency #1474](https://github.com/input-output-hk/mithril/issues/1474): the PR [Remove http from dependencies #1490](https://github.com/input-output-hk/mithril/pull/1490) has been created, reviewed and merged, which closed the issue 
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) is being updated to add examples in generated descriptions
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR is validated and will be merged shortly
+
+* We have also worked on the sprint planning for the next iteration
+
 ## 2024-02-07
 
 * Today, we have been working on the following issues and PRs:
   * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): We have kept investigating the cause of the flakiness observed with the end to end test Cardano network. We have reproduced the same flakiness on an ephemeral self hosted GitHub Actions runner. We have also detected that there was probably an error when generating the topology files for the Cardano full nodes. We are working on a fix to verify if this is the root cause of the flakiness
   * [Implement transactions verification in client library #1468](https://github.com/input-output-hk/mithril/issues/1468): the PR [Add Cardano transactions proofs support to mithril-client #1489](https://github.com/input-output-hk/mithril/pull/1489) has been created and is pending review. It will be merged shortly
-  * [Create a test network on SanchoNet #1173](https://github.com/input-output-hk/mithril/issues/1173): the PR [Support Sanchonet Cardano network #1384](https://github.com/input-output-hk/mithril/pull/1384) has been updated and is pending review. It will be merged shortl. The new `testing-sanchonet` has been fully configured to handle on chain era markers. We should be able to genesis the certificate chain tomorrow and see the first certificate produced the day after tomorrow.
+  * [Create a test network on SanchoNet #1173](https://github.com/input-output-hk/mithril/issues/1173): the PR [Support Sanchonet Cardano network #1384](https://github.com/input-output-hk/mithril/pull/1384) has been updated and is pending review. It will be merged shortly. The new `testing-sanchonet` has been fully configured to handle on chain era markers. We should be able to genesis the certificate chain tomorrow and see the first certificate produced the day after tomorrow.
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) will be merged when the new crate version of pallas is released
   * [Handle cancellation of certificate verification in WASM client #1480](https://github.com/input-output-hk/mithril/issues/1480): A PR is under development
   * [Upgrade http dependency #1474](https://github.com/input-output-hk/mithril/issues/1474): a PR is under development 
