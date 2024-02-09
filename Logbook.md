@@ -59,6 +59,12 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-09
+
+* Today, we have worked on the following topics:
+  * [Handle cancellation of certificate verification in WASM client #1480](https://github.com/input-output-hk/mithril/issues/1480): Due to wasm multithreading limitations we failed to fully delegate the cancellation to an `AbortController`. We will need to implementing a cancel mechanism on the `mithril-client` api directly.
+  * [Extract database feature from common crate #1492](https://github.com/input-output-hk/mithril/issues/1492): The PR [Extract persistence related code to a new shared crate #1494](https://github.com/input-output-hk/mithril/pull/1494) has been created and is pending review. It will be merged shortly
+
 ## 2024-02-08
 
 * Today, we have worked on the following topics:
