@@ -59,11 +59,26 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-12
+
+* We have been working on the following issues:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): we are still investigating flakiness that seems to originate form the Cardano devnet
+  * [Create a test network on SanchoNet #1173](https://github.com/input-output-hk/mithril/issues/1173): the network is consistently producing certificates. The PR [Add dev blog post announcing testing-sanchonet network #1491](https://github.com/input-output-hk/mithril/pull/1491) has been merged and the availability of the network has been announced on discord. This closes the issue
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) has been updated with the latest version of pallas crate. It will be merged tomorrow
+  * [Handle cancellation of certificate verification in WASM client #1480](https://github.com/input-output-hk/mithril/issues/1480): the implementation seems a bit more complicated than what we expected. As it is not a priority of the sprint, we have decided to postpone it until later in the sprint 
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) has been updated to add examples in generated descriptions with macros. Also we have noticed that the actual configuration mechanism in the aggregator and signer does not allow to associate parameters to commands. This needs to be updated until we can complete the feature
+  * [Add an example crate for the CardanoTransactions type #1495](https://github.com/input-output-hk/mithril/issues/1495): the issue has been created and groomed
+  * [Add signing capabilities to the root route of the aggregator #1496](https://github.com/input-output-hk/mithril/issues/1496): the issue has been created and groomed
+  * [Implement Cardano Transactions in explorer #1497](https://github.com/input-output-hk/mithril/issues/1497): the issue has been created and groomed
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): the issue has been groomed
+  * [Expose Prometheus metrics for Mithril signer #1096](https://github.com/input-output-hk/mithril/issues/1096): the issue has been groomed
+
 ## 2024-02-09
 
 * Today, we have worked on the following topics:
   * [Handle cancellation of certificate verification in WASM client #1480](https://github.com/input-output-hk/mithril/issues/1480): Due to wasm multithreading limitations we failed to fully delegate the cancellation to an `AbortController`. We will need to implementing a cancel mechanism on the `mithril-client` api directly.
   * [Extract database feature from common crate #1492](https://github.com/input-output-hk/mithril/issues/1492): The PR [Extract persistence related code to a new shared crate #1494](https://github.com/input-output-hk/mithril/pull/1494) has been created and is pending review. It will be merged shortly
+  * [Improve signed entity test #1460](https://github.com/input-output-hk/mithril/pull/1460): the PR has been merged
 
 ## 2024-02-08
 
