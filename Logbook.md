@@ -72,6 +72,7 @@ try to fix all links in the wiki at least
   * [Implement Cardano Transactions in explorer #1497](https://github.com/input-output-hk/mithril/issues/1497): the issue has been created and groomed
   * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): the issue has been groomed
   * [Expose Prometheus metrics for Mithril signer #1096](https://github.com/input-output-hk/mithril/issues/1096): the issue has been groomed
+  * [Release 2407 distribution #1500](https://github.com/input-output-hk/mithril/issues/1500): the issue has been created
 
 ## 2024-02-09
 
