@@ -59,6 +59,18 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-14
+
+* Today, we have worked on the following topics:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): we are still investigating flakiness that seems to originate form the Cardano devnet
+  * [Implement commands in the client binary #1469](https://github.com/input-output-hk/mithril/issues/1469): we have paired on the issue and a new PR will be created shortly
+  * [Update Mithril network architecture documentation #1488](https://github.com/input-output-hk/mithril/issues/1488): the PR [Update Mithril architecture documentation #1499](https://github.com/input-output-hk/mithril/pull/1499) has been merged, which closes the issue
+  * [Re-spin Sanchonet network #1503](https://github.com/input-output-hk/mithril/issues/1503): the issue has been created and the PR [Upgrade Cardano configurations in infra #1505](https://github.com/input-output-hk/mithril/pull/1505) has been created, reviewed and merged. The `testing-sanchonet` is currently being restarted and should be back online tomorrow
+  * [Add signing capabilities to the root route of the aggregator #1496](https://github.com/input-output-hk/mithril/issues/1496): we have paired on the issue, and the PR [Add signing capabilities to aggregator root route #1506](https://github.com/input-output-hk/mithril/pull/1506) has been created, reviewed and merged. This closes the issue
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) has been updated and is pending review
+  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): the issue has been created as we have noticed that on some platform socket file names were too long and made some tests fail
+  * [Fix clippy warning in common when using only fs flag #1504](https://github.com/input-output-hk/mithril/pull/1504): the PR has been created, reviewed and merged. It fixes some warnings when building nodes
+
 ## 2024-02-13
 
 * Today, we have worked on the following topics:
@@ -67,7 +79,7 @@ try to fix all links in the wiki at least
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [get datums using pallas observer #1403](https://github.com/input-output-hk/mithril/pull/1403) has been merged :tada: 
   * [Update Mithril network architecture documentation #1488](https://github.com/input-output-hk/mithril/issues/1488): the PR [Update Mithril architecture documentation #1499](https://github.com/input-output-hk/mithril/pull/1499) has been created and reviewed. It will be merged tomorrow
   * [Extract database feature from common crate #1492](https://github.com/input-output-hk/mithril/issues/1492): the PR [Extract persistence related code to a new shared crate #1494](https://github.com/input-output-hk/mithril/pull/1494) has been reviewed and merged, which closes the issue
-  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) has been and is pending review
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) has been updated and is pending review
   * The Cardano transactions signature has also been activated on the `testing-sanchonet` network  
 
 ## 2024-02-12
