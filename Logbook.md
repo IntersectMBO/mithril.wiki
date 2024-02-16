@@ -59,6 +59,19 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-16
+
+* Today, the team has worked on the following issues:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): we have made good progress and we have fixed all the flakiness on the standard mode. There is still some flakiness occurring on the P2P mode, which we are currently investigating. The draft PR [Fix end to end test flakiness in CI #1486](https://github.com/input-output-hk/mithril/pull/1486) is almost complete, and it should be ready to be reviewed early next week
+  * [Implement commands in the client binary #1469](https://github.com/input-output-hk/mithril/issues/1469): we have paired on the issue and a new PR will be created shortly
+  * [Implement Cardano Transactions verification in the WASM client #1470](https://github.com/input-output-hk/mithril/issues/1470): we have paired on this issue and the developments have been pushed to the [ensemble/1470/implement-cardano-transactions-verification-wasm](https://github.com/input-output-hk/mithril/compare/main...ensemble/1470/implement-cardano-transactions-verification-wasm) branch. A PR will be created shortly
+  * [Re-spin Sanchonet network #1503](https://github.com/input-output-hk/mithril/issues/1503): the `testing-sanchonet` network needed to be re-genesis once again due to some cryptographic material from previous version of Sanchonet still in the key registration. The network should resume producing certificates tomorrow
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) has been updated and is pending final review. It will be merged shortly
+  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): we have started working on the issue, and a PR swill be published shortly
+  * [Add an example crate for the CardanoTransactions type #1495](https://github.com/input-output-hk/mithril/issues/1495): the developments have been pushed to the [damien/1495/add-example-crate-for-cardano-transactions](https://github.com/input-output-hk/mithril/compare/main...damien/1495/add-example-crate-for-cardano-transactions) branch and a PR will be created shortly
+
+* We have also verified that no KES key needed to be rotated in the test SPOs of the Mithril networks 
+
 ## 2024-02-15
 
 * We have worked on the following issues:
@@ -68,7 +81,7 @@ try to fix all links in the wiki at least
   * [Re-spin Sanchonet network #1503](https://github.com/input-output-hk/mithril/issues/1503): the `testing-sanchonet` has been re-spun with n, era markers have been re-written on chain, and a new SPO has been setup. the signer nodes of the SPOs which could not start previously have since then successfully registered their signers, and the network chain has been re-genesis. The network should resume producing certificates tomorrow. The issue is closed
   * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) has been updated and is pending final review. It will be merged shortly
   * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): we have started working on the issue, and a PR swill be published shortly
-  * [Add an example crate for the CardanoTransactions type #1495](https://github.com/input-output-hk/mithril/issues/1495): we have started working on the issue, and a PR swill be published shortly. In the mean time developments have been pushed to the [damien/1495/add-example-crate-for-cardano-transactions](https://github.com/input-output-hk/mithril/compare/main...damien/1495/add-example-crate-for-cardano-transactions) branch
+  * [Add an example crate for the CardanoTransactions type #1495](https://github.com/input-output-hk/mithril/issues/1495): we have started working on the issue, and a PR will be published shortly. In the mean time developments have been pushed to the [damien/1495/add-example-crate-for-cardano-transactions](https://github.com/input-output-hk/mithril/compare/main...damien/1495/add-example-crate-for-cardano-transactions) branch
   * [Support Cardano node 8.8.0-pre in e2e test #1509](https://github.com/input-output-hk/mithril/pull/1509): the draft PR has been created to add testing of the Cardano node `8.8.0-pre` which introduces some breaking changes 
 
 ## 2024-02-14
