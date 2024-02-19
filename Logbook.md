@@ -59,6 +59,17 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-19
+
+* The team worked on the following topics:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): we are investigating still some flakiness occurring on the P2P mode, and we are enhancing the fix for the genesis bootstrap errors. The draft PR [Fix end to end test flakiness in CI #1486](https://github.com/input-output-hk/mithril/pull/1486) will be ready for review shortly
+  * [Implement Cardano Transactions verification in the WASM client #1470](https://github.com/input-output-hk/mithril/issues/1470): we have paired on this issue and a draft PR [Implement Cardano transactions verification in mithril-client-wasm #1512] has been created
+  * [Re-spin Sanchonet network #1503](https://github.com/input-output-hk/mithril/issues/1503): the `testing-sanchonet` network is now working smoothly and is consistently producing new certificates. It is also signing the new `Cardano transactions` entity type 
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) has been reviewed and minor modifications are being done. It will be merged shortly
+  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): we have started working on the issue, and a PR swill be published shortly
+  * [Add an example crate for the CardanoTransactions type #1495](https://github.com/input-output-hk/mithril/issues/1495): the PR [Add example crate for Cardano transactions #1511](https://github.com/input-output-hk/mithril/pull/1511) has been created and reviewed. After some minor modifications, it will be merged
+  * [Adapt Mithril Client multi-platform test for Cardano Transactions #1510](https://github.com/input-output-hk/mithril/issues/1510): the issue has been created
+
 ## 2024-02-16
 
 * Today, the team has worked on the following issues:
