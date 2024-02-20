@@ -59,6 +59,16 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-20
+
+* Today, we have worked on theses issues:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): we have identified and fixed most of the source of flakiness occurring on the P2P mode, and we are enhancing the fix for the genesis bootstrap errors. The draft PR [Fix end to end test flakiness in CI #1486](https://github.com/input-output-hk/mithril/pull/1486) has been updated and will be ready for review shortly
+  * [Implement Cardano Transactions verification in the WASM client #1470](https://github.com/input-output-hk/mithril/issues/1470): the PR [Implement Cardano transactions verification in mithril-client-wasm #1512] has been reviewed and will be merged shortly after few modifications
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) has been validated and is ready to be merged
+  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): we have started working on the issue, and a PR swill be published shortly
+  * [Add an example crate for the CardanoTransactions type #1495](https://github.com/input-output-hk/mithril/issues/1495): the PR [Add example crate for Cardano transactions #1511](https://github.com/input-output-hk/mithril/pull/1511) has been validated and merged. This closes the issue
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [add pallas stake snapshots integration #1513](https://github.com/input-output-hk/mithril/pull/1513) has been created and reviewed. It will be merged shortly
+
 ## 2024-02-19
 
 * The team worked on the following topics:
