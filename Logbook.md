@@ -59,6 +59,17 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-21
+
+* Today, the team worked on theses topics:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): we have identified and fixed new sources of flakiness occurring at when rollbacks occur on the devnet. The draft PR [Fix end to end test flakiness in CI #1486](https://github.com/input-output-hk/mithril/pull/1486) has been updated and is ready to be reviewed
+  * [Implement Cardano Transactions verification in the WASM client #1470](https://github.com/input-output-hk/mithril/issues/1470): the PR [Implement Cardano transactions verification in mithril-client-wasm #1512] has been merged. This closes the issue
+  * [Implement Cardano Transactions commands in the client binary #1469](https://github.com/input-output-hk/mithril/issues/1469): the PR [Enhance client-cli standard output #1516](https://github.com/input-output-hk/mithril/pull/1516) has been created and is being reviewed. It will be merged shortly. The PR [Mithril client CLI: fix remove archive directory #1517](https://github.com/input-output-hk/mithril/pull/1517) has also been created, and is being reviewed
+  * [Generate automatic documentation for CLIs #1471](https://github.com/input-output-hk/mithril/issues/1471): the PR [Generate documentation on module command lines #1424](https://github.com/input-output-hk/mithril/pull/1424) has been merged, which closes the issue
+  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): we have started working on the issue, and a PR swill be published shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [add pallas stake snapshots integration #1513](https://github.com/input-output-hk/mithril/pull/1513) has been reviewed. It will be merged shortly
+  * [Output CLIs logs to stderr #1515](https://github.com/input-output-hk/mithril/issues/1515): the issue has been created
+
 ## 2024-02-20
 
 * Today, we have worked on theses issues:
