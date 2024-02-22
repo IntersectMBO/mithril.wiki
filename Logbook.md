@@ -59,6 +59,16 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-22
+
+* We have worked on the following issues:
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): the PR [Fix end to end test flakiness in CI #1486](https://github.com/input-output-hk/mithril/pull/1486) has been reviewed and updated and will be merged tomorrow
+  * [Implement Cardano Transactions commands in the client binary #1469](https://github.com/input-output-hk/mithril/issues/1469): the PR [Enhance client-cli standard output #1516](https://github.com/input-output-hk/mithril/pull/1516) has been merged. The PR [Mithril client CLI: fix remove archive directory #1517](https://github.com/input-output-hk/mithril/pull/1517) has also been merged. This closes the issue
+  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): we have started working on the issue, and a PR swill be published shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [add pallas stake snapshots integration #1513](https://github.com/input-output-hk/mithril/pull/1513) has been reviewed. We have encountered difficulties to make it compile on MacOS after some dependencies were updated. We are investigating the problem, and the PR will be merged as soon as the build is working
+
+* We have also prepared the sprint planning for the next iteration
+
 ## 2024-02-21
 
 * Today, the team worked on theses topics:
