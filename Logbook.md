@@ -59,15 +59,27 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-26
+
+* Today, the team worked on the following issues:
+  * [Release 2408 distribution #1500](https://github.com/input-output-hk/mithril/issues/1500): we have released the new [`2408.0`](https://github.com/input-output-hk/mithril/releases/tag/2408.0) distribution which has been deployed on the `release-mainnet` and `release-preprod` networks. This closes the issue
+  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): the PR [Unified temp dir builder #1529](https://github.com/input-output-hk/mithril/pull/1529) has been reviewed and it will be merged shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the draft PR [feat: implement and calculate the current key period using pallas #1522](https://github.com/input-output-hk/mithril/pull/1522) has been created and will be ready for review shortly
+  * [Make HTTP server tests more robust #1524](https://github.com/input-output-hk/mithril/issues/1524): we have paired on this issue and a new PR will be created shortly
+  * [npm publish fails on latest when next exists #1531](https://github.com/input-output-hk/mithril/issues/1531): the bug issue has been created as we have been compelled to publish  maunally the npm package for the WASM client of the `2408.0` distribution
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the issue has been created
+  * [Add a runbook for running Client multi-platform tests #1530](https://github.com/input-output-hk/mithril/issues/1530): the issue has been created
+  * We have also been working on the demos for the Cardano Scaling - Monthly Review meeting
+
 ## 2024-02-23
 
 * Today, we have worked on the following issues:
-  * [Release 2408 distribution #1500](https://github.com/input-output-hk/mithril/issues/1500): we have created the new [`2408.o-pre`](https://github.com/input-output-hk/mithril/releases/tag/2408.0-pre) pre-release which has been deployed on the `pre-release-preview` network. We will resume the release process early next week
-  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): the PR [Fix end to end test flakiness in CI #1486](https://github.com/input-output-hk/mithril/pull/1486) has been reviewed and merged :tada: . This closes the issue 
+  * [Release 2408 distribution #1500](https://github.com/input-output-hk/mithril/issues/1500): we have created the new [`2408.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2408.0-pre) pre-release which has been deployed on the `pre-release-preview` network. We will resume the release process early next week
+  * [Some end to end tests are flaky in the CI #1147](https://github.com/input-output-hk/mithril/issues/1147): the PR [Fix end to end test flakiness in CI #1486](https://github.com/input-output-hk/mithril/pull/1486) has been reviewed and merged :tada:. This closes the issue 
   * [Adapt Mithril Client multi-platform test for Cardano Transactions #1510](https://github.com/input-output-hk/mithril/issues/1510): the PR [Adapt multi platform test for Cardano transactions #1518](https://github.com/input-output-hk/mithril/pull/1518) has been reviewed and merged. The issue is closed
   * [Update workflow github actions to node-20 #1520](https://github.com/input-output-hk/mithril/issues/1520): the PR [CI: Upgrade actions #1521](https://github.com/input-output-hk/mithril/pull/1521) has been reviewed and merged. It closes the issue
-  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): we have paired on the issue and the PR[Unified temp dir builder #1529](https://github.com/input-output-hk/mithril/pull/1529) has been created and is pending review. It will be merged shortly
-  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [add pallas stake snapshots integration #1513](https://github.com/input-output-hk/mithril/pull/1513) has been merged. A new draft PR [feat: implement and calculate the current key period using pallas #1522](https://github.com/input-output-hk/mithril/pull/1522) has been created and will bre ready for review shortly
+  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): we have paired on the issue and the PR [Unified temp dir builder #1529](https://github.com/input-output-hk/mithril/pull/1529) has been created and is pending review. It will be merged shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [add pallas stake snapshots integration #1513](https://github.com/input-output-hk/mithril/pull/1513) has been merged. A new draft PR [feat: implement and calculate the current key period using pallas #1522](https://github.com/input-output-hk/mithril/pull/1522) has been created and will be ready for review shortly
   * [Document Mithril signer footprint #1519](https://github.com/input-output-hk/mithril/issues/1519): the issue has been created
   * [Store aggregator snapshot archives on IPFS #1523](https://github.com/input-output-hk/mithril/issues/1523): the issue has been created
   * [Make HTTP server tests more robust #1524](https://github.com/input-output-hk/mithril/issues/1524): the issue has been created
