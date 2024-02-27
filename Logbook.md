@@ -59,6 +59,19 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-27
+
+* Today, we have worked on these topics:
+  * [Unify test folder generation #1508](https://github.com/input-output-hk/mithril/issues/1508): the PR [Unified temp dir builder #1529](https://github.com/input-output-hk/mithril/pull/1529) has been merge, which closes the issue
+  * [Make HTTP server tests more robust #1524](https://github.com/input-output-hk/mithril/issues/1524): we have paired on this issue and a new PR will be created shortly
+  * [Add a runbook for running Client multi-platform tests #1530](https://github.com/input-output-hk/mithril/issues/1530): the PR [Add runbook for 'Mithril client multi-platform test' #1534](https://github.com/input-output-hk/mithril/pull/1534) has been created, reviewed and merged. The issue is closed
+  * [Document Mithril signer footprint #1519](https://github.com/input-output-hk/mithril/issues/1519): the PR [Document Mithril signer footprint in SPO Setup guide #1538](https://github.com/input-output-hk/mithril/pull/1538) has been created and is pending review. It will be merged shortly
+  * [Reorganize crates in the repository #1528](https://github.com/input-output-hk/mithril/issues/1528): the PR [Reorganize crates #1540](https://github.com/input-output-hk/mithril/pull/1540) has been created and is pending review. It will be merged shortly
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the draft PR [feat: implement and calculate the current key period using pallas #1522](https://github.com/input-output-hk/mithril/pull/1522) is still under development
+  * [Cardano transactions are not all signed in testing-sanchonet #1537](https://github.com/input-output-hk/mithril/issues/1537): the bug issue has been created, and is being investigated
+  * [Stabilize namings in Cardano Transactions API #1535](https://github.com/input-output-hk/mithril/issues/1535): the issue has been created and groomed
+  * [Provide block number with certified Cardano transactions #1536](https://github.com/input-output-hk/mithril/issues/1536): the issue has been created and groomed
+
 ## 2024-02-26
 
 * Today, the team worked on the following issues:
