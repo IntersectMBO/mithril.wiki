@@ -59,6 +59,27 @@ try to fix all links in the wiki at least
 
 # February 2024
 
+## 2024-02-28
+
+* Today, the team has worked on the following issues:
+  * [Document Mithril signer footprint #1519](https://github.com/input-output-hk/mithril/issues/1519): the PR [Document Mithril signer footprint in SPO Setup guide #1538](https://github.com/input-output-hk/mithril/pull/1538) has been merged, which closes the issue
+  * [Reorganize crates in the repository #1528](https://github.com/input-output-hk/mithril/issues/1528): the PR [Reorganize crates #1540](https://github.com/input-output-hk/mithril/pull/1540) has been merged. The issue is closed
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the draft PR [feat: implement and calculate the current key period using pallas #1541](https://github.com/input-output-hk/mithril/pull/15412) is now pending for review and will be merged shortly
+  * [Make HTTP server tests more robust #1524](https://github.com/input-output-hk/mithril/issues/1524): we have kept pairing on this issue and a new PR will be created shortly
+  * [Cardano transactions are not all signed in testing-sanchonet #1537](https://github.com/input-output-hk/mithril/issues/1537): we are waiting for a bug fix in pallas crate
+  * [Stabilize namings in Cardano Transactions API #1535](https://github.com/input-output-hk/mithril/issues/1535): the PR [Stabilize namings cardano transactions #1542](https://github.com/input-output-hk/mithril/pull/1542) has been created and is pending review. It will be merged shortly
+  * [Expose Prometheus metrics for Mithril signer #1096](https://github.com/input-output-hk/mithril/issues/1096): we have started working on the issue and a PR will be created shortly
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the issue has been groomed
+  * [Output CLIs logs to stderr #1515](https://github.com/input-output-hk/mithril/issues/1515): the issue has been groomed
+
+* We have also defined the new signature mechanism for the Cardano transactions to support its availability on the `mainnet` in epic [Light Wallet implementation MVP #1457](https://github.com/input-output-hk/mithril/issues/1457). Here is a summary of the design:
+  * Signature diagram for aggregator
+[![Image](https://github.com/input-output-hk/mithril/assets/5566665/7a066ed6-356d-4e29-a6dd-b3d451462b79)](https://github.com/input-output-hk/mithril/assets/5566665/7a066ed6-356d-4e29-a6dd-b3d451462b79)
+  * Signature diagram for signer
+[![Image](https://github.com/input-output-hk/mithril/assets/5566665/7e95ca74-5562-4498-be61-e5dcbdf900f8)](https://github.com/input-output-hk/mithril/assets/5566665/7e95ca74-5562-4498-be61-e5dcbdf900f8)
+  * Proof diagram for aggregator
+[![Image](https://github.com/input-output-hk/mithril/assets/5566665/c92e373f-cfa6-4567-abef-b5e175bef19d)](https://github.com/input-output-hk/mithril/assets/5566665/c92e373f-cfa6-4567-abef-b5e175bef19d)
+
 ## 2024-02-27
 
 * Today, we have worked on these topics:
