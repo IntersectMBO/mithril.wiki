@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [March 2024](#march-2024)
 * [February 2024](#february-2024)
 * [January 2024](#january-2024)
 
@@ -57,7 +58,21 @@ try to fix all links in the wiki at least
 
 ## 
 
+# March 2024
+
+## 2024-03-01
+
 # February 2024
+
+## 2024-02-29
+
+* We have worked on the following topics:
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [feat: implement and calculate the current key period using pallas #1541](https://github.com/input-output-hk/mithril/pull/15412) is being reviewed and some updates are being made. It will be merged shortly
+  * [Make HTTP server tests more robust #1524](https://github.com/input-output-hk/mithril/issues/1524): we have kept pairing on this issue and a the draft PR [Improve aggregator HTTP server tests #1543](https://github.com/input-output-hk/mithril/pull/1543) has been created. It will be reayd to be reviewed shortly
+  * [Cardano transactions are not all signed in testing-sanchonet #1537](https://github.com/input-output-hk/mithril/issues/1537): we are waiting for a bug fix in pallas crate
+  * [Stabilize namings in Cardano Transactions API #1535](https://github.com/input-output-hk/mithril/issues/1535): the PR [Stabilize namings cardano transactions #1542](https://github.com/input-output-hk/mithril/pull/1542) has been validated and merged. It closes the issue
+  * [Expose Prometheus metrics for Mithril signer #1096](https://github.com/input-output-hk/mithril/issues/1096): we have pushed the developments to the branch [jpraynaud/1096-signer-prometheus-endpoint](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/1096-signer-prometheus-endpoint) and a PR will be created shortly
+  * [Implement Cardano Transactions in explorer #1497](https://github.com/input-output-hk/mithril/issues/1497): we have started working on this issue and a PR will be created shortly
 
 ## 2024-02-28
 
