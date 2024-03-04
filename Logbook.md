@@ -60,11 +60,21 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-05
+
+* We have worked on the following topics:
+  * [Expose Prometheus metrics for Mithril signer #1096](https://github.com/input-output-hk/mithril/issues/1096): the draft PR [Activate metrics endpoint on signer #1544](https://github.com/input-output-hk/mithril/pull/1544) has been reviewed and validated, and will be merged shortly
+  * [Implement Cardano Transactions in explorer #1497](https://github.com/input-output-hk/mithril/issues/1497): the developments have been pushed to the [djo/1497/ctx-in-explorer](https://github.com/input-output-hk/mithril/compare/main...djo/1497/ctx-in-explorer) branch and a PR will be created shortly
+  * [npm publish fails on latest when next exists #1531](https://github.com/input-output-hk/mithril/issues/1531): the PR [Add new npm package step dedicated to release process (latest tag) #1545](https://github.com/input-output-hk/mithril/pull/1545) has been created and is under review. It will be merged shortly
+  * [Make HTTP server tests more robust #1524](https://github.com/input-output-hk/mithril/issues/1524): we have kept pairing on this issue and a the draft PR [Improve aggregator HTTP server tests #1543](https://github.com/input-output-hk/mithril/pull/1543) has been created. It will be ready to be reviewed shortly
+  * [Cardano transactions are not all signed in testing-sanchonet #1537](https://github.com/input-output-hk/mithril/issues/1537): we are waiting for a bug fix in pallas crate
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [feat: implement and calculate the current key period using pallas #1541](https://github.com/input-output-hk/mithril/pull/15412) has been merged, which closes the issue
+
 ## 2024-03-01
 
 * Today, the team has worked on the issues:
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [feat: implement and calculate the current key period using pallas #1541](https://github.com/input-output-hk/mithril/pull/15412) is now validated and is pending final release version of `pallas` crate before it can be merged
-  * [Make HTTP server tests more robust #1524](https://github.com/input-output-hk/mithril/issues/1524): we have kept pairing on this issue and a the draft PR [Improve aggregator HTTP server tests #1543](https://github.com/input-output-hk/mithril/pull/1543) has been created. It will be reayd to be reviewed shortly
+  * [Make HTTP server tests more robust #1524](https://github.com/input-output-hk/mithril/issues/1524): we have kept pairing on this issue and a the draft PR [Improve aggregator HTTP server tests #1543](https://github.com/input-output-hk/mithril/pull/1543) has been created. It will be ready to be reviewed shortly
   * [Cardano transactions are not all signed in testing-sanchonet #1537](https://github.com/input-output-hk/mithril/issues/1537): we are waiting for a bug fix in pallas crate
   * [Expose Prometheus metrics for Mithril signer #1096](https://github.com/input-output-hk/mithril/issues/1096): the draft PR [Activate metrics endpoint on signer #1544](https://github.com/input-output-hk/mithril/pull/1544) has been created, and will be ready for review shortly
   * [Implement Cardano Transactions in explorer #1497](https://github.com/input-output-hk/mithril/issues/1497): the developments have been pushed to the [djo/1497/ctx-in-explorer](https://github.com/input-output-hk/mithril/compare/main...djo/1497/ctx-in-explorer) branch and a PR will be created shortly
