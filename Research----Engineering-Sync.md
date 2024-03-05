@@ -1,3 +1,31 @@
+## 2024/02/21
+* ALBA is accepted for Eurocrypt. The submitted paper proposes an updated version for proof generation. 
+* The existing version of ALBA:
+    * a set of half-completed proofs that were a few elements long. 
+    * extend the proofs: join every one of these half-completed proofs with every signature on the list. 
+    * For every such pair: perform a check to see if the hash was good or not.
+* The existing version works well but we have a "quadratic term" in the prover cost.
+* The alternative: do one round of hashing for every signature and then do one round of hashing for every partial proof.
+    * Partial proofs of length one,
+    * Pass each partial proof to a hash function to check which of the hashes agreed,
+    * Consider each of the signatures to be some sort of bucket that accepts some range of hash values.
+    * If a partial proof lands in a bucket that has signatures, it is extended into a partial proof that is one signature longer.
+    * If that bucket had, `x` signatures inside, that one partial signature turns into `x`. 
+    * If that partial signature falls into an empty bucket, then it dies.
+    * Limit the range of the hashes to be small enough so that matches exist.
+* **Pro**: In every round, if we have `X` partial signatures, we only do `X` hashes, previously, we would do `X` times the number of initial signature hashes.
+* **Con**: If, at the beginning of the protocol, the arrangement of buckets is a bit weird, we can end up in an unstable situation where all our partial signatures die.
+    * **trade-off 1:** *(Submitted version)*, if we start with a lot of signatures, we can make that bound work nicely. If not, we will just fall back.
+    * **trade-off 2:** *(Upcoming strategy)*, use the pre-hashing code for everything,
+        * Start with a small number of initial signatures: a small number of retries. On average, it will run with a probability of success of about 1/2
+        * Start with a large number of initial signatures: notion of an allowed number of retries and a retry counter. The retries are performed locally by the prover only, by incrementing something in the hash. Signers do not need to generate new signatures for slightly modified texts. 
+
+* Pyrros will share the updated version of the paper and a prototype code when they are ready.
+* Studies on the conversion of the telescope scheme into a SNARK proof still continue, however, they will be affected by the update of the scheme.
+* SNARK studies can be useful for Hydra as well.
+* Reza is working on a public statement to explain Mithril security, covering both theoretical and practical boundaries.
+* Gamze and Reza are going to work on that together. 
+
 ## 2024/01/24
 * The algorithm for the mapping of `(random number, stake) -> (#wins)` is decided, and the notation will be updated for the Telescope scheme.
 * Update on the registration process: 
