@@ -60,6 +60,21 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-06
+
+* Today, the team worked on the following issues:
+  * [Expose Prometheus metrics for Mithril signer #1096](https://github.com/input-output-hk/mithril/issues/1096): the PR [Activate metrics endpoint on signer #1544](https://github.com/input-output-hk/mithril/pull/1544) has been merged and a first version of a Grafana dashboard has been created. This closes the issue
+![Screenshot from 2024-03-05 16-59-38](https://github.com/input-output-hk/mithril/assets/5566665/6745845d-cda3-4312-a5b2-014aaf5c5d17)
+  * [Implement Cardano Transactions in explorer #1497](https://github.com/input-output-hk/mithril/issues/1497): the developments have been pushed to the [djo/1497/ctx-in-explorer](https://github.com/input-output-hk/mithril/compare/main...djo/1497/ctx-in-explorer) branch and a PR will be created shortly
+  * [npm publish fails on latest when next exists #1531](https://github.com/input-output-hk/mithril/issues/1531): the PR [Add new npm package step dedicated to release process (latest tag) #1545](https://github.com/input-output-hk/mithril/pull/1545) has been updated following the review and is pending review. We should merge it tomorrow
+  * [Make HTTP server tests more robust #1524](https://github.com/input-output-hk/mithril/issues/1524): thet PR [Improve aggregator HTTP server tests #1543](https://github.com/input-output-hk/mithril/pull/1543) has been closed, which closes the issue
+  * [Cardano transactions are not all signed in testing-sanchonet #1537](https://github.com/input-output-hk/mithril/issues/1537): we are waiting for a bug fix in pallas crate which should be available in the next days
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [feat: implement and calculate the current key period using pallas #1541](https://github.com/input-output-hk/mithril/pull/15412) will be merged with the new version of the pallas crate which should be available in the next days
+  * [Upgrade dependencies #1547](https://github.com/input-output-hk/mithril/pull/1547): the PR has been created, reviewed and merged
+  * [Output CLIs logs to stderr #1515](https://github.com/input-output-hk/mithril/issues/1515): we have started pairing on this issue. A draft PR will be available shortly
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): we have started working on this issue. A draft PR will be available shortly
+  * [Replace deprecated serde_cbor crate #1546](https://github.com/input-output-hk/mithril/issues/1546): the issue has been created and groomed
+
 ## 2024-03-05
 
 * We have worked on the following topics:
