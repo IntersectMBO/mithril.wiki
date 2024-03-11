@@ -60,6 +60,19 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-11
+
+* The team worked on the following topics:
+  
+  * [Enhance www demonstration in mithril-client-wasm #1552](https://github.com/input-output-hk/mithril/issues/1552): the PR [Enhance Cardano transaction part in mithril-client-wasm/www #1555](https://github.com/input-output-hk/mithril/pull/1555) is being reviewed and will be merged tomorrow
+  * [Cardano transactions are not all signed in testing-sanchonet #1537](https://github.com/input-output-hk/mithril/issues/1537): the bug fix has been created in the PR [Fix parsing Cardano Conway transactions from immutable files #1563](https://github.com/input-output-hk/mithril/pull/1563) which has been reviewed and merged. The certification of Cardano transactions on `testing-sanchonet` has resumed :tada: 
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): A draft PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been updated
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [feat: implement and calculate the current key period using pallas #1541](https://github.com/input-output-hk/mithril/pull/15412) has been updated with the latest released version of pallas. It will be merged tomorrow
+  * [Refactor the Cardano transactions parser with pallas-hardano #1557](https://github.com/input-output-hk/mithril/issues/1557): we have kept pairing on the issue and the PR [Use pallas hardano transactions parser #1564](https://github.com/input-output-hk/mithril/pull/1564) has been created. It will be reviewed and merged shortly
+  * [Explorer improvements Cardano transactions #1554](https://github.com/input-output-hk/mithril/issues/1554): we  have worked on the issue and pushed the developments to the branch [djo/1554/explorer/improve-ctx-ui](https://github.com/input-output-hk/mithril/compare/main...djo/1554/explorer/improve-ctx-ui). A draft PR will be created shortly
+  * [Support multiple beacon types in signer/aggregator #1562](https://github.com/input-output-hk/mithril/issues/1562): the issue has been created and groomed
+  * [Sign block number with Cardano transactions hashes #1561](https://github.com/input-output-hk/mithril/issues/1561): the issue has been created
+
 ## 2024-03-08
 
 * The team worked on the following topics:
@@ -69,13 +82,13 @@ try to fix all links in the wiki at least
   * [Enhance www demonstration in mithril-client-wasm #1552](https://github.com/input-output-hk/mithril/issues/1552): we have paired on the draft PR [Enhance Cardano transaction part in mithril-client-wasm/www #1555](https://github.com/input-output-hk/mithril/pull/1555). It will be ready to be reviewed shortly
   * [Cardano transactions are not all signed in testing-sanchonet #1537](https://github.com/input-output-hk/mithril/issues/1537): we are waiting for a bug fix in pallas crate which should be available in the next days
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [feat: implement and calculate the current key period using pallas #1541](https://github.com/input-output-hk/mithril/pull/15412) will be merged with the new version of the pallas crate which should be available in the next days 
-  * [Support download binaries for macOS in E2E test #1551](https://github.com/input-output-hk/mithril/pull/1551): the PR has been created, merged
+  * [Support download binaries for macOS in E2E test #1551](https://github.com/input-output-hk/mithril/pull/1551): the PR has been created and merged
   * [Refactor the Cardano transactions parser with pallas-hardano #1557](https://github.com/input-output-hk/mithril/issues/1557): the issue has been created and we have paired on it. A draft PR will be created shortly
   * [Explorer improvements Cardano transactions #1554](https://github.com/input-output-hk/mithril/issues/1554): the issue has been created
   * [MacOS Rust tests are flaky in CI #1556](https://github.com/input-output-hk/mithril/issues/1556): the issue has been created
   * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): the issue has been created
   * [Release 2412 distribution #1559](https://github.com/input-output-hk/mithril/issues/1559): the issue has been created
-  * We check if some SPOs that we operate needed to have their KES keys rotated, but this was not the case
+  * We have checked if some SPOs that we operate needed to have their KES keys rotated, but this was not the case
 
 ## 2024-03-07
 
