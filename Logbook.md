@@ -60,13 +60,24 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-12
+
+* Today, we have worked on the following issues:
+  * [Enhance www demonstration in mithril-client-wasm #1552](https://github.com/input-output-hk/mithril/issues/1552): the PR [Enhance Cardano transaction part in mithril-client-wasm/www #1555](https://github.com/input-output-hk/mithril/pull/1555) has been merged, which closes the issue 
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the draft PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been updated
+  * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [feat: implement and calculate the current key period using pallas #1541](https://github.com/input-output-hk/mithril/pull/15412) has been merged. The issue is closed
+  * [Refactor the Cardano transactions parser with pallas-hardano #1557](https://github.com/input-output-hk/mithril/issues/1557): we have kept pairing on the issue and the PR [Use pallas hardano transactions parser #1564](https://github.com/input-output-hk/mithril/pull/1564) has been reviewed and is almost validated. It will be merged shortly
+  * [Explorer improvements Cardano transactions #1554](https://github.com/input-output-hk/mithril/issues/1554): we  have worked on the issue and pushed the developments to the branch [djo/1554/explorer/improve-ctx-ui](https://github.com/input-output-hk/mithril/compare/main...djo/1554/explorer/improve-ctx-ui). A draft PR will be created shortly
+  * [Provide latest immutable file number with certified Cardano transactions #1536](https://github.com/input-output-hk/mithril/issues/1536): we have started pairing on this issue and the developments have been pushed to the branch [ensemble/1536/provide-latest-immutable-file-number-with-certified-ctx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1536/provide-latest-immutable-file-number-with-certified-ctx)
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have started investigating the source of flakiness in the E2E of the CI
+  * We have created a new "Mithril office hours" weekly meeting that will take place in [Discord](https://discord.com/channels/826816523368005654/1146481948794032260) starting next Tuesday
+
 ## 2024-03-11
 
 * The team worked on the following topics:
-  
   * [Enhance www demonstration in mithril-client-wasm #1552](https://github.com/input-output-hk/mithril/issues/1552): the PR [Enhance Cardano transaction part in mithril-client-wasm/www #1555](https://github.com/input-output-hk/mithril/pull/1555) is being reviewed and will be merged tomorrow
   * [Cardano transactions are not all signed in testing-sanchonet #1537](https://github.com/input-output-hk/mithril/issues/1537): the bug fix has been created in the PR [Fix parsing Cardano Conway transactions from immutable files #1563](https://github.com/input-output-hk/mithril/pull/1563) which has been reviewed and merged. The certification of Cardano transactions on `testing-sanchonet` has resumed :tada: 
-  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): A draft PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been updated
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the draft PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been updated
   * [Enhance Mithril/Cardano node communication #1315](https://github.com/input-output-hk/mithril/issues/1315): the PR [feat: implement and calculate the current key period using pallas #1541](https://github.com/input-output-hk/mithril/pull/15412) has been updated with the latest released version of pallas. It will be merged tomorrow
   * [Refactor the Cardano transactions parser with pallas-hardano #1557](https://github.com/input-output-hk/mithril/issues/1557): we have kept pairing on the issue and the PR [Use pallas hardano transactions parser #1564](https://github.com/input-output-hk/mithril/pull/1564) has been created. It will be reviewed and merged shortly
   * [Explorer improvements Cardano transactions #1554](https://github.com/input-output-hk/mithril/issues/1554): we  have worked on the issue and pushed the developments to the branch [djo/1554/explorer/improve-ctx-ui](https://github.com/input-output-hk/mithril/compare/main...djo/1554/explorer/improve-ctx-ui). A draft PR will be created shortly
