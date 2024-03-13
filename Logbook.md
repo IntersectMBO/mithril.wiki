@@ -60,6 +60,15 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-13
+
+*The team has worked on the following topics: 
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the draft PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been updated with benchmarks
+  * [Refactor the Cardano transactions parser with pallas-hardano #1557](https://github.com/input-output-hk/mithril/issues/1557): we have kept pairing on the issue and the PR [Use pallas hardano transactions parser #1564](https://github.com/input-output-hk/mithril/pull/1564) has been merged. Unfortunately, the multiple blocks formats used for Conway triggered errors on the `testing-sanchonet` network. We have created the fix PR [Handle pallas-hardano parsing errors #1566](https://github.com/input-output-hk/mithril/pull/1566) in order to mitigate the problem. It will be merged shortly
+  * [Explorer improvements Cardano transactions #1554](https://github.com/input-output-hk/mithril/issues/1554): we  have worked on the issue and pushed the developments to the branch [djo/1554/explorer/improve-ctx-ui](https://github.com/input-output-hk/mithril/compare/main...djo/1554/explorer/improve-ctx-ui). A draft PR will be created shortly
+  * [Provide latest immutable file number with certified Cardano transactions #1536](https://github.com/input-output-hk/mithril/issues/1536): we have kept pairing on this issue and the developments have been pushed to the branch [ensemble/1536/provide-latest-immutable-file-number-with-certified-ctx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1536/provide-latest-immutable-file-number-with-certified-ctx). A PR will be created shortly
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have kept investigating the source of flakiness in the E2E of the CI
+
 ## 2024-03-12
 
 * Today, we have worked on the following issues:
