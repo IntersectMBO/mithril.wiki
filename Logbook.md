@@ -60,9 +60,29 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-15
+
+* Today, the team worked on the following topics: 
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the draft PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been updated with enhanced benchmarks
+  * [Explorer improvements Cardano transactions #1554](https://github.com/input-output-hk/mithril/issues/1554): the PR [Explorer: Improve Cardano Transaction Certification & Certificate Chain Validation UI #1569](https://github.com/input-output-hk/mithril/pull/1569) has been validated and will be merged shortly.
+  * [Provide latest immutable file number with certified Cardano transactions #1536](https://github.com/input-output-hk/mithril/issues/1536): the PR [Provide latest immutable file number with certified ctx #1571](https://github.com/input-output-hk/mithril/pull/1571) has been created and will be ready for review shortly
+  * [Support multiple beacon types in signer/aggregator #1562](https://github.com/input-output-hk/mithril/issues/1562): we have started to work on the issue.
+  * [Upgrade Cardano node to 8.9.0 #1570](https://github.com/input-output-hk/mithril/issues/1570): the issue has been created and the PR [Support Cardano node 8.9.0 #1509](https://github.com/input-output-hk/mithril/pull/1509) has been created and is pending review. It will be merged next week
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have kept investigating the second source of flakiness
+  * We have checked if some test SPOs needed to have their KES keys rotated, which was not the case
+
+## 2024-03-14
+
+* Today, we have worked on the following issues: 
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the draft PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been updated with the new developments
+  * [Refactor the Cardano transactions parser with pallas-hardano #1557](https://github.com/input-output-hk/mithril/issues/1557): the fix PR [Handle pallas-hardano parsing errors #1566](https://github.com/input-output-hk/mithril/pull/1566) has been merged and the signature has resumed on `testing-sanchonet`
+  * [Explorer improvements Cardano transactions #1554](https://github.com/input-output-hk/mithril/issues/1554): the PR [Explorer: Improve Cardano Transaction Certification & Certificate Chain Validation UI #1569](https://github.com/input-output-hk/mithril/pull/1569) has been created and is pending review.
+  * [Provide latest immutable file number with certified Cardano transactions #1536](https://github.com/input-output-hk/mithril/issues/1536): the developments updates have been pushed to the branch [ensemble/1536/provide-latest-immutable-file-number-with-certified-ctx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1536/provide-latest-immutable-file-number-with-certified-ctx). A PR will be created shortly
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have created the PR [Fix E2E flakiness when transferring funds #156](https://github.com/input-output-hk/mithril/pull/1568) which fixes the first source of flakiness. It has been reviewed and merged
+
 ## 2024-03-13
 
-*The team has worked on the following topics: 
+* The team has worked on the following topics: 
   * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the draft PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been updated with benchmarks
   * [Refactor the Cardano transactions parser with pallas-hardano #1557](https://github.com/input-output-hk/mithril/issues/1557): we have kept pairing on the issue and the PR [Use pallas hardano transactions parser #1564](https://github.com/input-output-hk/mithril/pull/1564) has been merged. Unfortunately, the multiple blocks formats used for Conway triggered errors on the `testing-sanchonet` network. We have created the fix PR [Handle pallas-hardano parsing errors #1566](https://github.com/input-output-hk/mithril/pull/1566) in order to mitigate the problem. It will be merged shortly
   * [Explorer improvements Cardano transactions #1554](https://github.com/input-output-hk/mithril/issues/1554): we  have worked on the issue and pushed the developments to the branch [djo/1554/explorer/improve-ctx-ui](https://github.com/input-output-hk/mithril/compare/main...djo/1554/explorer/improve-ctx-ui). A draft PR will be created shortly
