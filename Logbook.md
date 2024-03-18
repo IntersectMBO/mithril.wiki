@@ -60,6 +60,16 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-18
+
+* Today, we have been working on these issues: 
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the draft PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been updated with enhanced implementation of the merkle map. It will be ready for review shortly
+  * [Explorer improvements Cardano transactions #1554](https://github.com/input-output-hk/mithril/issues/1554): the PR [Explorer: Improve Cardano Transaction Certification & Certificate Chain Validation UI #1569](https://github.com/input-output-hk/mithril/pull/1569) has been merged and this closes the issue
+  * [Provide latest immutable file number with certified Cardano transactions #1536](https://github.com/input-output-hk/mithril/issues/1536): the PR [Provide latest immutable file number with certified ctx #1571](https://github.com/input-output-hk/mithril/pull/1571) has been reviewed and will be merged shortly
+  * [Support multiple beacon types in signer/aggregator #1562](https://github.com/input-output-hk/mithril/issues/1562): we have kept pairing on the issue, and we have made good progress. The developments have been pushed to the branch [ensemble/1562/multiple_beacon_types](https://github.com/input-output-hk/mithril/compare/main...ensemble/1562/multiple_beacon_types)
+  * [Upgrade Cardano node to 8.9.0 #1570](https://github.com/input-output-hk/mithril/issues/1570): the PR [Support Cardano node 8.9.0 #1509](https://github.com/input-output-hk/mithril/pull/1509) has been merged and the new Cardano node has been successfully deployed to `testing-preview` and `testing-sanchonet`. The issue is closed
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have kept investigating the second source of flakiness
+
 ## 2024-03-15
 
 * Today, the team worked on the following topics: 
