@@ -60,6 +60,16 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-19
+
+* Today, we have worked on these topics: 
+  * [Implement a Block Range Merkle Tree for Cardano Transactions #1533](https://github.com/input-output-hk/mithril/issues/1533): the PR [Implement Block range Merkle tree for Cardano transactions #1560](https://github.com/input-output-hk/mithril/pull/1560) has been reviewed and the PR is being updated accordingly. It will be merged shortly
+  * [Provide latest immutable file number with certified Cardano transactions #1536](https://github.com/input-output-hk/mithril/issues/1536): the PR [Provide latest immutable file number with certified ctx #1571](https://github.com/input-output-hk/mithril/pull/1571) has been merged. The issue is closed
+  * [Support multiple beacon types in signer/aggregator #1562](https://github.com/input-output-hk/mithril/issues/1562): we have kept pairing on the issue, and we have made good progress. The developments have been pushed to the branch [ensemble/1562/multiple_beacon_types](https://github.com/input-output-hk/mithril/compare/main...ensemble/1562/multiple_beacon_types)
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have kept investigating the second source of flakiness
+  * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the bug issue has been opened and we have created a bug issue in the TxPipe Pallas repository
+  * [feat: refactor get_kes_period to create isolated new queries #1576](https://github.com/input-output-hk/mithril/pull/1576): the PR has been reviewed and merged
+
 ## 2024-03-18
 
 * Today, we have been working on these issues: 
