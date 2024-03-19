@@ -69,6 +69,7 @@ try to fix all links in the wiki at least
   * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have kept investigating the second source of flakiness
   * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the bug issue has been opened and we have created a bug issue in the TxPipe Pallas repository
   * [feat: refactor get_kes_period to create isolated new queries #1576](https://github.com/input-output-hk/mithril/pull/1576): the PR has been reviewed and merged
+  * We have also had our first Office Hours meeting with the community on Discord :rocket: 
 
 ## 2024-03-18
 
@@ -79,7 +80,6 @@ try to fix all links in the wiki at least
   * [Support multiple beacon types in signer/aggregator #1562](https://github.com/input-output-hk/mithril/issues/1562): we have kept pairing on the issue, and we have made good progress. The developments have been pushed to the branch [ensemble/1562/multiple_beacon_types](https://github.com/input-output-hk/mithril/compare/main...ensemble/1562/multiple_beacon_types)
   * [Upgrade Cardano node to 8.9.0 #1570](https://github.com/input-output-hk/mithril/issues/1570): the PR [Support Cardano node 8.9.0 #1509](https://github.com/input-output-hk/mithril/pull/1509) has been merged and the new Cardano node has been successfully deployed to `testing-preview` and `testing-sanchonet`. The issue is closed
   * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have kept investigating the second source of flakiness
-  * We have also had our first Office Hours meeting with the community on Discord :rocket: 
 
 ## 2024-03-15
 
