@@ -60,6 +60,18 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-22
+
+* Today, the team has been working on theses issues: 
+  * The pre-release distribution [`2412.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2412.0-pre) has been created and deployed on the `pre-release-preview` network. We expect to release it at the beginning of next week
+  * [Support multiple beacon types in signer/aggregator #1562](https://github.com/input-output-hk/mithril/issues/1562): we have kept pairing on the issue, and we have pushed latest developments to the [ensemble/1562/multiple_beacon_types](https://github.com/input-output-hk/mithril/compare/main...ensemble/1562/multiple_beacon_types) branch
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): the issue has been created and a draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) has been created
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have kept investigating the second source of flakiness
+  * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): a PR has been created in the TxPipe Pallas repository. We'll apply the fix as soon as it is published with a new version of pallas crate
+  * We have also checked if some test SPOs that we operate needed to get their KES keys rotated, but this was not the case
+  * Finally, we have created a diagram detailing the road-map of the implementation of the Cardano transactions certification for the `mainnet`:
+![Mithril (3)](https://github.com/input-output-hk/mithril/assets/5566665/274092b4-2aa4-4f56-9383-3bb81af1fdf0)
+
 ## 2024-03-21
 
 * Today, we have worked on these topics: 
