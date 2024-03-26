@@ -69,6 +69,7 @@ try to fix all links in the wiki at least
   * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we are still investigating the second source of flakiness
   * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the PR created in the TxPipe Pallas repository should be reviewed shortly and a patch version of pallas will be deployed on crates.io 
   * [Upgrade bech32 crate #1592](https://github.com/input-output-hk/mithril/pull/1592): the PR has been created in order to upgrade the bech32 crate which had breaking changes in its latest version. It should be merged tomorrow
+  * [Rotate documentation for 2412 distribution #1585](https://github.com/input-output-hk/mithril/pull/1585): the PR has been updated with new dev blog posts and merged. The blog posts are available at https://mithril.network/doc/dev-blog/2024/03/26/mithril-signer-prometheus-endpoint and https://mithril.network/doc/dev-blog/2024/03/26/client-cli-deprecated-command
 
 ## 2024-03-22
 
