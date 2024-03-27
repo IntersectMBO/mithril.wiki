@@ -70,6 +70,7 @@ try to fix all links in the wiki at least
   * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the PR created in the TxPipe Pallas repository should be reviewed shortly and a patch version of pallas will be deployed on crates.io 
   * [Upgrade bech32 crate #1592](https://github.com/input-output-hk/mithril/pull/1592): the PR has been merged
   * [Rotate documentation for 2412 distribution #1585](https://github.com/input-output-hk/mithril/pull/1585): the PR has been merged
+  * We have also worked on the demo path for the monthly review
 
 ## 2024-03-26
 
@@ -83,6 +84,7 @@ try to fix all links in the wiki at least
   * [Rotate documentation for 2412 distribution #1585](https://github.com/input-output-hk/mithril/pull/1585): the PR has been updated with new dev blog posts and merged. The blog posts are available at https://mithril.network/doc/dev-blog/2024/03/26/mithril-signer-prometheus-endpoint and https://mithril.network/doc/dev-blog/2024/03/26/client-cli-deprecated-command
   * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589): the issue has been created and groomed
   * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): the issue has been created and groomed
+  * We have also held the weekly Mithril office hours meeting in Discord
 
 ## 2024-03-22
 
