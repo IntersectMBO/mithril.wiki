@@ -60,6 +60,17 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-27
+
+* Today, the team worked on theses issues: 
+  * [Provide fake aggregator data in an aggregated form #1594](https://github.com/input-output-hk/mithril/issues/1594): the PR [Aggregate fake aggregator reference json files #1600](https://github.com/input-output-hk/mithril/pull/1600) has been merged and this closes the issue
+  * [Support multiple beacon types in signer/aggregator #1562](https://github.com/input-output-hk/mithril/issues/1562): the preparatory the PR [Rename Beacon common entity to CardanoDbBeacon #1593](https://github.com/input-output-hk/mithril/pull/1593) has been merged and the PR [Handle multiple beacon types in Certificate #1601](https://github.com/input-output-hk/mithril/pull/1601) has been created and is pending review
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have updated the PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) and tried to fix the dead lock which is occurring in the integration tests of the CI
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we are still investigating the second source of flakiness
+  * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the PR created in the TxPipe Pallas repository should be reviewed shortly and a patch version of pallas will be deployed on crates.io 
+  * [Upgrade bech32 crate #1592](https://github.com/input-output-hk/mithril/pull/1592): the PR has been merged
+  * [Rotate documentation for 2412 distribution #1585](https://github.com/input-output-hk/mithril/pull/1585): the PR has been merged
+
 ## 2024-03-26
 
 * We have worked on theses topics: 
