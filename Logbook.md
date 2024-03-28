@@ -60,6 +60,16 @@ try to fix all links in the wiki at least
 
 # March 2024
 
+## 2024-03-28
+
+* Today, we have worked on the following topics: 
+  * [Support multiple beacon types in signer/aggregator #1562](https://github.com/input-output-hk/mithril/issues/1562): the PR [Handle multiple beacon types in Certificate #1601](https://github.com/input-output-hk/mithril/pull/1601) has been reviewed and is being updated. It will be merged shortly
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have updated the PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) and tried to fix slow integration tests which seem to be due to some blocking on the peer swarm tick
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we are still investigating the second source of flakiness
+  * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the PR created in the TxPipe Pallas repository should be reviewed shortly and a patch version of pallas will be deployed on crates.io 
+  * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589): the issue has been re-groomed
+  * [Implement incremental storage of Cardano transactions in signer/aggregator #1591](https://github.com/input-output-hk/mithril/issues/1591): the issue has been re-groomed
+
 ## 2024-03-27
 
 * Today, the team worked on theses issues: 
