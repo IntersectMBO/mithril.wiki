@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [April 2024](#april-2024)
 * [March 2024](#march-2024)
 * [February 2024](#february-2024)
 * [January 2024](#january-2024)
@@ -58,7 +59,22 @@ try to fix all links in the wiki at least
 
 ## 
 
+# April 2024
+
+## 2024-04-02
+
 # March 2024
+
+## 2024-03-29
+
+* The team has worked on the following topics: 
+  * [Support multiple beacon types in signer/aggregator #1562](https://github.com/input-output-hk/mithril/issues/1562): the PR [Handle multiple beacon types in Certificate #1601](https://github.com/input-output-hk/mithril/pull/1601) has been merged and the re-computation of the certificate hashes has been done on `testing-preview` and `testing-sanchonet` networks. The issue is closed
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have kept investigating the source of slow integration tests. We will update the PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) shortly
+  * [Implement incremental storage of Cardano transactions in signer/aggregator #1591](https://github.com/input-output-hk/mithril/issues/1591): we have paired on this issue and pushed the developments on the [ensemble/1591/incremental-storage-for-cardano-tx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1591/incremental-storage-for-cardano-tx) branch
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we are still investigating the second source of flakiness
+  * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the PR created in the TxPipe Pallas repository should be reviewed shortly and a patch version of pallas will be deployed on crates.io 
+  * We have also checked if some SPOs needed to have their KES keys rotated which was not the case
+  * Finally, we have pruned the docker images registry on the VM of the `testing-preview` and `testing-sanchonet` networks
 
 ## 2024-03-28
 
