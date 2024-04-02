@@ -63,6 +63,13 @@ try to fix all links in the wiki at least
 
 ## 2024-04-02
 
+* We have worked on the following issues: 
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have found and fixed the lock that was responsible for the slow integration tests. The draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) has been updated 
+  * [Implement incremental storage of Cardano transactions in signer/aggregator #1591](https://github.com/input-output-hk/mithril/issues/1591): we have kept pairing on this issue and a first PR [Add and persist slot_number and block_hash to CardanoTransaction #1607](https://github.com/input-output-hk/mithril/pull/1607) has been created, reviewed and merged. The remaining developments have been pushed to the [ensemble/1591/incremental-storage-of-cardano-tx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1591/incremental-storage-of-cardano-tx) branch
+  * [End to end tests are flaky in CI #1558](https://github.com/input-output-hk/mithril/issues/1558): we have understood the sources of the second type of flakiness: one due to Cardano node unable to produce the same immutable files for all the nodes on the devnet (probably due to the parameters that we use for fast execution of the e2e tests), second due to lost messages on the experimental P2P network
+  * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the bug has been fixed by TxPipe and a new version of pallas has been released on crates.io. We have created the PR [Fix Conway transactions parsing #1608](https://github.com/input-output-hk/mithril/pull/1608) which is being reviewed and will be merged shortly
+  * [Add indexes on foreign keys of SQLite stores #1603](https://github.com/input-output-hk/mithril/issues/1603): we have started working on this issue and the developments have been pushed to the [damien/1603/add-indexes-on-foreign-keys](https://github.com/input-output-hk/mithril/compare/main...damien/1603/add-indexes-on-foreign-keys) branch
+
 # March 2024
 
 ## 2024-03-29
