@@ -69,7 +69,7 @@ try to fix all links in the wiki at least
   * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the PR [Fix Conway transactions parsing #1608](https://github.com/input-output-hk/mithril/pull/1608) has been merged which fixes the bug on `testing-sanchonet` and closes the issue
   * [Add indexes on foreign keys of SQLite stores #1603](https://github.com/input-output-hk/mithril/issues/1603): the PR [New migration to add indexes on foreign keys #1609](https://github.com/input-output-hk/mithril/pull/1609) has been created, reviewed and merged. The issue is closed
   * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): the issue has been created along with the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612). It will be merged shortly
-  * [Fix CHANGELOG.md #1611](https://github.com/input-output-hk/mithril/pull/1611): the PR has been created and will be merged shortly
+  * [Fix CHANGELOG.md #1611](https://github.com/input-output-hk/mithril/pull/1611): the PR has been created, reviewed and merged
 
 ## 2024-04-02
 
