@@ -63,6 +63,16 @@ try to fix all links in the wiki at least
 
 ## 2024-04-02
 
+* Today, we have worked on these topics: 
+  * [Implement incremental storage of Cardano transactions in signer/aggregator #1591](https://github.com/input-output-hk/mithril/issues/1591): we have kept pairing on this issue. The developments have been pushed to the [ensemble/1591/incremental-storage-of-cardano-tx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1591/incremental-storage-of-cardano-tx) branch and a draft PR will be created shortly
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): We have kept working on the issue. The draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) has been updated 
+  * [Some transactions are not signed in testing-sanchonet #1577](https://github.com/input-output-hk/mithril/issues/1577): the PR [Fix Conway transactions parsing #1608](https://github.com/input-output-hk/mithril/pull/1608) has been merged which fixes the bug on `testing-sanchonet` and closes the issue
+  * [Add indexes on foreign keys of SQLite stores #1603](https://github.com/input-output-hk/mithril/issues/1603): the PR [New migration to add indexes on foreign keys #1609](https://github.com/input-output-hk/mithril/pull/1609) has been created, reviewed and merged. The issue is closed
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): the issue has been created along with the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612). It will be merged shortly
+  * [Fix CHANGELOG.md #1611](https://github.com/input-output-hk/mithril/pull/1611): the PR has been created and will be merged shortly
+
+## 2024-04-02
+
 * We have worked on the following issues: 
   * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have found and fixed the lock that was responsible for the slow integration tests. The draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) has been updated 
   * [Implement incremental storage of Cardano transactions in signer/aggregator #1591](https://github.com/input-output-hk/mithril/issues/1591): we have kept pairing on this issue and a first PR [Add and persist slot_number and block_hash to CardanoTransaction #1607](https://github.com/input-output-hk/mithril/pull/1607) has been created, reviewed and merged. The remaining developments have been pushed to the [ensemble/1591/incremental-storage-of-cardano-tx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1591/incremental-storage-of-cardano-tx) branch
