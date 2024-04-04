@@ -67,6 +67,8 @@ try to fix all links in the wiki at least
   * [Implement incremental storage of Cardano transactions in signer/aggregator #1591](https://github.com/input-output-hk/mithril/issues/1591): we have kept pairing on this issue. The developments have been pushed to the [ensemble/1591/incremental-storage-of-cardano-tx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1591/incremental-storage-of-cardano-tx) branch and a draft PR will be created shortly
   * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we are working on stabilizing the prototyped feature and the draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) has been updated 
   * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are testing the procedure and trying to fix a user right problem when launching the squid service. It will be merged shortly
+  * [Activate portable feature in mithril-stm by default #1613](https://github.com/input-output-hk/mithril/issues/1613): the issue has been created 
+  * [Release 2416 distribution #1614](https://github.com/input-output-hk/mithril/issues/1614): the issue has been created 
   * We have also prepared the sprint planning for the next iteration
 
 ## 2024-04-03
