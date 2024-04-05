@@ -61,6 +61,15 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-05
+
+* We have worked on these issues: 
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have implemented a message repeater mechanism on the P2P network for the signer registrations, and the draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) has been updated 
+  * [Implement incremental storage of Cardano transactions in signer/aggregator #1591](https://github.com/input-output-hk/mithril/issues/1591): the developments have been pushed to the [ensemble/1591/incremental-storage-of-cardano-tx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1591/incremental-storage-of-cardano-tx) branch and a draft PR will be created shortly
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still testing the procedure and trying to fix a user right problem when launching the squid service. It will be merged shortly
+  * Additionally, we have computed and announced on Discord the list of SPOs not registered anymore on the `release-mainnet` network at the beginning of epoch `477`
+  * Finally, we have rotated the KES keys of all the SPOs that we operate nf the `testing-preview` and `pre-release-preview` networks
+
 ## 2024-04-04
 
 * The team has worked on these issues: 
