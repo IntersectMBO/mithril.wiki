@@ -61,6 +61,20 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-09
+
+* Today, we have worked on these topics: 
+  * [Implement incremental storage of Cardano transactions in signer/aggregator #1591](https://github.com/input-output-hk/mithril/issues/1591): the PR [Incremental storage of Cardano transactions #1619](https://github.com/input-output-hk/mithril/pull/1619) has been merged. This closes the issue
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have updated the draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) with the wip implementation of a new integration test
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still testing the procedure and trying to fix a user right problem when launching the squid service. It will be merged shortly
+  * [Refactor database module in aggregator #1583](https://github.com/input-output-hk/mithril/issues/1583): we have started working on the issue and the developments have been pushed to the branch [djo/1583/refactor_aggregator_db](https://github.com/input-output-hk/mithril/compare/main...djo/1583/refactor_aggregator_db). A draft PR will be created shortly
+  * [Create file with Cardano minimum versions in repository #1615](https://github.com/input-output-hk/mithril/issues/1615): the PR [Minimum supported Cardano node versions for Mithril signers #1624](https://github.com/input-output-hk/mithril/pull/1624) has been created and is pending review
+  * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589): the PR [Chain observer retrieves the current Chain Point #1623](https://github.com/input-output-hk/mithril/pull/1623) has been created and is pending review. It will be merged soon. TxPipe will work on a second PR for the implementation of the PallasChainObserver
+  * [Deploy testing-mainnet network #1617](https://github.com/input-output-hk/mithril/issues/1617): the draft PR [Deploy testing-mainnet network #1625](https://github.com/input-output-hk/mithril/pull/1625) has been created and will be ready for review shortly
+  * [Fix open_message.is_expired in aggregator runner #1622](https://github.com/input-output-hk/mithril/pull/1622): the draft PR has been created and is pending review
+  * [Signer metrics server displays confusing log message #1620](https://github.com/input-output-hk/mithril/issues/1620): the issue has been created. The PR [Fix signer metrics server caught signal log #1621](https://github.com/input-output-hk/mithril/pull/1621) has been created, reviewed and merged. The issue is closed
+  * We have also held our weekly Open Hours meeting on Discord
+
 ## 2024-04-08
 
 * We have worked on these issues: 
