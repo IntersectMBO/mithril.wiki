@@ -61,6 +61,22 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-10
+
+* Today, the team has worked on these topics: 
+  * [Implement incremental storage of Cardano transactions in signer/aggregator #1591](https://github.com/input-output-hk/mithril/issues/1591): the activation of the feature on the `testing-preview` network has led to the VM down. We have restarted the VM and upgraded its RAM
+  * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): the bug issue has been created. It seems to be the reason why the `testing-preview` went down. We'll investigate shortly
+  * [Refactor database module in aggregator #1583](https://github.com/input-output-hk/mithril/issues/1583): the PR [Refactor Aggregator & Signer database structure #1626](https://github.com/input-output-hk/mithril/pull/1626) has been created and is being reviewed. It will be merged shortly
+  * [Create file with Cardano minimum versions in repository #1615](https://github.com/input-output-hk/mithril/issues/1615): the PR [Minimum supported Cardano node versions for Mithril signers #1624](https://github.com/input-output-hk/mithril/pull/1624) has been reviewed and is pending some modifications. It will be merged shortly
+  * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589): the PR [Chain observer retrieves the current Chain Point #1623](https://github.com/input-output-hk/mithril/pull/1623) has been merged. TxPipe will work on a second PR for the implementation in the PallasChainObserver
+  * [Deploy testing-mainnet network #1617](https://github.com/input-output-hk/mithril/issues/1617): the draft PR [Deploy testing-mainnet network #1625](https://github.com/input-output-hk/mithril/pull/1625) has been created and will be ready for review shortly. In the mean time, the `testing-mainnet` network has been activated and its genesis certificate created. We expect it to start signing at next epoch.
+  * [Fix open_message.is_expired in aggregator runner #1622](https://github.com/input-output-hk/mithril/pull/1622): the draft PR has been created and is being reviewed. It will be merged shortly
+  * [Activate portable feature in mithril-stm by default #1613](https://github.com/input-output-hk/mithril/issues/1613): the PR [Use BLST portable feature to enable runtime ADX instruction set check #1630](https://github.com/input-output-hk/mithril/pull/1630) has been created and is pending review. It will be merged shortly
+  * [Prepare testing-sanchonet for respin with Cardano 8.10 #1618](https://github.com/input-output-hk/mithril/issues/1618): the draft PR [Support Cardano 8.10.0 in testing-sanchonet #1628](https://github.com/input-output-hk/mithril/pull/1628) has been created. It will be ready for review by the end of the week
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have updated the draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) with the wip implementation of a new integration test
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still testing the procedure and trying to fix a user right problem when launching the squid service. It will be merged shortly
+  * We have also started grooming the storage and usage of the Block range roots for Cardano transactions signature and proofs
+
 ## 2024-04-09
 
 * Today, we have worked on these topics: 
