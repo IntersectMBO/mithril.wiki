@@ -61,6 +61,21 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-11
+
+* Today, the team has worked on these topics: 
+  * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have stareted investigating th eissue
+  * [Refactor database module in aggregator #1583](https://github.com/input-output-hk/mithril/issues/1583): the PR [Refactor Aggregator & Signer database structure #1626](https://github.com/input-output-hk/mithril/pull/1626) has been merged and the issue closed
+  * [Create file with Cardano minimum versions in repository #1615](https://github.com/input-output-hk/mithril/issues/1615): the PR [Minimum supported Cardano node versions for Mithril signers #1624](https://github.com/input-output-hk/mithril/pull/1624) is being updated. It will be merged shortly
+  * [Fix open_message.is_expired in aggregator runner #1622](https://github.com/input-output-hk/mithril/pull/1622): the PR has been created and is being reviewed. It will be merged shortly
+  * [Activate portable feature in mithril-stm by default #1613](https://github.com/input-output-hk/mithril/issues/1613): the PR [Use BLST portable feature to enable runtime ADX instruction set check #1630](https://github.com/input-output-hk/mithril/pull/1630) has been reviewed and merged. This closes the issue
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have kept working on the draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) with the wip implementation of a new integration test
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still testing the procedure and trying to fix a user right problem when launching the squid service. It will be merged shortly
+  * [Client deprecation notice should be written in JSON when --json option is used #1616](https://github.com/input-output-hk/mithril/issues/1616): the PR [fix: Output deprecation warning in JSON format when option --json is set #1631](https://github.com/input-output-hk/mithril/pull/1631) has been created, reviewed and merged. The issue is closed
+  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): the issue has been created
+  * [Use Block Range Merkle roots to sign Cardano transactions #1634](https://github.com/input-output-hk/mithril/issues/1634): the issue has been created
+  * [Use Block Range Merkle roots to prove Cardano transactions #1635](https://github.com/input-output-hk/mithril/issues/1635): the issue has been created
+
 ## 2024-04-10
 
 * Today, the team has worked on these topics: 
