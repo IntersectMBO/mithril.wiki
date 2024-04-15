@@ -61,11 +61,25 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-16
+
+* Today, the team has worked on these topics: 
+  * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have kept investigating the issue
+  * [Create file with Cardano minimum versions in repository #1615](https://github.com/input-output-hk/mithril/issues/1615): the PR [Minimum supported Cardano node versions for Mithril signers #1624](https://github.com/input-output-hk/mithril/pull/1624) has been reviewed and merged. The issue is closed
+  * [Deploy testing-mainnet network #1617](https://github.com/input-output-hk/mithril/issues/1617): the PR [Deploy testing-mainnet network #1625](https://github.com/input-output-hk/mithril/pull/1625) has been merged. The issue is closed
+  * [Prepare testing-sanchonet for respin with Cardano 8.10 #1618](https://github.com/input-output-hk/mithril/issues/1618): the PR [Support Cardano 8.10.0 in testing-sanchonet #1628](https://github.com/input-output-hk/mithril/pull/1628) has been merged. The `testing-sanchonet` network has been re-spun. It needs re-genesis and will be signing back in 2 days. The issue is closed
+  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have started working on the issue. A PR will be created shortly
+  * [Proof generation memory optimisation #1637](https://github.com/input-output-hk/mithril/pull/1637): the PR has been created, reviewed and merged
+  * [Remove unused network configuration parameter in mithril-client cli #1640](https://github.com/input-output-hk/mithril/pull/1640): the PR has been created and is pending review
+  * [Fix open_message.is_expired in aggregator runner #1622](https://github.com/input-output-hk/mithril/pull/1622): the PR is being fixed with an integration test which is modified. It will be merged shortly
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have kept working on the draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) with the wip implementation of a new integration test
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still testing the procedure and trying to fix a user right problem when launching the squid service. It will be merged shortly
+
 ## 2024-04-12
 
 * Today, we have worked on these issues: 
   * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have paired in order to investigate the issue. We'll keep investigating next week
-  * [Create file with Cardano minimum versions in repository #1615](https://github.com/input-output-hk/mithril/issues/1615): following some suggestions from the community, we have decided to re-challenge the scope of the issu: the PR [Minimum supported Cardano node versions for Mithril signers #1624](https://github.com/input-output-hk/mithril/pull/1624) is being updated accordingly
+  * [Create file with Cardano minimum versions in repository #1615](https://github.com/input-output-hk/mithril/issues/1615): following some suggestions from the community, we have decided to re-challenge the scope of the issue: the PR [Minimum supported Cardano node versions for Mithril signers #1624](https://github.com/input-output-hk/mithril/pull/1624) is being updated accordingly
   * [Fix open_message.is_expired in aggregator runner #1622](https://github.com/input-output-hk/mithril/pull/1622): the PR is being reviewed and it will be merged shortly
   * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): we have kept working on the draft PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) with the wip implementation of a new integration test
   * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still testing the procedure and trying to fix a user right problem when launching the squid service. It will be merged shortly
