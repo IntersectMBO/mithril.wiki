@@ -63,6 +63,21 @@ try to fix all links in the wiki at least
 
 ## 2024-04-16
 
+* We have worked on these issues: 
+  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have worked on the issue and pushed developments on the branch [ensemble/1633/store-block-ranges-in-db](https://github.com/input-output-hk/mithril/compare/main...ensemble/1633/store-block-ranges-in-db). A PR will be created shortly
+  * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have kept investigating the issue
+  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have started working on the issue. A PR will be created shortly
+  * [Remove unused network configuration parameter in mithril-client cli #1640](https://github.com/input-output-hk/mithril/pull/1640): the PR has been reviewed and merged
+  * [Fix open_message.is_expired in aggregator runner #1622](https://github.com/input-output-hk/mithril/pull/1622): the PR has been reviewed and merged
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): the PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) is pending review
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still testing the procedure and trying to fix a user right problem when launching the squid service. It will be merged shortly
+  * We have also held our Office Hours meeting on Discord where we worked with the community on:
+    * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589)
+    * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590)
+    * [Mithril Signer Local Error Policy : Error 182 - MuxError #1632](https://github.com/input-output-hk/mithril/issues/1632)
+
+## 2024-04-15
+
 * Today, the team has worked on these topics: 
   * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have kept investigating the issue
   * [Create file with Cardano minimum versions in repository #1615](https://github.com/input-output-hk/mithril/issues/1615): the PR [Minimum supported Cardano node versions for Mithril signers #1624](https://github.com/input-output-hk/mithril/pull/1624) has been reviewed and merged. The issue is closed
