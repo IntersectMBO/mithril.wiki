@@ -61,12 +61,20 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-17
+
+* Today the team has worked on: 
+  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have kept pairing on the issue and pushed developments on the branch [ensemble/1633/store-block-ranges-in-db](https://github.com/input-output-hk/mithril/compare/main...ensemble/1633/store-block-ranges-in-db). A PR will be created shortly
+  * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have kept investigating the issue. It appears that the problem could be linked to the memory of `HashMap` not being completely freed under certain conditions
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): the PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) is being updated following review and will be merged shortly
+  * [Handle unparsed blocks in Cardano transactions parser #1567](https://github.com/input-output-hk/mithril/issues/1567): we have started working on the issue. A PR will be created shortly
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still investigating the problem when we start the service with an unpermissioned user. It will be merged shortly
+
 ## 2024-04-16
 
 * We have worked on these issues: 
   * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have worked on the issue and pushed developments on the branch [ensemble/1633/store-block-ranges-in-db](https://github.com/input-output-hk/mithril/compare/main...ensemble/1633/store-block-ranges-in-db). A PR will be created shortly
   * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have kept investigating the issue
-  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have started working on the issue. A PR will be created shortly
   * [Remove unused network configuration parameter in mithril-client cli #1640](https://github.com/input-output-hk/mithril/pull/1640): the PR has been reviewed and merged
   * [Fix open_message.is_expired in aggregator runner #1622](https://github.com/input-output-hk/mithril/pull/1622): the PR has been reviewed and merged
   * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): the PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) is pending review
