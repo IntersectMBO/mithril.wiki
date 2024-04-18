@@ -61,6 +61,16 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-18
+
+* Today the team has worked on: 
+  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have kept pairing on the issue and pushed developments on the branch [ensemble/1633/store-block-ranges-in-db](https://github.com/input-output-hk/mithril/compare/main...ensemble/1633/store-block-ranges-in-db). A PR will be created shortly
+  * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have kept investigating the issue. We have made progress and discovered that the storage of the underlyinng Merkle tree library that we use could be the origin of the problem. We will keep investigating the problem
+  * [Mithril relay broadcasts signer registrations with P2P PubSub #1587](https://github.com/input-output-hk/mithril/issues/1587): the PR [Mithril relay broadcasts signer registrations in P2P #1588](https://github.com/input-output-hk/mithril/pull/1588) has been merged. This closes the issue
+  * [Handle unparsed blocks in Cardano transactions parser #1567](https://github.com/input-output-hk/mithril/issues/1567): we created the draft PR [Handle unparsed blocks in Cardano transactions parser #1641](https://github.com/input-output-hk/mithril/pull/1641)
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still investigating the problem when we start the service with an unpermissioned user
+  * We have also worked on preparing the sprint planning for next iteration
+
 ## 2024-04-17
 
 * Today the team has worked on: 
