@@ -61,6 +61,17 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-19
+
+* Today the team has worked on: 
+  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have kept pairing on the issue and pushed developments on the branch [ensemble/1633/store-block-ranges-in-db](https://github.com/input-output-hk/mithril/compare/main...ensemble/1633/store-block-ranges-in-db). A PR will be created shortly
+  * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have kept investigating the issue.
+  * [Handle unparsed blocks in Cardano transactions parser #1567](https://github.com/input-output-hk/mithril/issues/1567): the PR [Handle unparsed blocks in Cardano transactions parser #1641](https://github.com/input-output-hk/mithril/pull/1641) has been reviewed and will be merged shortly
+  * [Replace "BFT nodes" with "Full nodes" in devnet #1642](https://github.com/input-output-hk/mithril/pull/1642): the PR has been created and reviewed. It will be merged shortly
+  * [feat: add github workflow for the aggregator stress test #1643](https://github.com/input-output-hk/mithril/pull/1643): the draft PR has been created and will be ready to be reviewed shortly
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still investigating the problem when we start the service with an unpermissioned user
+  * We have also checked if some test SPOs that we operate needed to have their KES keys rotated which was not the case
+
 ## 2024-04-18
 
 * Today the team has worked on: 
