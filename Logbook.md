@@ -61,6 +61,17 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-25
+
+* We have worked on the following issues:
+  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have created the PR [Store block range roots in db #1650](https://github.com/input-output-hk/mithril/pull/1650). It has been reviewed and is being updated. We will merge it shortly
+  * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): we have implemented a new memory allocator on the signer and the aggregator with the PR [Use new memory allocator 'jemallocator' #1649](https://github.com/input-output-hk/mithril/pull/1649) which has been reviewed and merged
+  * [Handle unparsed blocks in Cardano transactions parser #1567](https://github.com/input-output-hk/mithril/issues/1567): the PR [Handle unparsed blocks in Cardano transactions parser #1641](https://github.com/input-output-hk/mithril/pull/1641) has been merged, which closes the issue
+  * [Stream import of Cardano transactions #1646](https://github.com/input-output-hk/mithril/issues/1646): The draft PR [Stream blocks during import #1652](https://github.com/input-output-hk/mithril/pull/1652) has been created and is pending review
+  * [Replace "BFT nodes" with "Full nodes" in devnet #1642](https://github.com/input-output-hk/mithril/pull/1642): the PR has been merged
+  * [feat: add github workflow for the aggregator stress test #1643](https://github.com/input-output-hk/mithril/pull/1643): the draft PR is being updated following review comments
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still investigating the problem when we start the service with an unpermissioned user
+
 ## 2024-04-19
 
 * Today the team has worked on: 
