@@ -61,6 +61,17 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-26
+
+* Today, the team has worked on the following issues:
+  * [Store Block Range Merkle roots in signer and aggregator databases #1633](https://github.com/input-output-hk/mithril/issues/1633): we have merged the PR [Store block range roots in db #1650](https://github.com/input-output-hk/mithril/pull/1650). The issue is closed
+  * [Memory leak in Cardano transactions signature/proof #1629](https://github.com/input-output-hk/mithril/issues/1629): the PR [Use new memory allocator 'jemallocator' #1649](https://github.com/input-output-hk/mithril/pull/1649) has been merged and we have reactivated the Cardano transactions signature on the `testing-preview` network. We have also created, reviewed and merged the optimization PR [Optimize block range roots computation #1655](https://github.com/input-output-hk/mithril/pull/1655). The issue is closed
+  * [Stream import of Cardano transactions #1646](https://github.com/input-output-hk/mithril/issues/1646): The PR [Stream blocks during import #1652](https://github.com/input-output-hk/mithril/pull/1652) has been reviewed and merged. This closes the issue
+  * [Use Block Range Merkle roots to sign Cardano transactions #1634](https://github.com/input-output-hk/mithril/issues/1634): we have started working on the issue and we will create a draft PR shortly
+  * [feat: add github workflow for the aggregator stress test #1643](https://github.com/input-output-hk/mithril/pull/1643): the PR has been reviewed and merged
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have updated the draft PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) and we are still investigating the problem when we start the service with an unpermissioned user
+  * Finally, we have verified if some test SPOs we are operating needed to have their KES keys rotated, which was not the case
+
 ## 2024-04-25
 
 * We have worked on the following issues:
