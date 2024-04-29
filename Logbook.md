@@ -61,6 +61,15 @@ try to fix all links in the wiki at least
 
 # April 2024
 
+## 2024-04-29
+
+* Today, the team has worked on these topics:
+  * [Release 2418 distribution #1614](https://github.com/input-output-hk/mithril/issues/1614): The new [2418.0-pre](https://github.com/input-output-hk/mithril/releases/tag/2418.0-pre) pre-release distribution has been created and deployed on the `pre-release-preview` network. We expect to release the distribution `2418` by the end of the week.
+  * [Use Block Range Merkle roots to sign Cardano transactions #1634](https://github.com/input-output-hk/mithril/issues/1634): the PR [Sign Cardano Transactions with Block Range Merkle Roots #1660](https://github.com/input-output-hk/mithril/pull/1660) has been created and is pending review. It will be merged shortly
+  * [Use Block Range Merkle roots to prove Cardano transactions #1635](https://github.com/input-output-hk/mithril/issues/1635): we have worked on the issue, a PR will be created shortly
+  * [Use SQLite transactions when inserting Cardano Transactions and Block Range Roots #1656](https://github.com/input-output-hk/mithril/issues/1656): the issue has been created and groomed. We have paired and pushed developments on the branch [ensemble/1656/use-sqlite-transactions-insert-ctx](https://github.com/input-output-hk/mithril/compare/main...ensemble/1656/use-sqlite-transactions-insert-ctx)
+  * [Consistent sorting of transactions from GetCardanoTransactionProvider in signer and aggregator #1657](https://github.com/input-output-hk/mithril/issues/1657): the issue has been created and groomed
+
 ## 2024-04-26
 
 * Today, the team has worked on the following issues:
