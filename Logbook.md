@@ -62,9 +62,23 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-03
+
+* The team has worked on these topics:
+  * [Release 2418 distribution #1614](https://github.com/input-output-hk/mithril/issues/1614): We don't have enough SPOs running the [2418.1-pre](https://github.com/input-output-hk/mithril/releases/tag/2418.1-pre) pre-release distribution yet. We will postpone the release until the beginning of week 20
+  * [Use SQLite transactions when inserting Cardano Transactions and Block Range Roots #1656](https://github.com/input-output-hk/mithril/issues/1656): the PR [Add benchmark tests for storing Cardano transactions #1666](https://github.com/input-output-hk/mithril/pull/1666) has been reviewed and it will be merged shortly
+  * [Add Mithril networks configurations in networks.json #1638](https://github.com/input-output-hk/mithril/issues/1638): the PR [Adding Mithril networks configuration to networks.json #1664](https://github.com/input-output-hk/mithril/pull/1664) has been merged and the issue is closed
+  * [Implement Ord on SignedEntityTypeDiscriminants #1648](https://github.com/input-output-hk/mithril/issues/1648): the PR [Ord on signed entity type discriminants #1669](https://github.com/input-output-hk/mithril/pull/1669) has been created and reviewed. It will be merged shortly
+  * [Deploy Cardano transactions to testing-mainnet #1647](https://github.com/input-output-hk/mithril/issues/1647): we have kept deploying the signature of the Cardano transactions on the test network
+  * [Add new mithril logo and give credit #1665](https://github.com/input-output-hk/mithril/pull/1665): the PR has been created and reviewed. It will be merged shortly
+  * [Prune history of gh-pages branch #1670](https://github.com/input-output-hk/mithril/pull/1670): the PR has been created and it will be merged shortly
+  * [Create a test Cardano transactions builder #1667](https://github.com/input-output-hk/mithril/issues/1667): the issue has been created and groomed
+  * [Merkle roots don't have fixed size in the block_range_root table #1668](https://github.com/input-output-hk/mithril/issues/1668): the issue has been created and groomed
+  * We have also rotated the KES keys of the SPOs we operate on the `release-preprod` network
+
 ## 2024-05-02
 
-* Today, the worked on these issues:
+* Today, we worked on these issues:
   * [Release 2418 distribution #1614](https://github.com/input-output-hk/mithril/issues/1614): We haven't had enough SPOs running the [2418.1-pre](https://github.com/input-output-hk/mithril/releases/tag/2418.1-pre) pre-release distribution yet. We will probably postpone the release to week 20
   * [Use Block Range Merkle roots to sign Cardano transactions #1634](https://github.com/input-output-hk/mithril/issues/1634): the PR [Sign Cardano Transactions with Block Range Merkle Roots #1660](https://github.com/input-output-hk/mithril/pull/1660) has been merged and the issue is closed
   * [Use Block Range Merkle roots to prove Cardano transactions #1635](https://github.com/input-output-hk/mithril/issues/1635): the PR [Prove Cardano Transactions with Block Range Merkle Roots #1663](https://github.com/input-output-hk/mithril/pull/1663) has been created, reviewed and merged. This closes the issue
