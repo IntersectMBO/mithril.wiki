@@ -62,6 +62,20 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-13
+
+* Today, we have worked on these topics:
+  * [Release 2418 distribution #1614](https://github.com/input-output-hk/mithril/issues/1614): The distribution [`2418.1`](https://github.com/input-output-hk/mithril/releases/tag/2418.1) has been released and deployed to the `release-mainnet` and `release-preprod` networks :tada: 
+  * [Deploy Cardano transactions to testing-mainnet #1647](https://github.com/input-output-hk/mithril/issues/1647): the signature of Cardano transactions has been working consistently on the network for a week. The issue is closed
+  * [Consistent sorting of transactions from GetCardanoTransactionProvider in signer and aggregator #1657](https://github.com/input-output-hk/mithril/issues/1657): the PR [Consistent transactions sort #1672](https://github.com/input-output-hk/mithril/pull/1672) has been reviewed and merged. This closes the issue
+  * [Merkle roots don't have fixed size in the block_range_root table #1668](https://github.com/input-output-hk/mithril/issues/1668): the source of the size difference has been identified and is actually not a concern. We have closed the issue as all the possible fixes would      lead to performance degradation
+  * [Aggregator stress test crashes during signer registration #1676](https://github.com/input-output-hk/mithril/issues/1676): the issue has been created and we have started investigating on the problem. It seems to be related with the way the discrepancies of recording of protocol parameters are done at startup of the aggregator. We'll work on a fix PR shortly
+  * [Some timing tests fail on ARM #1466](https://github.com/input-output-hk/mithril/issues/1466)]: the PR [Stabilize test removing most of the time dependency #1673](https://github.com/input-output-hk/mithril/pull/1673) fixes the problem and has been reviewed. It will be merged shortly
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have resumed our tests to understand what prevents the service from starting correctly. The PR is being updated and we should have a ready for review version shortly
+  * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589): the PR [feat: add get_current_chain_point function to fetch chain point information #1674](https://github.com/input-output-hk/mithril/pull/1674) has been reviewed and will be merged when a new version of the `pallas` crate is published
+  * [missing field network at line 1 column 18453. #1651](https://github.com/input-output-hk/mithril/issues/1651): following the release of the distribution `2418.1` the problem has been fixed which closes the issue
+  * [Prune history of gh-pages branch #1670](https://github.com/input-output-hk/mithril/pull/1670): the PR has been merged
+
 ## 2024-05-03
 
 * The team has worked on these topics:
