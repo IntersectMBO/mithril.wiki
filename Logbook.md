@@ -62,6 +62,18 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-14
+
+* Today, we have worked on these topics:
+  * [Aggregator stress test crashes during signer registration #1676](https://github.com/input-output-hk/mithril/issues/1676): we have kept investigating on the problem. The draft PR [Fix aggregator stress test #1679](https://github.com/input-output-hk/mithril/pull/1679) has been created
+  * [Some timing tests fail on ARM #1466](https://github.com/input-output-hk/mithril/issues/1466)]: the PR [Stabilize test removing most of the time dependency #1673](https://github.com/input-output-hk/mithril/pull/1673) fixes the problem and has been reviewed. It will be merged shortly
+  * [Add section for manual setup of squid in SPO guide #1610](https://github.com/input-output-hk/mithril/issues/1610): we have fixed the problem that prevented the squid service to start. The PR [Build and setup Squid in SPO guide #1612](https://github.com/input-output-hk/mithril/pull/1612) has been merged and the issue is closed
+  * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589): the PR [feat: add get_current_chain_point function to fetch chain point information #1674](https://github.com/input-output-hk/mithril/pull/1674) has been reviewed and will be merged when a new version of the `pallas` crate is published
+  * [Refactor Cardano transactions database layer in persistence for signer and aggregator #1677](https://github.com/input-output-hk/mithril/issues/1677): the issue has been created and the PR [Common Cardano transactions & Block range roots repository #1678](https://github.com/input-output-hk/mithril/pull/1678) has been created. It is pending review and will be merged shortly
+  * [Prune Cardano transactions stored on signer #1645](https://github.com/input-output-hk/mithril/issues/1645): we have started working on the issue and a PR will be created shortly
+  * Additionally, we have also kept assessing the performances of the transactions signature and proving
+  * Finally, we have held our weekly Office Hours meeting on Discord
+
 ## 2024-05-13
 
 * Today, we have worked on these topics:
