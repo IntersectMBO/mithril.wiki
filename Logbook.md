@@ -62,6 +62,20 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-16
+
+* Today, the team worked on these topics:
+  * [Cardano signatures are not produced on testing-sanchonet and testing-mainnet #1681](https://github.com/input-output-hk/mithril/issues/1681): the bug issue has been created. It appears that there is a bug in the pallas decoding of some block due to integer overflow. A bug issue has been filed on pallas repository and we will publish a fix as soon as possible
+  * [Aggregator stress test crashes during signer registration #1676](https://github.com/input-output-hk/mithril/issues/1676): we have kept pairing on the issue. The PR [Fix aggregator stress test #1679](https://github.com/input-output-hk/mithril/pull/1679) has been merged which closes the issue
+  * [Prune Cardano transactions stored on signer #1645](https://github.com/input-output-hk/mithril/issues/1645): the PR [Prune cardano transactions in signer after block range roots computation #1685](https://github.com/input-output-hk/mithril/pull/1685) has been created and is pending review. It will be merged shortly
+  * [Prototype optimizations for increasing Cardano transactions proof generation throughput #1687](https://github.com/input-output-hk/mithril/issues/1687): the issue has been created and the draft PR [Enhance Cardano transaction proof generation throughput #1688](https://github.com/input-output-hk/mithril/pull/1688) has been created
+  * [Create a test Cardano transactions builder #1667](https://github.com/input-output-hk/mithril/issues/1667): we have started pairing on the issue and the developments have been pushed to the branch [ensemble/1667/create-test-ctx-builder](https://github.com/input-output-hk/mithril/compare/main...ensemble/1667/create-test-ctx-builder). We'll create a PR shortly
+  * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589): the PR [feat: add get_current_chain_point function to fetch chain point information #1674](https://github.com/input-output-hk/mithril/pull/1674) has been reviewed and will be merged when a new version of the `pallas` crate is published
+  * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): we have paired on the issue and we have created the draft PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680). We'll keep working on it shortly
+  * [Activate debug log for signers in infra #1682](https://github.com/input-output-hk/mithril/pull/1682): the PR has been created, reviewed and merged
+  * [Fix squid service configuration in signer guide for SPO #1684](https://github.com/input-output-hk/mithril/pull/1684): the PR has been created, reviewed and merged
+  * Finally, we have prepared the sprint planning for the next iteration
+
 ## 2024-05-15
 
 * Today, the team has worked on these issues:
