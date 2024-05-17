@@ -64,6 +64,31 @@ try to fix all links in the wiki at least
 
 ## 2024-05-16
 
+* Today, we have worked on these issues:
+  * [Cardano signatures are not produced on testing-sanchonet and testing-mainnet #1681](https://github.com/input-output-hk/mithril/issues/1681): the bug issue has been created. It appears that there is a bug in the pallas decoding of some block due to integer overflow. A bug issue has been filed on pallas repository and we will publish a fix as soon as possible
+  * [Prune Cardano transactions stored on signer #1645](https://github.com/input-output-hk/mithril/issues/1645): the PR [Prune cardano transactions in signer after block range roots computation #1685](https://github.com/input-output-hk/mithril/pull/1685) has been reviewed and merged. It closes the issue
+  * [Prepare testing-sanchonet for respin with Cardano 8.11-pre #1694](https://github.com/input-output-hk/mithril/issues/1694): we have worked on the issue and merged the PR [Support Cardano 8.11.0-pre in testing-sanchonet #1696](https://github.com/input-output-hk/mithril/pull/1696). We have had hard times making the nodes connected to some valid peers on the `sanchonet` network since its re-spun
+  * [Prototype optimizations for increasing Cardano transactions proof generation throughput #1687](https://github.com/input-output-hk/mithril/issues/1687): we have kept working on the PR [Enhance Cardano transaction proof generation throughput #1688](https://github.com/input-output-hk/mithril/pull/1688) and have started rolling it out on the `testing-mainnet` network
+  * [MacOS Rust tests are flaky in CI #1556](https://github.com/input-output-hk/mithril/issues/1556): the issue has been closed as the problem was solved by a previous fix
+  * [Explorer display in/out SPOs in registered signers page #1686](https://github.com/input-output-hk/mithril/issues/1686): we have started working on the issue and a PR will be created shortly
+  * [Create a test Cardano transactions builder #1667](https://github.com/input-output-hk/mithril/issues/1667): we have kept pairing on the issue and the developments have been pushed to the branch [ensemble/1667/create-test-ctx-builder](https://github.com/input-output-hk/mithril/compare/main...ensemble/1667/create-test-ctx-builder). We'll create a PR shortly
+  * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589): the PR [feat: add get_current_chain_point function to fetch chain point information #1674](https://github.com/input-output-hk/mithril/pull/1674) has been reviewed and will be merged when a new version of the `pallas` crate is published
+  * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): we have paired on the issue and we have created the draft PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680). We'll keep working on it shortly
+  * [Access registered signers for latest epoch in explorer #1689](https://github.com/input-output-hk/mithril/issues/1689): the issue has been created and groomed
+  * [Remove snapshot command in client CLI #1690](https://github.com/input-output-hk/mithril/issues/1690): the issue has been created and groomed
+  * [Use a new GitHub Action for creating releases #1691](https://github.com/input-output-hk/mithril/issues/1691): the issue has been created and groomed
+  * [Warmup import Cardano transactions at node startup #1692](https://github.com/input-output-hk/mithril/issues/1692): the issue has been created and groomed
+  * [Lock signature of signed entity types during warm-up #1693](https://github.com/input-output-hk/mithril/issues/1693): the issue has been created and groomed
+  * [Release 2423 distribution #1695](https://github.com/input-output-hk/mithril/issues/1695): the issue has been created and groomed
+  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): the issue has been created
+  * [Implement Resource Pooling for Block Range Merkle maps #1698](https://github.com/input-output-hk/mithril/issues/1698): the issue has been created
+  * [Performance optimizations for Cardano transactions signature/proof #1699](https://github.com/input-output-hk/mithril/issues/1699): the epic issue has been created
+  * [Document Cardano transactions signature and proving in website #1700](https://github.com/input-output-hk/mithril/issues/1700): the issue has been created
+  * [Low latency signature of Cardano transactions #1701](https://github.com/input-output-hk/mithril/issues/1701): the epic issue has been created
+  * Finally, we checked if some KES keys needed to be rotated on the test SPOs that we run and this was not needed
+
+## 2024-05-16
+
 * Today, the team worked on these topics:
   * [Cardano signatures are not produced on testing-sanchonet and testing-mainnet #1681](https://github.com/input-output-hk/mithril/issues/1681): the bug issue has been created. It appears that there is a bug in the pallas decoding of some block due to integer overflow. A bug issue has been filed on pallas repository and we will publish a fix as soon as possible
   * [Aggregator stress test crashes during signer registration #1676](https://github.com/input-output-hk/mithril/issues/1676): we have kept pairing on the issue. The PR [Fix aggregator stress test #1679](https://github.com/input-output-hk/mithril/pull/1679) has been merged which closes the issue
