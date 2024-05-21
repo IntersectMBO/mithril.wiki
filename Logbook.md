@@ -62,6 +62,17 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-21
+
+* Today, we have worked on these topics:
+  * [Cardano signatures are not produced on testing-sanchonet and testing-mainnet #1681](https://github.com/input-output-hk/mithril/issues/1681): a fix has been released with pallas `0.26.0`. It has been merged on `testing-sanchonet` which should resume signing transactions as sson as tomorrow. We have also created the PR [Fix Cardano transaction signed entity type timeout #1702](https://github.com/input-output-hk/mithril/pull/1702) for fixing the problem on the `testing-mainnet` problem where ae have identified timeouts. It will be merged shortly
+  * [Prepare testing-sanchonet for respin with Cardano 8.11-pre #1694](https://github.com/input-output-hk/mithril/issues/1694): the network has been successfully re-genesis and should resume signing Cardano database and transactions tomorrow
+  * [Prototype optimizations for increasing Cardano transactions proof generation throughput #1687](https://github.com/input-output-hk/mithril/issues/1687): we have kept working on the PR [Enhance Cardano transaction proof generation throughput #1688](https://github.com/input-output-hk/mithril/pull/1688) and have kept rolling it out on the `testing-mainnet` network
+  * [Explorer display in/out SPOs in registered signers page #1686](https://github.com/input-output-hk/mithril/issues/1686): we have started working on the issue and a PR will be created shortly
+  * [Create a test Cardano transactions builder #1667](https://github.com/input-output-hk/mithril/issues/1667): we have kept pairing on the issue and the [Create a test Cardano transactions builder #1703](https://github.com/input-output-hk/mithril/pull/1703) has been created and is pending review. It will be merged shortly
+  * [ChainObserver supports retrieving the Chain Point of the tip of the chain #1589](https://github.com/input-output-hk/mithril/issues/1589): the PR [feat: add get_current_chain_point function to fetch chain point information #1674](https://github.com/input-output-hk/mithril/pull/1674) has been merged. The issue is closed
+  * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): we have kept pairing on the issue and we have updated the draft PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680). We will merge it shortly
+
 ## 2024-05-16
 
 * Today, we have worked on these issues:
