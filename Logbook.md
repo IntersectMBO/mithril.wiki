@@ -73,6 +73,9 @@ try to fix all links in the wiki at least
   * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): we have kept pairing on the issue and we have updated the draft PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680). We will merge it shortly
   * [Remove snapshot command in client CLI #1690](https://github.com/input-output-hk/mithril/issues/1690): we have started pairing on it and a draft PR will be created shortly
   * [Add Mithril Protocol Insights dashboard link on website #1706](https://github.com/input-output-hk/mithril/pull/1706): the PR has bben created, reviewed and merged
+  * [SQLite WAL files are not truncated in signer and aggregator #1707](https://github.com/input-output-hk/mithril/issues/1707): the issue has been created
+  * [Block Streamer returns ChainScannedBlocks #1704](https://github.com/input-output-hk/mithril/issues/1704): the issue has been created and groomed
+  * [Import Cardano transactions with PallasChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): the issue has been created and groomed
 
 ## 2024-05-21
 
