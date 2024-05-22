@@ -62,10 +62,22 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-22
+
+* Today, the team has worked on these issues:
+  * [Cardano signatures are not produced on testing-sanchonet and testing-mainnet #1681](https://github.com/input-output-hk/mithril/issues/1681): the problem is fixe don `testing-sanchonet` network. However, we have noticed that the signature is still blocked on `testing-mainnet`. We will keep investigating the problem
+  * [Prepare testing-sanchonet for respin with Cardano 8.11-pre #1694](https://github.com/input-output-hk/mithril/issues/1694): the network has been successfully resumef signing Cardano database and transactionsw
+  * [Prototype optimizations for increasing Cardano transactions proof generation throughput #1687](https://github.com/input-output-hk/mithril/issues/1687): we have kept working on the PR [Enhance Cardano transaction proof generation throughput #1688](https://github.com/input-output-hk/mithril/pull/1688) and have kept rolling it out on the `testing-mainnet` network
+  * [Explorer display in/out SPOs in registered signers page #1686](https://github.com/input-output-hk/mithril/issues/1686): we have pushed the developments on the branch [djo/1686/explorer_in-out_signers](https://github.com/input-output-hk/mithril/compare/main...djo/1686/explorer_in-out_signers). A PR will be created shortly
+  * [Create a test Cardano transactions builder #1667](https://github.com/input-output-hk/mithril/issues/1667): the [Create a test Cardano transactions builder #1703](https://github.com/input-output-hk/mithril/pull/1703) has been reviewed and merged. The issue is closed
+  * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): we have kept pairing on the issue and we have updated the draft PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680). We will merge it shortly
+  * [Remove snapshot command in client CLI #1690](https://github.com/input-output-hk/mithril/issues/1690): we have started pairing on it and a draft PR will be created shortly
+  * [Add Mithril Protocol Insights dashboard link on website #1706](https://github.com/input-output-hk/mithril/pull/1706): the PR has bben created, reviewed and merged
+
 ## 2024-05-21
 
 * Today, we have worked on these topics:
-  * [Cardano signatures are not produced on testing-sanchonet and testing-mainnet #1681](https://github.com/input-output-hk/mithril/issues/1681): a fix has been released with pallas `0.26.0`. It has been merged on `testing-sanchonet` which should resume signing transactions as sson as tomorrow. We have also created the PR [Fix Cardano transaction signed entity type timeout #1702](https://github.com/input-output-hk/mithril/pull/1702) for fixing the problem on the `testing-mainnet` problem where ae have identified timeouts. It will be merged shortly
+  * [Cardano signatures are not produced on testing-sanchonet and testing-mainnet #1681](https://github.com/input-output-hk/mithril/issues/1681): a fix has been released with pallas `0.26.0`. It has been merged on `testing-sanchonet` which should resume signing transactions as sson as tomorrow. We have also created the PR [Fix Cardano transaction signed entity type timeout #1702](https://github.com/input-output-hk/mithril/pull/1702) for fixing the problem on the `testing-mainnet` problem where we have identified timeouts. It will be merged shortly
   * [Prepare testing-sanchonet for respin with Cardano 8.11-pre #1694](https://github.com/input-output-hk/mithril/issues/1694): the network has been successfully re-genesis and should resume signing Cardano database and transactions tomorrow
   * [Prototype optimizations for increasing Cardano transactions proof generation throughput #1687](https://github.com/input-output-hk/mithril/issues/1687): we have kept working on the PR [Enhance Cardano transaction proof generation throughput #1688](https://github.com/input-output-hk/mithril/pull/1688) and have kept rolling it out on the `testing-mainnet` network
   * [Explorer display in/out SPOs in registered signers page #1686](https://github.com/input-output-hk/mithril/issues/1686): we have started working on the issue and a PR will be created shortly
