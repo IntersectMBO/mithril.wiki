@@ -62,12 +62,24 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-24
+
+* Today, the team worked on the following topics:
+  * [Explorer display in/out SPOs in registered signers page #1686](https://github.com/input-output-hk/mithril/issues/1686): the PR [Explorer in out registrations #1709](https://github.com/input-output-hk/mithril/pull/1709) has been merge which closes the issue
+  * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): we have kept working on the PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680) which is now pending review. We will merge it shortly
+  * [Remove snapshot command in client CLI #1690](https://github.com/input-output-hk/mithril/issues/1690): we have kept pairing on the issue and the PR [Remove snapshot command #1710](https://github.com/input-output-hk/mithril/pull/1710) is ready to be merged. It will be merged shortly
+  * [Implement Resource Pooling for Block Range Merkle maps #1698](https://github.com/input-output-hk/mithril/issues/1698): the draft PR [Add Block Range Merkle Map cache pool in Cardano Transactions prover #1713](https://github.com/input-output-hk/mithril/pull/1713) has been created and is pending initial review
+  * [Remove connections coupling with providers in database #1711](https://github.com/input-output-hk/mithril/issues/1711): the issue has been created and groomed. We have started working on it and a PR will be created shortly
+  * [Add missing Genesis Verification Key for testing-mainnet #1708](https://github.com/input-output-hk/mithril/pull/1708): the PR has been merged
+  * [Fix Bootstrap a Cardano node guide #1712](https://github.com/input-output-hk/mithril/pull/1712): the PR has been created and is pending review. It will be merged shortly
+  * Finally, we have checked if some test SPOs needed to have their KES keys rotated which was not the case
+
 ## 2024-05-23
 
 * Today, we have worked on the following issues:
   * [Cardano signatures are not produced on testing-sanchonet and testing-mainnet #1681](https://github.com/input-output-hk/mithril/issues/1681): the problem is fixed on `testing-mainnet` network which has resumed signature of transactions. The issue is closed
   * [Prototype optimizations for increasing Cardano transactions proof generation throughput #1687](https://github.com/input-output-hk/mithril/issues/1687): we have completed the first round of optimizations and we will keep improving the performances of the prover by identifying bottlenecks. The issue is closed
-  * [Explorer display in/out SPOs in registered signers page #1686](https://github.com/input-output-hk/mithril/issues/1686): the PR [Explorer in out registrations #1709](https://github.com/input-output-hk/mithril/pull/1709) has been created and is pendign review. It will be merged shortly
+  * [Explorer display in/out SPOs in registered signers page #1686](https://github.com/input-output-hk/mithril/issues/1686): the PR [Explorer in out registrations #1709](https://github.com/input-output-hk/mithril/pull/1709) has been created and is pending review. It will be merged shortly
   * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): we have kept working on the PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680) which is now pending review. We will merge it shortly
   * [Remove snapshot command in client CLI #1690](https://github.com/input-output-hk/mithril/issues/1690): we have kept pairing on the issue and the PR [Remove snapshot command #1710](https://github.com/input-output-hk/mithril/pull/1710) has been created and is pending review. It will be merged shortly
   * [Implement Resource Pooling for Block Range Merkle maps #1698](https://github.com/input-output-hk/mithril/issues/1698): we have started working on the issue and a PR will be created shortly
