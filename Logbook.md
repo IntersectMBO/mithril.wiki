@@ -62,10 +62,21 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-27
+
+* Today, we have worked on the following issues:
+  * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): we have kept applying the review comments on the PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680) which will be merged shortly
+  * [Remove snapshot command in client CLI #1690](https://github.com/input-output-hk/mithril/issues/1690): we have kept pairing on the issue and the PR [Remove snapshot command #1710](https://github.com/input-output-hk/mithril/pull/1710) which has been merged merged. The issue is closed
+  * [Implement Resource Pooling for Block Range Merkle maps #1698](https://github.com/input-output-hk/mithril/issues/1698): the PR [Add Block Range Merkle Map cache pool in Cardano Transactions prover #1713](https://github.com/input-output-hk/mithril/pull/1713) has been reviewed and some fixes have been applied. It will be merged shortly
+  * [Remove connections coupling with providers in database #1711](https://github.com/input-output-hk/mithril/issues/1711): the PR [Remove connection from database provider #1715](https://github.com/input-output-hk/mithril/pull/1715) is pending review. It will be merged shortly
+  * [Block Streamer returns ChainScannedBlocks #1704](https://github.com/input-output-hk/mithril/issues/1704): the PR [Handle rollbacks with BlockStreamer #1716](https://github.com/input-output-hk/mithril/pull/1716) has been created and is pending review. It will be merged shortly
+  * [Fix Bootstrap a Cardano node guide #1712](https://github.com/input-output-hk/mithril/pull/1712): the PR has been merged
+  * Finally, we have also worked on the demo preparation
+
 ## 2024-05-24
 
 * Today, the team worked on the following topics:
-  * [Explorer display in/out SPOs in registered signers page #1686](https://github.com/input-output-hk/mithril/issues/1686): the PR [Explorer in out registrations #1709](https://github.com/input-output-hk/mithril/pull/1709) has been merge which closes the issue
+  * [Explorer display in/out SPOs in registered signers page #1686](https://github.com/input-output-hk/mithril/issues/1686): the PR [Explorer in out registrations #1709](https://github.com/input-output-hk/mithril/pull/1709) has been merged which closes the issue
   * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): we have kept working on the PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680) which is now pending review. We will merge it shortly
   * [Remove snapshot command in client CLI #1690](https://github.com/input-output-hk/mithril/issues/1690): we have kept pairing on the issue and the PR [Remove snapshot command #1710](https://github.com/input-output-hk/mithril/pull/1710) is ready to be merged. It will be merged shortly
   * [Implement Resource Pooling for Block Range Merkle maps #1698](https://github.com/input-output-hk/mithril/issues/1698): the draft PR [Add Block Range Merkle Map cache pool in Cardano Transactions prover #1713](https://github.com/input-output-hk/mithril/pull/1713) has been created and is pending initial review
