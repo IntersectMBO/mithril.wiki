@@ -62,6 +62,16 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-28
+
+* Today, the team worked on these issues:
+  * [Retrieves Cardano blocks with chainsync in pallas PoC #1590](https://github.com/input-output-hk/mithril/issues/1590): the PR [Implement chainsync ChainReader with pallas #1680](https://github.com/input-output-hk/mithril/pull/1680) has been merged. This closes the issue
+  * [Implement Resource Pooling for Block Range Merkle maps #1698](https://github.com/input-output-hk/mithril/issues/1698): the PR [Add Block Range Merkle Map cache pool in Cardano Transactions prover #1713](https://github.com/input-output-hk/mithril/pull/1713) is being updated following review and will be merged shortly
+  * [Remove connections coupling with providers in database #1711](https://github.com/input-output-hk/mithril/issues/1711): the PR [Remove connection from database provider #1715](https://github.com/input-output-hk/mithril/pull/1715) has been merged. The issue is closed
+  * [Block Streamer returns ChainScannedBlocks #1704](https://github.com/input-output-hk/mithril/issues/1704): the PR [Handle rollbacks with BlockStreamer #1716](https://github.com/input-output-hk/mithril/pull/1716) has been merged and the issue is closed
+  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): we have started pairing on the issue. A first PR [Add chain_point to TimePoint structure #1717](https://github.com/input-output-hk/mithril/pull/1717) has been created and is pending review. We will merge it shortly and will keep working on the issue
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
+
 ## 2024-05-27
 
 * Today, we have worked on the following issues:
