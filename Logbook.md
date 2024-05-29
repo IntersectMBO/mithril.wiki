@@ -62,6 +62,15 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-29
+
+* We have worked on these topics:
+  * [Implement Resource Pooling for Block Range Merkle maps #1698](https://github.com/input-output-hk/mithril/issues/1698): the PR [Add Block Range Merkle Map cache pool in Cardano Transactions prover #1713](https://github.com/input-output-hk/mithril/pull/1713) is being updated following review and will be merged shortly
+  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): we have kept pairing on the issue. The PR [Add chain_point to TimePoint structure #1717](https://github.com/input-output-hk/mithril/pull/1717) has been reviewed and merged. We have published devlopemnts on the branch [ensemble/1697/chain_point_beacon_in_cardano_transaction](https://github.com/input-output-hk/mithril/compare/main...ensemble/1697/chain_point_beacon_in_cardano_transaction)
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
+  * We have also prepared the weekly and monthly updates 
+  * Finally, we have prepared the sprint planning for the next iteration
+
 ## 2024-05-28
 
 * Today, the team worked on these issues:
