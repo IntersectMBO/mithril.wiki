@@ -62,11 +62,21 @@ try to fix all links in the wiki at least
 
 # May 2024
 
+## 2024-05-30
+
+* Today, we have worked on these issues:
+  * [Implement Resource Pooling for Block Range Merkle maps #1698](https://github.com/input-output-hk/mithril/issues/1698): the PR [Add Block Range Merkle Map cache pool in Cardano Transactions prover #1713](https://github.com/input-output-hk/mithril/pull/1713) has been merged and the issue is closed
+  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): we have kept pairing on the issue. The PR [Add chain_point to TimePoint structure #1717](https://github.com/input-output-hk/mithril/pull/1717) has been reviewed and merged. We have published developments on the branch [ensemble/1697/chain_point_beacon_in_cardano_transaction](https://github.com/input-output-hk/mithril/compare/main...ensemble/1697/chain_point_beacon_in_cardano_transaction)
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
+  * [Benchmark aggregator prover tool #1718](https://github.com/input-output-hk/mithril/pull/1718): the PR is pending review and will be merged shortly
+  * [Client verification fails with an already stored but non certified yet transaction #1719](https://github.com/input-output-hk/mithril/issues/1719): the bug issue has been created and the PR [Fix: make prover not certify transactions stored but not certified yet #1721](https://github.com/input-output-hk/mithril/pull/1721) has been created and is pending review. It will be merged shortly
+  * Finally, we have prepared the sprint planning for the next iteration
+
 ## 2024-05-29
 
 * We have worked on these topics:
   * [Implement Resource Pooling for Block Range Merkle maps #1698](https://github.com/input-output-hk/mithril/issues/1698): the PR [Add Block Range Merkle Map cache pool in Cardano Transactions prover #1713](https://github.com/input-output-hk/mithril/pull/1713) is being updated following review and will be merged shortly
-  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): we have kept pairing on the issue. The PR [Add chain_point to TimePoint structure #1717](https://github.com/input-output-hk/mithril/pull/1717) has been reviewed and merged. We have published devlopemnts on the branch [ensemble/1697/chain_point_beacon_in_cardano_transaction](https://github.com/input-output-hk/mithril/compare/main...ensemble/1697/chain_point_beacon_in_cardano_transaction)
+  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): we have kept pairing on the issue. The PR [Add chain_point to TimePoint structure #1717](https://github.com/input-output-hk/mithril/pull/1717) has been reviewed and merged. We have published developments on the branch [ensemble/1697/chain_point_beacon_in_cardano_transaction](https://github.com/input-output-hk/mithril/compare/main...ensemble/1697/chain_point_beacon_in_cardano_transaction)
   * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
   * [Benchmark aggregator prover tool #1718](https://github.com/input-output-hk/mithril/pull/1718): the PR has been created and is pending review
   * We have also prepared the weekly and monthly updates 
