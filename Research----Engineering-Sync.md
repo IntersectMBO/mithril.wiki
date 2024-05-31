@@ -1,8 +1,42 @@
+## 2024/05/29
+**Eurocrypt and ALBA improvements**
+* Eurocrypt ALBA presentation went well, we had some numbers with the help of Arnaud.
+* Some improvements: The communication constants don't look to be as intimidating. 
+* We have some greater variety of prover strategies. 
+    * Slightly complex protocol, more dependency on how the input looks like.
+    * Three sets of different parameters for small, medium, and large inputs. 
+    * For large inputs it's the same as it was before the update. 
+    * For quite small inputs, significantly different parameters for reliability. We aim for only 50%, and we have a mechanism for performing retries until we achieve the intended reliability. Therefore, we need a layer to iterate over the proof index in addition to the $d$ value to verify if it works out. Not ideal, but a manageable approach.
+    * For moderate values, we start with a baseline reliability that is higher than 50% but still below our target. We then perform a small number of repetitions. The new concept here is that if we are repeatedly running the same protocol, we can apply some heuristics to estimate if we are stuck in a bad iteration of the protocol.
+
+**Mithril Threat Model**
+* Draft Threat model created by Arnaud and JP. 
+* The idea was to put everything, such as risks, threats, crypto-related problems, software problems, etc., in the same bucket. 
+* No budget allocated for security audit. Our cybersecurity team (Charles) will audit the repo.
+* We want to provide some information about what could go wrong. 
+* Some attack frameworks such as Mitre attack matrix or NIST documents can be helpful for threat modeling.
+* JP and Gamze will keep in touch about the threat model document.
+* Community feedback should be handled cautiously. The points where the community can interact and where the mithril team can should be clarified. For example, we may put the document on the website, and afterward, we get some feedback. So we make improvements depending on them. The sequence would iterate until we find something that makes everyone happy.
+
+**KES keys**
+* For Mithril, it is complicated to get the consensus or something which is a kind of consensus on the standard registration. 
+* The goal is to decentralize the protocol.
+* We already have a consensus for SPOs: Cardano. We can determine the associations to IDs and stakes with KES keys.
+* However, Ed25519 keys are not directly usable since the signatures are not unique. So, we may rebuild something that looks like Mithril by using the KES keys and VRF keys that we have. VRF keys will provide the uniqueness. 
+* In addition, with this method, we can use the VRF outputs for lottery; and also dense mapping may not be needed anymore.
+* Alteration in the security proof might be needed. Theory side would need a medium scpoe rewrite.
+* We should consider the aggregate size, because they won't be aggregated compactly.
+* Verification keys would be slightly smaller.
+* Initially, we would go with the concatenation in terms of aggregation. After that, we may look into ALBA and SNARKs.
+* Another option: we would have to skip the consensus on the verification key. We can have a network layer which is not completely reliable but still be able to sign and not skip an epoch or adversaries break the whole. 
+* Still, we need to think of this alteration before we act.
+
+
 ## 2024/02/21
 * ALBA is accepted for Eurocrypt. The submitted paper proposes an updated version for proof generation. 
 * The existing version of ALBA:
     * a set of half-completed proofs that were a few elements long. 
-    * extend the proofs: join every one of these half-completed proofs with every signature on the list. 
+    * extend the proofs: join everyone of these half-completed proofs with every signature on the list. 
     * For every such pair: perform a check to see if the hash was good or not.
 * The existing version works well but we have a "quadratic term" in the prover cost.
 * The alternative: do one round of hashing for every signature and then do one round of hashing for every partial proof.
