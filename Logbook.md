@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [June 24](#june-2024)
 * [May 2024](#may-2024)
 * [April 2024](#april-2024)
 * [March 2024](#march-2024)
@@ -60,7 +61,21 @@ try to fix all links in the wiki at least
 
 ## 
 
+# June 2024
+
+## 2024-06-03
+
 # May 2024
+
+## 2024-05-31
+
+* We have worked on these topics:
+  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): we have kept pairing on the issue. The PR [Add chain_point to TimePoint structure #1717](https://github.com/input-output-hk/mithril/pull/1717) has been reviewed and merged. We have published developments on the branch [ensemble/1697/chain_point_beacon_in_cardano_transaction](https://github.com/input-output-hk/mithril/compare/main...ensemble/1697/chain_point_beacon_in_cardano_transaction)
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
+  * [Benchmark aggregator prover tool #1718](https://github.com/input-output-hk/mithril/pull/1718): the PR has been merged
+  * [Client verification fails with an already stored but non certified yet transaction #1719](https://github.com/input-output-hk/mithril/issues/1719): the bug issue has been created and the PR [Fix: make prover not certify transactions stored but not certified yet #1721](https://github.com/input-output-hk/mithril/pull/1721) has been created and is pending review. We will merge it once the issue [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697) is completed
+  * [Cardano transactions prover performances drop with more than 5 transactions #1722](https://github.com/input-output-hk/mithril/issues/1722): the issue has been created. The PR [Make Cardano transaction prover able to certify more than 5 transactions #1723](https://github.com/input-output-hk/mithril/pull/1723) has been created and is pending review. It will be merged shortly
+  * Finally, we checked if any test SPO we operate needed to have their KES keys rotated: this was not necessary
 
 ## 2024-05-30
 
