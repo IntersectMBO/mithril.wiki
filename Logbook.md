@@ -65,6 +65,12 @@ try to fix all links in the wiki at least
 
 ## 2024-06-03
 
+* Today, the team has worked on these issues:
+  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): we have kept pairing on the issue. The PR [Add chain_point to TimePoint structure #1717](https://github.com/input-output-hk/mithril/pull/1717) has been reviewed and merged. We have published developments on the branch [ensemble/1697/chain_point_beacon_in_cardano_transaction](https://github.com/input-output-hk/mithril/compare/main...ensemble/1697/chain_point_beacon_in_cardano_transaction)
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
+  * [Client verification fails with an already stored but non certified yet transaction #1719](https://github.com/input-output-hk/mithril/issues/1719): the PR [Fix: make prover not certify transactions stored but not certified yet #1721](https://github.com/input-output-hk/mithril/pull/1721) is pending review. We will merge it once the issue [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697) is completed
+  * [Cardano transactions prover performances drop with more than 5 transactions #1722](https://github.com/input-output-hk/mithril/issues/1722): the PR [Make Cardano transaction prover able to certify more than 5 transactions #1723](https://github.com/input-output-hk/mithril/pull/1723) has been updated and is pending review. It will be merged shortly
+
 # May 2024
 
 ## 2024-05-31
