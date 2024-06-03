@@ -70,6 +70,8 @@ try to fix all links in the wiki at least
   * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
   * [Client verification fails with an already stored but non certified yet transaction #1719](https://github.com/input-output-hk/mithril/issues/1719): the PR [Fix: make prover not certify transactions stored but not certified yet #1721](https://github.com/input-output-hk/mithril/pull/1721) is pending review. We will merge it once the issue [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697) is completed
   * [Cardano transactions prover performances drop with more than 5 transactions #1722](https://github.com/input-output-hk/mithril/issues/1722): the PR [Make Cardano transaction prover able to certify more than 5 transactions #1723](https://github.com/input-output-hk/mithril/pull/1723) has been updated and is pending review. It will be merged shortly
+  * [Handle rollbacks in Cardano transactions #1724](https://github.com/input-output-hk/mithril/issues/1724): the issue has been created and groomed
+  * [Conditional embedding of Cardano CLI in Docker images #1725](https://github.com/input-output-hk/mithril/issues/1725): the issue has been created and groomed
 
 # May 2024
 
