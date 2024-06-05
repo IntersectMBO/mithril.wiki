@@ -63,6 +63,16 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-05
+
+* We have worked on these issues:
+  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): The PR [Block Number beacon in cardano transaction #1727](https://github.com/input-output-hk/mithril/pull/1727) has been merged. A last refactoring PR will be created before the issue is closed, and the developments have been published to the branch [ensemble/1697/timepoint_to_signed_entity](https://github.com/input-output-hk/mithril/compare/main...ensemble/1697/timepoint_to_signed_entity)
+  * [Computation of Merkle proof has bottleneck with multiple transactions](https://github.com/input-output-hk/mithril/issues/1730): the issue has been created and developments have been pushed the branch [jpraynaud/1730-fix-proof-computation-bottleneck](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/1730-fix-proof-computation-bottleneck). A PR will be created shortly
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
+  * [Client verification fails with an already stored but non certified yet transaction #1719](https://github.com/input-output-hk/mithril/issues/1719): the PR [Fix: make prover not certify transactions stored but not certified yet #1721](https://github.com/input-output-hk/mithril/pull/1721) is pending review. We will merge it once the issue [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697) is completed
+  * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the draft PR has been created and will be updated shortly
+  * [Release 2423 distribution #1695](https://github.com/input-output-hk/mithril/issues/1695): we have started working on the issue and we will create a new pre-release shortly
+
 ## 2024-06-04
 
 * Today, the team worked on these topics:
