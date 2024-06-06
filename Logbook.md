@@ -63,6 +63,16 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-06
+
+* We have worked on these issues:
+  * [Release 2423 distribution #1695](https://github.com/input-output-hk/mithril/issues/1695): we have created the pre-release distribution [`2423.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2423.0-pre) which has been deployed on the `pre-release-preview` network
+  * [Sign Cardano transactions with ChainPoint based beacon #1697](https://github.com/input-output-hk/mithril/issues/1697): A refactoring PR will be created before the issue is closed, and the developments have been published to the branch [ensemble/1697/timepoint_to_signed_entity](https://github.com/input-output-hk/mithril/compare/main...ensemble/1697/timepoint_to_signed_entity)
+  * [Client verification fails with an already stored but non certified yet transaction #1719](https://github.com/input-output-hk/mithril/issues/1719): the PR [Fix: make prover not certify transactions stored but not certified yet #1721](https://github.com/input-output-hk/mithril/pull/1721) has been merged and the issue is closed
+  * [Computation of Merkle proof has bottleneck with multiple transactions](https://github.com/input-output-hk/mithril/issues/1730): development updates have been pushed the branch [jpraynaud/1730-fix-proof-computation-bottleneck](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/1730-fix-proof-computation-bottleneck). A PR will be created shortly
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
+  * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the draft PR has been created and will be updated shortly
+  
 ## 2024-06-05
 
 * We have worked on these issues:
