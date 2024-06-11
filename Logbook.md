@@ -63,6 +63,17 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-10
+
+* Today, we have worked on these topics:
+  * [Release 2423 distribution #1695](https://github.com/input-output-hk/mithril/issues/1695): we are waiting for test SPOs to install the new version for the node before we can release the distribution. We expect to release early next week.
+  * [Computation of Merkle proof has bottleneck with multiple transactions](https://github.com/input-output-hk/mithril/issues/1730): the PR [Remove bottleneck in proof generation of Merkle map #1739](https://github.com/input-output-hk/mithril/pull/1739) has been created and is pending review. It will be merged shortly
+  * [Handle rollbacks in Cardano transactions #1724](https://github.com/input-output-hk/mithril/issues/1724): we have started pairing on the issue and the developments have been pushed on the [ensemble/1724/handle_rollbacks](https://github.com/input-output-hk/mithril/compare/main...ensemble/1724/handle_rollbacks) branch
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
+  * [Allow the underlying TLS implementation to be selectable when using a library. #1737](https://github.com/input-output-hk/mithril/issues/1737): the PR [feat(tls): Allow the underlying TLS implementation to be selected by feature flags. #1738](https://github.com/input-output-hk/mithril/pull/1738) has been created. It will be merged shortly
+  * [Add tooling to verify example conformity in openapi.yaml #1728](https://github.com/input-output-hk/mithril/pull/1728): the PR has been reviewed and merged
+  * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR has been updated and is pending review
+
 ## 2024-06-07
 
 * Today, we have worked on these issues:
