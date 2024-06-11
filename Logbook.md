@@ -63,10 +63,25 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-11
+
+* Today, the team has worked on these issues:
+  * [Release 2423 distribution #1695](https://github.com/input-output-hk/mithril/issues/1695): we are waiting for test SPOs to install the new version for the node before we can release the distribution. We expect to release it tomorrow.
+  * [Computation of Merkle proof has bottleneck with multiple transactions](https://github.com/input-output-hk/mithril/issues/1730): the PR [Remove bottleneck in proof generation of Merkle map #1739](https://github.com/input-output-hk/mithril/pull/1739) has been merged. This closes the issue
+  * [Handle rollbacks in Cardano transactions #1724](https://github.com/input-output-hk/mithril/issues/1724): we have kept pairing on the issue and the developments have been pushed on the [ensemble/1724/handle_rollbacks](https://github.com/input-output-hk/mithril/compare/main...ensemble/1724/handle_rollbacks) branch. A PR will be created shortly
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
+  * [Allow the underlying TLS implementation to be selectable when using a library. #1737](https://github.com/input-output-hk/mithril/issues/1737): the PR [feat(tls): Allow the underlying TLS implementation to be selected by feature flags. #1738](https://github.com/input-output-hk/mithril/pull/1738) has been reviewed and merged. The issue is closed
+  * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR has been updated and is pending review
+  * [Mithril Signer Local Error Policy : Error 182 - MuxError #1632](https://github.com/input-output-hk/mithril/issues/1632): the issue has been solved and closed
+  * [Automatic rollback on SQL transactions #1741](https://github.com/input-output-hk/mithril/issues/1741): the issue has been created and the PR [Sqlite auto rollback #1742](https://github.com/input-output-hk/mithril/pull/1742) has been created, reviewed and merged
+  * [Pooled resources should be reset when given back #1743](https://github.com/input-output-hk/mithril/issues/1743): the issue has been created and the PR [Implement pooled resource item reset when given back #1744](https://github.com/input-output-hk/mithril/pull/1744) has been created and is pending review
+  * [Update CHANGELOG with 2423.0 distribution release #1733](https://github.com/input-output-hk/mithril/pull/1733): the PR has been reviewed and merged
+  * [docs: add missing pre-requisites for building crates #1740](https://github.com/input-output-hk/mithril/pull/1740): the PR has been created, reviewed and merged
+
 ## 2024-06-10
 
 * Today, we have worked on these topics:
-  * [Release 2423 distribution #1695](https://github.com/input-output-hk/mithril/issues/1695): we are waiting for test SPOs to install the new version for the node before we can release the distribution. We expect to release early next week.
+  * [Release 2423 distribution #1695](https://github.com/input-output-hk/mithril/issues/1695): we are waiting for test SPOs to install the new version for the node before we can release the distribution. We expect to release later this week.
   * [Computation of Merkle proof has bottleneck with multiple transactions](https://github.com/input-output-hk/mithril/issues/1730): the PR [Remove bottleneck in proof generation of Merkle map #1739](https://github.com/input-output-hk/mithril/pull/1739) has been created and is pending review. It will be merged shortly
   * [Handle rollbacks in Cardano transactions #1724](https://github.com/input-output-hk/mithril/issues/1724): we have started pairing on the issue and the developments have been pushed on the [ensemble/1724/handle_rollbacks](https://github.com/input-output-hk/mithril/compare/main...ensemble/1724/handle_rollbacks) branch
   * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. A draft branch will be created shortly
