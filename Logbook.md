@@ -63,6 +63,17 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-12
+
+* Today, we worked on these issues:
+  * [Release 2423 distribution #1695](https://github.com/input-output-hk/mithril/issues/1695): The distribution [2403.0](https://github.com/input-output-hk/mithril/releases/tag/2423.0) has been released and deployed on the `release-preprod` and `release-mainnet` networks :tada:. The issue is closed
+  * [Handle rollbacks in Cardano transactions #1724](https://github.com/input-output-hk/mithril/issues/1724): we have kept pairing on the issue and the developments have been pushed on the [ensemble/1724/handle_rollbacks](https://github.com/input-output-hk/mithril/compare/main...ensemble/1724/handle_rollbacks) branch. A PR will be created tomorrow
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue.The draft PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747) has been created. We will keep working on it shortly
+  * [Pooled resources should be reset when given back #1743](https://github.com/input-output-hk/mithril/issues/1743): the PR [Implement pooled resource item reset when given back #1744](https://github.com/input-output-hk/mithril/pull/1744) is pending review. It will be merged shortly
+  * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR has been updated and is pending review
+  * [Update CHANGELOG with 2423.0 distribution release #1745](https://github.com/input-output-hk/mithril/pull/1745): the PR has been created, reviewed and merged
+  * [Dev blog post for removed snapshot command in client CLI #1746](https://github.com/input-output-hk/mithril/pull/1746): the PR has been created, reviewed and merged
+
 ## 2024-06-11
 
 * Today, the team has worked on these issues:
@@ -73,10 +84,11 @@ try to fix all links in the wiki at least
   * [Allow the underlying TLS implementation to be selectable when using a library. #1737](https://github.com/input-output-hk/mithril/issues/1737): the PR [feat(tls): Allow the underlying TLS implementation to be selected by feature flags. #1738](https://github.com/input-output-hk/mithril/pull/1738) has been reviewed and merged. The issue is closed
   * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR has been updated and is pending review
   * [Mithril Signer Local Error Policy : Error 182 - MuxError #1632](https://github.com/input-output-hk/mithril/issues/1632): the issue has been solved and closed
-  * [Automatic rollback on SQL transactions #1741](https://github.com/input-output-hk/mithril/issues/1741): the issue has been created and the PR [Sqlite auto rollback #1742](https://github.com/input-output-hk/mithril/pull/1742) has been created, reviewed and merged
+  * [Automatic rollback on SQL transactions #1741](https://github.com/input-output-hk/mithril/issues/1741): the issue has been created and the PR [Sqlite auto rollback #1742](https://github.com/input-output-hk/mithril/pull/1742) has been created, reviewed and merged. The issue is closed
   * [Pooled resources should be reset when given back #1743](https://github.com/input-output-hk/mithril/issues/1743): the issue has been created and the PR [Implement pooled resource item reset when given back #1744](https://github.com/input-output-hk/mithril/pull/1744) has been created and is pending review
   * [Update CHANGELOG with 2423.0 distribution release #1733](https://github.com/input-output-hk/mithril/pull/1733): the PR has been reviewed and merged
   * [docs: add missing pre-requisites for building crates #1740](https://github.com/input-output-hk/mithril/pull/1740): the PR has been created, reviewed and merged
+  * Finally, we have held our weekly Office Hour on Discord
 
 ## 2024-06-10
 
