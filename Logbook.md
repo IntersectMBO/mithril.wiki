@@ -63,12 +63,22 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-13
+
+* Today, the team worked on these topics:
+  * [Handle rollbacks in Cardano transactions #1724](https://github.com/input-output-hk/mithril/issues/1724): we have kept pairing on the issue and the PR [Handle rollbacks when reading blocks from the chain #1748](https://github.com/input-output-hk/mithril/pull/1748) has been created, reviewed and merged. The issue is closed
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have kept working on the draft PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747)
+  * [Pooled resources should be reset when given back #1743](https://github.com/input-output-hk/mithril/issues/1743): the PR [Implement pooled resource item reset when given back #1744](https://github.com/input-output-hk/mithril/pull/1744) has been reviewed and merged. The issue is closed
+  * [Lock signature of signed entity types during warm-up #1693](https://github.com/input-output-hk/mithril/issues/1693): we have started pairing on the issue. We'll keep working on it shortly
+  * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR is pending review
+  * We have also prepared the sprint planning for the next iteration
+
 ## 2024-06-12
 
 * Today, we worked on these issues:
   * [Release 2423 distribution #1695](https://github.com/input-output-hk/mithril/issues/1695): The distribution [2403.0](https://github.com/input-output-hk/mithril/releases/tag/2423.0) has been released and deployed on the `release-preprod` and `release-mainnet` networks :tada:. The issue is closed
   * [Handle rollbacks in Cardano transactions #1724](https://github.com/input-output-hk/mithril/issues/1724): we have kept pairing on the issue and the developments have been pushed on the [ensemble/1724/handle_rollbacks](https://github.com/input-output-hk/mithril/compare/main...ensemble/1724/handle_rollbacks) branch. A PR will be created tomorrow
-  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue.The draft PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747) has been created. We will keep working on it shortly
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have started pairing on the issue. The draft PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747) has been created. We will keep working on it shortly
   * [Pooled resources should be reset when given back #1743](https://github.com/input-output-hk/mithril/issues/1743): the PR [Implement pooled resource item reset when given back #1744](https://github.com/input-output-hk/mithril/pull/1744) is pending review. It will be merged shortly
   * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR has been updated and is pending review
   * [Update CHANGELOG with 2423.0 distribution release #1745](https://github.com/input-output-hk/mithril/pull/1745): the PR has been created, reviewed and merged
