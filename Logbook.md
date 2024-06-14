@@ -63,6 +63,17 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-14
+
+* Today, we worked on these issues:
+  * [Cardano signatures are not produced on testing-sanchonet #1750](https://github.com/input-output-hk/mithril/issues/1750): the bug issue has been created, and a bug has been created on the `pallas` repository as the problem is due to an error occurring when parsing some blocks. We will wait for a fix to be ready before we can apply a patch and fix the problem
+  * [Lock signature of signed entity types during warm-up #1693](https://github.com/input-output-hk/mithril/issues/1693): we have kept pairing on the issue, and the developments have been pushed to the [ensemble/1693/signed_entity_lock](https://github.com/input-output-hk/mithril/compare/main...ensemble/1693/signed_entity_lock) branch. We will create a PR shortly
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have kept pairing on the draft PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747). It will be merged shortly
+  * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR has been reviewed and is being updated. It will be merged shortly
+  * [Build, test and package arm64 binaries in CI #1751](https://github.com/input-output-hk/mithril/issues/1751): the issue has been created, and developments have been pushed to the [dlachaume/1751/add-macos-arm64-in-ci](https://github.com/input-output-hk/mithril/compare/main...dlachaume/1751/add-macos-arm64-in-ci) branch
+  * We have also checked if the KES keys of our test SPOs needed to be rotated, which was not necessary
+  * Finally, we have updated the dashboard with the data of the new `mainnet` epoch `491`
+
 ## 2024-06-13
 
 * Today, the team worked on these topics:
