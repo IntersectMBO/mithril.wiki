@@ -63,6 +63,21 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-17
+
+* Today, the team worked on the following issues:
+  * [Cardano signatures are not produced on testing-sanchonet #1750](https://github.com/input-output-hk/mithril/issues/1750): the bug issue has been created, and a bug has been created on the `pallas` repository as the problem is due to an error occurring when parsing some blocks. We will wait for a fix to be ready before we can apply a patch and fix the problem
+  * [Lock signature of signed entity types during warm-up #1693](https://github.com/input-output-hk/mithril/issues/1693): the PR [Signed entity lock mechanism #1758](https://github.com/input-output-hk/mithril/pull/1758) has been created, reviewed and merged. This closes the issue
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have kept pairing on the draft PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747). It will be ready for review shortly
+  * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR has been reviewed and is being updated. It will be merged shortly
+  * [Build, test and package arm64 binaries in CI #1751](https://github.com/input-output-hk/mithril/issues/1751): the PR [Use macOS-arm64 runner in CI #1752](https://github.com/input-output-hk/mithril/pull/1752) has been created, reviewed and merged. The issue is closed
+  * [Implement database connection pooling for Cardano transaction repository #1760](https://github.com/input-output-hk/mithril/issues/1760): the issue has been created and groomed. The draft PR [Implement database connection pooling for Cardano transaction store #1761](https://github.com/input-output-hk/mithril/pull/1761) has been created. It will be merged shortly
+  * [Limit Cardano transactions prover input #1757](https://github.com/input-output-hk/mithril/issues/1757): the issue has been created and groomed
+  * [Refactor BlockNumber type #1755](https://github.com/input-output-hk/mithril/issues/1755): the issue has been created and groomed
+  * [Lint Markdown/JavaScript files in repository #175](https://github.com/input-output-hk/mithril/issues/1754): the issue has been created and groomed
+  * [Add missing pre-requisite to build WASM client #1753](https://github.com/input-output-hk/mithril/issues/1753): the issue has been created and groomed
+  * [Optimize Cardano transaction prover performances with parallelization #1756](https://github.com/input-output-hk/mithril/issues/1756): the issue has been created and groomed
+
 ## 2024-06-14
 
 * Today, we worked on these issues:
