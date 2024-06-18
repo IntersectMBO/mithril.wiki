@@ -71,6 +71,7 @@ try to fix all links in the wiki at least
   * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR has been updated following the comments from review. It will be merged shortly
   * [Implement database connection pooling for Cardano transaction repository #1760](https://github.com/input-output-hk/mithril/issues/1760): the PR [Implement database connection pooling for Cardano transaction store #1761](https://github.com/input-output-hk/mithril/pull/1761) is pending review. It will be merged shortly
   * [Import Cardano transactions by sequences of block ranges #1766](https://github.com/input-output-hk/mithril/issues/1766): the issue has been created and groomed. We have started pairing on the issue and a PR will be created shortly
+  * We have also held our weekly Office Hours meeting on Discord
 
 ## 2024-06-17
 
