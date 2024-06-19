@@ -63,6 +63,18 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-19
+
+* Today, we have worked on the following topics:
+  * [Cardano signatures are not produced on testing-sanchonet #1750](https://github.com/input-output-hk/mithril/issues/1750): the PR [fix: fix CBOR decoding of Conway params update #473 ](https://github.com/txpipe/pallas/pull/473) has bee created on `pallas` repository and will be merged shortly. When the `0.27.1` patched version is released, we will create a PR with the fix
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have kept pairing on the draft PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747). It will be ready for review shortly
+  * [Add Mithril Threat Model page on website #1726](https://github.com/input-output-hk/mithril/pull/1726): the PR has been updated merged, which closes the issue
+  * [Implement database connection pooling for Cardano transaction repository #1760](https://github.com/input-output-hk/mithril/issues/1760): the PR [Implement database connection pooling for Cardano transaction store #1761](https://github.com/input-output-hk/mithril/pull/1761) is pending review. It will be merged shortly
+  * [Import Cardano transactions by sequences of block ranges #1766](https://github.com/input-output-hk/mithril/issues/1766): the PR [Import transactions in sequence on signer #1769](https://github.com/input-output-hk/mithril/pull/1769) has been created and is pending review. It will be merged shortly
+  * [fix: macOS e2e local tests fails on M3 silicon processors #1767](https://github.com/input-output-hk/mithril/pull/1767): the PR has been created and in under review
+  * [Upgrade mithril-explorer, www and www-test dependencies #1765](https://github.com/input-output-hk/mithril/pull/1765): the PR has been cretaed, reviewed and merged
+  * [Upgrade project dependencies #1768](https://github.com/input-output-hk/mithril/pull/1768): the PR has been cretaed, reviewed and merged
+
 ## 2024-06-18
 
 * Today, we have worked on the following issues:
