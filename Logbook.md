@@ -63,11 +63,22 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-21
+
+* Today, the team has worked on the issues:
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have kept pairing on the PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747) in order to address the review comments. We will merge the PR shortly
+  * [Limit Cardano transactions prover input #1757](https://github.com/input-output-hk/mithril/issues/1757): we have paired on the issue and the developments have been pushed to the [ensemble/1757/limit-cardano-transactions-prover-input](https://github.com/input-output-hk/mithril/compare/main...ensemble/1757/limit-cardano-transactions-prover-input) branch. A PR will be created shortly
+  * [Implement database connection pooling for Cardano transaction repository #1760](https://github.com/input-output-hk/mithril/issues/1760): the PR [Implement database connection pooling for Cardano transaction store #1761](https://github.com/input-output-hk/mithril/pull/1761) has been merged. This closes the issue
+  * [Cardano signatures are not produced on testing-sanchonet #1750](https://github.com/input-output-hk/mithril/issues/1750): the PR [fix: fix CBOR decoding of Conway params update #473 ](https://github.com/txpipe/pallas/pull/473) has bee created on `pallas` repository and will be merged shortly. When the `0.27.1` patched version is released, we will create a PR with the fix
+  * [fix: macOS e2e local tests fails on M3 silicon processors #1767](https://github.com/input-output-hk/mithril/pull/1767): the PR has been created and is under review
+  * We have also rotated the KES keys for all the test SPOs running on `testing-preview` and `pre-release-preview` networks
+  * Finally, we have worked on preparing the monthly demo
+
 ## 2024-06-20
 
 * Today, we have worked on the following topics:
   * [Cardano signatures are not produced on testing-sanchonet #1750](https://github.com/input-output-hk/mithril/issues/1750): the PR [fix: fix CBOR decoding of Conway params update #473 ](https://github.com/txpipe/pallas/pull/473) has bee created on `pallas` repository and will be merged shortly. When the `0.27.1` patched version is released, we will create a PR with the fix
-  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have kept pairing on the PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747) whcih is pendign review. It will be merged shortly
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have kept pairing on the PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747) which is pending review. It will be merged shortly
   * [Implement database connection pooling for Cardano transaction repository #1760](https://github.com/input-output-hk/mithril/issues/1760): the PR [Implement database connection pooling for Cardano transaction store #1761](https://github.com/input-output-hk/mithril/pull/1761) is under review. It will be merged shortly
   * [Import Cardano transactions by sequences of block ranges #1766](https://github.com/input-output-hk/mithril/issues/1766): the PR [Import transactions in sequence on signer #1769](https://github.com/input-output-hk/mithril/pull/1769) has been merged. The issue is closed
   * [fix: macOS e2e local tests fails on M3 silicon processors #1767](https://github.com/input-output-hk/mithril/pull/1767): the PR has been created and is under review
