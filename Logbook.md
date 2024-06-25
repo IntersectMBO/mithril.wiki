@@ -63,6 +63,21 @@ try to fix all links in the wiki at least
 
 # June 2024
 
+## 2024-06-25
+
+* Today, the team worked on theses topics:
+  * [Import Cardano transactions with ChainReader #1705](https://github.com/input-output-hk/mithril/issues/1705): we have updated the PR [Import Cardano transactions with Pallas chain reader #1747](https://github.com/input-output-hk/mithril/pull/1747) in order to address the review comments. We will merge the PR shortly
+  * [Limit Cardano transactions prover input #1757](https://github.com/input-output-hk/mithril/issues/1757): we have paired on the issue and the PR [Add hashes validator on aggregator /proof/cardano-transaction route #1774](https://github.com/input-output-hk/mithril/pull/1774) has been merged. The issue is closed
+  * [Cardano signatures are not produced on testing-sanchonet #1750](https://github.com/input-output-hk/mithril/issues/1750): the PR [fix: fix CBOR decoding of Conway params update #473 ](https://github.com/txpipe/pallas/pull/473) has been created on `pallas` repository and will be merged shortly. When the `0.27.1` patched version is released, we will create a PR with the fix
+  * [fix: macOS e2e local tests fails on M3 silicon processors #1767](https://github.com/input-output-hk/mithril/pull/1767): the PR has been reviewed and needs to be updated to address the review comments
+  * [Vacuum sqlite database at startup & after transactions preload #1771](https://github.com/input-output-hk/mithril/pull/1771): the PR has been reviewed and merged. The issue is closed
+  * [Transactions of the block number in the artifact are never certified by the prover #1762](https://github.com/input-output-hk/mithril/issues/1762): the fix PR [CardanoTransactionSnapshot block number is not certified #1779](https://github.com/input-output-hk/mithril/pull/1779) has been created and is pending review. It will be merged shortly
+  * [Lint Markdown/JavaScript files in repository #1754](https://github.com/input-output-hk/mithril/issues/1754): we have started working on the issue. A PR will be created shortly
+  * [Add missing pre-requisites to build WASM client #1772](https://github.com/input-output-hk/mithril/pull/1772): the PR has been reviewed and merged. The issue is closed
+  * [Add MSYS2 building instructions #1773](https://github.com/input-output-hk/mithril/pull/1773): the PR has been reviewed and merged. The issue is closed
+  * [Use a macro to limit error in default configuration #1778](https://github.com/input-output-hk/mithril/pull/1778): the PR has been cretaed and is pending review. It will be merged shortly
+  * Finally, we have held our weekly Office Hours meeting on Discord
+
 ## 2024-06-24
 
 * Today, the team worked on theses topics:
