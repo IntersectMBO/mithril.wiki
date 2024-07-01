@@ -69,4 +69,15 @@ try to fix all links in the wiki at least
 
 ## 2024-07-01
 
-
+* Today, the team has worked on the following issues:
+  * [Upgrade Cardano node 8.12.1 #1787](https://github.com/input-output-hk/mithril/issues/1787): the PR [Support Cardano node 8.12.1 #1788](https://github.com/input-output-hk/mithril/pull/1788) has been updated. It will be ready for review shortly
+  * [Conditional embedding of Cardano CLI in Docker images #1725](https://github.com/input-output-hk/mithril/issues/1725): the PR [Conditional embedding cardano cli in docker image #1789](https://github.com/input-output-hk/mithril/pull/1789) has been reviewed and merged. The issue is closed
+  * [SQLite WAL files are not truncated in signer and aggregator #1707](https://github.com/input-output-hk/mithril/issues/1707): we have created the PR [Upkeep service for aggregator & signer #1791](https://github.com/input-output-hk/mithril/pull/1791) which is pending review
+  * [Cardano signatures are not produced on testing-sanchonet #1750](https://github.com/input-output-hk/mithril/issues/1750): the PR [fix: fix CBOR decoding of Conway params update #473 ](https://github.com/txpipe/pallas/pull/473) has been created on `pallas` repository and will be merged shortly. When the `0.27.1` patched version is released, we will create a PR with the fix
+  * [fix: macOS e2e local tests fails on M3 silicon processors #1767](https://github.com/input-output-hk/mithril/pull/1767): the PR has been reviewed and needs to be updated to address the review comments
+  * [Lint Markdown/JavaScript files in repository #1754](https://github.com/input-output-hk/mithril/issues/1754): we have created the draft PR [Standardize Javascript and Markdown code formatting #1783](https://github.com/input-output-hk/mithril/pull/1783). It will be merged shortly
+  * [Fix aggregator Cardano transaction prover benchmark tool #1790](https://github.com/input-output-hk/mithril/pull/1790): the PR has been merged
+  * [Optimize Cardano transaction prover performances with parallelization #1756](https://github.com/input-output-hk/mithril/issues/1756): the draft PR has been updated and will be ready for review shortly
+  * [Non blocking artifact production in aggregator #1792](https://github.com/input-output-hk/mithril/issues/1792): the issue has been created and groomed
+  * [Explorer does not handle invalid transaction hashes #1784](https://github.com/input-output-hk/mithril/issues/1784): the issue has been groomed
+  * [Resource Pool acquire timeout when being updated #1793](https://github.com/input-output-hk/mithril/issues/1793): the issue has been created and groomed
