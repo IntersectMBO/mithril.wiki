@@ -78,6 +78,7 @@ try to fix all links in the wiki at least
   * [Optimize Cardano transaction prover performances with parallelization #1756](https://github.com/input-output-hk/mithril/issues/1756): the draft PR has been updated and will be ready for review shortly
   * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): we have kept working on the issue and the developments have been pushed to the [djo/1785/last_tx_not_proved](https://github.com/input-output-hk/mithril/compare/main...djo/1785/last_tx_not_proved) branch
   * [Aggregator/Signer preload transactions when Cardano transactions certification is not activated #1782](https://github.com/input-output-hk/mithril/issues/1782): the issue has been groomed. We have started pairing on it. The developments ahve been pushed to the [ensemble/1762/preload-cardano-ctx-when-ctx-not-activated](https://github.com/input-output-hk/mithril/compare/main...ensemble/1762/preload-cardano-ctx-when-ctx-not-activated) branch. A PR will be created shortly
+  * Additionally, we have held our weekly Office Hours meeting on Discord
 
 ## 2024-07-01
 
