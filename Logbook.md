@@ -67,6 +67,18 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-02
+
+* Today, we have worked on the following issues:
+  * [Upgrade Cardano node 8.12.2 #1787](https://github.com/input-output-hk/mithril/issues/1787): the PR [Support Cardano node 8.12.2 #1788](https://github.com/input-output-hk/mithril/pull/1788) has been reviewed and merged
+  * [SQLite WAL files are not truncated in signer and aggregator #1707](https://github.com/input-output-hk/mithril/issues/1707): the PR [Upkeep service for aggregator & signer #1791](https://github.com/input-output-hk/mithril/pull/1791) has been reviewed and merged
+  * [Cardano signatures are not produced on testing-sanchonet #1750](https://github.com/input-output-hk/mithril/issues/1750): the PR [Fix sanchonet blocks parsing #1794](https://github.com/input-output-hk/mithril/pull/1794) has been created, reviewed and merged. The `testing-sanchonet` has resumed certification of the Cardano transactions. The issue is closed
+  * [fix: macOS e2e local tests fails on M3 silicon processors #1767](https://github.com/input-output-hk/mithril/pull/1767): the PR has been reviewed and needs to be updated to address the review comments
+  * [Lint Markdown/JavaScript files in repository #1754](https://github.com/input-output-hk/mithril/issues/1754): we have created the draft PR [Standardize Javascript and Markdown code formatting #1783](https://github.com/input-output-hk/mithril/pull/1783). It will be merged shortly
+  * [Optimize Cardano transaction prover performances with parallelization #1756](https://github.com/input-output-hk/mithril/issues/1756): the draft PR has been updated and will be ready for review shortly
+  * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): we have kept working on the issue and the developments have been pushed to the [djo/1785/last_tx_not_proved](https://github.com/input-output-hk/mithril/compare/main...djo/1785/last_tx_not_proved) branch
+  * [Aggregator/Signer preload transactions when Cardano transactions certification is not activated #1782](https://github.com/input-output-hk/mithril/issues/1782): the issue has been groomed. We have started pairing on it. The developments ahve been pushed to the [ensemble/1762/preload-cardano-ctx-when-ctx-not-activated](https://github.com/input-output-hk/mithril/compare/main...ensemble/1762/preload-cardano-ctx-when-ctx-not-activated) branch. A PR will be created shortly
+
 ## 2024-07-01
 
 * Today, the team has worked on the following issues:
