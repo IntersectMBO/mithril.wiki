@@ -67,6 +67,16 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-04
+
+* Today, the team has worked on these issues:
+  * [Upgrade Cardano node 8.12.2 #1787](https://github.com/input-output-hk/mithril/issues/1787): the PR [Fix: Support Cardano 8.12 #1799](https://github.com/input-output-hk/mithril/pull/1799) has been created, reviewed and merged. We now need to find a way to handle properly the mainnet configuration for `8.12` which is still labeled as pre-release in the Cardano books. We will create a PR shortly
+  * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): the PR [Bugfix: Can't generate proof for transactions on the last signed block number #1795](https://github.com/input-output-hk/mithril/pull/1795) has been reviewed and merged. We are monitoring the results on the test networks to make sure the problem is fixed
+  * [Aggregator/Signer preload transactions when Cardano transactions certification is not activated #1782](https://github.com/input-output-hk/mithril/issues/1782): the PR [Preload Cardano transactions based on Aggregator's Signing Capability #1796](https://github.com/input-output-hk/mithril/pull/1796) has been reviewed and merged. The issue is closed
+  * [Lint Markdown/JavaScript files in repository #1754](https://github.com/input-output-hk/mithril/issues/1754):the PR [Standardize Javascript and Markdown code formatting #1783](https://github.com/input-output-hk/mithril/pull/1783) has been reviwed and merged. The issue is closed
+  * [Optimize Cardano transaction prover performances with parallelization #1756](https://github.com/input-output-hk/mithril/issues/1756): the draft PR has been updated and will be ready for review shortly
+  * [fix: macOS e2e local tests fails on M3 silicon processors #1767](https://github.com/input-output-hk/mithril/pull/1767): the PR has been reviewed and needs to be updated to address the review comments
+
 ## 2024-07-03
 
 * Today, we have worked on the following topics:
