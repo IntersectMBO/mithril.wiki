@@ -70,6 +70,14 @@ try to fix all links in the wiki at least
 ## 2024-07-04
 
 * Today, the team has worked on these issues:
+  * [Resource exhausted on Cardano node socket #1803](https://github.com/input-output-hk/mithril/issues/1803): the bug issue has been created and investigated
+  * [Certificate pending route overwhelms the Cardano node in aggregator #1804](https://github.com/input-output-hk/mithril/issues/1804): the issue has been created 
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the modeling of the network cost and the redaction of the n2n mini protocol in the draft CIP
+  * Finally, we have checked if some test SPOs needed to have their KES keys rotated, which was not the case
+
+## 2024-07-04
+
+* Today, the team has worked on these issues:
   * [Upgrade Cardano node 8.12.2 #1787](https://github.com/input-output-hk/mithril/issues/1787): the PR [Fix: Support Cardano 8.12 #1799](https://github.com/input-output-hk/mithril/pull/1799) has been created, reviewed and merged. We now need to find a way to handle properly the mainnet configuration for `8.12` which is still labeled as pre-release in the Cardano books. We will create a PR shortly
   * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): the PR [Bugfix: Can't generate proof for transactions on the last signed block number #1795](https://github.com/input-output-hk/mithril/pull/1795) has been reviewed and merged. We are monitoring the results on the test networks to make sure the problem is fixed
   * [Aggregator/Signer preload transactions when Cardano transactions certification is not activated #1782](https://github.com/input-output-hk/mithril/issues/1782): the PR [Preload Cardano transactions based on Aggregator's Signing Capability #1796](https://github.com/input-output-hk/mithril/pull/1796) has been reviewed and merged. The issue is closed
