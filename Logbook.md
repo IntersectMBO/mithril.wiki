@@ -67,7 +67,7 @@ try to fix all links in the wiki at least
 
 # July 2024
 
-## 2024-07-04
+## 2024-07-05
 
 * Today, the team has worked on these issues:
   * [Resource exhausted on Cardano node socket #1803](https://github.com/input-output-hk/mithril/issues/1803): the bug issue has been created and investigated
