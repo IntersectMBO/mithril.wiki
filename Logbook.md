@@ -67,6 +67,17 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-08
+
+* Today, the team has worked on the following topics:
+  * [Resource exhausted on Cardano node socket #1803](https://github.com/input-output-hk/mithril/issues/1803): the bug is being fixed
+  * [Certificate pending route overwhelms the Cardano node in aggregator #1804](https://github.com/input-output-hk/mithril/issues/1804): we have paired on the issue and the developments have been pushed to the [ensemble/1804/remove_call_to_chain_observer_on_pending_certificate_route](https://github.com/input-output-hk/mithril/compare/main...ensemble/1804/remove_call_to_chain_observer_on_pending_certificate_route) branch. A PR will be created shortly
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): we have kept working on the issue has the problem is not completely fixed
+  * [Upgrade Cardano node 8.12.2 #1787](https://github.com/input-output-hk/mithril/issues/1787): the PR [Refactor: Cardano node configuration in infra #1806](https://github.com/input-output-hk/mithril/pull/1806) has been created and is pending review. It will be merged shortly
+  * [Make Certificate messages beacon field optional #1807](https://github.com/input-output-hk/mithril/issues/1807): the issue has been created and groomed
+  * [UpkeepService tests flakiness #1802](https://github.com/input-output-hk/mithril/pull/1802): the PR has been created, reviewed and merged
+
 ## 2024-07-05
 
 * Today, the team has worked on these issues:
