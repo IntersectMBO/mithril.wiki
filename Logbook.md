@@ -67,6 +67,17 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-09
+
+* Today, we worked on these issues:
+  * [Resource exhausted on Cardano node socket #1803](https://github.com/input-output-hk/mithril/issues/1803): the bug is fixed and the issue is closed
+  * [Certificate pending route overwhelms the Cardano node in aggregator #1804](https://github.com/input-output-hk/mithril/issues/1804): the PR [Remove call to chain observer on pending certificate route #1808](https://github.com/input-output-hk/mithril/pull/1808) has been created, reviewed and merged. The issue is closed
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): we are still investigating the problem. A new PR will be created shortly
+  * [Upgrade Cardano node 9.0.0 #1787](https://github.com/input-output-hk/mithril/issues/1787): the PR [Refactor: Cardano node configuration in infra #1806](https://github.com/input-output-hk/mithril/pull/1806) has been reviewed and merged. The PR [Support Cardano node 9.0.0 #1809](https://github.com/input-output-hk/mithril/pull/1809) has been created, reviewed and merged. The issue is closed
+  * [Non blocking artifact production in aggregator #1792](https://github.com/input-output-hk/mithril/issues/1792): we have paired on the issue and the developments have been pushed to the [ensemble/1792/non-blocking-artifact-production-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1792/non-blocking-artifact-production-in-aggregator) branch. A PR will be created shortly
+  * [Release 2428 distribution #1810](https://github.com/input-output-hk/mithril/issues/1810): the issue has been created and groomed
+
 ## 2024-07-08
 
 * Today, the team has worked on the following topics:
