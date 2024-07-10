@@ -1,3 +1,11 @@
+## 2024/06/26
+- Instead of transmitting individual signatures, only the necessary elements (winning lotteries) could be regenerated during aggregation. This method leverages CPU power to recompute these elements, potentially optimizing the process by focusing only on winning lotteries.
+- Removing indices from signatures could help reduce bandwidth usage, though it is unclear if this alone would be sufficient. A lottery-based approach to verification could optimize the process by calculating the number of winning tokens, thus avoiding multiple lotteries. An algorithm for electing committee members based on stake, similar to Algorand's use of VRF outputs for elections, could provide similar benefits by eliminating the need for indices and ensuring node agreement on the output.
+- Switching to different elliptic curves could reduce signature size, but integrating new curves into the existing infrastructure would be complex.
+- Implementing binomial computations within the verification circuit could be challenging due to the need for precise floating-point arithmetic. Verifying operations within a zk-SNARK using the Halo2 version may require recursion due to the constraints involved, especially with foreign field arithmetic and group operations. Using PLONK for group operations and hashing could simplify the process but might increase signature size and affect on-chain operations if unsupported.
+- For the ALBA bounded version, the current implementation used random factors for testing purposes; exact parameters are needed for proper evaluation.
+- It needs to be determined whether the protocol security should be included in the Mithril threat model.
+
 ## 2024/05/29
 **Eurocrypt and ALBA improvements**
 * Eurocrypt ALBA presentation went well, we had some numbers with the help of Arnaud.
