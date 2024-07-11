@@ -67,6 +67,15 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-10
+
+* Today, we have worked on these issues:
+  * [Release 2428 distribution #1810](https://github.com/input-output-hk/mithril/issues/1810): we have prepared the new distrobution pre-release with the PRs [Upgrade dependencies #1811](https://github.com/input-output-hk/mithril/pull/1811) and [Update CHANGELOG with 2428 distribution release #1812](https://github.com/input-output-hk/mithril/pull/1812) which have been created, reviewed and merged. We have also prepared some warmup node for fast switch to Cardano `9.0.0` on the `pre-release-preview`, `release-preprod` and `release-mainnet` networks
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): we are still investigating the problem. A new PR will be created shortly
+  * [Non blocking artifact production in aggregator #1792](https://github.com/input-output-hk/mithril/issues/1792): we have paired on the issue and the developments have been pushed to the [ensemble/1792/non-blocking-artifact-production-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1792/non-blocking-artifact-production-in-aggregator) branch. A PR will be created shortly
+  * [Optimize Cardano transaction prover performances with parallelization #1756](https://github.com/input-output-hk/mithril/issues/1756): the PR [Parallelize Cardano Transaction prover #1781](https://github.com/input-output-hk/mithril/pull/1781) has been closed as the performance were not improved by the parallelization. The issue is closed
+
 ## 2024-07-09
 
 * Today, we worked on these issues:
