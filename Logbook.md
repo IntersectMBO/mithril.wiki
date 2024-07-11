@@ -67,6 +67,15 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-11
+
+* We have worked on the following issues:
+  * [Release 2428 distribution #1810](https://github.com/input-output-hk/mithril/issues/1810): we have released the pre-release distribution [`2428.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2428.0-pre) which has been deployed to the `pre-release-preview` network
+  * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): we are still investigating the problem. A new PR will be created shortly
+  * [Non blocking artifact production in aggregator #1792](https://github.com/input-output-hk/mithril/issues/1792): we have paired on the issue and the developments have been pushed to the [ensemble/1792/non-blocking-artifact-production-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1792/non-blocking-artifact-production-in-aggregator) branch. A PR will be created shortly
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [Calibrate Cardano transaction signature parameters #1814](https://github.com/input-output-hk/mithril/issues/1814): the issue has been created and groomed. The PR [Configure Cardano transaction signing parameters with CI/CD #1815](https://github.com/input-output-hk/mithril/pull/1815) has been created and is pending review
+
 ## 2024-07-10
 
 * Today, we have worked on these issues:
