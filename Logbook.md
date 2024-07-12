@@ -77,6 +77,7 @@ try to fix all links in the wiki at least
   * [Calibrate Cardano transaction signature parameters #1814](https://github.com/input-output-hk/mithril/issues/1814): the PR [Configure Cardano transaction signing parameters with CI/CD #1815](https://github.com/input-output-hk/mithril/pull/1815) has been reviewed and merged. The issue is closed
   * [Signer make test command fails #1816](https://github.com/input-output-hk/mithril/issues/1816): the bug issue has been created. The PR 
   * [Fix Signer make test command errors #1817](https://github.com/input-output-hk/mithril/pull/1817) has been created, reviewed and merged, which closes the issue
+  * Finally, we have checked if some test SPOs needed to have their KES keys rotated, which was not the case
 
 ## 2024-07-11
 
