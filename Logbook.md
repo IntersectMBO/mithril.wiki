@@ -67,6 +67,16 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-15
+
+* We have worked on these issues:
+  * [Release 2428 distribution #1810](https://github.com/input-output-hk/mithril/issues/1810): the distribution [2428.0](https://github.com/input-output-hk/mithril/releases/tag/2428.0) has been released and deployed on the `release-mainnet` and `release-preprod` networks
+  * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): the PR [Bugfix: Block range computation ignored last block range & last block range if it finished with empty blocks #1820](https://github.com/input-output-hk/mithril/pull/1820) is being reviewed. It will be merged shortly
+  * [Non blocking artifact production in aggregator #1792](https://github.com/input-output-hk/mithril/issues/1792): we have kept pairing on the issue and the PR [non blocking artifact production in aggregator #1828](https://github.com/input-output-hk/mithril/pull/1828) has been created and is pending review. It will be merged shortly
+  * [Upgrade testing-sanchonet for respin with Cardano 9.0.0 #1822](https://github.com/input-output-hk/mithril/issues/1822): the pR [Respin testing-sanchonet with Cardano 9.0.0 #1829](https://github.com/input-output-hk/mithril/pull/1829) has been created, reviewed and merged. The `testing-sanchonet` network is being respun
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [Benchmark signer footprint on SPO infrastructure #1826](https://github.com/input-output-hk/mithril/issues/1826): the issue has been created and groomed
+
 ## 2024-07-12
 
 * Today the team worked on the following topics:
@@ -75,8 +85,7 @@ try to fix all links in the wiki at least
   * [Non blocking artifact production in aggregator #1792](https://github.com/input-output-hk/mithril/issues/1792): we have paired on the issue and the developments have been pushed to the [ensemble/1792/non-blocking-artifact-production-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1792/non-blocking-artifact-production-in-aggregator) branch. A PR will be created shortly
   * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
   * [Calibrate Cardano transaction signature parameters #1814](https://github.com/input-output-hk/mithril/issues/1814): the PR [Configure Cardano transaction signing parameters with CI/CD #1815](https://github.com/input-output-hk/mithril/pull/1815) has been reviewed and merged. The issue is closed
-  * [Signer make test command fails #1816](https://github.com/input-output-hk/mithril/issues/1816): the bug issue has been created. The PR 
-  * [Fix Signer make test command errors #1817](https://github.com/input-output-hk/mithril/pull/1817) has been created, reviewed and merged, which closes the issue
+  * [Signer make test command fails #1816](https://github.com/input-output-hk/mithril/issues/1816): the bug issue has been created. The PR [Fix Signer make test command errors #1817](https://github.com/input-output-hk/mithril/pull/1817) has been created, reviewed and merged, which closes the issue
   * Finally, we have checked if some test SPOs needed to have their KES keys rotated, which was not the case
 
 ## 2024-07-11
