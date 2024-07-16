@@ -67,13 +67,26 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-16
+
+* Today, the team has worked on these issues:
+  * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): the PR [Bugfix: Block range computation ignored last block range & last block range if it finished with empty blocks #1820](https://github.com/input-output-hk/mithril/pull/1820) has been reviewed and merged, and the PR [Make upper bound of ChainReaderBlockStreamer inclusive #1835](https://github.com/input-output-hk/mithril/pull/1835) has been created, reviewed and merged. The issue is closed
+  * [Non blocking artifact production in aggregator #1792](https://github.com/input-output-hk/mithril/issues/1792): the PR [non blocking artifact production in aggregator #1828](https://github.com/input-output-hk/mithril/pull/1828) has been reviewed and merged. This closes the issue
+  * [Upgrade testing-sanchonet for respin with Cardano 9.0.0 #1822](https://github.com/input-output-hk/mithril/issues/1822): the `testing-sanchonet` has been respun, era markers have been set in the chain and the test SPO has been created. We need to wait for few epochs before the network resumes signing
+  * [Document Prometheus metrics and Grafana Dahsboard for signer #1834](https://github.com/input-output-hk/mithril/issues/1834): the issue has been created and groomed. The PR [Add metrics table in the "Activate Prometheus endpoint" section #1833](https://github.com/input-output-hk/mithril/pull/1833) has been created, reviewed and merged, and it closes the issue
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [Implement signable and artifacts builders for Cardano Stake Distribution #1832](https://github.com/input-output-hk/mithril/issues/1832): the issue has been created and groomed. We have started working on it and a draft PR will be created shortly
+  * [ChainReader is stuck in Agency is theirs error #1836](https://github.com/input-output-hk/mithril/issues/1836): the bug issue has been created. A fix PR will created shortly
+  * [Release 2430 distribution #1830](https://github.com/input-output-hk/mithril/issues/1830): the issue has been created and groomed
+  * We have also held our weekly office hours meeting on discord
+
 ## 2024-07-15
 
 * We have worked on these issues:
   * [Release 2428 distribution #1810](https://github.com/input-output-hk/mithril/issues/1810): the distribution [2428.0](https://github.com/input-output-hk/mithril/releases/tag/2428.0) has been released and deployed on the `release-mainnet` and `release-preprod` networks
   * [Cardano transaction importer does not import the last block advertised as certified #1785](https://github.com/input-output-hk/mithril/issues/1785): the PR [Bugfix: Block range computation ignored last block range & last block range if it finished with empty blocks #1820](https://github.com/input-output-hk/mithril/pull/1820) is being reviewed. It will be merged shortly
   * [Non blocking artifact production in aggregator #1792](https://github.com/input-output-hk/mithril/issues/1792): we have kept pairing on the issue and the PR [non blocking artifact production in aggregator #1828](https://github.com/input-output-hk/mithril/pull/1828) has been created and is pending review. It will be merged shortly
-  * [Upgrade testing-sanchonet for respin with Cardano 9.0.0 #1822](https://github.com/input-output-hk/mithril/issues/1822): the pR [Respin testing-sanchonet with Cardano 9.0.0 #1829](https://github.com/input-output-hk/mithril/pull/1829) has been created, reviewed and merged. The `testing-sanchonet` network is being respun
+  * [Upgrade testing-sanchonet for respin with Cardano 9.0.0 #1822](https://github.com/input-output-hk/mithril/issues/1822): the PR [Respin testing-sanchonet with Cardano 9.0.0 #1829](https://github.com/input-output-hk/mithril/pull/1829) has been created, reviewed and merged. The `testing-sanchonet` network is being respun
   * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
   * [Benchmark signer footprint on SPO infrastructure #1826](https://github.com/input-output-hk/mithril/issues/1826): the issue has been created and groomed
 
