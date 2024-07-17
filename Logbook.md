@@ -67,6 +67,18 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-17
+
+* Today, the team worked on these topics:
+  * [Cleanup Immutable File in Cardano transaction #1825](https://github.com/input-output-hk/mithril/issues/1825): the PR [cleanup immutable file in cardano transation #1838](https://github.com/input-output-hk/mithril/pull/1838) has been created, reviewed and merged. The issue is closed
+  * [Upgrade testing-sanchonet for respin with Cardano 9.0.0 #1822](https://github.com/input-output-hk/mithril/issues/1822): the test SPO has successfully registered to the protocol and we should be able to create a genesis certificate tomorrow
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [Implement signable and artifacts builders for Cardano Stake Distribution #1832](https://github.com/input-output-hk/mithril/issues/1832): we have kept working on the issue and developments have been pushed to the [dlachaume/1832/implement-signable-artifact-builders-for-cardano-stake-distribution](https://github.com/input-output-hk/mithril/compare/main...dlachaume/1832/implement-signable-artifact-builders-for-cardano-stake-distribution) branch. A PR will be created shortly
+  * [A recorded but non certified Cardano transaction creates an error in prover #1819](https://github.com/input-output-hk/mithril/issues/1819): the issue has been fixed and closed
+  * [Make Certificate messages beacon field optional #1807](https://github.com/input-output-hk/mithril/issues/1807): we have paired on the issue and the PR [Make deprecated beacon field optional in Certificate & CertificateList messages #1839](https://github.com/input-output-hk/mithril/pull/1839) has been created and is pending review
+  * [ChainReader is stuck in Agency is theirs error #1836](https://github.com/input-output-hk/mithril/issues/1836): we are still investigating the bug
+  * [Mithril signature diffusion with Cardano network layer PoC #1837](https://github.com/input-output-hk/mithril/issues/1837): the epic has been created and groomed
+
 ## 2024-07-16
 
 * Today, the team has worked on these issues:
