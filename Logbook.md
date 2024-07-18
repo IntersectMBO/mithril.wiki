@@ -67,6 +67,22 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-18
+
+* We have worked on these issues:
+  * [Upgrade testing-sanchonet for respin with Cardano 9.0.0 #1822](https://github.com/input-output-hk/mithril/issues/1822): the genesis certificate has been created and the network has resumed producing certificates. The issue is closed
+  * [Implement signable and artifacts builders for Cardano Stake Distribution #1832](https://github.com/input-output-hk/mithril/issues/1832): we have kept working on the issue and developments have been pushed to the [dlachaume/1832/implement-signable-artifact-builders-for-cardano-stake-distribution](https://github.com/input-output-hk/mithril/compare/main...dlachaume/1832/implement-signable-artifact-builders-for-cardano-stake-distribution) branch. A PR will be created shortly
+  * [Refactor BlockNumber and SlotNumber types #1755](https://github.com/input-output-hk/mithril/issues/1755): we have started working on the issue and a PR will be created shortly
+  * [Make Certificate messages beacon field optional #1807](https://github.com/input-output-hk/mithril/issues/1807): the PR [Make deprecated beacon field optional in Certificate & CertificateList messages #1839](https://github.com/input-output-hk/mithril/pull/1839) has been reviewed and merged. The issue is closed
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [ChainReader is stuck in Agency is theirs error #1836](https://github.com/input-output-hk/mithril/issues/1836): we are still investigating the bug
+  * [Test Cardano transaction chain rollbacks #1840](https://github.com/input-output-hk/mithril/issues/1840): the issue has been created and groomed
+  * [Cardano Stake Distribution Certification #955](https://github.com/input-output-hk/mithril/issues/955): the epic has been sliced and groomed
+    * [Implement routes for Cardano Stake Distribution in aggregator REST API #1841](https://github.com/input-output-hk/mithril/issues/1841): the issue has been created and groomed
+    * [Implement sub-commands for Cardano Stake Distribution in client #1842](https://github.com/input-output-hk/mithril/issues/1842): the issue has been created and groomed
+    * [Update explorer for Cardano Stake Distribution #1843](https://github.com/input-output-hk/mithril/issues/1843): the issue has been created and groomed
+    * [Document Cardano Stake Distribution #1844](https://github.com/input-output-hk/mithril/issues/1844): the issue has been created and groomed
+
 ## 2024-07-17
 
 * Today, the team worked on these topics:
