@@ -76,6 +76,7 @@ try to fix all links in the wiki at least
   * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
   * [ChainReader is stuck in Agency is theirs error #1836](https://github.com/input-output-hk/mithril/issues/1836): we are still investigating the bug
   * We have also proceeded to the rotation of the KES keys of the test SPO running in the `release-preprod` network
+  * Finally, we have worked on the demo path for the monthly review meeting
 
 ## 2024-07-18
 
