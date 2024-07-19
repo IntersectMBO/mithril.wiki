@@ -67,6 +67,16 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-19
+
+* The team has worked on these issues:
+  * [Implement signable and artifacts builders for Cardano Stake Distribution #1832](https://github.com/input-output-hk/mithril/issues/1832): we have kept pairing on the issue and developments have been pushed to the [dlachaume/1832/implement-signable-artifact-builders-for-cardano-stake-distribution](https://github.com/input-output-hk/mithril/compare/main...dlachaume/1832/implement-signable-artifact-builders-for-cardano-stake-distribution) branch. A PR will be created shortly
+  * [Refactor BlockNumber and SlotNumber types #1755](https://github.com/input-output-hk/mithril/issues/1755): we have kept working on the issue. The developments ahve been published to the [ensemble/1755/block_slot_number_type](https://github.com/input-output-hk/mithril/compare/main...ensemble/1755/block_slot_number_type) branch and a PR will be created shortly
+  * [testing-mainnet and testing-sanchonet do not sign Cardano transactions #1845](https://github.com/input-output-hk/mithril/issues/1845): the bug issue has been created and is being investigated
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [ChainReader is stuck in Agency is theirs error #1836](https://github.com/input-output-hk/mithril/issues/1836): we are still investigating the bug
+  * We have also proceeded to the rotation of the KES keys of the test SPO running in the `release-preprod` network
+
 ## 2024-07-18
 
 * We have worked on these issues:
