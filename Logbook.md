@@ -67,6 +67,18 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-22
+
+* We have worked on these topics:
+  * [Implement signable and artifacts builders for Cardano Stake Distribution #1832](https://github.com/input-output-hk/mithril/issues/1832): the PR [Implement signable and artifact builders for Cardano Stake Distribution #1847](https://github.com/input-output-hk/mithril/pull/1847) has been created and is pending review. It will be merged shortly
+  * [Refactor BlockNumber and SlotNumber types #1755](https://github.com/input-output-hk/mithril/issues/1755): the PR [Replace BlockNumber alias with dedicated structure #1846](https://github.com/input-output-hk/mithril/pull/1846) has been created and is being reviewed. It will be merged shortly
+  * [testing-sanchonet does not sign Cardano transactions #1845](https://github.com/input-output-hk/mithril/issues/1845): we have investigated the problem and we have found that it is happening only on `testing-sanchonet` network. We have completed the issue with some explanation and we will optimize the chunk importer of the signer which is responsible for this problem in a separate issue. This issue is closed
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * [ChainReader is stuck in Agency is theirs error #1836](https://github.com/input-output-hk/mithril/issues/1836): we have started investigating the problem in the chain reader
+  * [Slow import of Cardano transactions in testing-mainnet #1849](https://github.com/input-output-hk/mithril/issues/1849): the issue has been created and investiagted. We will keep working on it to upgrade the disks of the VMs
+  * [fix: Resource not Reset when given back to Pool #1848](https://github.com/input-output-hk/mithril/pull/1848): the PR has been created and is pending review. It will be merged shortly
+  * Finally, we have worked on the demo path for the monthly review meeting
+
 ## 2024-07-19
 
 * The team has worked on these issues:
