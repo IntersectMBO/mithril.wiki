@@ -67,6 +67,19 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-23
+
+* We have worked on these topics:
+  * [Implement signable and artifacts builders for Cardano Stake Distribution #1832](https://github.com/input-output-hk/mithril/issues/1832): the PR [Implement signable and artifact builders for Cardano Stake Distribution #1847](https://github.com/input-output-hk/mithril/pull/1847) has been created and is pending review. We are investigating some flakiness in the CI and we will merge the PR as soon as it is fixed
+  * [Refactor BlockNumber type #1755](https://github.com/input-output-hk/mithril/issues/1755): the PR [Replace BlockNumber alias with dedicated structure #1846](https://github.com/input-output-hk/mithril/pull/1846) has been updated and merged. The issue is closed
+  * [Refactor SlotNumber type #1851](https://github.com/input-output-hk/mithril/issues/1851): the issue has been created and we have started pairing on it. A PR will be created shortly
+  * [ChainReader is stuck in Agency is theirs error #1836](https://github.com/input-output-hk/mithril/issues/1836): the Pr [fix: ChainReader fails on find_intersect_point without agency #1852](https://github.com/input-output-hk/mithril/pull/1852) has been created and is pending review. It will be merged shortly
+  * [Slow import of Cardano transactions in testing-mainnet #1849](https://github.com/input-output-hk/mithril/issues/1849): we have created the PR [Upgrade infrastructure deployment with disk configurations #1850](https://github.com/input-output-hk/mithril/pull/1850) which extends the configuration of the disks in the terraform deployments. We have also bootstrapped a new `dev-mainnet` network to properly test the upgrade pbefore activating it in production
+  * [fix: Resource not Reset when given back to Pool #1848](https://github.com/input-output-hk/mithril/pull/1848): the PR has been reviewed and merged
+  * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): we have started working on the issue and we should have results shortly
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
+  * Finally, we have held our weekly Office hours meeting in Discord
+
 ## 2024-07-22
 
 * We have worked on these topics:
@@ -75,7 +88,7 @@ try to fix all links in the wiki at least
   * [testing-sanchonet does not sign Cardano transactions #1845](https://github.com/input-output-hk/mithril/issues/1845): we have investigated the problem and we have found that it is happening only on `testing-sanchonet` network. We have completed the issue with some explanation and we will optimize the chunk importer of the signer which is responsible for this problem in a separate issue. This issue is closed
   * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the redaction of the draft CIP
   * [ChainReader is stuck in Agency is theirs error #1836](https://github.com/input-output-hk/mithril/issues/1836): we have started investigating the problem in the chain reader
-  * [Slow import of Cardano transactions in testing-mainnet #1849](https://github.com/input-output-hk/mithril/issues/1849): the issue has been created and investiagted. We will keep working on it to upgrade the disks of the VMs
+  * [Slow import of Cardano transactions in testing-mainnet #1849](https://github.com/input-output-hk/mithril/issues/1849): the issue has been created and investigated. We will keep working on it to upgrade the disks of the VMs
   * [fix: Resource not Reset when given back to Pool #1848](https://github.com/input-output-hk/mithril/pull/1848): the PR has been created and is pending review. It will be merged shortly
   * Finally, we have worked on the demo path for the monthly review meeting
 
