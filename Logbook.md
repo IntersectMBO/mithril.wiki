@@ -67,6 +67,18 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-25
+
+* Today, the team has worked on these topics:
+  * [Implement signable and artifacts builders for Cardano Stake Distribution #1832](https://github.com/input-output-hk/mithril/issues/1832): the PR [Implement signable and artifact builders for Cardano Stake Distribution #1847](https://github.com/input-output-hk/mithril/pull/1847) is being updated before final review. It will be merged shortly
+  * [Refactor SlotNumber type #1851](https://github.com/input-output-hk/mithril/issues/1851): the PR [Replace SlotNumber alias with dedicated structure #1854](https://github.com/input-output-hk/mithril/pull/1854) has been created and is pending review. It will be merged shortly
+  * [Slow import of Cardano transactions in testing-mainnet #1849](https://github.com/input-output-hk/mithril/issues/1849): We have made another test of disk upgrade on the `testing-mainnet` network and have prepared the upgrade process
+  * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): we have decided to run the test on the `dev-mainnet` network where a rollback is more likely to occur. We are monitoring and will complete the test shortly
+  * [Upgrade Cardano node 9.1.0 #1855](https://github.com/input-output-hk/mithril/issues/1855): the issue has been created and grroomed. We have paired on the issue and we have created the PR [Support Cardano node 9.1.0 #1856](https://github.com/input-output-hk/mithril/pull/1856) has been created, reviewed and merged
+  * [fix: clippy warnings with Rust 1.80.0](https://github.com/input-output-hk/mithril/pull/1857) the PR has been created, reviewed and merged:
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we will a draft branch before we create d draft PR on the CIP repository
+  * Finally, we have prepared the sprint planning for the next iteration
+
 ## 2024-07-24
 
 * Today, we have worked on these issues:
