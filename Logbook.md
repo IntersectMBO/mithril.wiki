@@ -67,6 +67,18 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-26
+
+* Today, the team has worked on these topics:
+  * [Release 2430 distribution #1830](https://github.com/input-output-hk/mithril/issues/1830): the issue has been groomed. We have created the [2430.0-pre](https://github.com/input-output-hk/mithril/releases/tag/2430.0-pre) pre-release distribution. It has been deployed on the `pre-release-preview` network on which we have activated the certification of Cardano transaction and deployed Cardano node `9.1.0`. We expect to have the first certificate created for this new type of data in a few days once enough SPOs have upgraded their Mithril signer node. The release is expected for early next week. The following PRs have been created, reviewed and merged: [Upgrade Rust dependencies #1858](https://github.com/input-output-hk/mithril/pull/1858), [Upgrade release-mainnet aggregator VM data disk #1859](https://github.com/input-output-hk/mithril/pull/1859) and [Update CHANGELOG for 2430 distribution release #1860](https://github.com/input-output-hk/mithril/pull/1860)
+  * [Implement signable and artifacts builders for Cardano Stake Distribution #1832](https://github.com/input-output-hk/mithril/issues/1832): we have kept pairing on the PR [Implement signable and artifact builders for Cardano Stake Distribution #1847](https://github.com/input-output-hk/mithril/pull/1847) to fix some problem due to offset needed to sign correctly the Cardano stake distribution. It will be merged shortly
+  * [Refactor SlotNumber type #1851](https://github.com/input-output-hk/mithril/issues/1851): the PR [Replace SlotNumber alias with dedicated structure #1854](https://github.com/input-output-hk/mithril/pull/1854) has been reviewed and merged. The issue is closed
+  * [Slow import of Cardano transactions in testing-mainnet #1849](https://github.com/input-output-hk/mithril/issues/1849): The issue is closed
+  * [Benchmark signer footprint on SPO infrastructure #1826](https://github.com/input-output-hk/mithril/issues/1826): we have started working on the issue, and the first developments have been pushed to the [jpraynaud/1826-mithril-nodes-footprint](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/1826-mithril-nodes-footprint) branch. A PR will be created shortly
+  * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): we are still monitoring the `dev-mainnet` network and we will complete the test shortly
+  * [Upgrade Cardano node 9.1.0 #1855](https://github.com/input-output-hk/mithril/issues/1855): the deployment of Cardano node `9.1.0` on the`testing-preview` and `testing-sanchonet` has worked successfully. The issue is closed
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we will a draft branch before we create d draft PR on the CIP repository
+
 ## 2024-07-25
 
 * Today, the team has worked on these topics:
@@ -74,8 +86,8 @@ try to fix all links in the wiki at least
   * [Refactor SlotNumber type #1851](https://github.com/input-output-hk/mithril/issues/1851): the PR [Replace SlotNumber alias with dedicated structure #1854](https://github.com/input-output-hk/mithril/pull/1854) has been created and is pending review. It will be merged shortly
   * [Slow import of Cardano transactions in testing-mainnet #1849](https://github.com/input-output-hk/mithril/issues/1849): We have made another test of disk upgrade on the `testing-mainnet` network and have prepared the upgrade process
   * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): we have decided to run the test on the `dev-mainnet` network where a rollback is more likely to occur. We are monitoring and will complete the test shortly
-  * [Upgrade Cardano node 9.1.0 #1855](https://github.com/input-output-hk/mithril/issues/1855): the issue has been created and grroomed. We have paired on the issue and we have created the PR [Support Cardano node 9.1.0 #1856](https://github.com/input-output-hk/mithril/pull/1856) has been created, reviewed and merged
-  * [fix: clippy warnings with Rust 1.80.0](https://github.com/input-output-hk/mithril/pull/1857) the PR has been created, reviewed and merged:
+  * [Upgrade Cardano node 9.1.0 #1855](https://github.com/input-output-hk/mithril/issues/1855): the issue has been created and groomed. We have paired on the issue and we have created the PR [Support Cardano node 9.1.0 #1856](https://github.com/input-output-hk/mithril/pull/1856) has been created, reviewed and merged
+  * [fix: clippy warnings with Rust 1.80.0](https://github.com/input-output-hk/mithril/pull/1857) the PR has been created, reviewed and merged
   * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we will a draft branch before we create d draft PR on the CIP repository
   * Finally, we have prepared the sprint planning for the next iteration
 
