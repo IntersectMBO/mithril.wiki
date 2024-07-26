@@ -78,6 +78,7 @@ try to fix all links in the wiki at least
   * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): we are still monitoring the `dev-mainnet` network and we will complete the test shortly
   * [Upgrade Cardano node 9.1.0 #1855](https://github.com/input-output-hk/mithril/issues/1855): the deployment of Cardano node `9.1.0` on the`testing-preview` and `testing-sanchonet` has worked successfully. The issue is closed
   * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we will a draft branch before we create d draft PR on the CIP repository
+  * Finally, we have checked that none of our test SPOs needed KES key rotation
 
 ## 2024-07-25
 
