@@ -67,6 +67,17 @@ try to fix all links in the wiki at least
 
 # July 2024
 
+## 2024-07-30
+
+* Today, the team has worked on these topics:
+  * [Release 2430 distribution #1830](https://github.com/input-output-hk/mithril/issues/1830): we have released the [2430.0](https://github.com/input-output-hk/mithril/releases/tag/2430.0) distribution which has been deployed on the `release-mainnet` and `release-preprod` networks. The Cardano transaction certification has been activated on the `release-preprod` network and has started to produce its first certificates for this type of data. The issue is closed
+  * [Benchmark signer footprint on SPO infrastructure #1826](https://github.com/input-output-hk/mithril/issues/1826): we have kept working on the issue and the PR [Monitor Mithril nodes footprint](https://github.com/input-output-hk/mithril/pull/1871) has been created and is pending review. It will be merged shortly
+  * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): we have hard times witnessing a rollback which is probably due to the fact that we don't constantly scan the chain: the few rollbacks on the Cardano chain are 1 block long so this is transparent for the Mithirl nodes. We will try another attempt shortly
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have kept working on the draft branch on a fork [jpraynaud:CIPs:cip-decentralized-message-queue](https://github.com/cardano-foundation/CIPs/compare/master...jpraynaud:CIPs:cip-decentralized-message-queue). Once it is ready, we will create a draft PR on the CIPs repository
+  * [Make SignedEntityType in RegisterSignatureMessage non optional #1863](https://github.com/input-output-hk/mithril/issues/1863): the PR [Make signed_entity_type non optional in RegisterSignatureMessage #1870](https://github.com/input-output-hk/mithril/pull/1870) has been created and is pending review. It will be merged shortly
+  * [Implement routes for Cardano Stake Distribution in aggregator REST API #1841](https://github.com/input-output-hk/mithril/issues/1841): we have started to work on the issue and we have pushed the first developments on the [dlachaume/1841/implement-cardano-stake-distribution-routes](https://github.com/input-output-hk/mithril/compare/main...dlachaume/1841/implement-cardano-stake-distribution-routes) branch. A PR will be created shortly
+  * [Duplicate page on /index.html of website #1867](https://github.com/input-output-hk/mithril/issues/1867): we have created and groomed the issue. The draft PR [Add a redirection on index.html to clean url #1869](https://github.com/input-output-hk/mithril/pull/1869) has been created and is pending review
+
 ## 2024-07-29
 
 * Today, the team has worked on these topics:
@@ -77,7 +88,6 @@ try to fix all links in the wiki at least
   * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have started creating a draft branch on a fork [jpraynaud:CIPs:cip-decentralized-message-queue](https://github.com/cardano-foundation/CIPs/compare/master...jpraynaud:CIPs:cip-decentralized-message-queue). Once it is ready, we will create a draft PR on the CIPs repository
   * [Make SignedEntityType in RegisterSignatureMessage non optional #1863](https://github.com/input-output-hk/mithril/issues/1863): the issue has been created and groomed
   * [Typos in repository #1862](https://github.com/input-output-hk/mithril/issues/1862): the issue has been created and groomed. The PR [Fix typos #1865](https://github.com/input-output-hk/mithril/pull/1865) has been created, reviewed and merged
-  * Finally, we have checked that none of our test SPOs needed KES key rotation
 
 ## 2024-07-26
 
