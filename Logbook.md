@@ -77,6 +77,7 @@ try to fix all links in the wiki at least
   * [Make SignedEntityType in RegisterSignatureMessage non optional #1863](https://github.com/input-output-hk/mithril/issues/1863): the PR [Make signed_entity_type non optional in RegisterSignatureMessage #1870](https://github.com/input-output-hk/mithril/pull/1870) has been created and is pending review. It will be merged shortly
   * [Implement routes for Cardano Stake Distribution in aggregator REST API #1841](https://github.com/input-output-hk/mithril/issues/1841): we have started to work on the issue and we have pushed the first developments on the [dlachaume/1841/implement-cardano-stake-distribution-routes](https://github.com/input-output-hk/mithril/compare/main...dlachaume/1841/implement-cardano-stake-distribution-routes) branch. A PR will be created shortly
   * [Duplicate page on /index.html of website #1867](https://github.com/input-output-hk/mithril/issues/1867): we have created and groomed the issue. The draft PR [Add a redirection on index.html to clean url #1869](https://github.com/input-output-hk/mithril/pull/1869) has been created and is pending review
+  * We have also held our weekly office hours meeting on Discord
 
 ## 2024-07-29
 
