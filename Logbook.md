@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [August 24](#august-2024)
 * [July 24](#july-2024)
 
 ### [2024-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2024-H1)
@@ -66,6 +67,17 @@ try to fix all links in the wiki at least
 ## 
 
 # July 2024
+
+## 2024-07-31
+
+* We have worked on these issues:
+  * [Benchmark signer footprint on SPO infrastructure #1826](https://github.com/input-output-hk/mithril/issues/1826): the PR [Monitor Mithril nodes footprint](https://github.com/input-output-hk/mithril/pull/1871) and the PR [Update Mithril signer footprint with Cardano transactions #1874](https://github.com/input-output-hk/mithril/pull/1874) have been reviewed and merged. This closes the issue
+  * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): we are still trying to witness a rollback recorded by the Chain Reader. In the mean time, we have discovered a bug which occurs when the depth from the tip of the chain is `0` (see issue #1875). We will work on a fix shortly and keep trying to observe a rollback
+  * [dev-mainnet not signing Cardano transaction after full import #1875](https://github.com/input-output-hk/mithril/issues/1875): the bug issue has been created and we have investigated the source of the problem. We will create a fix PR shortly
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we are creating a new buffer PR on the Mithril repository on which we will ask for a first round of review from the contributors before we move forward to the CIPs repository PR creation
+  * [Make SignedEntityType in RegisterSignatureMessage non optional #1863](https://github.com/input-output-hk/mithril/issues/1863): the PR [Make signed_entity_type non optional in RegisterSignatureMessage #1870](https://github.com/input-output-hk/mithril/pull/1870) has been merged, the issue is closed
+  * [Implement routes for Cardano Stake Distribution in aggregator REST API #1841](https://github.com/input-output-hk/mithril/issues/1841): the PR [Implement Cardano stake distribution HTTP routes #1872](https://github.com/input-output-hk/mithril/pull/1872) has been created and is pending review. It will be merged shortly
+  * [Duplicate page on /index.html of website #1867](https://github.com/input-output-hk/mithril/issues/1867): the PR [Add a redirection on index.html to clean url #1869](https://github.com/input-output-hk/mithril/pull/1869) has been reviewed and merged. The issue is closed
 
 ## 2024-07-30
 
