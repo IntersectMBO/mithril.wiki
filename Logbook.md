@@ -66,6 +66,17 @@ try to fix all links in the wiki at least
 
 ## 
 
+# August 2024
+
+## 2024-08-01
+
+* We have worked on these topics today:
+  * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): the issue was blocked by issue #1875 which has been fixed. We have reset the `dev-mainnet` networks stores for the Cardano transactions. We'll keep monitoring if a roll back is recorded on the Mithril importers
+  * [dev-mainnet not signing Cardano transaction after full import #1875](https://github.com/input-output-hk/mithril/issues/1875):the PR [Fix: ChainReaderBlockStreamer skips RollForward blocks at the tip #1877](https://github.com/input-output-hk/mithril/pull/1877) has been created, reviewed and merged
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we are creating a new buffer PR on the Cardano Scaling repository on which we will ask for a first round of review from the contributors before we move forward to the CIPs repository PR creation
+  * [Implement routes for Cardano Stake Distribution in aggregator REST API #1841](https://github.com/input-output-hk/mithril/issues/1841): the PR [Implement Cardano stake distribution HTTP routes #1872](https://github.com/input-output-hk/mithril/pull/1872) has updated and will be ready for final review shortly
+  * [Add a trend line showing long-term evolution of Cardano DB restorations #1876](https://github.com/input-output-hk/mithril/issues/1876): the issue has been created and fixed. It is now closed
+
 # July 2024
 
 ## 2024-07-31
