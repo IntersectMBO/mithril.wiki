@@ -68,13 +68,21 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-05
+
+* Today we have worked on these topics:
+  * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): We have kept monitoring the rollbacks, but we did not record one yet. We will try to make modifications on the pre-loader to import transactions along the way in a test branch and see if we notice some rollbacks
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): the buffer PR on the Cardano Scaling CIPs fork [Draft Cardano Decentralized Message Queue CIP #1](https://github.com/cardano-scaling/CIPs/pull/1) is being reviewed. We will update it following some review comments. It will be converted as a PR on the CIP repository shortly
+  * [Implement routes for Cardano Stake Distribution in aggregator REST API #1841](https://github.com/input-output-hk/mithril/issues/1841): the PR [Implement Cardano stake distribution HTTP routes #1872](https://github.com/input-output-hk/mithril/pull/1872) has been updated, reviewed and merged. The issue is closed
+  * We have also kept prototyping new Merkle tree data stores backends to minimize the memory usage on the SPO infrastructure
+
 ## 2024-08-02
 
 * The team worked on these issues today:
   * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): We have kept monitoring if a roll backward is recorded. If we don't see one, we will probably have to make modification on the pre-loader to import transactions along the way
   * [dev-mainnet not signing Cardano transaction after full import #1875](https://github.com/input-output-hk/mithril/issues/1875): the `dev-mainnet` has resumed producing certificates for the Cardano transaction consistently. We have also upgraded the `dev-mainnet` and `testing-mainnet` to Cardano node `9.1.0`
-  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have created a buffer PR on the Cardano Scaling CIPs fork [Draft Cardano Decentralized Message Queue CIP #1]()
-  * [Implement routes for Cardano Stake Distribution in aggregator REST API #1841](https://github.com/input-output-hk/mithril/issues/1841): the PR [Implement Cardano stake distribution HTTP routes #1872](https://github.com/input-output-hk/mithril/pull/1872) has updated and will be ready for final review shortly
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): we have created a buffer PR on the Cardano Scaling CIPs fork [Draft Cardano Decentralized Message Queue CIP #1](https://github.com/cardano-scaling/CIPs/pull/1)
+  * [Implement routes for Cardano Stake Distribution in aggregator REST API #1841](https://github.com/input-output-hk/mithril/issues/1841): the PR [Implement Cardano stake distribution HTTP routes #1872](https://github.com/input-output-hk/mithril/pull/1872) has been updated and will be ready for final review shortly
   * We have also started prototyping new Merkle tree data stores backends to minimize the memory usage on the SPO infrastructure
   * Finally, we have checked that none of our test SPOs needed their KES keys to be rotated
 
