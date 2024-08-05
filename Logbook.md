@@ -74,6 +74,7 @@ try to fix all links in the wiki at least
   * [Test Cardano transaction chain rollbacks #184](https://github.com/input-output-hk/mithril/issues/1840): We have kept monitoring the rollbacks, but we did not record one yet. We will try to make modifications on the pre-loader to import transactions along the way in a test branch and see if we notice some rollbacks
   * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): the buffer PR on the Cardano Scaling CIPs fork [Draft Cardano Decentralized Message Queue CIP #1](https://github.com/cardano-scaling/CIPs/pull/1) is being reviewed. We will update it following some review comments. It will be converted as a PR on the CIP repository shortly
   * [Implement routes for Cardano Stake Distribution in aggregator REST API #1841](https://github.com/input-output-hk/mithril/issues/1841): the PR [Implement Cardano stake distribution HTTP routes #1872](https://github.com/input-output-hk/mithril/pull/1872) has been updated, reviewed and merged. The issue is closed
+  * [Future proof options for mithril client #1878](https://github.com/input-output-hk/mithril/issues/1878): the issue has been created and groomed
   * We have also kept prototyping new Merkle tree data stores backends to minimize the memory usage on the SPO infrastructure
 
 ## 2024-08-02
