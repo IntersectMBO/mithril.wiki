@@ -72,7 +72,7 @@ try to fix all links in the wiki at least
 
 * Today, the team has worked on these topics:
   * [Implement Cardano Stake Distribution in client library #1842](https://github.com/input-output-hk/mithril/issues/1842): the PR [Implement Cardano stake distribution in mithril-client library #1882](https://github.com/input-output-hk/mithril/pull/1882) has been created and reviewed. It will be merged soon
-  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): the buffer PR on the Cardano Scaling CIPs fork [Draft Cardano Decentralized Message Queue CIP #1](https://github.com/cardano-scaling/CIPs/pull/1) is updated following the review comments. The draft CIP PR has been created on the CIPs repository [CIP-???? | Decentralized Message Queue](https://github.com/cardano-foundation/CIPs/pull/876). The issue is closed
+  * [CIP for Mithril signature diffusion through Cardano network #1775](https://github.com/input-output-hk/mithril/issues/1775): the buffer PR on the Cardano Scaling CIPs fork [Draft Cardano Decentralized Message Queue CIP #1](https://github.com/cardano-scaling/CIPs/pull/1) has been updated following the review comments. The draft CIP PR has been created on the CIPs repository [CIP-???? | Decentralized Message Queue](https://github.com/cardano-foundation/CIPs/pull/876). The issue is closed
 
 ## 2024-08-05
 
