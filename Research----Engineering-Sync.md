@@ -1,3 +1,16 @@
+## 2024/07/24
+- JP shared his computation on how many signers would be eligible to send signatures given the stake distribution on the Cardano network.
+    - Computed stake weight and expected number of lotteries each signer can participate in.
+    - Observed that 2/3 of the stake would not be eligible to sign.
+    - To cut networking costs, we could aim to reduce the number of signers from 3000 to 1500.
+    - Considered the impact on security and participation if smaller stakes are excluded.
+    - Decision to possibly exclude the smallest stakes to keep the participation rate high, around 99.8%.
+    - Centralized systems currently manage costs efficiently, but decentralization requires careful evaluation.
+- Security Threat Model
+  - Decided to provide brief information about the protocol and refer to the detailed paper for in-depth analysis.
+  - Highlighted adversarial eligibility, quorum parameters, and their effect on security.
+  - Plan to create a document for collaboration and comments, aiming to refine the security section for the website.
+
 ## 2024/06/26
 - Instead of transmitting individual signatures, only the necessary elements (winning lotteries) could be regenerated during aggregation. This method leverages CPU power to recompute these elements, potentially optimizing the process by focusing only on winning lotteries.
 - Removing indices from signatures could help reduce bandwidth usage, though it is unclear if this alone would be sufficient. A lottery-based approach to verification could optimize the process by calculating the number of winning tokens, thus avoiding multiple lotteries. An algorithm for electing committee members based on stake, similar to Algorand's use of VRF outputs for elections, could provide similar benefits by eliminating the need for indices and ensuring node agreement on the output.
