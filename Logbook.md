@@ -68,6 +68,12 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-07
+
+Today, we have worked on these issues:
+  * [Implement Cardano Stake Distribution in client library #1842](https://github.com/input-output-hk/mithril/issues/1842): the PR [Implement Cardano stake distribution in mithril-client library #1882](https://github.com/input-output-hk/mithril/pull/1882) has been merged. The issue is closed
+  * [Implement Cardano Stake Distribution in client CLI #1842](https://github.com/input-output-hk/mithril/issues/1880): we have started working on the issue, and the developments have been pushed to the [dlachaume/1880/implement-cardano-stake-distribution-in-client-cli](https://github.com/input-output-hk/mithril/tree/dlachaume/1880/implement-cardano-stake-distribution-in-client-cli) branch.
+
 ## 2024-08-06
 
 * Today, the team has worked on these topics:
