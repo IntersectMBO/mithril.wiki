@@ -68,6 +68,12 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-12
+
+* Today we have worked on these topics:
+  * [Implement Cardano Stake Distribution in client CLI #1880](https://github.com/input-output-hk/mithril/issues/1880): the PR [Implement Cardano stake distribution commands in mithril-client CLI #1883](https://github.com/input-output-hk/mithril/pull/1883) has been updated, reviewed and merged. The issue is closed.
+  * [Implement Cardano Stake Distribution in WASM client #1881](https://github.com/input-output-hk/mithril/issues/1881): the PR [Implement Cardano stake distribution in mithril-client WASM #1887](https://github.com/input-output-hk/mithril/pull/1887) has been created updated and is ready for review.
+
 ## 2024-08-09
 
 * The team worked on these issues today:
