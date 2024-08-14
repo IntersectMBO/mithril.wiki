@@ -68,6 +68,13 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-14
+
+* We have worked on these topics today:
+  * [Implement Cardano Stake Distribution in WASM client #1881](https://github.com/input-output-hk/mithril/issues/1881): the PR [Implement Cardano stake distribution in mithril-client WASM #1887](https://github.com/input-output-hk/mithril/pull/1887) has been reviewed and merged. The issue is closed.
+  * [Update explorer for Cardano Stake Distribution #1843](https://github.com/input-output-hk/mithril/issues/1843): the PR [Add new tab Cardano Stake Distribution in the explorer #1888](https://github.com/input-output-hk/mithril/pull/1888) has been reviewed and merged. The issue is closed.
+  * [Document Cardano Stake Distribution #1844](https://github.com/input-output-hk/mithril/issues/1844): the PR [Document Cardano Stake Distribution #1889](https://github.com/input-output-hk/mithril/pull/1889) has been created and is ready for review.
+
 ## 2024-08-13
 
 * Today, the team worked on these issues:
