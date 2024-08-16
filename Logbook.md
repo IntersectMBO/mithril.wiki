@@ -68,7 +68,7 @@ try to fix all links in the wiki at least
 
 # August 2024
 
-## 2024-08-15
+## 2024-08-16
 
 * The team worked on these issues today:
   * [Future proof options for mithril client #1878](https://github.com/input-output-hk/mithril/issues/1878): we have started working on the issue, and the developments have been pushed to the [dlachaume/1878/mithril-client-future-proof-options](https://github.com/input-output-hk/mithril/tree/dlachaume/1878/mithril-client-future-proof-options) branch.
