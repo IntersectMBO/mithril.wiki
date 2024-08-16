@@ -68,6 +68,12 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-15
+
+* The team worked on these issues today:
+  * [Future proof options for mithril client #1878](https://github.com/input-output-hk/mithril/issues/1878): we have started working on the issue, and the developments have been pushed to the [dlachaume/1878/mithril-client-future-proof-options](https://github.com/input-output-hk/mithril/tree/dlachaume/1878/mithril-client-future-proof-options) branch.
+  * [Document Cardano Stake Distribution #1844](https://github.com/input-output-hk/mithril/issues/1844): the PR [Document Cardano Stake Distribution #1889](https://github.com/input-output-hk/mithril/pull/1889) is pending review.
+
 ## 2024-08-14
 
 * We have worked on these topics today:
