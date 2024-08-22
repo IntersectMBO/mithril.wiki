@@ -68,6 +68,16 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-22
+
+* We have worked on the following topics:
+  * [Mithril signature diffusion with Cardano network layer PoC #1837](https://github.com/input-output-hk/mithril/issues/1837): we are working on the implementation of the fake cardano network layer and developments will be pushed to a new branch shortly
+  * [Future proof options for mithril client #1878](https://github.com/input-output-hk/mithril/issues/1878): the PR [Add support for custom HTTP Headers in Mithril client WASM library #1890](https://github.com/input-output-hk/mithril/pull/1890) has been reviewed and merged. The issue is closed
+  * [Document Cardano Stake Distribution #1844](https://github.com/input-output-hk/mithril/issues/1844): the issue is closed
+  * [Create repository dependencies upgrade runbook #1813](https://github.com/input-output-hk/mithril/issues/1813): the PR [Create repository dependencies upgrade runbook #1893](https://github.com/input-output-hk/mithril/pull/1893) has been reviewed and will be merged shortly
+  * [fix: macOS e2e local tests fails on M3 silicon processors #1767](https://github.com/input-output-hk/mithril/pull/1767): the PR has been reviewed and merged
+  * We have also prepared the sprint planning for the next iteration
+
 ## 2024-08-21
 
 * Today, the team has worked on these topics:
