@@ -75,7 +75,8 @@ try to fix all links in the wiki at least
   * [Create repository dependencies upgrade runbook #1813](https://github.com/input-output-hk/mithril/issues/1813): the PR [Create repository dependencies upgrade runbook #1893](https://github.com/input-output-hk/mithril/pull/1893) has been merged. The issue is closed
   * [feat: support file:// URLs for snapshot locations #1885](https://github.com/input-output-hk/mithril/pull/1885): the PR has been reviewed and merged
   * [Cardano stake distribution is not signed on the correct epoch #1895](https://github.com/input-output-hk/mithril/issues/1895): the bug issue has been created and the PR [Fix: Cardano stake distribution certification epoch discrepancy #1896](https://github.com/input-output-hk/mithril/pull/1896) has been created and is pending review. It will be merged shortly
-  * We have also checked if some test SPOs needed their KES keys to be rotated, which was not the case
+  * We have also worked on preparing the demo for the next monthly review meeting
+  * Finally, we have checked if some test SPOs needed their KES keys to be rotated, which was not the case
 
 ## 2024-08-22
 
