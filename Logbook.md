@@ -68,6 +68,15 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-23
+
+* Today, we have worked on the following topics:
+  * [Mithril signature diffusion with Cardano network layer PoC #1837](https://github.com/input-output-hk/mithril/issues/1837): we have kept working on the implementation of the fake cardano network layer and developments will be pushed to a new branch shortly
+  * [Create repository dependencies upgrade runbook #1813](https://github.com/input-output-hk/mithril/issues/1813): the PR [Create repository dependencies upgrade runbook #1893](https://github.com/input-output-hk/mithril/pull/1893) has been merged. The issue is closed
+  * [feat: support file:// URLs for snapshot locations #1885](https://github.com/input-output-hk/mithril/pull/1885): the PR has been reviewed and merged
+  * [Cardano stake distribution is not signed on the correct epoch #1895](https://github.com/input-output-hk/mithril/issues/1895): the bug issue has been created and the PR [Fix: Cardano stake distribution certification epoch discrepancy #1896](https://github.com/input-output-hk/mithril/pull/1896) has been created and is pending review. It will be merged shortly
+  * We have also checked if some test SPOs needed their KES keys to be rotated, which was not the case
+
 ## 2024-08-22
 
 * We have worked on the following topics:
