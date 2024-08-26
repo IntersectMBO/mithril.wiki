@@ -68,6 +68,19 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-24
+
+* Today, the team has worked on the following issues:
+  * [Mithril signature diffusion with Cardano network layer PoC #1837](https://github.com/input-output-hk/mithril/issues/1837): we have kept working on the implementation of the fake cardano network layer and developments have been pushed to the [djo/1837/POC/multisig_diffusion_network_layer](https://github.com/input-output-hk/mithril/compare/main...djo/1837/POC/multisig_diffusion_network_layer) branch
+  * [Cardano stake distribution is not signed on the correct epoch #1895](https://github.com/input-output-hk/mithril/issues/1895): the PR [Fix: Cardano stake distribution certification epoch discrepancy #1896](https://github.com/input-output-hk/mithril/pull/1896) has been reviewed and merged, which closes the issue
+  * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have created and groomed the issue. We have also started working on the issue
+  * [Aggregator exposes Cardano transactions signing configuration #1898](https://github.com/input-output-hk/mithril/issues/1898): the issue has been created and groomed
+  * [Add message signed in signature HTTP messages #1899](https://github.com/input-output-hk/mithril/issues/1899): the issue has been created and groomed
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): the issue has been created and groomed
+  * [Release 2436 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): the issue has been created and groomed 
+  * We have also worked on preparing the demo for the next monthly review meeting
+  * Finally, we have experimented on different strategies to minimize the memory usage of the signer when signing the Cardano transactions
+
 ## 2024-08-23
 
 * Today, we have worked on the following topics:
