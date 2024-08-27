@@ -68,6 +68,15 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-25
+
+* We have worked on the following issues:
+  * [Mithril signature diffusion with Cardano network layer PoC #1837](https://github.com/input-output-hk/mithril/issues/1837): the draft prototype PR [POC - Mithril signature diffusion with a "fake Cardano network layer" #1902](https://github.com/input-output-hk/mithril/pull/1902) has been created and is pending review
+  * [Optimize memory usage of signer for Cardano transactions #1903](https://github.com/input-output-hk/mithril/issues/1903): the issue has been created and groomed. We have also created the draft PR [Optimize memory usage of signer for Cardano transactions #1904](https://github.com/input-output-hk/mithril/pull/1904) which is pending review
+  * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have kept working on the issue. A new PR will be created shortly
+  * [Aggregator exposes Cardano transactions signing configuration #1898](https://github.com/input-output-hk/mithril/issues/1898): we have started to work on the issue. A new PR will be created shortly
+  * Finally, we have held our weekly Office Hours meeting on Discord
+
 ## 2024-08-24
 
 * Today, the team has worked on the following issues:
