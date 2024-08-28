@@ -68,7 +68,16 @@ try to fix all links in the wiki at least
 
 # August 2024
 
-## 2024-08-25
+## 2024-08-28
+
+* Today, we have worked on the following topics:
+  * [Mithril signature diffusion with Cardano network layer PoC #1837](https://github.com/input-output-hk/mithril/issues/1837): the draft prototype PR [POC - Mithril signature diffusion with a "fake Cardano network layer" #1902](https://github.com/input-output-hk/mithril/pull/1902) has been reviewed. The issue is closed
+  * [Optimize memory usage of signer for Cardano transactions #1903](https://github.com/input-output-hk/mithril/issues/1903): the draft PR [Optimize memory usage of signer for Cardano transactions #1904](https://github.com/input-output-hk/mithril/pull/1904) has been reviewed and it will be merged shortly
+  * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have kept working on the issue. A new PR will be created shortly
+  * [Aggregator exposes Cardano transactions signing configuration #1898](https://github.com/input-output-hk/mithril/issues/1898): we have kept working on the issue. The developments have been pushed to the [djo/1898/aggregator_root_route-cardano_transactions_signing_config](https://github.com/input-output-hk/mithril/compare/main...djo/1898/aggregator_root_route-cardano_transactions_signing_config) branch. A PR will be created shortly
+  * Finally, we have held our Monthly Review meeting
+
+## 2024-08-27
 
 * We have worked on the following issues:
   * [Mithril signature diffusion with Cardano network layer PoC #1837](https://github.com/input-output-hk/mithril/issues/1837): the draft prototype PR [POC - Mithril signature diffusion with a "fake Cardano network layer" #1902](https://github.com/input-output-hk/mithril/pull/1902) has been created and is pending review
@@ -77,7 +86,7 @@ try to fix all links in the wiki at least
   * [Aggregator exposes Cardano transactions signing configuration #1898](https://github.com/input-output-hk/mithril/issues/1898): we have started to work on the issue. A new PR will be created shortly
   * Finally, we have held our weekly Office Hours meeting on Discord
 
-## 2024-08-24
+## 2024-08-26
 
 * Today, the team has worked on the following issues:
   * [Mithril signature diffusion with Cardano network layer PoC #1837](https://github.com/input-output-hk/mithril/issues/1837): we have kept working on the implementation of the fake cardano network layer and developments have been pushed to the [djo/1837/POC/multisig_diffusion_network_layer](https://github.com/input-output-hk/mithril/compare/main...djo/1837/POC/multisig_diffusion_network_layer) branch
