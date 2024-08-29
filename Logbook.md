@@ -68,11 +68,22 @@ try to fix all links in the wiki at least
 
 # August 2024
 
+## 2024-08-29
+
+* Today, the team worked on the following issues:
+  * [Optimize memory usage of signer for Cardano transactions #1903](https://github.com/input-output-hk/mithril/issues/1903): the PR [Optimize memory usage of signer for Cardano transactions #1904](https://github.com/input-output-hk/mithril/pull/1904) has been reviewed and merged. Als the PR [docs: update signer footprint in SPO setup guide #1907](https://github.com/input-output-hk/mithril/pull/1907) has been created, reviewed and merged. The issue is closed
+  * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have kept working on the issue. The developments have been pushed to the branch [ensemble/1897/signer_retrieves_registrations_with_epoch_settings_route](https://github.com/input-output-hk/mithril/compare/main...ensemble/1897/signer_retrieves_registrations_with_epoch_settings_route). A new PR will be created shortly
+  * [Aggregator exposes Cardano transactions signing configuration #1898](https://github.com/input-output-hk/mithril/issues/1898): the PR [Add Cardano transactions signing configuration in Aggregator '/' route #1905](https://github.com/input-output-hk/mithril/pull/1905) has been created, reviewed and merged. The issue is closed
+  * [Reorganize signer dependencies #1906](https://github.com/input-output-hk/mithril/issues/1906): the issue has been created and groomed. We have created, reviewed and merged the PR [Reorganize signer dependencies #1908](https://github.com/input-output-hk/mithril/pull/1908). The issue is closed
+  * [Add message signed in signature HTTP messages #1899](https://github.com/input-output-hk/mithril/issues/1899): we have started working on the issue. A PR will be created shortly
+  * [Cargo Deny complains about LGPL-3.0 licenses #1786](https://github.com/input-output-hk/mithril/issues/1786): we have reviewed the PR [feat: Make rug-backend optional for mithril-client crate #1884](https://github.com/input-output-hk/mithril/pull/1884). It will be merged shortly
+  * [CIP-???? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept answering the comments received during the review process and we will keep updating the CIP shortly
+
 ## 2024-08-28
 
 * Today, we have worked on the following topics:
   * [Mithril signature diffusion with Cardano network layer PoC #1837](https://github.com/input-output-hk/mithril/issues/1837): the draft prototype PR [POC - Mithril signature diffusion with a "fake Cardano network layer" #1902](https://github.com/input-output-hk/mithril/pull/1902) has been reviewed. The issue is closed
-  * [Optimize memory usage of signer for Cardano transactions #1903](https://github.com/input-output-hk/mithril/issues/1903): the draft PR [Optimize memory usage of signer for Cardano transactions #1904](https://github.com/input-output-hk/mithril/pull/1904) has been reviewed and it will be merged shortly
+  * [Optimize memory usage of signer for Cardano transactions #1903](https://github.com/input-output-hk/mithril/issues/1903): the PR [Optimize memory usage of signer for Cardano transactions #1904](https://github.com/input-output-hk/mithril/pull/1904) has been reviewed and it will be merged shortly
   * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have kept working on the issue. A new PR will be created shortly
   * [Aggregator exposes Cardano transactions signing configuration #1898](https://github.com/input-output-hk/mithril/issues/1898): we have kept working on the issue. The developments have been pushed to the [djo/1898/aggregator_root_route-cardano_transactions_signing_config](https://github.com/input-output-hk/mithril/compare/main...djo/1898/aggregator_root_route-cardano_transactions_signing_config) branch. A PR will be created shortly
   * Finally, we have held our Monthly Review meeting
