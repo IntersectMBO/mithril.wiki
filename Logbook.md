@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [September 24](#september-2024)
 * [August 24](#august-2024)
 * [July 24](#july-2024)
 
@@ -66,7 +67,21 @@ try to fix all links in the wiki at least
 
 ## 
 
+# September 2024
+
+## 2024-09-02
+
 # August 2024
+
+## 2024-08-30
+
+* We have worked on the following issues:
+  * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have kept working on the issue. The developments have been pushed to the branch [ensemble/1897/signer_retrieves_registrations_with_epoch_settings_route](https://github.com/input-output-hk/mithril/compare/main...ensemble/1897/signer_retrieves_registrations_with_epoch_settings_route). A new PR will be created shortly
+  * [Add message signed in signature HTTP messages #1899](https://github.com/input-output-hk/mithril/issues/1899): the PR [Optional signed message in registered signatures #1909](https://github.com/input-output-hk/mithril/pull/1909) has been created and is pending review. It will be merged shortly
+  * [Cargo Deny complains about LGPL-3.0 licenses #1786](https://github.com/input-output-hk/mithril/issues/1786): we have reviewed the PR [feat: Make rug-backend optional for mithril-client crate #1884](https://github.com/input-output-hk/mithril/pull/1884). It will be merged shortly
+  * [CIP-???? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept answering the comments received during the review process and we will keep updating the CIP shortly
+  * We have also scaffold a repository for the Mithril technical working group: https://github.com/cardano-scaling/wg-mithril
+  * Finally, we have check that no test SPOs needed to have their KES keys rotated
 
 ## 2024-08-29
 
