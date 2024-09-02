@@ -71,6 +71,14 @@ try to fix all links in the wiki at least
 
 ## 2024-09-02
 
+* The team worked on these issues:
+  * [Follow-up Chang hard-fork #1910](https://github.com/input-output-hk/mithril/issues/1910): the issue has been created and groomed. We have followed-up on the Chang hardfork problems with the ledger state computation: all the Cardano nodes we operate on the `mainnet` have been restarted to avoid the problem
+  * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have kept working on the issue. The developments have been pushed to the branch [ensemble/1897/signer_retrieves_registrations_with_epoch_settings_route](https://github.com/input-output-hk/mithril/compare/main...ensemble/1897/signer_retrieves_registrations_with_epoch_settings_route). A new PR will be created shortly
+  * [Add message signed in signature HTTP messages #1899](https://github.com/input-output-hk/mithril/issues/1899): the PR [Optional signed message in registered signatures #1909](https://github.com/input-output-hk/mithril/pull/1909) has been reviewed and merged. The issue is closed
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): we have started working on the issue and the developments have been pushed to the [ensemble/1900/aggregator_signatures_buffer](https://github.com/input-output-hk/mithril/compare/main...ensemble/1900/aggregator_signatures_buffer) branch. A PR will be created shortly
+  * [Cargo Deny complains about LGPL-3.0 licenses #1786](https://github.com/input-output-hk/mithril/issues/1786): the PR [feat: Make rug-backend optional for mithril-client crate #1884](https://github.com/input-output-hk/mithril/pull/1884) will be merged once the commits are signed
+  * [CIP-???? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept answering the comments received during the review process and we have updated the CIP accordingly
+
 # August 2024
 
 ## 2024-08-30
