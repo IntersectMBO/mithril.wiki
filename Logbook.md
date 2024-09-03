@@ -69,6 +69,17 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-03
+
+* Today, we have worked on these topics:
+  * [Follow-up Chang hard-fork #1910](https://github.com/input-output-hk/mithril/issues/1910): we have prepared the upgrade of the Cardano nodes to `9.1.1` with the creation of the PR [Chore: post Chang hard fork cleanup #1912](https://github.com/input-output-hk/mithril/pull/1912) which is pending review. The PR also brings some cleanup on the CI and devnet code following the `Chang` hard-fork on the `mainnet`. It will be merged shortly
+  * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have kept working on the issue. The PR [signer retrieves registrations with epoch settings route #1913](https://github.com/input-output-hk/mithril/pull/1913) has been created and is pending review. It wil be merged shortly
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): we have kept working on the issue and the developments have been pushed to the [ensemble/1900/aggregator_signatures_buffer](https://github.com/input-output-hk/mithril/compare/main...ensemble/1900/aggregator_signatures_buffer) branch. A PR will be created shortly
+  * [Cargo Deny complains about LGPL-3.0 licenses #1786](https://github.com/input-output-hk/mithril/issues/1786): the PR [feat: Make rug-backend optional for mithril-client crate #1884](https://github.com/input-output-hk/mithril/pull/1884) has been merged. This closes the issue
+  * [Seamless transition of features from unstable to stable in client WASM #1911](https://github.com/input-output-hk/mithril/issues/1911): the issue has been created and groomed. The draft PR [Refactor: seamless unstable to stable transition in WASM client #1914](https://github.com/input-output-hk/mithril/pull/1914) has been created and is pending review. It will be merged shortly
+  * [CIP-???? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept answering the comments received during the review process and we have updated the CIP accordingly. We have also attended the CIP review meeting of the week
+  * Finally, we have attended the Mithril Office hours meeting on Discord
+
 ## 2024-09-02
 
 * The team worked on these issues:
