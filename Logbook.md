@@ -69,6 +69,19 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-06
+
+* The team has worked on these topics:
+  * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have kept working on the issue. The PR [signer retrieves registrations with epoch settings route #1913](https://github.com/input-output-hk/mithril/pull/1913) has been reviewed and is being updated. It will be merged shortly
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): we have kept working on the issue and the developments have been pushed to the [ensemble/1900/aggregator_signatures_buffer](https://github.com/input-output-hk/mithril/compare/main...ensemble/1900/aggregator_signatures_buffer) branch. A PR will be created shortly
+  * [Test Cardano transaction chain rollbacks #1840](https://github.com/input-output-hk/mithril/issues/1840): we have kept working on the issue and created the PR [Enhance Cardano transactions rollbacks #1917](https://github.com/input-output-hk/mithril/pull/1917) is pending review and will be merged shortly
+  * [Release 2436 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): the PR [Add a script to update all dependencies #1916](https://github.com/input-output-hk/mithril/pull/1916) has also been reviewed and merged. The PR [Update dependencies for release 2437 #1919](https://github.com/input-output-hk/mithril/pull/1919) has been created and is pending review
+  * [Make Cardano transactions preloading infinite in signer #1920](https://github.com/input-output-hk/mithril/issues/1920): the issue has been created and groomed. The PR [Feat: add infinite Cardano transactions preloader in signer #1921](https://github.com/input-output-hk/mithril/pull/1921) has been created and is pending review
+  * [Fix clippy warnings from Rust 1.81 #1918](https://github.com/input-output-hk/mithril/pull/1918): the PR has been created, reviewed and merged
+  * We have updated the configuration of the signature of the Cardano transactions on the `testing-preview` networks to `0` blocks depth from the tip and with pace of a signature every `15` blocks
+  * We have also relaunched the import of the Cardano transactions from scracth on the `dev-mainnet` network and the preloading took `~7h`
+  * Finally, we have rotated the KES keys of the SPOs we operate on the `tesing-preview` and `pre-release-preview` networks
+
 ## 2024-09-05
 
 * We have worked on these topics:
@@ -76,6 +89,7 @@ try to fix all links in the wiki at least
   * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): we have kept working on the issue and the developments have been pushed to the [ensemble/1900/aggregator_signatures_buffer](https://github.com/input-output-hk/mithril/compare/main...ensemble/1900/aggregator_signatures_buffer) branch. A PR will be created shortly
   * [Test Cardano transaction chain rollbacks #1840](https://github.com/input-output-hk/mithril/issues/1840): we have kept working on the issue and created the draft PR [Enhance Cardano transactions rollbacks #1917](https://github.com/input-output-hk/mithril/pull/1917) which embeds a fix for some edge cases detected on the rollback handling. The PR will be merged shortly 
   * [Release 2436 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we kept working on the issue and the PR [update dependencies for release 2436 #1915](https://github.com/input-output-hk/mithril/pull/1915) has been updated as there is a breaking change on nix dependencies that we use. We have also noticed some problems in the deployment scenario of the Cardano transactions certification that could create delays in signature of other data. We are investigating the problem and we will adjust the plan or propose a fix shortly. In the mean time, the distribution will probably be postponed to `2437`. The PR [Add a script to update all dependencies #1916](https://github.com/input-output-hk/mithril/pull/1916) has also been created and is pending review
+  * We have also prepared the sprint planning for the next iteration
 
 ## 2024-09-04
 
