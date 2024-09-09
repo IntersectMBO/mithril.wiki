@@ -69,6 +69,18 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-09
+
+* We have worked on the following issues:
+  * [Signer retrieves registrations with epoch settings route #1897](https://github.com/input-output-hk/mithril/issues/1897): we have kept working on the issue. The PR [signer retrieves registrations with epoch settings route #1913](https://github.com/input-output-hk/mithril/pull/1913) has been reviewed and it will be merged shortly
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): we have kept working on the issue and the developments have been pushed to the [ensemble/1900/aggregator_signatures_buffer](https://github.com/input-output-hk/mithril/compare/main...ensemble/1900/aggregator_signatures_buffer) branch. A PR will be created shortly
+  * [Test Cardano transaction chain rollbacks #1840](https://github.com/input-output-hk/mithril/issues/1840): we have kept working on the issue and kept working on the PR [Enhance Cardano transactions rollbacks #1917](https://github.com/input-output-hk/mithril/pull/1917) as we have noticed that some work is still needed to complete the fix
+  * [Release 2436 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): the PR [Update dependencies for release 2437 #1919](https://github.com/input-output-hk/mithril/pull/1919) has been reviewed and merged. The PR [Enhance upgrade dependency runbook #1926](https://github.com/input-output-hk/mithril/pull/1926) has been created, reviewed and merged. We will keep working on this issue shortly
+  * [Make Cardano transactions preloading infinite in signer #1920](https://github.com/input-output-hk/mithril/issues/1920): the PR [Feat: add infinite Cardano transactions preloader in signer #1921](https://github.com/input-output-hk/mithril/pull/1921) has been reviewed and merged. The issue is closed
+  * [Retrieve custom signing configurations with epoch settings in signer #1923](https://github.com/input-output-hk/mithril/issues/1923): the issue has been created and groomed
+  * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): the issue has been created and groomed
+  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925): the issue has been created and groomed
+
 ## 2024-09-06
 
 * The team has worked on these topics:
