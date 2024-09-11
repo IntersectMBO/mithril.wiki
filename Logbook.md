@@ -69,6 +69,15 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-11
+
+* Today, the team has worked on these topics:
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): we have kept working on the issue and the developments have been pushed to the [ensemble/1900/aggregator_signatures_buffer](https://github.com/input-output-hk/mithril/compare/main...ensemble/1900/aggregator_signatures_buffer) branch. A PR will be created shortly
+  * [Test Cardano transaction chain rollbacks #1840](https://github.com/input-output-hk/mithril/issues/1840): we have been able to witness a successful rollback in extreme conditions on a modified e2e test. We will work in improving the testability of the feature in a near future. The issue is closed
+  * [Panic on rollback on slot number not recorded in the Cardano transactions store #1929](https://github.com/input-output-hk/mithril/issues/1929): the PR [Enhance Cardano transactions rollbacks #1917](https://github.com/input-output-hk/mithril/pull/1917) has been reviewed and merged. The issue is closed
+  * [Release 2436 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have prepared the preliminary PRs [Update CHANGELOG for 2437.0 distribution release #1932](https://github.com/input-output-hk/mithril/pull/1932) and [Rotate documentation for 2437 distribution #1930](https://github.com/input-output-hk/mithril/pull/1930). We expect to create the `2437.0-pre` pre-release tomorrow
+  * [Refactor state machine of the signer #1922](https://github.com/input-output-hk/mithril/issues/1922): we have kept pairing on the issue and the draft PR [refactor signer state machine #1931](https://github.com/input-output-hk/mithril/pull/1931) has been created and is pending review
+
 ## 2024-09-10
 
 * Today, we have worked on these issues:
