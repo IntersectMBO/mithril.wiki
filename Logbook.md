@@ -69,6 +69,13 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-12
+
+* Today, we have worked on these topics:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have released the [`2437.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2437.0-pre) which has been deployed to the `pre-release-network`. We have noticed some problem with the signers running the previous version of the signer when we have activated the certification of the Cardano stake distribution: the signers were crashing and restarted to register to the aggregator. We have deactivated the certification until we notice enough signers run the latest version in order to minimize the crashes on the signer. We have also identified where the problem lies in the code, and it is due to some `todo!()` which was shipped with previous versions. This is not something that will happen with the Cardano transactions once activated on the `release-mainnet`: outdated signers will just log an error when they see a pending certificate for a signed entity type they don't know yet. We will keep monitoring the deployment until we are ready to create the release distribution. It is expected to be the case early next week
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): we have kept working on the issue and the developments have been pushed to the [ensemble/1900/aggregator_signatures_buffer](https://github.com/input-output-hk/mithril/compare/main...ensemble/1900/aggregator_signatures_buffer) branch. A PR will be created shortly
+  * [Refactor state machine of the signer #1922](https://github.com/input-output-hk/mithril/issues/1922): we have kept pairing on the issue and the draft PR [refactor signer state machine #1931](https://github.com/input-output-hk/mithril/pull/1931) has been updated is pending review: we have dealt with some flakiness in the end to end test in the CI. The PR will be merged shortly
+
 ## 2024-09-11
 
 * Today, the team has worked on these topics:
