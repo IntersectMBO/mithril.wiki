@@ -69,6 +69,15 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-13
+
+* Today, we worked on these issues:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have decided to wait until almost all the signers run a version `>0.2.170` before we can activate the certification of the Cardano stake distribution. We have also noticed that the signature of the Cardano transactions stopped working on `pre-release-preview` and we suspect that a state corruption may have happened between stable and unstable versions of the Cardano transactions. We will keep investigating and probably create a fix with a new pre-release distribution
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): the PR [Aggregator single signatures buffer #1934](https://github.com/input-output-hk/mithril/pull/1934) has been created and is pending review
+  * [Refactor state machine of the signer #1922](https://github.com/input-output-hk/mithril/issues/1922): we have kept pairing on the issue and the PR [refactor signer state machine #1931](https://github.com/input-output-hk/mithril/pull/1931) has been reviewed. The PR will be merged shortly
+  * [Enhance Cardano transaction prover benchmark #1933](https://github.com/input-output-hk/mithril/pull/1933): the PR has been created, reviewed and merged
+  * We have also checked if some of our test SPOs needed to have their KES keys rotated: this was not needed
+
 ## 2024-09-12
 
 * Today, we have worked on these topics:
