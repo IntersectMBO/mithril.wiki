@@ -1,3 +1,24 @@
+## 2024/09/04
+- Mithril-STM Protocol Security Document:
+	- The document was clear and concise, especially for non-experts. 
+	- Complex sections should be simplified or removed to make it more accessible for a general audience, especially if published on the website.
+	- Technically sound, but trimming some elements for the web version would enhance readability without losing essential points.
+	- Mithril does not handle value transfers like traditional blockchains, so security risks like double-spending are less relevant. 
+		- The document should be updated accordingly.
+		- It should focus on Mithril-specific threats, such as adversarial stake accumulation or participation failures.
+	The team will give feedback to ensure the inclusion of the most relevant cases.
+- Security, Participation, and Adversarial Models:
+	- Concrete thresholds are needed to maintain Mithril's security. 
+		- While Mithril can tolerate some missing stakes, adversarial participation raises risks. 
+		- Over 95% stake involvement was proposed as the target for robust security guarantees. 
+		- Clear thresholds should be set based on current participation levels to guide both the team and SPOs.
+	- A new feature requiring a sufficient number of upgraded signers to generate valid aggregate signatures will rely on these thresholds. 
+		- A mathematical model will be used to compute the minimum stake participation needed for quorum in signature generation, factoring in the possibility of outdated protocol versions. 
+		- The model will provide reliable security guarantees without requiring 100% participation.
+	- Adversarial Behavior 
+		- Scenarios where 2-5% adversarial stake could be tolerated, but beyond this, security begins to degrade significantly. 
+		- To address this, various scenarios based on participation levels (e.g., 98%, 90%, 80%) will be included in the documentation, analyzing how security is affected in each case.
+
 ## 2024/07/24
 - JP shared his computation on how many signers would be eligible to send signatures given the stake distribution on the Cardano network.
     - Computed stake weight and expected number of lotteries each signer can participate in.
