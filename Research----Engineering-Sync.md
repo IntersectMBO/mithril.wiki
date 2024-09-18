@@ -6,7 +6,7 @@
 	- Mithril does not handle value transfers like traditional blockchains, so security risks like double-spending are less relevant. 
 		- The document should be updated accordingly.
 		- It should focus on Mithril-specific threats, such as adversarial stake accumulation or participation failures.
-	The team will give feedback to ensure the inclusion of the most relevant cases.
+	- The team will give feedback to ensure the inclusion of the most relevant cases.
 - Security, Participation, and Adversarial Models:
 	- Concrete thresholds are needed to maintain Mithril's security. 
 		- While Mithril can tolerate some missing stakes, adversarial participation raises risks. 
