@@ -71,13 +71,22 @@ try to fix all links in the wiki at least
 
 ## 2024-09-18
 
-* We have worked on these topics:
-  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept investigating the problem we have with the signature of the Cardano transactions in `pre-release-preview`. We have noticed in some SPOs databse that there exists a discrepancy in the block range root computation. We will try to understand under which circumstances this can happen and create a fix
-  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): the PR [Aggregator single signatures buffer #1934](https://github.com/input-output-hk/mithril/pull/1934) has been reviewed. The implementation was lacking some support for authenticated messages that come from a trusted source. We have re-designed the part which was the source of the problem and some modifications have been applied to the PR. It will be reviwed shortly
-  * [Refactor state machine of the signer #1922](https://github.com/input-output-hk/mithril/issues/1922): the PR [refactor signer state machine #1931](https://github.com/input-output-hk/mithril/pull/1931) has been reviwed and validated. It will be merged shortly
-  * [Retrieve custom signing configurations with epoch settings in signer #1923](https://github.com/input-output-hk/mithril/issues/1923): we have started working on the issue and we will create a PR shortly
+* Today, we have worked on these issues:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept investigating the problem we have with the signature of the Cardano transactions in `pre-release-preview`. We have analyzed the logs and database extracts received from some SPOs and we have identified the origin of the problem. A detailed explanation is available at https://github.com/input-output-hk/mithril/issues/1938#issuecomment-2358850467. The fix PR [Fix: data inconsistency in Cardano transactions stores #1936](https://github.com/input-output-hk/mithril/pull/1936) has been reviewed and merged. We will create new pre-release `2437.1-pre` shipping the fix tomorrow
+  * [Cardano transactions certification stopped in pre-release-preview #1938](https://github.com/input-output-hk/mithril/issues/1938): the fix PR [Fix: data inconsistency in Cardano transactions stores #1936](https://github.com/input-output-hk/mithril/pull/1936) has been reviewed and merged. The issue is closed
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): the PR [Aggregator single signatures buffer #1934](https://github.com/input-output-hk/mithril/pull/1934) has been updated with latest modification following the review. It will be merged shortly
+  * [Refactor state machine of the signer #1922](https://github.com/input-output-hk/mithril/issues/1922): the PR [refactor signer state machine #1931](https://github.com/input-output-hk/mithril/pull/1931) is ready to be merged
+  * [Retrieve custom signing configurations with epoch settings in signer #1923](https://github.com/input-output-hk/mithril/issues/1923): we have kept working on the issue and the developments have been pushed to the [ensemble/1923/retrieve-custom-signing-config-with-epoch-settings](https://github.com/input-output-hk/mithril/compare/main...ensemble/1923/retrieve-custom-signing-config-with-epoch-settings) branch. A new PR will be created shortly
 
 ## 2024-09-17
+
+* We have worked on these topics:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept investigating the problem we have with the signature of the Cardano transactions in `pre-release-preview`. We have noticed in some SPOs database that there exists a discrepancy in the block range root computation. We will try to understand under which circumstances this can happen and create a fix
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): the PR [Aggregator single signatures buffer #1934](https://github.com/input-output-hk/mithril/pull/1934) has been reviewed. The implementation was lacking some support for authenticated messages that come from a trusted source. We have re-designed the part which was the source of the problem and some modifications have been applied to the PR. It will be reviewed shortly
+  * [Refactor state machine of the signer #1922](https://github.com/input-output-hk/mithril/issues/1922): the PR [refactor signer state machine #1931](https://github.com/input-output-hk/mithril/pull/1931) has been reviewed and validated. It will be merged shortly
+  * [Retrieve custom signing configurations with epoch settings in signer #1923](https://github.com/input-output-hk/mithril/issues/1923): we have started working on the issue and we will create a PR shortly
+
+## 2024-09-16
 
 * Today, the team worked on:
   * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept investigating the Cardano transactions not being consistently signed in the `pre-release-preview` network. We have not identified yet the source of the problem. We will keep investigating tomorrow and evaluate if we need to create a new pre-release to fix the problem
