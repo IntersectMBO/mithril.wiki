@@ -69,6 +69,15 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-19
+
+* We have worked on these subjects:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): the new [`2437.1-pre`](https://github.com/input-output-hk/mithril/releases/tag/2437.1-pre) pre-release distribution has been created and deployed on the `pre-release-preview` network. We will keep monitoring the network and expect to release the `2437` distribution early next week
+  * [Aggregator buffers signatures for unknown open message #1900](https://github.com/input-output-hk/mithril/issues/1900): the PR [Aggregator single signatures buffer #1934](https://github.com/input-output-hk/mithril/pull/1934) has been reviewed and merged. The issue is closed
+  * [Refactor state machine of the signer #1922](https://github.com/input-output-hk/mithril/issues/1922): the PR [refactor signer state machine #1931](https://github.com/input-output-hk/mithril/pull/1931) has been merged. The issue is closed
+  * [Retrieve custom signing configurations with epoch settings in signer #1923](https://github.com/input-output-hk/mithril/issues/1923): the PR [Retrieve custom signing configuration with epoch settings in Signer #1939](https://github.com/input-output-hk/mithril/pull/1939) has been created and reviewed. Some modifications are being implemented before we can merged the PR
+  * We have also worked on preparing the sprint planning for the next iteration
+
 ## 2024-09-18
 
 * Today, we have worked on these issues:
