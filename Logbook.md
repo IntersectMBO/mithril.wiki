@@ -69,6 +69,17 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-20
+
+* We have worked on these subjects:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept monitoring the network and expect to release the `2437` distribution early next week
+  * [Retrieve custom signing configurations with epoch settings in signer #1923](https://github.com/input-output-hk/mithril/issues/1923): the PR [Retrieve custom signing configuration with epoch settings in Signer #1939](https://github.com/input-output-hk/mithril/pull/1939) has been reviewed and merged. The issue is closed
+  * [Enhance mithril-common logging #1940](https://github.com/input-output-hk/mithril/pull/1940): the PR has been created, reviewed and merged
+  * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): we have started pairing on the issue and the developments have been pushed to the [ensemble/1924/store-ctx-signing-config-in-epoch-settings](https://github.com/input-output-hk/mithril/compare/main...ensemble/1924/store-ctx-signing-config-in-epoch-settings) branch
+  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: we have started working on the issue. A draft PR will be created shortly
+  * [Refactor signable builder services to compute full protocol message in signer/aggregator #1941](https://github.com/input-output-hk/mithril/issues/1941): the issue has been created and groomed. the draft PR [Refactor: signable builder services compute full protocol message #1942](https://github.com/input-output-hk/mithril/pull/1942) has been created
+  * We have also made sure that no test SPO needed to have their KES keys rotated
+
 ## 2024-09-19
 
 * We have worked on these subjects:
