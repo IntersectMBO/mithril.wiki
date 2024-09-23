@@ -69,6 +69,18 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-23
+
+* The team worked on these issues:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have released the ditribution [`2437.1`](https://github.com/input-output-hk/mithril/releases/tag/2437.1) :rocket:. We will monitoring the network and we will activate the Cardano transactions signature once enough signer run the latest version of the node
+  * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): we have started pairing on the issue and the developments have been pushed to the [ensemble/1924/store-ctx-signing-config-in-epoch-settings](https://github.com/input-output-hk/mithril/compare/main...ensemble/1924/store-ctx-signing-config-in-epoch-settings) branch. We have also created the refactoring PR [Standardize epoch settings naming #1949](https://github.com/input-output-hk/mithril/pull/1949) which is pending review and will be merged shortly
+  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: we have started working on the issue. A draft PR will be created shortly
+  * [Refactor signable builder services to compute full protocol message in signer/aggregator #1941](https://github.com/input-output-hk/mithril/issues/1941): the PR [Refactor: signable builder services compute full protocol message #1942](https://github.com/input-output-hk/mithril/pull/1942) is pending review and will be merged shortly
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): the issue has been created and groomed. A first PR [Feat: create new 'Pythagoras' Mithril era #1948](https://github.com/input-output-hk/mithril/pull/1948) has been created and is pending review. It will be merged shortly. We will resume working on the issue
+  * [Refactor Certifier service to sign and send signatures in signer #1945](https://github.com/input-output-hk/mithril/issues/1945): we have created and groomed the issue
+  * [Make Cardano transactions stable in client #1952](https://github.com/input-output-hk/mithril/issues/1952): we have created and groomed the issue 
+  * [Release 2440 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we have created and groomed the issue 
+
 ## 2024-09-20
 
 * We have worked on these subjects:
