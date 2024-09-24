@@ -69,6 +69,18 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-24
+
+* The team worked on these topics:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have activated a new pace of signatures on the `pre-release-preview` network. We have also kept monitoring the adoption of the new signer version
+  * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): we have kept pairing on the issue. The refactoring PR [Standardize epoch settings naming #1949](https://github.com/input-output-hk/mithril/pull/1949) has been reviewed and merged
+  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: we have kept working on the issue. The developments have been pushed to the [ensemble/1925/signer_self_compute_signed_entity](https://github.com/input-output-hk/mithril/compare/main...ensemble/1925/signer_self_compute_signed_entity) branch
+  * [Refactor signable builder services to compute full protocol message in signer/aggregator #1941](https://github.com/input-output-hk/mithril/issues/1941): the PR [Refactor: signable builder services compute full protocol message #1942](https://github.com/input-output-hk/mithril/pull/1942) has been reviewed and is ready to be merged
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): the PR [Feat: create new 'Pythagoras' Mithril era #1948](https://github.com/input-output-hk/mithril/pull/1948) has been reviewed and merged
+  * [Feat: sign protocol parameters in Genesis certificate #1950](https://github.com/input-output-hk/mithril/pull/1950): the PR has been reviewed and merged
+  * We have also prepared the demo path for the monthly review
+  * Additionally, we have also held our weekly Office Hours meeting on Discord 
+
 ## 2024-09-23
 
 * The team worked on these issues:
