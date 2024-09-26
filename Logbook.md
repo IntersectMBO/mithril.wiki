@@ -69,6 +69,18 @@ try to fix all links in the wiki at least
 
 # September 2024
 
+## 2024-09-26
+
+* Today, the team worked on these issues:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept monitoring the adoption of the new signer version which is currently `45%` of stake
+  * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): we have kept pairing on the issue. The developments have been pushed to the [ensemble/1924/store-signing-config]https://github.com/input-output-hk/mithril/compare/main...ensemble/1924/store-signing-config() branch. A new PR will be created shortly
+  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: we have kept working on the issue. The developments have been pushed to the [ensemble/1925/signer_self_compute_signed_entity](https://github.com/input-output-hk/mithril/compare/main...ensemble/1925/signer_self_compute_signed_entity) branch and a PR will be created shortly
+  * [Feat: sign protocol parameters and epoch in certificate #1954](https://github.com/input-output-hk/mithril/pull/1954): the PR is pending review and will be merged shortly
+  * [Breaking change in crane fails Hydra CI #1928](https://github.com/input-output-hk/mithril/issues/1928): we have worked on the issue and the PR [crane fix #1959](https://github.com/input-output-hk/mithril/pull/1959) has been created and is pending review. It will be merged shortly. Also the PR [Fix: hydra CI error when allow lint attribute specifies a reason #1960](https://github.com/input-output-hk/mithril/pull/1960) has been created, reviewed and merged
+  * [Make epoch non optional in RegisterSignerMessage #1956](https://github.com/input-output-hk/mithril/issues/1956): the issue has been created and groomed
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): the issue has been created and groomed
+  * [Remove beacon field in certificate #1958](https://github.com/input-output-hk/mithril/issues/1958): the issue has been created and groomed
+
 ## 2024-09-25
 
 * Today, we have worked on these topics:
@@ -77,7 +89,7 @@ try to fix all links in the wiki at least
   * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: we have kept working on the issue. The developments have been pushed to the [ensemble/1925/signer_self_compute_signed_entity](https://github.com/input-output-hk/mithril/compare/main...ensemble/1925/signer_self_compute_signed_entity) branch
   * [Refactor signable builder services to compute full protocol message in signer/aggregator #1941](https://github.com/input-output-hk/mithril/issues/1941): the PR [Refactor: signable builder services compute full protocol message #1942](https://github.com/input-output-hk/mithril/pull/1942) has been merged. The issue is closed
   * [Feat: sign protocol parameters in Genesis certificate #1950](https://github.com/input-output-hk/mithril/pull/1950): the PR has been reviewed and merged
-  * We have also presented updates of Mithril protocol during the monthly review 
+  * We have also presented updates of the Mithril protocol during the monthly review 
 
 ## 2024-09-24
 
