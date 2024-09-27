@@ -73,6 +73,16 @@ try to fix all links in the wiki at least
 
 * Today, the team worked on these issues:
   * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept monitoring the adoption of the new signer version which is currently `45%` of stake
+  * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): we have kept pairing on the issue. The draft PR [Make aggregator advertises constant signing configurations for an epoch #1964](https://github.com/input-output-hk/mithril/pull/1964) has been created and is pending review. It will be merged shortly
+  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: we have kept working on the issue. The developments have been pushed to the [ensemble/1925/signer_self_compute_signed_entity](https://github.com/input-output-hk/mithril/compare/main...ensemble/1925/signer_self_compute_signed_entity) branch and a PR will be created shortly
+  * [Feat: sign protocol parameters and epoch in certificate #1954](https://github.com/input-output-hk/mithril/pull/1954): the PR has been reviwed and is ready to be merged
+  * [Breaking change in crane fails Hydra CI #1928](https://github.com/input-output-hk/mithril/issues/1928): the PR [crane fix #1959](https://github.com/input-output-hk/mithril/pull/1959) is pending review and will be merged shortly
+  * Additionally, we have made sure that no test SPO needed to have their KES keys rotated
+
+## 2024-09-26
+
+* Today, the team worked on these issues:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept monitoring the adoption of the new signer version which is currently `45%` of stake
   * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): we have kept pairing on the issue. The developments have been pushed to the [ensemble/1924/store-signing-config](https://github.com/input-output-hk/mithril/compare/main...ensemble/1924/store-signing-config) branch. A new PR will be created shortly
   * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: we have kept working on the issue. The developments have been pushed to the [ensemble/1925/signer_self_compute_signed_entity](https://github.com/input-output-hk/mithril/compare/main...ensemble/1925/signer_self_compute_signed_entity) branch and a PR will be created shortly
   * [Feat: sign protocol parameters and epoch in certificate #1954](https://github.com/input-output-hk/mithril/pull/1954): the PR is pending review and will be merged shortly
