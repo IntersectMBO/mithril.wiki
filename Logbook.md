@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [October 24](#october-2024)
 * [September 24](#september-2024)
 * [August 24](#august-2024)
 * [July 24](#july-2024)
@@ -67,15 +68,31 @@ try to fix all links in the wiki at least
 
 ## 
 
+# October 2024
+
+## 2024-10-01
+
 # September 2024
 
-## 2024-09-26
+## 2024-09-30
+
+* Today, we have worked on these issues:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept monitoring the adoption of the new signer version which is currently `65%` of stake
+  * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): we have kept pairing on the issue. The PR [Make aggregator advertises constant signing configurations for an epoch #1964](https://github.com/input-output-hk/mithril/pull/1964) is being reviewed. It will be merged shortly
+  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: we have kept working on the issue. The developments have been pushed to the [ensemble/1925/signer_self_compute_signed_entity](https://github.com/input-output-hk/mithril/compare/main...ensemble/1925/signer_self_compute_signed_entity) branch and a PR will be created shortly
+  * [Feat: sign protocol parameters and epoch in certificate #1954](https://github.com/input-output-hk/mithril/pull/1954): the PR has been merged
+  * [Breaking change in crane fails Hydra CI #1928](https://github.com/input-output-hk/mithril/issues/1928): the PR [crane fix #1959](https://github.com/input-output-hk/mithril/pull/1959) has been reviewed and merged. The issue is closed
+  * [Discrepancy of protocol parameters in epoch settings and pending certificates routes #1963](https://github.com/input-output-hk/mithril/issues/1963): the bug issue has been created and groomed. The PR [Fix: discrepancy protocol parameters #1967](https://github.com/input-output-hk/mithril/pull/1967) has been created, reviewed and merged. The issue is closed
+  * [Upgrade to Cardano 9.2.1 #1968](https://github.com/input-output-hk/mithril/issues/1968): the issue has been created and groomed. The PR [Feat: Support Cardano node 9.2.1 #1969](https://github.com/input-output-hk/mithril/pull/1969) has been created and is pending review
+  * [Refactor protocol parameters namings in signer/aggregator #1966](https://github.com/input-output-hk/mithril/issues/1966): the issue has been created and groomed
+
+## 2024-09-27
 
 * Today, the team worked on these issues:
   * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept monitoring the adoption of the new signer version which is currently `45%` of stake
   * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): we have kept pairing on the issue. The draft PR [Make aggregator advertises constant signing configurations for an epoch #1964](https://github.com/input-output-hk/mithril/pull/1964) has been created and is pending review. It will be merged shortly
   * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: we have kept working on the issue. The developments have been pushed to the [ensemble/1925/signer_self_compute_signed_entity](https://github.com/input-output-hk/mithril/compare/main...ensemble/1925/signer_self_compute_signed_entity) branch and a PR will be created shortly
-  * [Feat: sign protocol parameters and epoch in certificate #1954](https://github.com/input-output-hk/mithril/pull/1954): the PR has been reviwed and is ready to be merged
+  * [Feat: sign protocol parameters and epoch in certificate #1954](https://github.com/input-output-hk/mithril/pull/1954): the PR has been reviewed and is ready to be merged
   * [Breaking change in crane fails Hydra CI #1928](https://github.com/input-output-hk/mithril/issues/1928): the PR [crane fix #1959](https://github.com/input-output-hk/mithril/pull/1959) is pending review and will be merged shortly
   * Additionally, we have made sure that no test SPO needed to have their KES keys rotated
 
