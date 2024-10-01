@@ -72,6 +72,15 @@ try to fix all links in the wiki at least
 
 ## 2024-10-01
 
+* Today, the team worked on these topics:
+  * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): we have kept monitoring the adoption of the new signer version which is currently `66%` of stake and we expect to activate the Cardano transactions by the end of the week
+  * [Aggregator advertises constant signing configurations for an epoch #1924](https://github.com/input-output-hk/mithril/issues/1924): we have kept pairing on the issue. The PR [Make aggregator advertises constant signing configurations for an epoch #1964](https://github.com/input-output-hk/mithril/pull/1964) has been merged, but it created panics at startup of aggregators. The PR [Fix: add migration to resolve deserialization issue with cardano_transactions_signing_config #1971](https://github.com/input-output-hk/mithril/pull/1971) has been created, reviewed and merged to fix the problem. The `testing-preview` and `testing-sanchonet` are back up and have resumed producing certificates. The issue is closed
+  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: the PRs [Signer self compute signed entity #1970](https://github.com/input-output-hk/mithril/pull/1970) and [Deprecate certificate pending #1972](https://github.com/input-output-hk/mithril/pull/1972) have been created and pending review. They will be merged shortly
+  * [Upgrade to Cardano 9.2.1 #1968](https://github.com/input-output-hk/mithril/issues/1968): We have worked on some flakiness in the CI. The PR [Feat: Support Cardano node 9.2.1 #1969](https://github.com/input-output-hk/mithril/pull/1969) has been created and is pending review
+  * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): we have started pairing on the issue and the developments have been pushed to the [ensemble/1961/use-stored-signing-config-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1961/use-stored-signing-config-in-aggregator) branch. A PR will be created shortly
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue
+  * We have also held our weekly Office Hours meeting on Discord
+
 # September 2024
 
 ## 2024-09-30
