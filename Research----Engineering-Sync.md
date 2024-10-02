@@ -1,3 +1,23 @@
+## 2024/09/18
+- The protocol security document is still pending review. The document may require a small clarification regarding how classifications like "blockchain" are used.
+- Progress on upgrading signers is expected in the next sprint, with a target of two weeks for an update.
+- **Vulnerability in Verifier Logic:**
+    - A vulnerability was identified in the verifier, where it incorrectly accepts parameters provided by the certificate. This should not happen; instead, the verifier should either ignore these parameters or use them as a reference compared to its existing parameters.
+    - Possible solutions:
+        - Hardcoding parameters: to ensure the verifier doesn't rely on potentially untrusted parameters.
+        - Genesis Key Updates: to allow parameters to be signed by the Genesis key, ensuring authenticity.
+        - Evolving Parameters: by having future parameters included in the certificate so the verifier learns them from the previous certificate, not the current one.
+    - The primary concerns for exploiting this vulnerability are through DNS spoofing or impersonating an aggregator.  
+    - The current centralized setup reduces the risk, but future decentralization (with multiple aggregators and signers) could increase vulnerability.
+    - Creating a new Genesis certificate to reflect the current state distribution (with higher participation and stake) was discussed as a way to prevent long-range attacks. This would better align the certificate with the current state and security needs.
+    - Maintaining backward compatibility with older certificates is possible by hardcoding old values. However, re-genesis may still be necessary to meet desired security and quality levels.
+    - The only elements that need to be signed in the updated system are the AVK and the protocol parameters. These parameters define the verification and signing rules.
+    - A new Genesis certificate with a higher stake distribution would mitigate potential long-range attacks, which target the smaller-stake original Genesis certificate.
+    - Certificate strength could be affected by signer participation. If participation drops, certificates may fail to generate. Tuning parameters based on current stake participation could make certificates more reliable but also introduce fragility if participation changes.
+    - Initial work on a security dashboard shows that hijacking the Mithril election would require around 40% of the participating stake. Further refinements are needed, but this figure provides a useful benchmark.
+    - There is a concern about an adversary temporarily increasing their stake to manipulate certificate creation. A possible mitigation is to track participation over time, such as across multiple epochs, to prevent such manipulation.
+    - Continue work on fixing the vulnerability, upgrading signers, and refining the security dashboard. Keep the team updated on the progress of these tasks.
+
 ## 2024/09/04
 - Mithril-STM Protocol Security Document:
 	- The document was clear and concise, especially for non-experts. 
