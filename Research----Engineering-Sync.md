@@ -1,3 +1,7 @@
+## 2024/09/18
+- The protocol security document is still pending review. The document may require a small clarification regarding how classifications like "blockchain" are used.
+- Progress on upgrading signers is expected in the next sprint, with a target of two weeks for an update.
+
 ## 2024/09/04
 - Mithril-STM Protocol Security Document:
 	- The document was clear and concise, especially for non-experts. 
