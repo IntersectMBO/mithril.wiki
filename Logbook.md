@@ -70,7 +70,7 @@ try to fix all links in the wiki at least
 
 # October 2024
 
-## 2024-10-02
+## 2024-10-03
 
 * We have worked on these topics:
   * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): following the activation the certification of the Cardano transactions on the `release-mainnet` network, the first associated certificates have been produced :tada:. The issue is closed
