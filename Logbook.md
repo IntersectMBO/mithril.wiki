@@ -78,7 +78,8 @@ try to fix all links in the wiki at least
   * [Upgrade to Cardano 9.2.1 #1968](https://github.com/input-output-hk/mithril/issues/1968): the PR [Feat: Support Cardano node 9.2.1 #1969](https://github.com/input-output-hk/mithril/pull/1969) has been reviewed and merged. The issue is closed
   * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): we have started pairing on the issue and the developments have been pushed to the [ensemble/1961/use-stored-signing-config-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1961/use-stored-signing-config-in-aggregator) branch. A PR will be created shortly
   * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue, and the draft PR [Feat: implement era switch in e2e tests #1974](https://github.com/input-output-hk/mithril/pull/1974) has been created and will be ready for review shortly
-  * [Handle signatures sent too late in the signer #1976](https://github.com/input-output-hk/mithril/issues/1976): the bug issue has been created. The PR []() has been created, reviewed and merged. The issue is closed
+  * [Handle signatures sent too late in the signer #1976](https://github.com/input-output-hk/mithril/issues/1976): the bug issue has been created. The PR [Fix signer stuck if signature already aggregated #1977](https://github.com/input-output-hk/mithril/pull/1977) has been created, reviewed and merged. The issue is closed
+  * [Mithril explorer does not display properly on Chrome for Android phone #1944](https://github.com/input-output-hk/mithril/issues/1944): after investigation this issue is not a bug. This issue is now closed
   * We have also prepared the sprint planning for the next iteration
 
 ## 2024-10-02
