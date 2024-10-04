@@ -70,11 +70,19 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-04
+
+* Today, we have worked on these issues:
+  * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): we have started pairing on the issue and the developments have been pushed to the [ensemble/1961/use-stored-signing-config-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1961/use-stored-signing-config-in-aggregator) branch. A PR will be created shortly
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue, and the draft PR [Feat: implement era switch in e2e tests #1974](https://github.com/input-output-hk/mithril/pull/1974)
+  * [Chore: decommission `testing-mainnet` network #1978](https://github.com/input-output-hk/mithril/pull/1978): We have decommissioned the `testing-preview` and the PR has been created and is pending review. It will be merged shortly
+  * Additionally, we have rotated the KES keys for the `release-preprod` and `testing-sanchonet` networks
+
 ## 2024-10-03
 
 * We have worked on these topics:
   * [Release 2437 distribution #1901](https://github.com/input-output-hk/mithril/issues/1901): following the activation the certification of the Cardano transactions on the `release-mainnet` network, the first associated certificates have been produced :tada:. The issue is closed
-  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: the PRs [Signer self compute signed entity #1970](https://github.com/input-output-hk/mithril/pull/1970) and [Deprecate certificate pending #1972](https://github.com/input-output-hk/mithril/pull/1972) have been merged
+  * [Signer computes what to sign on its own #1925](https://github.com/input-output-hk/mithril/issues/1925)]: the PRs [Signer self compute signed entity #1970](https://github.com/input-output-hk/mithril/pull/1970) and [Deprecate certificate pending #1972](https://github.com/input-output-hk/mithril/pull/1972) have been merged. The issue is closed
   * [Upgrade to Cardano 9.2.1 #1968](https://github.com/input-output-hk/mithril/issues/1968): the PR [Feat: Support Cardano node 9.2.1 #1969](https://github.com/input-output-hk/mithril/pull/1969) has been reviewed and merged. The issue is closed
   * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): we have started pairing on the issue and the developments have been pushed to the [ensemble/1961/use-stored-signing-config-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1961/use-stored-signing-config-in-aggregator) branch. A PR will be created shortly
   * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue, and the draft PR [Feat: implement era switch in e2e tests #1974](https://github.com/input-output-hk/mithril/pull/1974) has been created and will be ready for review shortly
