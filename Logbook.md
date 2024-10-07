@@ -70,6 +70,20 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-07
+
+* The team has worked on these issues:
+  * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): we have started pairing on the issue and the developments have been pushed to the [ensemble/1961/use-stored-signing-config-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1961/use-stored-signing-config-in-aggregator) branch. A PR will be created shortly
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue, and the draft PR [Feat: implement era switch in e2e tests #1974](https://github.com/input-output-hk/mithril/pull/1974)
+  * [Chore: decommission `testing-mainnet` network #1978](https://github.com/input-output-hk/mithril/pull/1978): the PR has been reviewed and merged
+  * [Refactor Certifier service to sign and send signatures in signer #1945](https://github.com/input-output-hk/mithril/issues/1945): the PR [Signer certifier service sign & send signatures #1979](https://github.com/input-output-hk/mithril/pull/1979) has been created and is pending review. It will be merged shortly
+  * [Make epoch non optional in RegisterSignerMessage #1956](https://github.com/input-output-hk/mithril/issues/1956): the PR [Make epoch mandatory in RegisterSignerMessage #1986](https://github.com/input-output-hk/mithril/pull/1986) has been created and is pending review. It will be merged shortly
+  * [Configuration of block producer and relays is broken in infra #1984](https://github.com/input-output-hk/mithril/issues/1984): the PR [Fix: topology computation of the Cardano nodes of the signers in infra #1985](https://github.com/input-output-hk/mithril/pull/1985) has been created, reviewed and merged. The issue is closed
+  * [Aggregator panics when handling discrepancies at startup in CI #1983](https://github.com/input-output-hk/mithril/issues/1983): the bug issue has been created
+  * [Expose Prometheus metrics for aggregator #1980](https://github.com/input-output-hk/mithril/issues/1980): the issue has been created and groomed
+  * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): the issue has been created and groomed
+  * [Remove chain calls from register-signer route #1982](https://github.com/input-output-hk/mithril/issues/1982)]: the issue has been created and groomed
+
 ## 2024-10-04
 
 * Today, we have worked on these issues:
