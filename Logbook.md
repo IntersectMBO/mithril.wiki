@@ -80,6 +80,7 @@ try to fix all links in the wiki at least
   * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): we have started working on the issue and a draft PR will be created shortly
   * [Make Cardano transactions stable in client #1952](https://github.com/input-output-hk/mithril/issues/1952): we have started working on the issue and the draft PR [Make Cardano transaction client stable #1989](https://github.com/input-output-hk/mithril/pull/1989) has been created. It will be reviewed shortly
   * [Feat: sign epoch in genesis certificate #1987](https://github.com/input-output-hk/mithril/pull/1987): the PR has been reviewed and merged
+  * We have also held our Office Hour meeting on discord
 
 ## 2024-10-07
 
