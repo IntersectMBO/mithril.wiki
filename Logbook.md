@@ -70,6 +70,17 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-08
+
+* Today, the team worked on:
+  * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): the PR [Feat: use stored signing configuration in aggregator when creating signed entity type #1988](https://github.com/input-output-hk/mithril/pull/1988) has been created and is pending review. It will be merged shortly
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue, and the draft PR [Feat: implement era switch in e2e tests #1974](https://github.com/input-output-hk/mithril/pull/1974)
+  * [Refactor Certifier service to sign and send signatures in signer #1945](https://github.com/input-output-hk/mithril/issues/1945): the PR [Signer certifier service sign & send signatures #1979](https://github.com/input-output-hk/mithril/pull/1979) has been reviewed and merged. The issue is closed
+  * [Make epoch non optional in RegisterSignerMessage #1956](https://github.com/input-output-hk/mithril/issues/1956): the PR [Make epoch mandatory in RegisterSignerMessage #1986](https://github.com/input-output-hk/mithril/pull/1986) has been reviewed and merged. The issue is closed
+  * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): we have started working on the issue and a draft PR will be created shortly
+  * [Make Cardano transactions stable in client #1952](https://github.com/input-output-hk/mithril/issues/1952): we have started working on the issue and the draft PR [Make Cardano transaction client stable #1989](https://github.com/input-output-hk/mithril/pull/1989) has been created. It will be reviewed shortly
+  * [Feat: sign epoch in genesis certificate #1987](https://github.com/input-output-hk/mithril/pull/1987): the PR has been reviewed and merged
+
 ## 2024-10-07
 
 * The team has worked on these issues:
