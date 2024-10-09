@@ -72,6 +72,17 @@ try to fix all links in the wiki at least
 
 ## 2024-10-08
 
+* Today, we worked on:
+  * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): the PR [Feat: use stored signing configuration in aggregator when creating signed entity type #1988](https://github.com/input-output-hk/mithril/pull/1988) is being reviewed. It will be merged shortly
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue, and the PR [Feat: implement era switch in e2e tests #1974](https://github.com/input-output-hk/mithril/pull/1974) is pending review. It will be merged shortly
+  * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): we have started working on the issue and the PR [Enhance logs in mithril-signer and mithril-persistence #1992](https://github.com/input-output-hk/mithril/pull/1992) has been created and is pending review. It will be merged shortly
+  * [Make Cardano transactions stable in client #1952](https://github.com/input-output-hk/mithril/issues/1952): the PR [Make Cardano transaction client stable #1989](https://github.com/input-output-hk/mithril/pull/1989) is pending review. It will be reviewed shortly
+  * [Remove chain calls from register-signer route #1982](https://github.com/input-output-hk/mithril/issues/1982): we have created the PR [Optimize /register-signer route by replacing ticker service with epoch service #1991](https://github.com/input-output-hk/mithril/pull/1991) which is pending review. It will be merged shortly
+  * [Refactor Prometheus metrics for signer #1990](https://github.com/input-output-hk/mithril/issues/1990): the issue has been created and groomed. It will be merged shortly
+  * [setting benchmark path #1951](https://github.com/input-output-hk/mithril/pull/1951): we have completed the PR and it is pending review
+
+## 2024-10-08
+
 * Today, the team worked on:
   * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): the PR [Feat: use stored signing configuration in aggregator when creating signed entity type #1988](https://github.com/input-output-hk/mithril/pull/1988) has been created and is pending review. It will be merged shortly
   * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue, and the draft PR [Feat: implement era switch in e2e tests #1974](https://github.com/input-output-hk/mithril/pull/1974)
