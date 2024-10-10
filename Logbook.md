@@ -70,6 +70,19 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-09
+
+* Today, the team worked on:
+  * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): the PR [Feat: use stored signing configuration in aggregator when creating signed entity type #1988](https://github.com/input-output-hk/mithril/pull/1988) has been reviewed and merged. The issue is closed
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue, and the PR [Feat: implement era switch in e2e tests #1974](https://github.com/input-output-hk/mithril/pull/1974) has been reviewed and merged
+  * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): the PR [Enhance logs in mithril-signer and mithril-persistence #1992](https://github.com/input-output-hk/mithril/pull/1992) has been reviewed and merged
+  * [Make Cardano transactions stable in client #1952](https://github.com/input-output-hk/mithril/issues/1952): the PR [Make Cardano transaction client stable #1989](https://github.com/input-output-hk/mithril/pull/1989) has been reviewed and merged. The issue is closed
+  * [Remove chain calls from register-signer route #1982](https://github.com/input-output-hk/mithril/issues/1982): the PR [Optimize /register-signer route by replacing ticker service with epoch service #1991](https://github.com/input-output-hk/mithril/pull/1991) has been reviewed and merged. The issue is closed
+  * [Refactor Prometheus metrics for signer #1990](https://github.com/input-output-hk/mithril/issues/1990): we have kept working on the issue and the developments have been pushed to the [sfauvel/1990/refactor_prometheus_metrics_using_struct](https://github.com/input-output-hk/mithril/compare/main...sfauvel/1990/refactor_prometheus_metrics_using_struct) branch
+  * [setting benchmark path #1951](https://github.com/input-output-hk/mithril/pull/1951): the PR has been reviewed. It will be merged shortly
+  * [Aggregator panics when handling discrepancies at startup in CI #1983](https://github.com/input-output-hk/mithril/issues/1983): we have paired on the issue and the PR [Fix: aggregator panics in CI #1995](https://github.com/input-output-hk/mithril/pull/1995) has been created, reviewed and merged. The issue is closed
+  * [Use a new GitHub Action for creating releases #1691](https://github.com/input-output-hk/mithril/issues/1691): we have started working on the issue. A PR will be created shortly
+
 ## 2024-10-08
 
 * Today, we worked on:
