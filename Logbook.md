@@ -70,7 +70,7 @@ try to fix all links in the wiki at least
 
 # October 2024
 
-## 2024-10-09
+## 2024-10-10
 
 * Today, the team worked on:
   * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): the PR [Feat: use stored signing configuration in aggregator when creating signed entity type #1988](https://github.com/input-output-hk/mithril/pull/1988) has been reviewed and merged. The issue is closed
@@ -83,7 +83,7 @@ try to fix all links in the wiki at least
   * [Aggregator panics when handling discrepancies at startup in CI #1983](https://github.com/input-output-hk/mithril/issues/1983): we have paired on the issue and the PR [Fix: aggregator panics in CI #1995](https://github.com/input-output-hk/mithril/pull/1995) has been created, reviewed and merged. The issue is closed
   * [Use a new GitHub Action for creating releases #1691](https://github.com/input-output-hk/mithril/issues/1691): we have started working on the issue. A PR will be created shortly
 
-## 2024-10-08
+## 2024-10-09
 
 * Today, we worked on:
   * [Aggregator uses stored signing configurations when creating signed entity type #1961](https://github.com/input-output-hk/mithril/issues/1961): the PR [Feat: use stored signing configuration in aggregator when creating signed entity type #1988](https://github.com/input-output-hk/mithril/pull/1988) is being reviewed. It will be merged shortly
