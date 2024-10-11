@@ -77,8 +77,9 @@ try to fix all links in the wiki at least
   * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): we have kept working on the issue and a new PR will be created shortly for the aggregator. The refactoring PR [Refactor(aggregator): simplify http server dependencies #1996](https://github.com/input-output-hk/mithril/pull/1996) has been created, reviewed and merged
   * [Refactor Prometheus metrics for signer #1990](https://github.com/input-output-hk/mithril/issues/1990): we have kept working on the issue and the draft PR [refactor prometheus metrics using struct #1998](https://github.com/input-output-hk/mithril/pull/1998) has been created
   * [setting benchmark path #1951](https://github.com/input-output-hk/mithril/pull/1951): the PR has been reviewed. It will be merged shortly
-  * [Use a new GitHub Action for creating releases #1691](https://github.com/input-output-hk/mithril/issues/1691): we have started working on the issue. A PR will be created shortly
+  * [Use a new GitHub Action for creating releases #1691](https://github.com/input-output-hk/mithril/issues/1691): we have started working on the issue. The draft PR [Use new GitHub action for creating releases #2000](https://github.com/input-output-hk/mithril/pull/2000) has been created
   * [Feat: implement certificate chain builder for tests #1999](https://github.com/input-output-hk/mithril/pull/1999): the draft PR has been created
+  * [Create Grafana dashboard for aggregator #2001](https://github.com/input-output-hk/mithril/issues/2001): the issue has been created and groomed
   * We have also checked that no test SPOs we are running needed to have their KES keys rotated
 
 ## 2024-10-10
