@@ -70,6 +70,16 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-11
+
+* We have worked on the following topics:
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue and we will attempt an era switch on a testing network shortly
+  * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): we have kept working on the issue and a new PR will be created shortly for the aggregator. The refactoring PR [Refactor(aggregator): simplify http server dependencies #1996](https://github.com/input-output-hk/mithril/pull/1996) has been created, reviewed and merged
+  * [Refactor Prometheus metrics for signer #1990](https://github.com/input-output-hk/mithril/issues/1990): we have kept working on the issue and the developments have been pushed to the [sfauvel/1990/refactor_prometheus_metrics_using_struct](https://github.com/input-output-hk/mithril/compare/main...sfauvel/1990/refactor_prometheus_metrics_using_struct) branch. A Pr will be created shortly
+  * [setting benchmark path #1951](https://github.com/input-output-hk/mithril/pull/1951): the PR has been reviewed. It will be merged shortly
+  * [Use a new GitHub Action for creating releases #1691](https://github.com/input-output-hk/mithril/issues/1691): we have started working on the issue. A PR will be created shortly
+  * We have also checked that no test SPOs we are running needed to have their KES keys rotated
+
 ## 2024-10-10
 
 * Today, the team worked on:
