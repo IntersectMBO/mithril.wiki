@@ -78,6 +78,7 @@ try to fix all links in the wiki at least
   * [Refactor Prometheus metrics for signer #1990](https://github.com/input-output-hk/mithril/issues/1990): we have kept working on the issue and the draft PR [refactor prometheus metrics using struct #1998](https://github.com/input-output-hk/mithril/pull/1998) has been created
   * [setting benchmark path #1951](https://github.com/input-output-hk/mithril/pull/1951): the PR has been reviewed. It will be merged shortly
   * [Use a new GitHub Action for creating releases #1691](https://github.com/input-output-hk/mithril/issues/1691): we have started working on the issue. A PR will be created shortly
+  * [Feat: implement certificate chain builder for tests #1999](https://github.com/input-output-hk/mithril/pull/1999): the draft PR has been created
   * We have also checked that no test SPOs we are running needed to have their KES keys rotated
 
 ## 2024-10-10
