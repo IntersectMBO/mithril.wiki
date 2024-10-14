@@ -70,6 +70,22 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-14
+
+* Today, we have worked on the issues:
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue and we will attempt an era switch on a testing network shortly
+  * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): we have kept working on the issue and a new PR will be created shortly for the aggregator. The refactoring PR [Enhance logs construction and usage in aggregator #2002](https://github.com/input-output-hk/mithril/pull/2002) has been created, reviewed and merged. The PR [Rework & harmonize aggregator log messages #2009](https://github.com/input-output-hk/mithril/pull/2009) has been created and is pending review. It will be merged shortly
+  * [Refactor Prometheus metrics for signer #1990](https://github.com/input-output-hk/mithril/issues/1990): we have kept working on the issue and the draft PR [refactor prometheus metrics using struct #1998](https://github.com/input-output-hk/mithril/pull/1998) has been reviewed and is being updated. It will be merged shortly
+  * [setting benchmark path #1951](https://github.com/input-output-hk/mithril/pull/1951): the PR has been reviewed. It will be merged when the fork is synchronized to allow us to bump crate versions
+  * [Use a new GitHub Action for creating releases #1691](https://github.com/input-output-hk/mithril/issues/1691): we have started working on the issue. The PR [Use new GitHub action for creating releases #2000](https://github.com/input-output-hk/mithril/pull/2000) has been reviewed and merged. The PR [Use new GitHub action for creating unstable release #2007](https://github.com/input-output-hk/mithril/pull/2007) has been created and reviewed. It will be merged shortly
+  * [Feat: implement certificate chain builder for tests #1999](https://github.com/input-output-hk/mithril/pull/1999): the draft PR has been updated and will be ready to review shortly
+  * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): 
+    * [Chore: update signer preloader refresh interval #2003](https://github.com/input-output-hk/mithril/pull/2003): the PR has been created, reviewed and merged
+    * [Chore: update dependencies for distribution 2442 #2004](https://github.com/input-output-hk/mithril/pull/2004): the PR has been created, reviewed and merged
+    * [Docs: update CHANGELOG for 2442.0 distribution release #2006](https://github.com/input-output-hk/mithril/pull/2006): the PR has been created, reviewed and merged
+    * [Fix: update dependencies runbook and script #2008](https://github.com/input-output-hk/mithril/pull/2008): the PR has been created, reviewed and it will be merged shortly
+    * [Docs: rotate documentation for 2442 distribution #2005](https://github.com/input-output-hk/mithril/pull/2005): the draft PR has been created and reviewed
+
 ## 2024-10-11
 
 * We have worked on the following topics:
