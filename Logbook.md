@@ -74,7 +74,7 @@ try to fix all links in the wiki at least
 
 * Today, we have worked on the issues:
   * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we have created the [`2442.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2442.0-pre) has been created and deployed on the `pre-release-preview` network. We expect to release the distribution early next week
-  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue and we will attempt an era switch on a testing network shortly
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue and we have scheduled an era switch on the `testing-preview` network for epoch `722`
   * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): the PR [Rework & harmonize aggregator log messages #2009](https://github.com/input-output-hk/mithril/pull/2009) has been created, reviewed and merged. The PR [Standardize logs in common, signer, and persistence #2010](https://github.com/input-output-hk/mithril/pull/2010) has been create and reviewed
   * [Refactor Prometheus metrics for signer #1990](https://github.com/input-output-hk/mithril/issues/1990): we have kept working on the issue and the PR [refactor prometheus metrics using struct #1998](https://github.com/input-output-hk/mithril/pull/1998) is pending review. It will be merged shortly
   * [setting benchmark path #1951](https://github.com/input-output-hk/mithril/pull/1951): the PR has been merged
