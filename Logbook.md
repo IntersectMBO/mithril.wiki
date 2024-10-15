@@ -70,6 +70,19 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-15
+
+* Today, we have worked on the issues:
+  * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we have created the [`2442.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2442.0-pre) has been created and deployed on the `pre-release-preview` network. We expect to release the distribution early next week
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we have kept working on the issue and we will attempt an era switch on a testing network shortly
+  * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): the PR [Rework & harmonize aggregator log messages #2009](https://github.com/input-output-hk/mithril/pull/2009) has been created, reviewed and merged. The PR [Standardize logs in common, signer, and persistence #2010](https://github.com/input-output-hk/mithril/pull/2010) has been create and reviewed
+  * [Refactor Prometheus metrics for signer #1990](https://github.com/input-output-hk/mithril/issues/1990): we have kept working on the issue and the PR [refactor prometheus metrics using struct #1998](https://github.com/input-output-hk/mithril/pull/1998) is pending review. It will be merged shortly
+  * [setting benchmark path #1951](https://github.com/input-output-hk/mithril/pull/1951): the PR has been merged
+  * [Use a new GitHub Action for creating releases #1691](https://github.com/input-output-hk/mithril/issues/1691): we have kept working on the issue. The PR [Use new GitHub action for creating unstable release #2007](https://github.com/input-output-hk/mithril/pull/2007) has been reviewed and merged. A fix PR [Fix: add missing automatically generated release note section for unstable releases #2011](https://github.com/input-output-hk/mithril/pull/2011) has been created, reviewed and merged. This closes the issue
+  * [Feat: implement certificate chain builder for tests #1999](https://github.com/input-output-hk/mithril/pull/1999): the PR is pending review and will be merged shortly
+  * We have also held our weekly Office Hours meeting on Discord
+  * Finally, we have attended the CIP review meeting for [CIP-???? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876)
+
 ## 2024-10-14
 
 * Today, we have worked on the issues:
