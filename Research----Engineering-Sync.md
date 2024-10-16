@@ -1,3 +1,19 @@
+## 2024/10/02
+
+- **Alba-Mithril Integration**: Integration of Alba's lottery-based aggregation mechanism into Mithril's signature scheme.
+	- Determine whether security parameters require adjustment during integration.
+	- Assess if Alba's parameters can be aligned with Mithril's existing security guarantees or if a full re-evaluation is needed.
+	- Signers will use Alba's lottery mechanism during individual signature generation, submitting lottery results to the aggregator.
+	- The aggregator will reapply the lottery mechanism to aggregate signatures and generate the final certificate.
+	- The modular design allows for flexibility in switching between different lottery schemes if future adjustments are required.
+- **Alba-Peras**: Security Audits and Verification
+	- Verify whether Alba has a formal security proof by reviewing the original paper.
+	- Plan further formal audits for both Alba and Peras protocols to ensure robust security.
+	- Explore acquiring additional resources to conduct in-depth security audits.
+- **Cardano-Mithril**: Aggregator and Mainnet Status
+	- Certification for Cardano transactions has been activated on the mainnet.
+	- The aggregator is currently importing transactions and will generate the first certificates soon (expected within 24-48 hours).
+
 ## 2024/09/18
 - The protocol security document is still pending review. The document may require a small clarification regarding how classifications like "blockchain" are used.
 - Progress on upgrading signers is expected in the next sprint, with a target of two weeks for an update.
