@@ -1,5 +1,4 @@
 ## 2024/10/02
-
 - **Alba-Mithril Integration**: Integration of Alba's lottery-based aggregation mechanism into Mithril's signature scheme.
 	- Determine whether security parameters require adjustment during integration.
 	- Assess if Alba's parameters can be aligned with Mithril's existing security guarantees or if a full re-evaluation is needed.
