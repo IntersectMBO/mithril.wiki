@@ -70,6 +70,17 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-17
+
+* The team worked on these topics:
+  * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we have kept monitoring the `pre-release-preview` network. We expect to release the distribution early next week
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): the era switch on the `testing-preview` network has successfully worked at epoch `723`. We will keep workingon the issue shortly
+  * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): the PRs [Refactor client cli command parameters #2012](https://github.com/input-output-hk/mithril/pull/2012) and [Enhance logs in client and client-cli #2013](https://github.com/input-output-hk/mithril/pull/2013) have been created, reveiwed and merged. The PR [Enhance logs in mithril-relay #2014](https://github.com/input-output-hk/mithril/pull/2014) has been created and reviewed. It will be merged shortly
+  * [Feat: implement certificate chain builder for tests #1999](https://github.com/input-output-hk/mithril/pull/1999): the PR has been merged
+  * [Expose Prometheus metrics for aggregator #1980](https://github.com/input-output-hk/mithril/issues/1980): we have kept working on the issue  and the developments have been pushed to the [ensemble/1980/expose_prometheus_metrics_for_aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1980/expose_prometheus_metrics_for_aggregator) branch. A PR will be created shortly
+  * [CIP-0137? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept working on the issue
+  * We have also prepared the sprint planning for the next iteration
+
 ## 2024-10-16
 
 * The team worked on these topics:
@@ -80,7 +91,6 @@ try to fix all links in the wiki at least
   * [Feat: implement certificate chain builder for tests #1999](https://github.com/input-output-hk/mithril/pull/1999): the PR is reviewed and ready to be merged
   * [Expose Prometheus metrics for aggregator #1980](https://github.com/input-output-hk/mithril/issues/1980): we have started pairing on the issue  and the developments have been pushed to the [ensemble/1980/expose_prometheus_metrics_for_aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1980/expose_prometheus_metrics_for_aggregator) branch
   * [CIP-0137? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): a CIP number has been allocated to the CIP which is now under final review by the editors
-  * We have also prepared the sprint planning for the next iteration
 
 ## 2024-10-15
 
