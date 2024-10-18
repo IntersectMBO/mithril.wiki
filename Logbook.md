@@ -70,11 +70,24 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-18
+
+* The team worked on these topics:
+  * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we have kept monitoring the `pre-release-preview` network. We expect to release the distribution early next week
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): we will keep working on the issue shortly
+  * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): the PR [Enhance logs in mithril-relay #2014](https://github.com/input-output-hk/mithril/pull/2014) has been merged. The issue is closed
+  * [Expose Prometheus metrics for aggregator #1980](https://github.com/input-output-hk/mithril/issues/1980): we have kept working on the issue  and the developments have been pushed to the [ensemble/1980/expose_prometheus_metrics_for_aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1980/expose_prometheus_metrics_for_aggregator) branch. A PR will be created shortly
+  * [CIP-0137? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept working on the issue
+  * [Deprecate macOS 12 builders in CI #2016](https://github.com/input-output-hk/mithril/issues/2016): the issue has been created and closed with PR [Upgrade mac runner + Fix incorrect param #2019](https://github.com/input-output-hk/mithril/pull/2019)
+  * [Fix warning log when building OpenAPI UI in CI #2017](https://github.com/input-output-hk/mithril/issues/2017): the issue has been created and closed with PR [Upgrade mac runner + Fix incorrect param #2019](https://github.com/input-output-hk/mithril/pull/2019)
+  * [Update workflow github actions to node 20 #2018](https://github.com/input-output-hk/mithril/issues/2018)]: the issue has been created and closed with PR [Upgrade actions to latest #2020](https://github.com/input-output-hk/mithril/pull/2020)
+  * We have also verified that no test SPO needed to have their KES keys rotated
+
 ## 2024-10-17
 
 * The team worked on these topics:
   * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we have kept monitoring the `pre-release-preview` network. We expect to release the distribution early next week
-  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): the era switch on the `testing-preview` network has successfully worked at epoch `723`. We will keep workingon the issue shortly
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): the era switch on the `testing-preview` network has successfully worked at epoch `723`. We will keep working on the issue shortly
   * [Enhance readability of node logs #1981](https://github.com/input-output-hk/mithril/issues/1981): the PRs [Refactor client cli command parameters #2012](https://github.com/input-output-hk/mithril/pull/2012) and [Enhance logs in client and client-cli #2013](https://github.com/input-output-hk/mithril/pull/2013) have been created, reveiwed and merged. The PR [Enhance logs in mithril-relay #2014](https://github.com/input-output-hk/mithril/pull/2014) has been created and reviewed. It will be merged shortly
   * [Feat: implement certificate chain builder for tests #1999](https://github.com/input-output-hk/mithril/pull/1999): the PR has been merged
   * [Expose Prometheus metrics for aggregator #1980](https://github.com/input-output-hk/mithril/issues/1980): we have kept working on the issue  and the developments have been pushed to the [ensemble/1980/expose_prometheus_metrics_for_aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/1980/expose_prometheus_metrics_for_aggregator) branch. A PR will be created shortly
