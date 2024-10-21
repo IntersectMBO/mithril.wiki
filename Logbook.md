@@ -70,6 +70,24 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-21
+
+* Today, we have worked on these issues:
+  * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): the distribution [`2442.0`](https://github.com/input-output-hk/mithril/releases/tag/2442.0) has been released and deployed to the `release-mainnet` and `release-preprod` networks. The Cardano stake distribution has been activated on the `release-preprod` network. The PRs [Docs: rotate documentation for 2442 distribution #2005](https://github.com/input-output-hk/mithril/pull/2005), [Docs: final CHANGELOG for '2442.0' distribution #2031](https://github.com/input-output-hk/mithril/pull/2031) and [Create dev blog post for certification of Cardano stake distribution #1892](https://github.com/input-output-hk/mithril/pull/1892) have been merged
+  * [Prepare new Pythagoras Mithril era #1946](https://github.com/input-output-hk/mithril/issues/1946): the PR [Docs: enhance era markers runbook #2033](https://github.com/input-output-hk/mithril/pull/2033) has been created and is pending review. It will be merged shortly
+  * [Expose Prometheus metrics for aggregator #1980](https://github.com/input-output-hk/mithril/issues/1980): the PR [Activate metrics endpoint on aggregator #2022](https://github.com/input-output-hk/mithril/pull/2022) has been created and reviewed. It will be merged shortly
+  * [CIP-0137? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept working on the issue by handling the round of reviews from the CIP editors
+  * [Fix Cardano transaction chunk importer #2021](https://github.com/input-output-hk/mithril/issues/2021): the issue has been created and groomed. We have started working on it and the developments have been pushed to the [djo/2021/tx-chunk-importer_avoid-uneeded-rescan](https://github.com/input-output-hk/mithril/compare/main...djo/2021/tx-chunk-importer_avoid-uneeded-rescan) branch. A PR will be created shortly
+  * [Fix: computation of the chaining of the certificates in tests #2032](https://github.com/input-output-hk/mithril/pull/2032): the PR has been created and is pending review. It will be merged shortly
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): the epic issue has been created and groomed
+  * [Protocol usage metrics/statistics #2028](https://github.com/input-output-hk/mithril/issues/2028): the epic issue has been created and groomed
+  * [Record aggregator metrics in event store #2023](https://github.com/input-output-hk/mithril/issues/2023): the issue has been created and groomed
+  * [Release 2444 distribution #2030](https://github.com/input-output-hk/mithril/issues/2030): the issue has been created and groomed
+  * [Make Cardano stake distribution stable in client #2024](https://github.com/input-output-hk/mithril/issues/2024): the issue has been created and groomed
+  * [Remove pending certificate from explorer #2025](https://github.com/input-output-hk/mithril/issues/2025): the issue has been created and groomed
+  * [Docker nightly builds in GitHub Actions #2026](https://github.com/input-output-hk/mithril/issues/2026): the issue has been created and groomed
+  * [Nightly backward compatibility testing with e2e tests #2027](https://github.com/input-output-hk/mithril/issues/2027): the issue has been created and groomed
+
 ## 2024-10-18
 
 * The team worked on these topics:
