@@ -83,6 +83,7 @@ try to fix all links in the wiki at least
   * [Refactor ChainPoint conversion from pallas Point #2037](https://github.com/input-output-hk/mithril/issues/2037): the issue has been created and groomed, and we have started working on it
   * [Create Grafana dashboard for aggregator #2001](https://github.com/input-output-hk/mithril/issues/2001): we have started working on the issue and a first draft version of the dashbaord has been created
   * [Devbook: upgrade crates and openapi script #2042](https://github.com/input-output-hk/mithril/pull/2042): the PR has been created and is pending review. It will be merged shortly
+  * [Record aggregator metrics in event store #2023](https://github.com/input-output-hk/mithril/issues/2023): we have started working on the issue
   * We have also held our weekly office hours meeting on discord
   * Additionally, we have prepared the demo path for the Cardano Scaling monthly review
 
