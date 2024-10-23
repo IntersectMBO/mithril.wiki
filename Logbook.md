@@ -70,6 +70,17 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-23
+
+* Today, the team worked on these topics:
+  * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we are monitoring the adoption of the new signer version before we can activate the certification of the Cardano stake distribution on the `release-mainnet` network
+  * [CIP-0137? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept working on the issue by handling the round of reviews from the CIP editors
+  * [Refactor ChainPoint conversion from pallas Point #2037](https://github.com/input-output-hk/mithril/issues/2037): the issue has been created and groomed, and we have started working on it
+  * [Create Grafana dashboard for aggregator #2001](https://github.com/input-output-hk/mithril/issues/2001): we have kept working on the implementation of the dashboard
+  * [Devbook: upgrade crates and openapi script #2042](https://github.com/input-output-hk/mithril/pull/2042): the PR has been reviwed and merged
+  * [Record aggregator metrics in event store #2023](https://github.com/input-output-hk/mithril/issues/2023): we have kept working on the issue. The PR [Refactor event store to use migration mechanism #2043](https://github.com/input-output-hk/mithril/pull/2043) has been created and is pending review. It will be merged shortly
+  * We have also prepared the demo path and attended the Cardano Scaling monthly review
+
 ## 2024-10-22
 
 * Today, the team worked on these topics:
@@ -81,7 +92,7 @@ try to fix all links in the wiki at least
   * [Fix Cardano transaction chunk importer #2021](https://github.com/input-output-hk/mithril/issues/2021): the PR [Fix unneeded rescan when importing transactions in chunk #2035](https://github.com/input-output-hk/mithril/pull/2035) has been created, reviwed and merged. The issue is closed
   * [Fix: computation of the chaining of the certificates in tests #2032](https://github.com/input-output-hk/mithril/pull/2032): the PR has been reviewed and merged
   * [Refactor ChainPoint conversion from pallas Point #2037](https://github.com/input-output-hk/mithril/issues/2037): the issue has been created and groomed, and we have started working on it
-  * [Create Grafana dashboard for aggregator #2001](https://github.com/input-output-hk/mithril/issues/2001): we have started working on the issue and a first draft version of the dashbaord has been created
+  * [Create Grafana dashboard for aggregator #2001](https://github.com/input-output-hk/mithril/issues/2001): we have started working on the issue and a first draft version of the dashboard has been created
   * [Devbook: upgrade crates and openapi script #2042](https://github.com/input-output-hk/mithril/pull/2042): the PR has been created and is pending review. It will be merged shortly
   * [Record aggregator metrics in event store #2023](https://github.com/input-output-hk/mithril/issues/2023): we have started working on the issue
   * We have also held our weekly office hours meeting on discord
