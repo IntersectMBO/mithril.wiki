@@ -70,6 +70,18 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-24
+
+* We have worked on these topics:
+  * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we are monitoring the adoption of the new signer version before we can activate the certification of the Cardano stake distribution on the `release-mainnet` network
+  * [CIP-0137? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept working on the issue by handling the round of reviews from the CIP editors
+  * [Refactor ChainPoint conversion from pallas Point #2037](https://github.com/input-output-hk/mithril/issues/2037): we have pushed the developments in the [djo/2037/refactor_chain_point](https://github.com/input-output-hk/mithril/compare/main...djo/2037/refactor_chain_point) branch. A PR will be created shortly
+  * [Create Grafana dashboard for aggregator #2001](https://github.com/input-output-hk/mithril/issues/2001): we have kept working on the implementation of the dashboard
+  * [Record aggregator metrics in event store #2023](https://github.com/input-output-hk/mithril/issues/2023): we have kept working on the issue. The PR [Refactor event store to use migration mechanism #2043](https://github.com/input-output-hk/mithril/pull/2043) has been reviewed and will be merged shortly
+  * [Flakiness in e2e tests in CI #2044](https://github.com/input-output-hk/mithril/issues/2044): the issue has been created and groomed. We have created the PR [Fix: ensure epoch consistency during epoch changes when signer is signing #2046](https://github.com/input-output-hk/mithril/pull/2046) which has been reviewed and merged. The issue is closed
+  * [Upgrade testing-sanchonet for respin with Cardano 10.1.0 #2045](https://github.com/input-output-hk/mithril/issues/2045): the issue has been created and groomed. The PR [Respin testing-sanchonet with Cardano 10.1.0-pre #2048](https://github.com/input-output-hk/mithril/pull/2048) has been created, reviewed and merged. We will keep working on the issue shortly
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have started working on the issue and drafted possible designs for the signer registration. We will keep working on the issue shortly
+
 ## 2024-10-23
 
 * Today, the team worked on these topics:
