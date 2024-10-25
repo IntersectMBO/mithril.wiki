@@ -70,6 +70,21 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-25
+
+* We have worked on these topics:
+  * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we are monitoring the adoption of the new signer version before we can activate the certification of the Cardano stake distribution on the `release-mainnet` network
+  * [CIP-0137? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): we have kept working on the issue by handling the round of reviews from the CIP editors
+  * [Refactor ChainPoint conversion from pallas Point #2037](https://github.com/input-output-hk/mithril/issues/2037): the PR [Refactor ChainPoint conversion from pallas Point #2049](https://github.com/input-output-hk/mithril/pull/2049) has been created, reviewed and merged. The issue is closed
+  * [Create Grafana dashboard for aggregator #2001](https://github.com/input-output-hk/mithril/issues/2001): the first version of the Grafan dashboard has been finalized and published on Grafana template directory. The issue is closed
+  * [Record aggregator metrics in event store #2023](https://github.com/input-output-hk/mithril/issues/2023): we have kept working on the issue. The PR [Refactor event store to use migration mechanism #2043](https://github.com/input-output-hk/mithril/pull/2043) has been merged. We have pushed developments in the [sfauvel/2023/record_aggregator_metrics_in_event_store](https://github.com/input-output-hk/mithril/compare/main...sfauvel/2023/record_aggregator_metrics_in_event_store) branch. A PR will be created shortly
+  * [Upgrade testing-sanchonet for respin with Cardano 10.1.0 #2045](https://github.com/input-output-hk/mithril/issues/2045): the PR [Fix: era markers and pool tools for Cardano 10.1 #2053](https://github.com/input-output-hk/mithril/pull/2053) has been created, reviewed and merged. The network is now back up with the respun Cardano sanchonet network. We will re-genesis the network in the next days
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we will keep working on the issue shortly
+  * [Make Cardano stake distribution stable in client #2024](https://github.com/input-output-hk/mithril/issues/2024): we have created the PR [Feat: Make Cardano stake distribution stable in client #2052](https://github.com/input-output-hk/mithril/pull/2052) has been created, reviewed and merged. The issue is closed
+  * [Remove beacon field in certificate #1958](https://github.com/input-output-hk/mithril/issues/1958): we have started working on the issue and a PR will be created shortly
+  * [Refactor protocol parameters namings in signer/aggregator #1966](https://github.com/input-output-hk/mithril/issues/1966): we have started working on the issue and a PR will be created shortly
+  * We have also checked that none of our test SPOs needed to have their KES keys rotated
+
 ## 2024-10-24
 
 * We have worked on these topics:
