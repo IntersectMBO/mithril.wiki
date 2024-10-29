@@ -70,6 +70,18 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-27
+
+* Today, we have worked on these issues:
+  * [Release 2442 distribution #1943](https://github.com/input-output-hk/mithril/issues/1943): we are monitoring the adoption of the new signer version which is not high enough to allow the activation of the certification of the Cardano stake distribution in `release-mainnet`. It is postponed to the next distribution. The issue is closed
+  * [CIP-0137? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876): the PR [CIP-0137? | Decentralized Message Queue #876](https://github.com/cardano-foundation/CIPs/pull/876) has been merged, The [CIP 137 - Decentralized Message Queue](https://cips.cardano.org/cip/CIP-0137) is now availble :tada:. The issue is closed
+  * [Record aggregator metrics in event store #2023](https://github.com/input-output-hk/mithril/issues/2023): the PR [Record aggregator metrics in event store #2059](https://github.com/input-output-hk/mithril/pull/2059) has been created and is being reviewed. It will be merged shortly
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we will keep working on the issue shortly
+  * [Refactor protocol parameters namings in signer/aggregator #1966](https://github.com/input-output-hk/mithril/issues/1966): the PR [Refactor: rename protocol parameters for consistency in signer and aggregator #2058](https://github.com/input-output-hk/mithril/pull/2058) has been created and reviewed. It will be merged shortly
+  * [Add missing sucessful restoration cardano db in prometheus aggregator #2054](https://github.com/input-output-hk/mithril/issues/2054): the issue has been created and groomed. The PR [Feat: add aggregator metric to record the number of restoration of the Cardano database #2057](https://github.com/input-output-hk/mithril/pull/2057) has been reviewed and merged. The issue is closed
+  * [Remove pending certificate from explorer #2025](https://github.com/input-output-hk/mithril/issues/2025): we have started working on the issue and a PR will be created shortly
+  * [Docker nightly builds in GitHub Actions #2026](https://github.com/input-output-hk/mithril/issues/2026)]: the PR [CI: add scheduled Docker builds workflow #2060](https://github.com/input-output-hk/mithril/pull/2060) has been created and is pending review. It will be merged shortly
+
 ## 2024-10-26
 
 * Today, the team worked on these issues:
