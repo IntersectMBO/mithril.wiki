@@ -70,6 +70,17 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-28
+
+* The team worked on these topics:
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we will keep working on the issue shortly
+  * [Record aggregator metrics in event store #2023](https://github.com/input-output-hk/mithril/issues/2023): the PR [Record aggregator metrics in event store #2059](https://github.com/input-output-hk/mithril/pull/2059) has been updated and reviewed. It will be merged shortly
+  * [Refactor protocol parameters namings in signer/aggregator #1966](https://github.com/input-output-hk/mithril/issues/1966): the PR [Refactor: rename protocol parameters for consistency in signer and aggregator #2058](https://github.com/input-output-hk/mithril/pull/2058) has been merged. The issue is closed
+  * [Remove pending certificate from explorer #2025](https://github.com/input-output-hk/mithril/issues/2025): the PR [Remove pending certificate from explorer #2061](https://github.com/input-output-hk/mithril/pull/2061) has been created and reviewed. It will be merged shortly
+  * [Access registered signers for latest epoch in explorer #1689](https://github.com/input-output-hk/mithril/issues/1689): the PR [Access registered signers for latest epoch in explorer #2062](https://github.com/input-output-hk/mithril/pull/2062) has been created and reviewed. It will be merged shortly
+  * [Docker nightly builds in GitHub Actions #2026](https://github.com/input-output-hk/mithril/issues/2026)]: the PR [CI: add scheduled Docker builds workflow #2060](https://github.com/input-output-hk/mithril/pull/2060) has merged. The issue is closed
+  * [Nightly backward compatibility testing with e2e tests #2027](https://github.com/input-output-hk/mithril/issues/2027): we have paired on the issue and the PR [ci: add nightly backward compatibility testing with e2e tests #2063](https://github.com/input-output-hk/mithril/pull/2063) has been created, reviewed and merged. We will keep working on the issue shortly
+
 ## 2024-10-27
 
 * Today, we have worked on these issues:
