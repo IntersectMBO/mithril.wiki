@@ -70,6 +70,16 @@ try to fix all links in the wiki at least
 
 # October 2024
 
+## 2024-10-29
+
+* We have worked on these issues:
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we will keep working on the issue shortly
+  * [Record aggregator metrics in event store #2023](https://github.com/input-output-hk/mithril/issues/2023): the PR [Record aggregator metrics in event store #2059](https://github.com/input-output-hk/mithril/pull/2059) has been merged. The issue is closed
+  * [Remove pending certificate from explorer #2025](https://github.com/input-output-hk/mithril/issues/2025): the PR [Remove pending certificate from explorer #2061](https://github.com/input-output-hk/mithril/pull/2061) has been merged. The issue is closed
+  * [Access registered signers for latest epoch in explorer #1689](https://github.com/input-output-hk/mithril/issues/1689): the PR [Access registered signers for latest epoch in explorer #2062](https://github.com/input-output-hk/mithril/pull/2062) has been merged. The issue is closed
+  * [Nightly backward compatibility testing with e2e tests #2027](https://github.com/input-output-hk/mithril/issues/2027): we have kept pairing on the issue and the developments have been pushed to the [ensemble/2027/enhance-nightly-backward-compatibility-testing-workflow](https://github.com/input-output-hk/mithril/compare/main...ensemble/2027/enhance-nightly-backward-compatibility-testing-workflow) branch. A PR will be created shortly
+ 
+
 ## 2024-10-28
 
 * The team worked on these topics:
@@ -80,6 +90,9 @@ try to fix all links in the wiki at least
   * [Access registered signers for latest epoch in explorer #1689](https://github.com/input-output-hk/mithril/issues/1689): the PR [Access registered signers for latest epoch in explorer #2062](https://github.com/input-output-hk/mithril/pull/2062) has been created and reviewed. It will be merged shortly
   * [Docker nightly builds in GitHub Actions #2026](https://github.com/input-output-hk/mithril/issues/2026)]: the PR [CI: add scheduled Docker builds workflow #2060](https://github.com/input-output-hk/mithril/pull/2060) has merged. The issue is closed
   * [Nightly backward compatibility testing with e2e tests #2027](https://github.com/input-output-hk/mithril/issues/2027): we have paired on the issue and the PR [ci: add nightly backward compatibility testing with e2e tests #2063](https://github.com/input-output-hk/mithril/pull/2063) has been created, reviewed and merged. We will keep working on the issue shortly
+  * [Upgrade to Cardano 10.1.1 #2069](https://github.com/input-output-hk/mithril/issues/2069): the PR [Feat: Support Cardano node 10.1.1 #2070](https://github.com/input-output-hk/mithril/pull/2070) has been created, reviewed and merged. The issue is closed
+  * [Create view for registrations monitoring in aggregator #2067](https://github.com/input-output-hk/mithril/issues/2067): The issue has been created and groomed
+  * We have also prepared the sprint planning for the next iteration
 
 ## 2024-10-27
 
