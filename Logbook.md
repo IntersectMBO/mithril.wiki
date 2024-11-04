@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [November 24](#november-2024)
 * [October 24](#october-2024)
 * [September 24](#september-2024)
 * [August 24](#august-2024)
@@ -68,6 +69,23 @@ try to fix all links in the wiki at least
 
 ## 
 
+# November 2024
+
+## 2024-11-04
+
+* Today, we have worked on these issues:
+  * [Release 2445 distribution #2030](https://github.com/input-output-hk/mithril/issues/2030): we have started working on the issue with the preliminary steps for pre-releasing the distribution. The PRs [Chore: update dependencies for distribution 2445 #2078](https://github.com/input-output-hk/mithril/pull/2078), [Docs: update CHANGELOG for 2445.0 distribution release #2080](https://github.com/input-output-hk/mithril/pull/2080), [Docs: rotate documentation for 2445 distribution #2079](https://github.com/input-output-hk/mithril/pull/2079) and [Chore: upgrade to Cardano '10.1.2' #2084](https://github.com/input-output-hk/mithril/pull/2084) have been created and will be merged shortly
+  * [Nightly backward compatibility testing with e2e tests #2027](https://github.com/input-output-hk/mithril/issues/2027): we have kept pairing on the issue and the PR [CI: enhance nightly backward compatibility testing workflow #2083](https://github.com/input-output-hk/mithril/pull/2083) has been created and reviewed. It will be merged shortly
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): we have worked on the issue. The PR [Streamline configurations usage in aggregator #2081](https://github.com/input-output-hk/mithril/pull/2081) has been created and is pending review. It will be merged shortly
+  * [Create view for registrations monitoring in aggregator #2067](https://github.com/input-output-hk/mithril/issues/2067): we have started working on the issue and a PR will be created shortly
+  * [Update Cardano CLI calls to new interface #2072](https://github.com/input-output-hk/mithril/issues/2072): we have started working on the issue and the PR [Feat: add latest shortcut as targeted era for Cardano CLI commands #2085](https://github.com/input-output-hk/mithril/pull/2085) has been created and is pending review. It will be merged shortly
+  * [Create a new /status route in aggregator #2071](https://github.com/input-output-hk/mithril/issues/2071): the issue has been created and groomed
+  * [Display aggregator status information in explorer #2073](https://github.com/input-output-hk/mithril/issues/2073): the issue has been created and groomed
+  * [Add command to create Genesis keypair in aggregator #2074](https://github.com/input-output-hk/mithril/issues/2074): the issue has been created and groomed
+  * [Refactor pruning with upkeep service in signer/aggregator #2075](https://github.com/input-output-hk/mithril/issues/2075): the issue has been created and groomed
+  * [How to record origin of client requests? #2077](https://github.com/input-output-hk/mithril/issues/2077): the issue has been created and groomed
+  * [Implement the new metrics in the Mithril Protocol Insights dashboard #2076](https://github.com/input-output-hk/mithril/issues/2076): the issue has been created and groomed
+
 # October 2024
 
 ## 2024-10-29
@@ -78,7 +96,6 @@ try to fix all links in the wiki at least
   * [Remove pending certificate from explorer #2025](https://github.com/input-output-hk/mithril/issues/2025): the PR [Remove pending certificate from explorer #2061](https://github.com/input-output-hk/mithril/pull/2061) has been merged. The issue is closed
   * [Access registered signers for latest epoch in explorer #1689](https://github.com/input-output-hk/mithril/issues/1689): the PR [Access registered signers for latest epoch in explorer #2062](https://github.com/input-output-hk/mithril/pull/2062) has been merged. The issue is closed
   * [Nightly backward compatibility testing with e2e tests #2027](https://github.com/input-output-hk/mithril/issues/2027): we have kept pairing on the issue and the developments have been pushed to the [ensemble/2027/enhance-nightly-backward-compatibility-testing-workflow](https://github.com/input-output-hk/mithril/compare/main...ensemble/2027/enhance-nightly-backward-compatibility-testing-workflow) branch. A PR will be created shortly
- 
 
 ## 2024-10-28
 
