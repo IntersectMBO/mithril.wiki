@@ -71,6 +71,16 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-05
+
+* Today, the team worked on these topics:
+  * [Release 2445 distribution #2030](https://github.com/input-output-hk/mithril/issues/2030): the PRs [Chore: update dependencies for distribution 2445 #2078](https://github.com/input-output-hk/mithril/pull/2078), [Docs: update CHANGELOG for 2445.0 distribution release #2080](https://github.com/input-output-hk/mithril/pull/2080) and [Chore: upgrade to Cardano '10.1.2' #2084](https://github.com/input-output-hk/mithril/pull/2084) have been merged. The [`2445.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2445.0-pre) pre-release distribution has been created and deployed to the `pre-release-preview` network. We expect to release the `2445` distribution early next week
+  * [Nightly backward compatibility testing with e2e tests #2027](https://github.com/input-output-hk/mithril/issues/2027): we have kept pairing on the issue. The PR [CI: enhance nightly backward compatibility testing workflow #2083](https://github.com/input-output-hk/mithril/pull/2083) has been merged and the PR [Feat: custom signed entity types in backward compatibility test in CI #2087](https://github.com/input-output-hk/mithril/pull/2087) has been created, reviewed and merged. The issue is closed
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): we have worked on the issue. The PR [Streamline configurations usage in aggregator #2081](https://github.com/input-output-hk/mithril/pull/2081) has been merged and we have kept working on the issue. A new PR will be created shortly
+  * [Create view for registrations monitoring in aggregator #2067](https://github.com/input-output-hk/mithril/issues/2067): the PR [Create view for registrations monitoring #2086](https://github.com/input-output-hk/mithril/pull/2086) has been created, reviewed and merged. The draft PR [Refactor event message creation #2089](https://github.com/input-output-hk/mithril/pull/2089) has been created and will be ready to be reviewed shortly
+  * [Update Cardano CLI calls to new interface #2072](https://github.com/input-output-hk/mithril/issues/2072): the PR [Feat: add latest shortcut as targeted era for Cardano CLI commands #2085](https://github.com/input-output-hk/mithril/pull/2085) has been reviewed and merged. The issue is closed
+  * [Create a new /status route in aggregator #2071](https://github.com/input-output-hk/mithril/issues/2071): we have started working on the issue and a draft PR will be created shortly
+
 ## 2024-11-04
 
 * Today, we have worked on these issues:
