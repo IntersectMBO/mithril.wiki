@@ -71,6 +71,14 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-06
+
+* Today, the team worked on these topics:
+  * [Release 2445 distribution #2030](https://github.com/input-output-hk/mithril/issues/2030): we have kept monitoring the adoption of the pre-release and we expect to release the `2445` distribution early next week
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): the PR [Simplify tests #2090](https://github.com/input-output-hk/mithril/pull/2090) has been created, reviewed and merged. A new PR will be created shortly
+  * [Create view for registrations monitoring in aggregator #2067](https://github.com/input-output-hk/mithril/issues/2067): the PR [Refactor event message creation #2089](https://github.com/input-output-hk/mithril/pull/2089) has been reviewed and will be merged shortly
+  * [Create a new /status route in aggregator #2071](https://github.com/input-output-hk/mithril/issues/2071): we have kept working on the issue and the PR [Feat: add Cardano era retrieval in chain observer implementations #2094](https://github.com/input-output-hk/mithril/pull/2094) has been created and is ready to be merged. A new PR will be created shortly
+
 ## 2024-11-05
 
 * Today, the team worked on these topics:
