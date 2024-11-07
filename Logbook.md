@@ -71,6 +71,17 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-07
+
+* We have worked on these issues:
+  * [Release 2445 distribution #2030](https://github.com/input-output-hk/mithril/issues/2030): we have released the distribution [2445.0](https://github.com/input-output-hk/mithril/releases/tag/2445.0) which has been also deployed to the `release-mainnet` and `release-preprod` networks. We have also published a dev blog post [Mithril aggregator Prometheus endpoint is available](https://mithril.network/doc/dev-blog/2024/11/07/mithril-aggregator-prometheus-endpoint)
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): the PR [Prepare network removal from CardanoDbBeacon #2097](https://github.com/input-output-hk/mithril/pull/2097) has been created, reviewed and merged. A new PR will be created shortly
+  * [Create view for registrations monitoring in aggregator #2067](https://github.com/input-output-hk/mithril/issues/2067): the PR [Refactor event message creation #2089](https://github.com/input-output-hk/mithril/pull/2089) has been merged. The issue is closed
+  * [Create a new /status route in aggregator #2071](https://github.com/input-output-hk/mithril/issues/2071): the PR [Feat: add Cardano era retrieval in chain observer implementations #2094](https://github.com/input-output-hk/mithril/pull/2094) has been reviewed and merged. The draft PR [Feat: record informations in epoch service for status route #2100](https://github.com/input-output-hk/mithril/pull/2100) has been created and will be ready for review shortly
+  * [Feat: enhance certificate chain verification #2098](https://github.com/input-output-hk/mithril/pull/2098): the PR has been created, reviewed and it will be merged shortly
+  * [Re organize the user manual in the documentation website #2101](https://github.com/input-output-hk/mithril/issues/2101): the issue has been created and the draft PR [Docs: reorganize user manual section in docs website #2102](https://github.com/input-output-hk/mithril/pull/2102) has been created
+  * [add build target nodejs #2082](https://github.com/input-output-hk/mithril/pull/2082): the PR has been reviewed and merged
+
 ## 2024-11-06
 
 * Today, the team worked on these topics:
