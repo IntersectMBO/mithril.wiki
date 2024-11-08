@@ -71,6 +71,17 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-08
+
+* The team worked on these issues:
+  * [Release 2445 distribution #2030](https://github.com/input-output-hk/mithril/issues/2030): we have kept monitoring the adoption rate of the signer latest versions before we can activate the certification of the Cardano stake distribution
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): the PR [Prepare network removal from CardanoDbBeacon #2097](https://github.com/input-output-hk/mithril/pull/2097) has been created, reviewed and merged. A new PR will be created shortly
+  * [Create a new /status route in aggregator #2071](https://github.com/input-output-hk/mithril/issues/2071): the PR [Feat: record informations in epoch service for status route #2100](https://github.com/input-output-hk/mithril/pull/2100) has been reviewed and will be merged shortly
+  * [Refactor pruning with upkeep service in signer/aggregator #2075](https://github.com/input-output-hk/mithril/issues/2075): the draft PR [Refactor pruning with upkeep service #2103](https://github.com/input-output-hk/mithril/pull/2103) has been created and is pending review. It will be merged shortly
+  * [Feat: enhance certificate chain verification #2098](https://github.com/input-output-hk/mithril/pull/2098): the PR has been merged
+  * [Re organize the user manual in the documentation website #2101](https://github.com/input-output-hk/mithril/issues/2101): the PR [Docs: reorganize user manual section in docs website #2102](https://github.com/input-output-hk/mithril/pull/2102) is pending review and will be merged shortly
+  * We have also verified that none of our test SPOs needed to have their KES keys rotated
+
 ## 2024-11-07
 
 * We have worked on these issues:
