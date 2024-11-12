@@ -81,7 +81,8 @@ try to fix all links in the wiki at least
   * [Re organize the user manual in the documentation website #2101](https://github.com/input-output-hk/mithril/issues/2101): the PR [Docs: reorganize user manual section in docs website #2102](https://github.com/input-output-hk/mithril/pull/2102) has been reviewed and merged. The issue is closed
   * [Add command to create Genesis keypair in aggregator #2074](https://github.com/input-output-hk/mithril/issues/2074): the PR [Feat: add genesis generate-keypair command in aggregator #2106](https://github.com/input-output-hk/mithril/pull/2106) has been created and is pending review. It will be merged shortly
   * [Implement the new metrics in the Mithril Protocol Insights dashboard #2076](https://github.com/input-output-hk/mithril/issues/2076): we have started working on the issue
-  * [V2445.0 w/ 10.1.2 - Reading from EraReader adapter raised an error: 'general error'. #2104](https://github.com/input-output-hk/mithril/issues/2104): the issue has been created and we have troubleshooted it with the user 
+  * [V2445.0 w/ 10.1.2 - Reading from EraReader adapter raised an error: 'general error'. #2104](https://github.com/input-output-hk/mithril/issues/2104): the issue has been created and we have troubleshooted it with the user
+  * We have also held our weekly Office Hours meeting on Discord 
 
 ## 2024-11-08
 
