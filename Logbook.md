@@ -71,6 +71,18 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-12
+
+* Today, we have worked on these topics:
+  * [Release 2445 distribution #2030](https://github.com/input-output-hk/mithril/issues/2030): we have kept monitoring the adoption rate of the signer latest versions before we can activate the certification of the Cardano stake distribution
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): we have kept working on the issue and a new PR will be created shortly
+  * [Create a new /status route in aggregator #2071](https://github.com/input-output-hk/mithril/issues/2071): the PR [Feat: implement /status route to expose aggregator information #2107](https://github.com/input-output-hk/mithril/pull/2107) has been created and is pending review
+  * [Refactor pruning with upkeep service in signer/aggregator #2075](https://github.com/input-output-hk/mithril/issues/2075): the PR [Refactor pruning with upkeep service #2103](https://github.com/input-output-hk/mithril/pull/2103) has been reviewed and merged. We have kept working on the issue and a new PR will be created shortly
+  * [Re organize the user manual in the documentation website #2101](https://github.com/input-output-hk/mithril/issues/2101): the PR [Docs: reorganize user manual section in docs website #2102](https://github.com/input-output-hk/mithril/pull/2102) has been reviewed and merged. The issue is closed
+  * [Add command to create Genesis keypair in aggregator #2074](https://github.com/input-output-hk/mithril/issues/2074): the PR [Feat: add genesis generate-keypair command in aggregator #2106](https://github.com/input-output-hk/mithril/pull/2106) has been created and is pending review. It will be merged shortly
+  * [Implement the new metrics in the Mithril Protocol Insights dashboard #2076](https://github.com/input-output-hk/mithril/issues/2076): we have started working on the issue
+  * [V2445.0 w/ 10.1.2 - Reading from EraReader adapter raised an error: 'general error'. #2104](https://github.com/input-output-hk/mithril/issues/2104): the issue has been created and we have troubleshooted it with the user 
+
 ## 2024-11-08
 
 * The team worked on these issues:
