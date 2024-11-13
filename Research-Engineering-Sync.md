@@ -11,6 +11,7 @@
 - Alternatives like registration hints for aggregators or distributed storage are under consideration.
 - Frequent key verification impacts registration and verification costs, particularly with evolving key schemes that increase demands.
 - Potential solutions such as distributed systems or market-driven services for offloading verification are being explored but are not yet finalized.
+
 ## 2024/10/02
 - **Alba-Mithril Integration**: Integration of Alba's lottery-based aggregation mechanism into Mithril's signature scheme.
 	- Determine whether security parameters require adjustment during integration.
