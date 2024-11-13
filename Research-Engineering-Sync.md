@@ -1,7 +1,4 @@
 ## 2024/10/30
-
-
-
 - Work is focused on generating certificates with compression to improve scalability.
 - Mithril certificates, currently 56 KB, need reduction to around 5 KB to fit within block headers.
 - Compression may involve SNARKs or similar techniques, though exact requirements are still undefined, prompting further discussions to align on a unified certificate generation protocol.
