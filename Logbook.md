@@ -71,6 +71,20 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-13
+
+* Today, the team worked on these issues:
+  * [Release 2445 distribution #2030](https://github.com/input-output-hk/mithril/issues/2030): the issue is closed and the activation of the Cardano stake distribution will likely be done with the next distribution
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): we have kept working on the issue and a the PR [Remove network from CardanoDbBeacon #2110](https://github.com/input-output-hk/mithril/pull/2110) has been created and is pending review
+  * [Create a new /status route in aggregator #2071](https://github.com/input-output-hk/mithril/issues/2071): the PR [Feat: implement /status route to expose aggregator information #2107](https://github.com/input-output-hk/mithril/pull/2107) has been reviewed and merged. The issue is closed
+  * [Refactor pruning with upkeep service in signer/aggregator #2075](https://github.com/input-output-hk/mithril/issues/2075): the PR [Refactor signer pruning with upkeep service #2108](https://github.com/input-output-hk/mithril/pull/2108) has been reviwed and merged. The issue is closed
+  * [Add command to create Genesis keypair in aggregator #2074](https://github.com/input-output-hk/mithril/issues/2074): the PR [Feat: add genesis generate-keypair command in aggregator #2106](https://github.com/input-output-hk/mithril/pull/2106) has been reviewed and merged. The issue is closed
+  * [Implement the new metrics in the Mithril Protocol Insights dashboard #2076](https://github.com/input-output-hk/mithril/issues/2076): we have kept working on the issue
+  * [V2445.0 w/ 10.1.2 - Reading from EraReader adapter raised an error: 'general error'. #2104](https://github.com/input-output-hk/mithril/issues/2104): the issue is closed
+  * [Failures of some STM property based tests #2109](https://github.com/input-output-hk/mithril/issues/2109): the issue has been created and groomed
+  * [Incremental Snapshots PoC #2047](https://github.com/input-output-hk/mithril/issues/2047): we have completed the design phase of the PoC and we have sliced the epic
+  * We have also worked on the preparation of the next sprint planning 
+
 ## 2024-11-12
 
 * Today, we have worked on these topics:
