@@ -1,3 +1,19 @@
+## 2024/10/30
+
+
+
+- Work is focused on generating certificates with compression to improve scalability.
+- Mithril certificates, currently 56 KB, need reduction to around 5 KB to fit within block headers.
+- Compression may involve SNARKs or similar techniques, though exact requirements are still undefined, prompting further discussions to align on a unified certificate generation protocol.
+- In Peras, the 50% adversarial threshold requires high computational resources due to intensive consensus demands, unlike checkpoint scenarios which achieve consensus more economically with lower adversarial impact.
+- This 50% threshold in Peras complicates balancing security and cost.
+- Mithril requirements specify certificates with rapid (1-second) aggregation and small size, creating challenges in aggregation speed and verification performance due to concatenation and size constraints.
+- Bulletproofs are unlikely to meet Mithril's size and time targets; finding efficient SNARKs for verification and aggregation remains a priority.
+- Decentralizing signer registration without traditional consensus is being explored, possibly through gossip-based registration on a p2p network, to avoid the expense and complexity of a dedicated chain for key updates.
+- Evolving keys pose challenges, as proofs of possession need verification, increasing verification structure size and computational demands.
+- Alternatives like registration hints for aggregators or distributed storage are under consideration.
+- Frequent key verification impacts registration and verification costs, particularly with evolving key schemes that increase demands.
+- Potential solutions such as distributed systems or market-driven services for offloading verification are being explored but are not yet finalized.
 ## 2024/10/02
 - **Alba-Mithril Integration**: Integration of Alba's lottery-based aggregation mechanism into Mithril's signature scheme.
 	- Determine whether security parameters require adjustment during integration.
