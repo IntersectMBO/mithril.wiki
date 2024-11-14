@@ -71,6 +71,16 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-14
+
+* We have worked on these issues:
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): the PR [Remove network from CardanoDbBeacon #2110](https://github.com/input-output-hk/mithril/pull/2110) has been reviewed and merged. The fix PR [Add a database migration to remove network from cardano immutable files full beacons #2113](https://github.com/input-output-hk/mithril/pull/2113) has been created, reviewed and merged. The issue is closed
+  * [Implement the new metrics in the Mithril Protocol Insights dashboard #2076](https://github.com/input-output-hk/mithril/issues/2076): we have kept working on the issue
+  * [Failures of some STM property based tests #2109](https://github.com/input-output-hk/mithril/issues/2109): we have started to investigate the source of the problem
+  * [Cardano era in status page of aggregator is incorrect #2111](https://github.com/input-output-hk/mithril/issues/2111): we have created and investigated the bug issue. The PR [Fix: adjust era offset in PallasChainObserver for correct display name #2112](https://github.com/input-output-hk/mithril/pull/2112) has been created, reviewed and merged. The issue is closed
+  * [Display aggregator status information in explorer #2073](https://github.com/input-output-hk/mithril/issues/2073): we have started working on the issue and a PR will be created shortly
+  * We have also worked on the next sprint planning 
+
 ## 2024-11-13
 
 * Today, the team worked on these issues:
