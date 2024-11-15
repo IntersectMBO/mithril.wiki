@@ -71,6 +71,16 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-15
+
+* Today, we worked on these issues:
+  * [Remove network field from CardanoDbBeacon #1957](https://github.com/input-output-hk/mithril/issues/1957): the PR [Remove network from CardanoDbBeacon #2110](https://github.com/input-output-hk/mithril/pull/2110) has been reviewed and merged. The fix PR [Add a database migration to remove network from cardano immutable files full beacons #2113](https://github.com/input-output-hk/mithril/pull/2113) has been created, reviewed and merged. The issue is closed
+  * [Implement the new metrics in the Mithril Protocol Insights dashboard #2076](https://github.com/input-output-hk/mithril/issues/2076): we have kept working on the issue and the PR [Docs: update Protocol Insights Dashboard links #2119](https://github.com/input-output-hk/mithril/pull/2119) has been created and is pending review. It will be merged shortly
+  * [Failures of some STM property based tests #2109](https://github.com/input-output-hk/mithril/issues/2109): we have kept investigating the source of the problem
+  * [Display aggregator status information in explorer #2073](https://github.com/input-output-hk/mithril/issues/2073): we have paired on t his issue and the developments have been pushed to the [ensemble/2073/display-aggregator-status-information-in-explorer](https://github.com/input-output-hk/mithril/compare/main...ensemble/2073/display-aggregator-status-information-in-explorer) branch. A PR will be created shortly
+  * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): we have created and groomed the issue. The developments have been pushed to the [sfa/2118/get_rid_of_store_adpater_in_signer](https://github.com/input-output-hk/mithril/compare/main...sfa/2118/get_rid_of_store_adpater_in_signer) branch. A PR will be created shortly
+  * We have also rotated the KES keys of the SPO we are running on the `pre-release-preview` network 
+
 ## 2024-11-14
 
 * We have worked on these issues:
