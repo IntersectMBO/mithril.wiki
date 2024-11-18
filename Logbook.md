@@ -71,6 +71,20 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-18
+
+* Today, we have worked on these topics:
+  * [testing-preview and testing-sanchonet aggregators panic with FOREIGN KEY constraint failed error #2120](https://github.com/input-output-hk/mithril/issues/2120): the bug issue has been created and we have manually fixed the problem. The aggregators of `testing-preview` and `testing-sanchonet` are back up online. We will re-genesis the networks tomorrow and expect them to resume the certification the day after tomorrow
+  * [Implement the new metrics in the Mithril Protocol Insights dashboard #2076](https://github.com/input-output-hk/mithril/issues/2076): we have kept working on the issue and the PR [Docs: update Protocol Insights Dashboard links #2119](https://github.com/input-output-hk/mithril/pull/2119) has been reviewed and merged. The issue is closed
+  * [Failures of some STM property based tests #2109](https://github.com/input-output-hk/mithril/issues/2109): we have created the PR [Fix for Failing STM Proptests #2125](https://github.com/input-output-hk/mithril/pull/2125) which has been reviewed. It will be merged shortly
+  * [Display aggregator status information in explorer #2073](https://github.com/input-output-hk/mithril/issues/2073): the PR [Display aggregator status information in explorer #2128](https://github.com/input-output-hk/mithril/pull/2128) has been created and reviewed. It will be merged shortly
+  * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): the PR [Get rid of store adapter in signer #2126](https://github.com/input-output-hk/mithril/pull/2126)
+  * [Schedule nightly builds with a workflow dispatcher #2092](https://github.com/input-output-hk/mithril/issues/2092): we have started working on the issue and a PR will be created shortly
+  * [Create new signed entity type for Incremental Cardano DB #2121](https://github.com/input-output-hk/mithril/issues/2121): the issue has been created and groomed
+  * [Implement signable builder for Incremental Cardano DB #2122](https://github.com/input-output-hk/mithril/issues/2122): the issue has been created and groomed
+  * [Implement retries in e2e tests in CI #2123](https://github.com/input-output-hk/mithril/issues/2123): the issue has been created and groomed
+  * [Release 2447 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): the issue has been created and groomed
+
 ## 2024-11-15
 
 * Today, we worked on these issues:
