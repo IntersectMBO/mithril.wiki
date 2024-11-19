@@ -71,6 +71,18 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-19
+
+* The team has worked on these issues:
+  * [testing-preview and testing-sanchonet aggregators panic with FOREIGN KEY constraint failed error #2120](https://github.com/input-output-hk/mithril/issues/2120): the `testing-preview` and `testing-sanchonet` aggregators have been re-genesis. They should resume producing certificates tomorrow. The issue is closed
+  * [Implement the new metrics in the Mithril Protocol Insights dashboard #2076](https://github.com/input-output-hk/mithril/issues/2076): we have kept working on the issue and the PR [Docs: update Protocol Insights Dashboard links #2119](https://github.com/input-output-hk/mithril/pull/2119) has been reviewed and merged. The issue is closed
+  * [Failures of some STM property based tests #2109](https://github.com/input-output-hk/mithril/issues/2109): the PR [Fix for Failing STM Proptests #2125](https://github.com/input-output-hk/mithril/pull/2125) which has been merged. The issue is closed
+  * [Display aggregator status information in explorer #2073](https://github.com/input-output-hk/mithril/issues/2073): the PR [Display aggregator status information in explorer #2128](https://github.com/input-output-hk/mithril/pull/2128) has been reviewed and merged. The PR [Explorer: Easier, more cohesive, aggregator controls #2132](https://github.com/input-output-hk/mithril/pull/2132) has been created, reviewed and merged. The issue is closed.
+  * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): the PR [Get rid of store adapter in signer #2126](https://github.com/input-output-hk/mithril/pull/2126) has been reviewed and will be ready to be merged shortly
+  * [Schedule nightly builds with a workflow dispatcher #2092](https://github.com/input-output-hk/mithril/issues/2092): the PR [CI: add workflow dispatcher for nightly GitHub workflows #2131](https://github.com/input-output-hk/mithril/pull/2131) has been created and is pending review. It will be merged shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have started working on the issue and we will activate the era switch to the Pythagoras era in `pre-release-preview` in the following days
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept working on designing the possible architectures
+
 ## 2024-11-18
 
 * Today, we have worked on these topics:
@@ -78,7 +90,7 @@ try to fix all links in the wiki at least
   * [Implement the new metrics in the Mithril Protocol Insights dashboard #2076](https://github.com/input-output-hk/mithril/issues/2076): we have kept working on the issue and the PR [Docs: update Protocol Insights Dashboard links #2119](https://github.com/input-output-hk/mithril/pull/2119) has been reviewed and merged. The issue is closed
   * [Failures of some STM property based tests #2109](https://github.com/input-output-hk/mithril/issues/2109): we have created the PR [Fix for Failing STM Proptests #2125](https://github.com/input-output-hk/mithril/pull/2125) which has been reviewed. It will be merged shortly
   * [Display aggregator status information in explorer #2073](https://github.com/input-output-hk/mithril/issues/2073): the PR [Display aggregator status information in explorer #2128](https://github.com/input-output-hk/mithril/pull/2128) has been created and reviewed. It will be merged shortly
-  * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): the PR [Get rid of store adapter in signer #2126](https://github.com/input-output-hk/mithril/pull/2126)
+  * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): the PR [Get rid of store adapter in signer #2126](https://github.com/input-output-hk/mithril/pull/2126) has been created and is pending review
   * [Schedule nightly builds with a workflow dispatcher #2092](https://github.com/input-output-hk/mithril/issues/2092): we have started working on the issue and a PR will be created shortly
   * [Create new signed entity type for Incremental Cardano DB #2121](https://github.com/input-output-hk/mithril/issues/2121): the issue has been created and groomed
   * [Implement signable builder for Incremental Cardano DB #2122](https://github.com/input-output-hk/mithril/issues/2122): the issue has been created and groomed
