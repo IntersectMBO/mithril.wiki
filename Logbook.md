@@ -71,6 +71,16 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-20
+
+* We worked on these issues:
+  * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): the PR [Get rid of store adapter in signer #2126](https://github.com/input-output-hk/mithril/pull/2126) has been updated and is ready to be merged. It will be merged shortly and we will create another PR to complete the issue
+  * [Schedule nightly builds with a workflow dispatcher #2092](https://github.com/input-output-hk/mithril/issues/2092): the PR [CI: add workflow dispatcher for nightly GitHub workflows #2131](https://github.com/input-output-hk/mithril/pull/2131) has been reviewed and is ready to be merged. It will be merged shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have created the era switch transaction on `pre-release-preview` which should happen at epoch `759`. We will monitor the network and make sure that everything is working correctly
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept working on designing the possible architectures
+  * [Make client WASM npm package compatible with NodeJS #2091](https://github.com/input-output-hk/mithril/issues/2091): we have started working on the issue and we are investigating the best way to create a npm package compatible with both browsers and NodeJS. We will keep working on this issue
+  * [Docs: protocol security page on documentation website #2133](https://github.com/input-output-hk/mithril/pull/2133): the PR has been created and is pending review
+
 ## 2024-11-19
 
 * The team has worked on these issues:
