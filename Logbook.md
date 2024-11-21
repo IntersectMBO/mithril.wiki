@@ -71,6 +71,16 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-21
+
+* The team has worked on these topics:
+  * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): the PR [Get rid of store adapter in signer #2126](https://github.com/input-output-hk/mithril/pull/2126) has been merged. We have kept working on the issue and the developments have been pushed to the [sfa/2118/get_rid_of_store_adapter_in_aggregator](https://github.com/input-output-hk/mithril/compare/main...sfa/2118/get_rid_of_store_adapter_in_aggregator) branch
+  * [Schedule nightly builds with a workflow dispatcher #2092](https://github.com/input-output-hk/mithril/issues/2092): the PR [CI: add workflow dispatcher for nightly GitHub workflows #2131](https://github.com/input-output-hk/mithril/pull/2131) has been merged. the issue is closed
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we are waiting for the era switch to happen on`pre-release-preview`. We will monitor the network and make sure that everything is working correctly
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept working on designing the possible designs
+  * [Make client WASM npm package compatible with NodeJS #2091](https://github.com/input-output-hk/mithril/issues/2091): we have found a way to implement multiple distribution targets in the npm package. The developments have been pushed on the [ensemble/2091/client-wasm-multiple-targets](https://github.com/input-output-hk/mithril/compare/main...ensemble/2091/client-wasm-multiple-targets) branch. A PR will be created shortly
+  * [Docs: protocol security page on documentation website #2133](https://github.com/input-output-hk/mithril/pull/2133): the PR has been reviewed and is ready to be merged
+
 ## 2024-11-20
 
 * We worked on these issues:
