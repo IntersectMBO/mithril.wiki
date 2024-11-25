@@ -71,6 +71,18 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-23
+
+* Today, the team worked on these issues:
+  * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): we have kept working on the issue and the draft PR [Get rid of store adapter in aggregator #2143](https://github.com/input-output-hk/mithril/pull/2143) has been created
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]:the PR [Feat: one line installation script for Mithril nodes #2136](https://github.com/input-output-hk/mithril/pull/2136) has been merged and the PR [Docs: dev blog post for one line installer #2139](https://github.com/input-output-hk/mithril/pull/2139) has also been created, reviewed and merged
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept working on designing the possible architectures
+  * [Make client WASM npm package compatible with NodeJS #2091](https://github.com/input-output-hk/mithril/issues/2091): the PR [Client wasm multiple targets #2135](https://github.com/input-output-hk/mithril/pull/2135) has been merged which closes the issue
+  * [Create new signed entity type for Incremental Cardano DB #2121](https://github.com/input-output-hk/mithril/issues/2121): the PR [Feat: create new signed entity type for Incremental Cardano DB #2142](https://github.com/input-output-hk/mithril/pull/2142) has been created and is being reviewed. It will be merged shortly
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have re-groomed the issue with better implementation options. We have also started working on the issue and a PR will be created shortly
+  * [Also bump versions of js packages in upgrade version script #2137](https://github.com/input-output-hk/mithril/pull/2137): the PR has been reviewed and merged
+  * [fix(ci): fix generation of swagger-ui page #2141](https://github.com/input-output-hk/mithril/pull/2141): the PR has been created, reviewed and merged
+
 ## 2024-11-22
 
 * Today, we have worked on these topics:
