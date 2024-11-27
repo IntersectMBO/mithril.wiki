@@ -2,7 +2,7 @@
 - Efforts to reduce input size are ongoing; Mithril remains the best candidate for Peras.
 - SNARKs on ALBA being explored. Proof size and circuit compatibility under evaluation.
 - Tolik's concurrent hybrid approach for ALBA shows moderate improvements.
-- Ethereum's Sync Committee uses BLS signatures (28 bytes) and multisignatures.
+- Sync Committee uses BLS signatures (28 bytes) and multisignatures.
 	- Requires further analysis for potential use.
 - SPO incentives needed for sustained participation. Proposals:
 	- Centralized treasury funded by Catalyst grants.
