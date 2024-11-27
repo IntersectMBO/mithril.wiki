@@ -1,3 +1,19 @@
+## 2024/11/13
+- Efforts to reduce input size are ongoing; Mithril remains the best candidate for Peras.
+- SNARKs on ALBA being explored. Proof size and circuit compatibility under evaluation.
+- Tolik's concurrent hybrid approach for ALBA shows moderate improvements.
+- Ethereum's Sync Committee uses BLS signatures (28 bytes) and multisignatures.
+	- Requires further analysis for potential use.
+- SPO incentives needed for sustained participation. Proposals:
+	- Centralized treasury funded by Catalyst grants.
+	- Fixed payments (per epoch or monthly).
+	- Tiered rewards based on contribution metrics.
+- Aggregator incentives could involve user fees or leveraging a SNARK marketplace.
+- Game Theory: Start with small rewards and adjust empirically. Update existing models with realistic parameters for better accuracy.
+- Draft incentive requirements and priorities.
+- Contact Vangelis and Brian for input on incentive mechanisms.
+- Verify Peras project parameters and assess SNARK costs.
+
 ## 2024/10/30
 - Work is focused on generating certificates with compression to improve scalability.
 - Mithril certificates, currently 56 KB, need reduction to around 5 KB to fit within block headers.
