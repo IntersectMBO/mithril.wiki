@@ -71,7 +71,19 @@ try to fix all links in the wiki at least
 
 # November 2024
 
-## 2024-11-24
+## 2024-11-27
+
+* Today, we have worked on these topics:
+  * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118):the PR [Get rid of store adapter in aggregator #2143](https://github.com/input-output-hk/mithril/pull/2143) has been reviewed and merged. The issue is closed
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and a PR will be created shortly
+  * [Implement signable builder for Incremental Cardano DB #2122](https://github.com/input-output-hk/mithril/issues/2122): we have started working on the issue and a PR will be created shortly
+  * [Implement retries in e2e tests in CI #2123](https://github.com/input-output-hk/mithril/issues/2123): the draft PR [Feat: support retries in e2e tests in CI #2145](https://github.com/input-output-hk/mithril/pull/2145) has been created and will be ready to be reviewed shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the versions of the signers compatible with the era switch to Pythagoras
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept redacting the document with the explored options
+  * [Add the Cardano network in the status page #2144](https://github.com/input-output-hk/mithril/issues/2144): the issue has been created and groomed
+  * Additionally, we have prepared the sprint planning for the next iteration
+
+## 2024-11-26
 
 * We have worked on these topics:
   * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): we have kept working on the issue and the PR [Get rid of store adapter in aggregator #2143](https://github.com/input-output-hk/mithril/pull/2143) has been reviewed and will be ready to be merged shortly
@@ -79,8 +91,9 @@ try to fix all links in the wiki at least
   * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept redacting the document with the explored options
   * [Create new signed entity type for Incremental Cardano DB #2121](https://github.com/input-output-hk/mithril/issues/2121): the PR [Feat: create new signed entity type for Incremental Cardano DB #2142](https://github.com/input-output-hk/mithril/pull/2142) has been merged. The issue is closed
   * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and a PR will be created shortly
+  * We have also held our Office Hours weekly meeting on Discord
 
-## 2024-11-23
+## 2024-11-25
 
 * Today, the team worked on these issues:
   * [Get rid of store adapters in signer and aggregator #2118](https://github.com/input-output-hk/mithril/issues/2118): we have kept working on the issue and the draft PR [Get rid of store adapter in aggregator #2143](https://github.com/input-output-hk/mithril/pull/2143) has been created
