@@ -71,6 +71,19 @@ try to fix all links in the wiki at least
 
 # November 2024
 
+## 2024-11-28
+
+* Today, we have worked on these issues:
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and a PR will be created shortly
+  * [Implement signable builder for Incremental Cardano DB #2122](https://github.com/input-output-hk/mithril/issues/2122): the PR [Feat: implement signable builder for incremental Cardano DB #2146](https://github.com/input-output-hk/mithril/pull/2146) has been created and is pending review
+  * [Implement retries in e2e tests in CI #2123](https://github.com/input-output-hk/mithril/issues/2123): the PR [Feat: support retries in e2e tests in CI #2145](https://github.com/input-output-hk/mithril/pull/2145) is being reviewed and will be merged shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the versions of the signers compatible with the era switch to Pythagoras
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept redacting the document with the explored options
+  * [Add the Cardano network in the status page #2144](https://github.com/input-output-hk/mithril/issues/2144): we have started to work on the issue and a PR will be created shortly
+  * [Fix clippy warnings with Rust 1.83.0 #2147](https://github.com/input-output-hk/mithril/issues/2147): the issue has been created and groomed. We have started to work on it and a PR will be created shortly
+  * [How to record origin of client requests? #2077](https://github.com/input-output-hk/mithril/issues/2077): we have started to work on the issue
+  * Additionally, we have completed the sprint planning for the next iteration
+
 ## 2024-11-27
 
 * Today, we have worked on these topics:
