@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [December 24](#december-2024)
 * [November 24](#november-2024)
 * [October 24](#october-2024)
 * [September 24](#september-2024)
@@ -68,8 +69,25 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+# December 2024
+
+## 2024-12-02
 
 # November 2024
+
+## 2024-11-29
+
+* The team worked on these issues:
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and the developments have been pushed to the [djo/1484/cache-in-client-certificate-verification](https://github.com/input-output-hk/mithril/compare/main...djo/1484/cache-in-client-certificate-verification) branch. A PR will be created shortly
+  * [Implement signable builder for Incremental Cardano DB #2122](https://github.com/input-output-hk/mithril/issues/2122): the PR [Feat: implement signable builder for incremental Cardano DB #2146](https://github.com/input-output-hk/mithril/pull/2146) has been reviewed and is ready to be merged
+  * [Implement retries in e2e tests in CI #2123](https://github.com/input-output-hk/mithril/issues/2123): the PR [Feat: support retries in e2e tests in CI #2145](https://github.com/input-output-hk/mithril/pull/2145) has been reviewed and merged. The issue is closed
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the versions of the signers compatible with the era switch to Pythagoras
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept redacting the document with the explored options
+  * [Add the Cardano network in the status page #2144](https://github.com/input-output-hk/mithril/issues/2144): the PR [Cardano network on aggregator status and explorer #2149](https://github.com/input-output-hk/mithril/pull/2149) has been created, reviewed and merged. The issue is closed
+  * [Fix clippy warnings with Rust 1.83.0 #2147](https://github.com/input-output-hk/mithril/issues/2147): the PR [Fix Rust 1.83 clippy warnings #2148](https://github.com/input-output-hk/mithril/pull/2148) has been created, reviewed and merged. The issue is closed
+  * [How to record origin of client requests? #2077](https://github.com/input-output-hk/mithril/issues/2077): we have kept working on the issue
+  * [Chore: update aggregator in examples #2150](https://github.com/input-output-hk/mithril/pull/2150): the PR has been created, reviewed and merged
+  * Additionally, we have made sure that none of our test SPOs needed their KES keys rotated
 
 ## 2024-11-28
 
