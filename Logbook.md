@@ -73,6 +73,17 @@ try to fix all links in the wiki at least
 
 ## 2024-12-02
 
+* We have worked on these issues:
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and the developments have been pushed to the [djo/1484/cache-in-client-certificate-verification](https://github.com/input-output-hk/mithril/compare/main...djo/1484/cache-in-client-certificate-verification) branch. A PR will be created shortly
+  * [Implement signable builder for Incremental Cardano DB #2122](https://github.com/input-output-hk/mithril/issues/2122): the PR [Feat: implement signable builder for incremental Cardano DB #2146](https://github.com/input-output-hk/mithril/pull/2146) has been reviewed and merged. The issue is closed
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the versions of the signers compatible with the era switch to Pythagoras
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept redacting the document with the explored options
+  * [How to record origin of client requests? #2077](https://github.com/input-output-hk/mithril/issues/2077): we have kept working on the issue
+  * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have created and groomed the issue. We have also started working on it and a PR will be created shortly
+  * [Implement artifact routes for Incremental Cardano DB in aggregator REST API #2152](https://github.com/input-output-hk/mithril/issues/2152): we have created and groomed the issue
+  * [Accelerate signer fixtures creation in tests with pre-computation #2153](https://github.com/input-output-hk/mithril/issues/2153): we have created and groomed the issue
+  * [Reorganize the About Mithril section in the documentation website #2154](https://github.com/input-output-hk/mithril/issues/2154): we have created and groomed the issue
+
 # November 2024
 
 ## 2024-11-29
