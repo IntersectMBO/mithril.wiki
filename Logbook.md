@@ -71,6 +71,18 @@ try to fix all links in the wiki at least
 ## 
 # December 2024
 
+## 2024-12-03
+
+* Today, we have worked on these topics:
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and the developments have been pushed to the [djo/1484/cache-in-client-certificate-verification](https://github.com/input-output-hk/mithril/compare/main...djo/1484/cache-in-client-certificate-verification) branch. A PR will be created shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the versions of the signers compatible with the era switch to Pythagoras
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): we have kept redacting the document with the explored options
+  * [How to record origin of client requests? #2077](https://github.com/input-output-hk/mithril/issues/2077): we have kept working on the issue and we have answered all the interrogations we had. We will implement the feature in a new issue. This issue is closed
+  * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have worked on the issue and the PR [Feat: implement artifact builder for CardanoDatabase #2159](https://github.com/input-output-hk/mithril/pull/2159) has been created. It will be ready for review shortly
+  * [Implement artifact routes for Incremental Cardano DB in aggregator REST API #2152](https://github.com/input-output-hk/mithril/issues/2152): we have created and groomed the issue
+  * [Release 2448 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have started working on the issue. The PRs [Chore: update dependencies for distribution 2448 #2157](https://github.com/input-output-hk/mithril/pull/2157) and [Chore: upgrade to cardano node 10.1.3 #2158](https://github.com/input-output-hk/mithril/pull/2158) have been created and are pending review. They will be merged shortly
+  * [Reorganize the About Mithril section in the documentation website #2154](https://github.com/input-output-hk/mithril/issues/2154): we have started working on the issue
+
 ## 2024-12-02
 
 * We have worked on these issues:
