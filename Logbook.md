@@ -81,6 +81,7 @@ try to fix all links in the wiki at least
   * [Release 2448 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have kept working on the issue. The PR [Chore: update dependencies for distribution 2448 #2157](https://github.com/input-output-hk/mithril/pull/2157) is being reviewed and the PR [Chore: upgrade to cardano node 10.1.3 #2158](https://github.com/input-output-hk/mithril/pull/2158) has been merged
   * [Reorganize the About Mithril section in the documentation website #2154](https://github.com/input-output-hk/mithril/issues/2154): we have kept working on the issue
   * [Accelerate signer fixtures creation in tests with pre-computation #2153](https://github.com/input-output-hk/mithril/issues/2153): we have started to work on the issue
+  * [Feat: add execute rights on pre-built binaries in CI #2156](https://github.com/input-output-hk/mithril/pull/2156): the PR has been created, reviewed and merged
 
 ## 2024-12-03
 
