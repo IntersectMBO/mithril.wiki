@@ -71,7 +71,19 @@ try to fix all links in the wiki at least
 ## 
 # December 2024
 
-## 2024-12-04
+## 2024-12-06
+
+* We have worked on these topics:
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and the developments have been pushed to the [djo/1484/cache-in-client-certificate-verification](https://github.com/input-output-hk/mithril/compare/main...djo/1484/cache-in-client-certificate-verification) branch. A PR will be created shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the versions of the signers compatible with the era switch to Pythagoras
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): the document is pending review
+  * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): the PR [Feat: implement artifact builder for CardanoDatabase #2159](https://github.com/input-output-hk/mithril/pull/2159) has been merged. A new PR will be created shortly
+  * [Release 2450 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have kept working on the issue. The PR [Chore: update dependencies for distribution 2448 #2157](https://github.com/input-output-hk/mithril/pull/2157) is ready to be merged
+  * [Reorganize the About Mithril section in the documentation website #2154](https://github.com/input-output-hk/mithril/issues/2154): the PR [Docs: reorganize About Mithril section in docs website #2160](https://github.com/input-output-hk/mithril/pull/2160) has been merged. This closes the issue
+  * [Accelerate signer fixtures creation in tests with pre-computation #2153](https://github.com/input-output-hk/mithril/issues/2153): the draft PR [Accelerate signer fixtures creation in tests #2161](https://github.com/input-output-hk/mithril/pull/2161) has been reviewed and will be merged shortly
+  * We have also verified that not test SPOs we run needed their KES keys rotated
+
+## 2024-12-05
 
 * The team has worked on these issues:
   * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and the developments have been pushed to the [djo/1484/cache-in-client-certificate-verification](https://github.com/input-output-hk/mithril/compare/main...djo/1484/cache-in-client-certificate-verification) branch. A PR will be created shortly
@@ -82,7 +94,7 @@ try to fix all links in the wiki at least
   * [Reorganize the About Mithril section in the documentation website #2154](https://github.com/input-output-hk/mithril/issues/2154): the PR [Docs: reorganize About Mithril section in docs website #2160](https://github.com/input-output-hk/mithril/pull/2160) has been created and reviewed. It will be merged shortly
   * [Accelerate signer fixtures creation in tests with pre-computation #2153](https://github.com/input-output-hk/mithril/issues/2153): the draft PR [Accelerate signer fixtures creation in tests #2161](https://github.com/input-output-hk/mithril/pull/2161) has been created and will be ready to be reviewed shortly
 
-## 2024-12-03
+## 2024-12-04
 
 * Today, we have worked on:
   * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and the developments have been pushed to the [djo/1484/cache-in-client-certificate-verification](https://github.com/input-output-hk/mithril/compare/main...djo/1484/cache-in-client-certificate-verification) branch. A PR will be created shortly
