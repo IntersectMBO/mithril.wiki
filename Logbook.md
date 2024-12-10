@@ -79,6 +79,7 @@ try to fix all links in the wiki at least
   * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): the document has been reviewed. The issue is closed
   * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept working on the issue and a PR will be created shortly. In the mean time, the developments have been pushed on the [dlachaume/2151/sub-builders-for-cardano-db-artifact-builder](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2151/sub-builders-for-cardano-db-artifact-builder) branch. A refactoring PR [Refactor: rework snapshot_uploaders module to improve genericity #2165](https://github.com/input-output-hk/mithril/pull/2165) has been created and is pending review
   * [Release 2450 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have kept working on the issue. The PRs [Chore: update dependencies for distribution 2450 #2164](https://github.com/input-output-hk/mithril/pull/2164) and [Docs: update CHANGELOG for 2450.0 distribution release #2163](https://github.com/input-output-hk/mithril/pull/2163) have been created, reviewed and merged. The draft PR [Docs: rotate documentation for 2450 distribution #2162](https://github.com/input-output-hk/mithril/pull/2162) has been created and reviewed. We will create the pre-release of the distribution tomorrow
+  * We have also held our Office Hours weekly meeting in Discord
 
 ## 2024-12-09
 
