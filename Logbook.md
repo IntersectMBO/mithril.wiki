@@ -71,6 +71,15 @@ try to fix all links in the wiki at least
 ## 
 # December 2024
 
+## 2024-12-10
+
+* The team worked on these issues:
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): we have kept working on the issue and the developments have been pushed to the [djo/1484/cache-in-client-certificate-verification](https://github.com/input-output-hk/mithril/compare/main...djo/1484/cache-in-client-certificate-verification) branch. A PR will be created shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the versions of the signers compatible with the era switch to Pythagoras on `release-mainnet`. We will schedule the era switch on the `release-preprod` for the transition to epoch  `186`.
+  * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): the document has been reviewed. The issue is closed
+  * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept working on the issue and a PR will be created shortly. In the mean time, the developments have been pushed on the [dlachaume/2151/sub-builders-for-cardano-db-artifact-builder](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2151/sub-builders-for-cardano-db-artifact-builder) branch. A refactoring PR [Refactor: rework snapshot_uploaders module to improve genericity #2165](https://github.com/input-output-hk/mithril/pull/2165) has been created and is pending review
+  * [Release 2450 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have kept working on the issue. The PRs [Chore: update dependencies for distribution 2450 #2164](https://github.com/input-output-hk/mithril/pull/2164) and [Docs: update CHANGELOG for 2450.0 distribution release #2163](https://github.com/input-output-hk/mithril/pull/2163) have been created, reviewed and merged. The draft PR [Docs: rotate documentation for 2450 distribution #2162](https://github.com/input-output-hk/mithril/pull/2162) has been created and reviewed. We will create the pre-release of the distribution tomorrow
+
 ## 2024-12-09
 
 * We have worked on these topics:
@@ -79,7 +88,7 @@ try to fix all links in the wiki at least
   * [Explore Signer Registration Solutions #2029](https://github.com/input-output-hk/mithril/issues/2029): the document is pending review
   * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept working on the issue and a PR will be created shortly. In the mean time, the developments have been pushed on the [dlachaume/2151/sub-builders-for-cardano-db-artifact-builder](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2151/sub-builders-for-cardano-db-artifact-builder) branch
   * [Release 2450 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have kept working on the issue. The PR [Chore: update dependencies for distribution 2448 #2157](https://github.com/input-output-hk/mithril/pull/2157) has been merged
-  * [Accelerate signer fixtures creation in tests with pre-computation #2153](https://github.com/input-output-hk/mithril/issues/2153): the draft PR [Accelerate signer fixtures creation in tests #2161](https://github.com/input-output-hk/mithril/pull/2161) has been merged
+  * [Accelerate signer fixtures creation in tests with pre-computation #2153](https://github.com/input-output-hk/mithril/issues/2153): the draft PR [Accelerate signer fixtures creation in tests #2161](https://github.com/input-output-hk/mithril/pull/2161) has been merged. The issue is closed
 
 ## 2024-12-06
 
