@@ -71,6 +71,16 @@ try to fix all links in the wiki at least
 ## 
 # December 2024
 
+## 2024-12-12
+
+* Today, we have worked on these issues:
+  * [Re-compute certificate chain on dev-preview leads to an epoch gap #2173](https://github.com/input-output-hk/mithril/issues/2173): we have created the bug issue and investigated it. We have understood the source of the problem and we have made sure that this will not be an issue with the release of distribution `2450`
+  * [Release 2450 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have monitored the adoption of the new [`2450.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2450.0-pre) on the `pre-release-preview` network before we can release the `2450` distribution
+  * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue and developments have been pushed to the [ensemble/2151/implement-sub-builders](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/implement-sub-builders) branch. A new PR will be created shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the versions of the signers compatible with the era switch to Pythagoras on `release-mainnet`. We have also kept monitoring the upcoming era switch on the `release-preprod` for the transition to epoch `186`
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): the draft PR [Experimental: Cache in client certificate verification (lib and wasm) #2166](https://github.com/input-output-hk/mithril/pull/2166) is pending review
+  * We have also prepared the sprint planning for the next iteration
+
 ## 2024-12-11
 
 * The team worked on these issues:
