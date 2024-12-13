@@ -71,6 +71,16 @@ try to fix all links in the wiki at least
 ## 
 # December 2024
 
+## 2024-12-13
+
+* Today, we have worked on these issues:
+  * [Release 2450 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have monitored the adoption of the new [`2450.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2450.0-pre) on the `pre-release-preview` network before we can release the `2450` distribution
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): the PR [Experimental: Cache in client certificate verification (lib and wasm) #2166](https://github.com/input-output-hk/mithril/pull/2166) has been reviewed and some modifications are being done before we can merge it
+  * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue and developments have been pushed to the [ensemble/2151/implement-sub-builders](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/implement-sub-builders) branch. A new PR will be created shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the versions of the signers compatible with the era switch to Pythagoras on `release-mainnet`. We have also kept monitoring the upcoming era switch on the `release-preprod` network for the transition to epoch `186`
+    * [Support stable and unstable versions of the explorer #2172](https://github.com/input-output-hk/mithril/issues/2172): the issue has been created and groomed. We have started to work on it and a PR will be created shortly
+  * We have also rotated the KES keys of the SPOs on the `testing-preview` and `release-preprod` networks
+
 ## 2024-12-12
 
 * Today, we have worked on these issues:
