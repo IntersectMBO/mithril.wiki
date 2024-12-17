@@ -71,7 +71,17 @@ try to fix all links in the wiki at least
 ## 
 # December 2024
 
-## 2024-12-18
+## 2024-12-17
+
+* The team worked on these topics:
+  * [Release 2450 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have released the [`2450`](https://github.com/input-output-hk/mithril/releases/tag/2450.0) which has been deployed on the `release-mainnet` and `release-preprod` networks. The issue is closed
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): the PR [Experimental: Cache in client certificate verification (lib and wasm) #2166](https://github.com/input-output-hk/mithril/pull/2166) has been reviewed and some modifications are being made
+  * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): the PR [Feat: implement the Ancillary sub builder for Incremental Cardano DB #2180](https://github.com/input-output-hk/mithril/pull/2180) has been created, reviewed and merged. We will create a new PR shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: the era switch on the `release-preprod` network took place as expected at the transition to epoch `186`. We have created a dev blog post [Era switch to Pythagoras](https://mithril.network/doc/dev-blog/2024/12/17/era-switch-pythagoras) about the era switch
+    * [Support stable and unstable versions of the explorer #2172](https://github.com/input-output-hk/mithril/issues/2172): the PR [Build and publish an unstable explorer version #2181](https://github.com/input-output-hk/mithril/pull/2181) has been created, reviewed and merged. The PR [ci: publish packaged explorer in latest release #2185](https://github.com/input-output-hk/mithril/pull/2185) has been created and is pending review
+    * [Implement artifact routes for Incremental Cardano DB in aggregator REST API #2152](https://github.com/input-output-hk/mithril/issues/2152): we have started to work on the issue and the developments have been pushed to the [jpraynaud/2152-cardano-db-artifact-routes](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2152-cardano-db-artifact-routes) branch. A PR will be created shortly
+
+## 2024-12-16
 
 * Today, we have worked on these issues:
   * [Release 2450 distribution #2124](https://github.com/input-output-hk/mithril/issues/2124): we have monitored the adoption of the new [`2450.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2450.0-pre) on the `pre-release-preview` network before we can release the `2450` distribution
