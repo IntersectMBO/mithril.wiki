@@ -1,3 +1,25 @@
+## 2024/11/27
+- Incentives:
+	- Rewards should ideally cover node operational costs.
+	- Happiness rewards (based on network performance) could encourage participation.
+	- Participation rewards are not yet fully modeled or implemented.
+	- Ensuring good actors are rewarded while avoiding adversarial manipulation.
+	- Simplicity is prioritized for early models, with more sophisticated approaches to be added later.
+	- Small operators may struggle to benefit from rewards: inclusivity vs. efficiency.
+	- Fewer, larger stake pools are easier to incentivize and manage compared to numerous smaller ones.
+	- A significant number of small pools may never contribute meaningfully under a lottery-based reward system.
+	- Encourage merging smaller pools or setting minimum stake thresholds.
+	- Address the risk of adversarial behavior if smaller pools are excluded.
+	- Sync with Vangelis for insights on incentives and participation models.
+- SNARKs for Mithril and Alba
+	- Alba may have advantages (no pairings required, simple hash calculations), but Mithril faces challenges with linear pairing checks.
+	- Research on related algorithms and fields is ongoing.
+	- Verification times and proving efficiency need further evaluation.
+	- Updates on field arithmetic and implementation viability will be shared in the coming weeks.
+- Protocol Parameter Updates
+	- Current protocol parameters are slightly outdated.
+	- Updated values for protocol constants will be shared in the channel to ensure alignment with the latest research.
+
 ## 2024/11/13
 - Efforts to reduce input size are ongoing; Mithril remains the best candidate for Peras.
 - SNARKs on ALBA being explored. Proof size and circuit compatibility under evaluation.
