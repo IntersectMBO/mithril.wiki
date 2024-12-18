@@ -71,6 +71,15 @@ try to fix all links in the wiki at least
 ## 
 # December 2024
 
+## 2024-12-18
+
+* The team worked on these issues:
+  * [Handle cache for certificate verification in WASM client #1484](https://github.com/input-output-hk/mithril/issues/1484): the PR [Experimental: Cache in client certificate verification (lib and wasm) #2166](https://github.com/input-output-hk/mithril/pull/2166) has been reviewed and some modifications are still being made. It will be merged shortly
+  * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): the developments have been pushed to the [ensemble/2151/create-ancillary-archive](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/create-ancillary-archive) branch. We will create a new PR shortly
+  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+    * [Support stable and unstable versions of the explorer #2172](https://github.com/input-output-hk/mithril/issues/2172): the PR [ci: publish packaged explorer in latest release #2185](https://github.com/input-output-hk/mithril/pull/2185) has been reviewed and merged. The issue is closed
+    * [Implement artifact routes for Incremental Cardano DB in aggregator REST API #2152](https://github.com/input-output-hk/mithril/issues/2152): the draft PR [Feat: implement CardanoDatabase artifact routes #2187](https://github.com/input-output-hk/mithril/pull/2187) has been created and will be ready to be reviewed shortly
+
 ## 2024-12-17
 
 * The team worked on these topics:
