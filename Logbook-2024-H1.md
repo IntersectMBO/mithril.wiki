@@ -1,4 +1,4 @@
-[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook)
+[Newer Entries](https://github.com/input-output-hk/mithril/wiki/Logbook-2024-H2)
 
 * [June 24](#june-2024)
 * [May 2024](#may-2024)
