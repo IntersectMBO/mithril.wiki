@@ -73,15 +73,14 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
-# December 2024
+# January 2025
 
-## 2024-12-20
+## 2025-01-02
 
-* Today, we have worked on these issues:
-  * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): the PR [feat: extend Snapshotter to archive only specific files and directories #2189](https://github.com/input-output-hk/mithril/pull/2189) has been created and reviewed, it will be merged shortly. The other developments have been pushed to the [ensemble/2151/create-ancillary-archive](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/create-ancillary-archive) branch. We will create a new PR shortly.
-  * [Implement artifact routes for Incremental Cardano DB in aggregator REST API #2152](https://github.com/input-output-hk/mithril/issues/2152): the PR [Feat: implement CardanoDatabase artifact routes #2187](https://github.com/input-output-hk/mithril/pull/2187) has been completed and merged. The issue is closed
-  * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
-  * [Run nightly Aggregator Stress Test and Client Multi Platform workflows #2177](https://github.com/input-output-hk/mithril/issues/2177): the draft PR [Feat: add workflows to Nightly Dispatcher #2188](https://github.com/input-output-hk/mithril/pull/2188) will be ready to be reviewed shortly
-  * [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
-  * We have also checked that none of the tests SPOS we are running needed to have their KES keys rotated
+* [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): the PR [feat: extend Snapshotter to archive only specific files and directories #2189](https://github.com/input-output-hk/mithril/pull/2189) has been merged. The draft PR [Feat: ancillary archive creation #2191](https://github.com/input-output-hk/mithril/pull/2191) has been created and it will be ready for review shortly
+* [Run nightly Aggregator Stress Test and Client Multi Platform workflows #2177](https://github.com/input-output-hk/mithril/issues/2177): the PR [Feat: add workflows to Nightly Dispatcher #2188](https://github.com/input-output-hk/mithril/pull/2188) has been reviewed and merged. The issue is closed
+* [Nightly backward compatibility tests failing #2193](https://github.com/input-output-hk/mithril/issues/2193): the issue has been created and the PR [Fix: CardanoDatabase artifacts verification in e2e test #2194](https://github.com/input-output-hk/mithril/pull/2194) has been created, reviewed and merged. The issue is closed
+* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+
 
