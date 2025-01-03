@@ -75,6 +75,15 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-03
+
+* [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have paired on the issue. The PR [Feat: ancillary archive creation #2191](https://github.com/input-output-hk/mithril/pull/2191) is now pending review
+* [Minotaur-Mithril PoC follow-up #2196](https://github.com/input-output-hk/mithril/issues/2196): the issue has been created and will be used to followup on the PoC done by the Minotaur project using Mithril
+* [CardanoDatabase artifact identifiers have collisions #2197](https://github.com/input-output-hk/mithril/issues/2197): the bug issue has been created. The PR [Fix: CardanoDatabase artifact identifier collisions #2198](https://github.com/input-output-hk/mithril/pull/2198) has been created, reviewed and merged. The issue is closed
+* [Chore: upgrade dependencies #2195](https://github.com/input-output-hk/mithril/pull/2195): the PR has been created, reviewed and merged. It fixes some security with dependencies and always failing jobs in the Hydra CI
+* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+
 ## 2025-01-02
 
 * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): the PR [feat: extend Snapshotter to archive only specific files and directories #2189](https://github.com/input-output-hk/mithril/pull/2189) has been merged. The draft PR [Feat: ancillary archive creation #2191](https://github.com/input-output-hk/mithril/pull/2191) has been created and it will be ready for review shortly
