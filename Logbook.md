@@ -75,6 +75,14 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-06
+
+* [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have paired on the issue. The PR [Feat: ancillary archive creation #2191](https://github.com/input-output-hk/mithril/pull/2191) has been reviewed and merged. We will keep working on the issue with the implementation of the immutable file artifact builder
+* [Implement digests route for Incremental Cardano DB in aggregator REST API #2174](https://github.com/input-output-hk/mithril/issues/2174): we have started working on the issue and the developments have been pushed to the [jpraynaud/2174-digests-route-cardano-database-aggregator](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2174-digests-route-cardano-database-aggregator) branch. A PR will be created shortly
+  * [Refactor: enhance inputs for nightly workflows #2200](https://github.com/input-output-hk/mithril/pull/2200): the PR has been created, reviewed and merged
+* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+
 ## 2025-01-03
 
 * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have paired on the issue. The PR [Feat: ancillary archive creation #2191](https://github.com/input-output-hk/mithril/pull/2191) is now pending review
