@@ -75,6 +75,14 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-08
+
+* [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The developments have been pushed to the [ensemble/2151/create-immutable-builder](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/create-immutable-builder) branch and a draft PR will be created shortly
+* [Implement digests route for Incremental Cardano DB in aggregator REST API #2174](https://github.com/input-output-hk/mithril/issues/2174): the PR [Feat: immutable file digests route for CardanoDatabase artifacts aggregator #2204](https://github.com/input-output-hk/mithril/pull/2204) has been reviewed and is ready too be merged
+* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
+* [Client WASM tests for NodeJS are not executed in the CI #2138](https://github.com/input-output-hk/mithril/issues/2138): we have started to work on the issue and the draft PR [Fix: execute Wasm tests on node in CI #2205](https://github.com/input-output-hk/mithril/pull/2205) has been created. It will be ready for review shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+
 ## 2025-01-07
 
 * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have paired on the issue. The developments have been pushed to the [ensemble/2151/create-immutable-builder](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/create-immutable-builder) branch and a draft PR will be created shortly
