@@ -75,12 +75,22 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-09
+
+* [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The developments have been pushed to the [ensemble/2151/create-immutable-builder](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/create-immutable-builder) branch and a draft PR will be created shortly
+* [Implement digests route for Incremental Cardano DB in aggregator REST API #2174](https://github.com/input-output-hk/mithril/issues/2174): the PR [Feat: immutable file digests route for CardanoDatabase artifacts aggregator #2204](https://github.com/input-output-hk/mithril/pull/2204) has been merged. The issue is closed
+* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
+* [Client WASM tests for NodeJS are not executed in the CI #2138](https://github.com/input-output-hk/mithril/issues/2138): we have started to work on the issue and the draft PR [Fix: execute Wasm tests on node in CI #2205](https://github.com/input-output-hk/mithril/pull/2205) has been created. It will be ready for review shortly
+* [Chore: clean TODOs in repository #2206](https://github.com/input-output-hk/mithril/pull/2206): the PR has been created and is pending review
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+* We have also worked on the sprint planning for the next iteration
+
 ## 2025-01-08
 
 * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The developments have been pushed to the [ensemble/2151/create-immutable-builder](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/create-immutable-builder) branch and a draft PR will be created shortly
 * [Implement digests route for Incremental Cardano DB in aggregator REST API #2174](https://github.com/input-output-hk/mithril/issues/2174): the PR [Feat: immutable file digests route for CardanoDatabase artifacts aggregator #2204](https://github.com/input-output-hk/mithril/pull/2204) has been reviewed and is ready too be merged
-* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
-* [Client WASM tests for NodeJS are not executed in the CI #2138](https://github.com/input-output-hk/mithril/issues/2138): we have started to work on the issue and the draft PR [Fix: execute Wasm tests on node in CI #2205](https://github.com/input-output-hk/mithril/pull/2205) has been created. It will be ready for review shortly
+* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue and finalized a draft of the design
+* [Client WASM tests for NodeJS are not executed in the CI #2138](https://github.com/input-output-hk/mithril/issues/2138): we have started to work on the issue and the draft PR [Fix: execute Wasm tests on node in CI #2205](https://github.com/input-output-hk/mithril/pull/2205) has been reviewed and merged. This closes the issue
 * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
 
 ## 2025-01-07
@@ -90,6 +100,7 @@ try to fix all links in the wiki at least
 * [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
 * [Fix: nightly dispatcher workflow #2201](https://github.com/input-output-hk/mithril/pull/2201): the PR has been created, reviewed and merged. It fixes a starup failure of the nightly dispatcher workflow in the CI
 * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+* We have also held the weekly Office Hours meeting on discord
 
 ## 2025-01-06
 
