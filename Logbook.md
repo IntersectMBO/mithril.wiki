@@ -75,6 +75,24 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-13
+
+* [Activate Cardano Stake Distribution certification in release-mainnet #2218](https://github.com/input-output-hk/mithril/issues/2218): the issue has been created and groomed. We have activated the certification of the Cardano stake distribution on the `release-mainnet` network. The issue is closed
+* [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The developments have been pushed to the [ensemble/2151/create-immutable-builder](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/create-immutable-builder) branch and a draft PR will be created shortly
+* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
+* [Chore: clean TODOs in repository (second round) #2220](https://github.com/input-output-hk/mithril/pull/2220): the PR has been created and is pending review
+* [Mithril client does not work in Windows Power Shell #2199](https://github.com/input-output-hk/mithril/issues/2199): we have kept investigating the problem
+* [Upgrade to Cardano 10.1.4 #2208](https://github.com/input-output-hk/mithril/issues/2208): the PR [Feat: Support Cardano node 10.1.4 #2210](https://github.com/input-output-hk/mithril/pull/2210) has been reviewed and merged. All the Mithril networks have been updated to this version of the Cardano node. The issue is closed
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+* [Flakiness in e2e tests in CI #2222](https://github.com/input-output-hk/mithril/issues/2222): the bug issue has been created
+* [Align golden tests implementations in messages #2217](https://github.com/input-output-hk/mithril/issues/2217): the issue has been created and groomed. We have started to work on it. The PR [Align messages golden master tests #2221](https://github.com/input-output-hk/mithril/pull/2221) has been created and is pending review. It will be merged shortly
+* [Implement artifacts cloud synchronization in Incremental Cardano DB with GCP #2211](https://github.com/input-output-hk/mithril/issues/2211): the issue has been created and groomed
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): the issue has been created and groomed
+* [Implement a retry decorator for the FileUploader #2213](https://github.com/input-output-hk/mithril/issues/2213): the issue has been created and groomed
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): the issue has been created and groomed
+* [Enhance Snapshotter to avoid file deletion on error if already exists #2215](https://github.com/input-output-hk/mithril/issues/2215): the issue has been created and groomed
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): the issue has been created and groomed
+
 ## 2025-01-10
 
 * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The developments have been pushed to the [ensemble/2151/create-immutable-builder](https://github.com/input-output-hk/mithril/compare/main...ensemble/2151/create-immutable-builder) branch and a draft PR will be created shortly
