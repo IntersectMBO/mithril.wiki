@@ -75,6 +75,16 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-15
+
+* [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The PR [create immutable builder #2223](https://github.com/input-output-hk/mithril/pull/2223) has been reviewed and is being updated. It will be merged shortly
+* [Mithril client does not work in Windows Power Shell #2199](https://github.com/input-output-hk/mithril/issues/2199): we have worked on updating the documentation so that the commands to use with Windows are easier to find
+* [Implement artifacts cloud synchronization in Incremental Cardano DB with GCP #2211](https://github.com/input-output-hk/mithril/issues/2211): we have kept working on the issue and the new developments have been published to the [jpraynaud/2211-artifact-gcp-synchro-cardano-database](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2211-artifact-gcp-synchro-cardano-database) branch
+* [Activate compression of aggregator HTTP responses #2225](https://github.com/input-output-hk/mithril/issues/2225): the issue has been created and groomed. We have created the draft PR [Feat: compress aggregator HTTP responses #2226](https://github.com/input-output-hk/mithril/pull/2226) which will be ready for review shortly
+* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): we have kept working on the issue
+* [Chore: upgrade release-preprod VM #2224](https://github.com/input-output-hk/mithril/pull/2224): the PR has been created and reviewed. It will be merged shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+
 ## 2025-01-14
 
 * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The PR [create immutable builder #2223](https://github.com/input-output-hk/mithril/pull/2223) has been created and is pending review
