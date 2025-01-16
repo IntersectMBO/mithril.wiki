@@ -75,6 +75,18 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-16
+
+* [Missing debug and info logs in Mithril nodes #2227](https://github.com/input-output-hk/mithril/issues/2227): the bug issue has been created and we have paired on it. We have understood the source of the problem and we will keep working on it to determine the fix to apply
+* [Upgrade testing-sanchonet for respin with Cardano 10.1.4 #2209](https://github.com/input-output-hk/mithril/issues/2209): we have worked on the issue and are waiting for the next epoch before we can see some stake distribution and have the signers registered
+* [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The PR [create immutable builder #2223](https://github.com/input-output-hk/mithril/pull/2223) has been approved and is ready to be merged
+* [Mithril client does not work in Windows Power Shell #2199](https://github.com/input-output-hk/mithril/issues/2199): the PR [doc: add windows powershell commands in client cli documentation #2228](https://github.com/input-output-hk/mithril/pull/2228) has been created and reviewed. It will be merged shortly
+* [Implement artifacts cloud synchronization in Incremental Cardano DB with GCP #2211](https://github.com/input-output-hk/mithril/issues/2211): we have kept working on the issue and the new developments have been published to the [jpraynaud/2211-artifact-gcp-synchro-cardano-database](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2211-artifact-gcp-synchro-cardano-database) branch. A PR will be created shortly
+* [Activate compression of aggregator HTTP responses #2225](https://github.com/input-output-hk/mithril/issues/2225): the issue has been created and groomed. We have kept working on the draft PR [Feat: compress aggregator HTTP responses #2226](https://github.com/input-output-hk/mithril/pull/2226). It will be ready for review shortly
+* [Design mithril-common split & re-organization in repository #2175](https://github.com/input-output-hk/mithril/issues/2175): the issue is closed
+* [Chore: upgrade release-preprod VM #2224](https://github.com/input-output-hk/mithril/pull/2224): the PR has been approved and will be merged shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+
 ## 2025-01-15
 
 * [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The PR [create immutable builder #2223](https://github.com/input-output-hk/mithril/pull/2223) has been reviewed and is being updated. It will be merged shortly
