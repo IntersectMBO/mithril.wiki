@@ -75,6 +75,20 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-17
+
+* [Signer does not handle properly signature signed entity timeout #2229](https://github.com/input-output-hk/mithril/issues/2229): the bug issue has been created and the draft PR [Fix: Signer node properly handles /register-signatures responses when the message has expired #2232](https://github.com/input-output-hk/mithril/pull/2232) has been created. It will be ready for review shortly
+* [Missing debug and info logs in Mithril nodes #2227](https://github.com/input-output-hk/mithril/issues/2227): the PR [Fix: missing DEBUG logs release builds #2231](https://github.com/input-output-hk/mithril/pull/2231) has been created, reviewed and merged. The issue is closed
+* [Upgrade testing-sanchonet for respin with Cardano 10.1.4 #2209](https://github.com/input-output-hk/mithril/issues/2209): we have received the first signer registrations and we will create a new genesis certificate at the next epoch
+* [Implement artifacts builder for Incremental Cardano DB #2151](https://github.com/input-output-hk/mithril/issues/2151): we have kept pairing on the issue. The PR [create immutable builder #2223](https://github.com/input-output-hk/mithril/pull/2223) has been merged. The issue is closed
+* [Mithril client does not work in Windows Power Shell #2199](https://github.com/input-output-hk/mithril/issues/2199): the PR [doc: add windows powershell commands in client cli documentation #2228](https://github.com/input-output-hk/mithril/pull/2228) has merged. The issue is closed
+* [Implement artifacts cloud synchronization in Incremental Cardano DB with GCP #2211](https://github.com/input-output-hk/mithril/issues/2211): the draft PR [Feat: GcpUploader implements synchronization for Cardano database artifacts #2233](https://github.com/input-output-hk/mithril/pull/2233) has been created. It will be ready for review shortly
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have started to work on the issue and a PR will be created shortly
+* [Activate compression of aggregator HTTP responses #2225](https://github.com/input-output-hk/mithril/issues/2225): we have kept working on the draft PR [Feat: compress aggregator HTTP responses #2226](https://github.com/input-output-hk/mithril/pull/2226). It will be ready for review shortly
+* [Chore: upgrade release-preprod VM #2224](https://github.com/input-output-hk/mithril/pull/2224): the PR has been approved and will be merged shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+* We have also made sure that no test SPOs that we operate needed their KES keys rotated
+
 ## 2025-01-16
 
 * [Missing debug and info logs in Mithril nodes #2227](https://github.com/input-output-hk/mithril/issues/2227): the bug issue has been created and we have paired on it. We have understood the source of the problem and we will keep working on it to determine the fix to apply
