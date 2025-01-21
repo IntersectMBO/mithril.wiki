@@ -75,6 +75,20 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-21
+
+* [Implement artifacts cloud synchronization in Incremental Cardano DB with GCP #2211](https://github.com/input-output-hk/mithril/issues/2211): the PR [Feat: GcpUploader implements synchronization for Cardano database artifacts #2233](https://github.com/input-output-hk/mithril/pull/2233) has been reviewed and mergeed. The issue is closed
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
+* [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): we have kept working on the issue and the developments have been pushed to the [https://github.com/input-output-hk/mithril/compare/main...ensemble/2234/incremental-db-artifact-production-optimizations](ensemble/2234/incremental-db-artifact-production-optimizations) branch. A PR will be created shortly
+* [OpenAPI examples check is not working #2235](https://github.com/input-output-hk/mithril/issues/2235): we have started to work on the issue. The developments have been pushed to the [sfa/2235/openapi_examples_check](https://github.com/input-output-hk/mithril/compare/main...sfa/2235/openapi_examples_check) branch. A PR will be created shortly
+* [Grafana aggregator dashboard is not working on release networks #2230](https://github.com/input-output-hk/mithril/issues/2230): we have investigated and understood the origin of the problem. The fix has been applied and the issue is closed
+* [Fix: support trailing whitespace in protocol key files #2236](https://github.com/input-output-hk/mithril/pull/2236): the PR  has been created and reviewed. It will be merged shortly
+* [Activate compression of aggregator HTTP responses #2225](https://github.com/input-output-hk/mithril/issues/2225): we have kept working on the draft PR [Feat: compress aggregator HTTP responses #2226](https://github.com/input-output-hk/mithril/pull/2226). It will be ready for review shortly
+* [Chore: upgrade release-preprod VM #2224](https://github.com/input-output-hk/mithril/pull/2224): the PR has been approved and will be merged shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+* [OpenAPI examples check is not working #2235](https://github.com/input-output-hk/mithril/issues/2235): the bug issue has been created
+* We have also held our weekly Office Hours on Discord
+
 ## 2025-01-20
 
 * [Signer does not handle properly signature signed entity timeout #2229](https://github.com/input-output-hk/mithril/issues/2229): the PR [Fix: Signer node properly handles /register-signatures responses when the message has expired #2232](https://github.com/input-output-hk/mithril/pull/2232) has been reviewed and merged. The issue is closed
