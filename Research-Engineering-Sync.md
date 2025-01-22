@@ -1,3 +1,23 @@
+## 2025/01/10
+- Work is ongoing to document the process of SNARKifying components of Alba and Mithril.
+- Recursive certificates and proof optimizations were explored, with detailed discussions on their implementation feasibility.
+- Key primitives include Merkle trees, accumulators, and polynomial commitment schemes like KZG.
+- High computational costs for eligibility checks and proof verification due to a linear relationship with the number of signers.
+- Optimizations such as batching, replacing Merkle proofs, and alternative accumulators (e.g., KZG) were discussed to reduce constraints.
+- The current state of recursive SNARKs and the impact of different accumulators on compatibility and performance were reviewed.
+- Alba's design may allow simpler SNARKification compared to Mithril due to fewer constraints and flexible accumulators.
+- Compatibility with existing protocols and tools (e.g., Plutus) was highlighted as a priority.
+- Proof size and proving times were discussed, with KZG showing advantages in constant proof size and verification time over IPA.
+- Aggregators will handle SNARK proof generation, with minimal impact on individual signers.
+- A transition to optimized structures may require breaking changes but could improve scalability.
+- Next Steps:
+	- Finalize documentation on SNARKification components, including gadgets, constraints, and benchmarks.
+	- Test recursive SNARK setups for feasibility and performance.
+	- Assess hardware requirements for aggregators and the potential for GPU-accelerated proving.
+	- Begin prototyping SNARKified components for Alba and Mithril within 2–3 weeks.
+	- Explore potential optimizations for eligibility checks and accumulator usage.
+	- Coordinate with related teams on the recursive SNARK framework and cross-project integration.
+
 ## 2024/11/27
 - Incentives:
 	- Rewards should ideally cover node operational costs.
