@@ -75,6 +75,17 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-22
+
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
+* [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): the PRs [Incremental Cardano DB artifact production enhancements #2239](https://github.com/input-output-hk/mithril/pull/2239) and [refactor(aggregator): better url sanitization process by using a value object #2241](https://github.com/input-output-hk/mithril/pull/2241) have been created, reviewed and merged. A new PR will be created shortly
+* [OpenAPI examples check is not working #2235](https://github.com/input-output-hk/mithril/issues/2235): the PR [Openapi examples check #2240](https://github.com/input-output-hk/mithril/pull/2240) has been created and is pending review. It will be merged shortly
+* [Fix: support trailing whitespace in protocol key files #2236](https://github.com/input-output-hk/mithril/pull/2236): the PR has been merged
+* [Activate compression of aggregator HTTP responses #2225](https://github.com/input-output-hk/mithril/issues/2225): we have kept working on the draft PR [Feat: compress aggregator HTTP responses #2226](https://github.com/input-output-hk/mithril/pull/2226). It will be ready for review shortly
+* [Chore: upgrade release-preprod VM #2224](https://github.com/input-output-hk/mithril/pull/2224): the PR has been merged
+* [Implement a retry decorator for the FileUploader #2213](https://github.com/input-output-hk/mithril/issues/2213): we have started to work on the issue and the developments have been pushed to the [sfa/2213/implement_fileuploader_retry_decorator](https://github.com/input-output-hk/mithril/compare/main...sfa/2213/implement_fileuploader_retry_decorator) branch. A PR will be created shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+
 ## 2025-01-21
 
 * [Implement artifacts cloud synchronization in Incremental Cardano DB with GCP #2211](https://github.com/input-output-hk/mithril/issues/2211): the PR [Feat: GcpUploader implements synchronization for Cardano database artifacts #2233](https://github.com/input-output-hk/mithril/pull/2233) has been reviewed and mergeed. The issue is closed
@@ -82,11 +93,10 @@ try to fix all links in the wiki at least
 * [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): we have kept working on the issue and the developments have been pushed to the [https://github.com/input-output-hk/mithril/compare/main...ensemble/2234/incremental-db-artifact-production-optimizations](ensemble/2234/incremental-db-artifact-production-optimizations) branch. A PR will be created shortly
 * [OpenAPI examples check is not working #2235](https://github.com/input-output-hk/mithril/issues/2235): we have started to work on the issue. The developments have been pushed to the [sfa/2235/openapi_examples_check](https://github.com/input-output-hk/mithril/compare/main...sfa/2235/openapi_examples_check) branch. A PR will be created shortly
 * [Grafana aggregator dashboard is not working on release networks #2230](https://github.com/input-output-hk/mithril/issues/2230): we have investigated and understood the origin of the problem. The fix has been applied and the issue is closed
-* [Fix: support trailing whitespace in protocol key files #2236](https://github.com/input-output-hk/mithril/pull/2236): the PR  has been created and reviewed. It will be merged shortly
+* [Fix: support trailing whitespace in protocol key files #2236](https://github.com/input-output-hk/mithril/pull/2236): the PR has been created and reviewed. It will be merged shortly
 * [Activate compression of aggregator HTTP responses #2225](https://github.com/input-output-hk/mithril/issues/2225): we have kept working on the draft PR [Feat: compress aggregator HTTP responses #2226](https://github.com/input-output-hk/mithril/pull/2226). It will be ready for review shortly
 * [Chore: upgrade release-preprod VM #2224](https://github.com/input-output-hk/mithril/pull/2224): the PR has been approved and will be merged shortly
 * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
-* [OpenAPI examples check is not working #2235](https://github.com/input-output-hk/mithril/issues/2235): the bug issue has been created
 * We have also held our weekly Office Hours on Discord
 
 ## 2025-01-20
