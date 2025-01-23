@@ -75,6 +75,16 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-23
+
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
+* [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): the PRs [Incremental Cardano DB artifact production enhancements #2239](https://github.com/input-output-hk/mithril/pull/2239) and [refactor(aggregator): better url sanitization process by using a value object #2241](https://github.com/input-output-hk/mithril/pull/2241) have been merged. A new PR will be created shortly
+* [OpenAPI examples check is not working #2235](https://github.com/input-output-hk/mithril/issues/2235): the PR [Openapi examples check #2240](https://github.com/input-output-hk/mithril/pull/2240) has been reviewed and merged. The issue is closed
+* [Activate compression of aggregator HTTP responses #2225](https://github.com/input-output-hk/mithril/issues/2225): we have kept working on the draft PR [Feat: compress aggregator HTTP responses #2226](https://github.com/input-output-hk/mithril/pull/2226). It will be ready for review shortly
+* [Implement a retry decorator for the FileUploader #2213](https://github.com/input-output-hk/mithril/issues/2213): we have started to work on the issue and the developments have been pushed to the [sfa/2213/implement_fileuploader_retry_decorator](https://github.com/input-output-hk/mithril/compare/main...sfa/2213/implement_fileuploader_retry_decorator) branch. A PR will be created shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+* We have also been preparing the sprint planning for the next iteration
+
 ## 2025-01-22
 
 * [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
