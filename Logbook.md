@@ -75,6 +75,15 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-24
+
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
+* [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): the developments have been pushed to the [ensemble/2234/permanent_storage_of_immutables_trio_archives](https://github.com/input-output-hk/mithril/compare/main...ensemble/2234/permanent_storage_of_immutables_trio_archives) branch. A PR will be created shortly
+* [Activate compression of aggregator HTTP responses #2225](https://github.com/input-output-hk/mithril/issues/2225): the PR [Feat: compress aggregator HTTP responses #2226](https://github.com/input-output-hk/mithril/pull/2226) is pending review. It will be ready for review shortly
+* [Implement a retry mechanism for the FileUploader #2213](https://github.com/input-output-hk/mithril/issues/2213): we have kept on the issue and the developments have been pushed to the [sfa/2213/implement_fileuploader_retry_decorator](https://github.com/input-output-hk/mithril/compare/main...sfa/2213/implement_fileuploader_retry_decorator) branch. A PR will be created shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+* We have also verified that no test SPOs we operate needed their KES keys rotated
+
 ## 2025-01-23
 
 * [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
