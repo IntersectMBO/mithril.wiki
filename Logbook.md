@@ -75,6 +75,19 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-28
+
+* [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): the PR [Permanent storage of immutables trio archives #2256](https://github.com/input-output-hk/mithril/pull/2256) has been created, reviewed and validated. It will be merged shortly
+* [Implement a retry mechanism for the FileUploader #2213](https://github.com/input-output-hk/mithril/issues/2213): the PR [Implement a retry mechanism for the FileUploader #2244](https://github.com/input-output-hk/mithril/pull/2244) has merged. The issue is closed
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): the PR [Feat: implement client for CardanoDatabase in client library (list and get) #2255](https://github.com/input-output-hk/mithril/pull/2255) has been reviewed and merged. We have kept working on the issue and we will create a new PR shortly
+* [Implement Incremental Cardano DB in WASM client #2247](https://github.com/input-output-hk/mithril/issues/2247): we have started to work on the issue and the PR [Feat: implement CardanoDatabase in mithril-client WASM #2258](https://github.com/input-output-hk/mithril/pull/2258) has been created and is pending review. It will be merged shortly
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+* [Enhance Snapshotter to avoid file deletion on error if already exists #2215](https://github.com/input-output-hk/mithril/issues/2215): we have worked on the issue and the PR [Do not delete an already existing archive on error #2257](https://github.com/input-output-hk/mithril/pull/2257) has been created and is pending review. It will be merged shortly
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): we have started to work on the issue and the draft PR [chore(ci): upgrade workflows running on ubuntu 22.04 to 24.04 #2259](https://github.com/input-output-hk/mithril/pull/2259) has been created and will be ready for review shortly
+* We have also held the weekly Office Hours meeting on Discord
+* Finally, we have prepared the demo path for the monthly review
+
 ## 2025-01-27
 
 * [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): the developments have been pushed to the [ensemble/2234/permanent_storage_of_immutables_trio_archives](https://github.com/input-output-hk/mithril/compare/main...ensemble/2234/permanent_storage_of_immutables_trio_archives) branch. A PR will be created shortly
