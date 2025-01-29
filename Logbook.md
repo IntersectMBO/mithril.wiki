@@ -75,10 +75,26 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-29
+
+* [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): the PR [Permanent storage of immutables trio archives #2256](https://github.com/input-output-hk/mithril/pull/2256) has been merged. The issue is closed
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2214-client-library-cardano-database-restore](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2214-client-library-cardano-database-restore) branch
+* [Implement Incremental Cardano DB in WASM client #2247](https://github.com/input-output-hk/mithril/issues/2247): the PR [Feat: implement CardanoDatabase in mithril-client WASM #2258](https://github.com/input-output-hk/mithril/pull/2258) has been reviewed and merged. The issue is closed
+* [Enhance Snapshotter to avoid file deletion on error if already exists #2215](https://github.com/input-output-hk/mithril/issues/2215): the PR [Do not delete an already existing archive on error #2257](https://github.com/input-output-hk/mithril/pull/2257) has reviewed and merged. The issue is closed
+* [Use native-tls-vendored feature of reqwest in crates #2252](https://github.com/input-output-hk/mithril/issues/2252): the PR [Use tls vendored from reqwest #2260](https://github.com/input-output-hk/mithril/pull/2260) has been created, reviewed and merged. The issue is closed
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): the PR [chore(ci): upgrade workflows running on ubuntu 22.04 to 24.04 #2259](https://github.com/input-output-hk/mithril/pull/2259) has been reviewed and merged. We will keep working on the issue
+* [Create a manual workflow to test emails alert delivery #2251](https://github.com/input-output-hk/mithril/issues/2251): we have created the PR [CI: move notify-on-failure to a dedicated workflow #2262](https://github.com/input-output-hk/mithril/pull/2262) which is pending review
+* [Implement monitoring and dashboarding for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): we have started to work on the issue and a PR will be created shortly
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): we have started to work on the issue and a PR will be created shortly
+* [Refactor: improve variable and function names in fake aggregator #2261](https://github.com/input-output-hk/mithril/pull/2261): the PR has been created, reviewed and merged
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+* Finally, we have presented the monthly review
+
 ## 2025-01-28
 
 * [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): the PR [Permanent storage of immutables trio archives #2256](https://github.com/input-output-hk/mithril/pull/2256) has been created, reviewed and validated. It will be merged shortly
-* [Implement a retry mechanism for the FileUploader #2213](https://github.com/input-output-hk/mithril/issues/2213): the PR [Implement a retry mechanism for the FileUploader #2244](https://github.com/input-output-hk/mithril/pull/2244) has merged. The issue is closed
+* [Implement a retry mechanism for the FileUploader #2213](https://github.com/input-output-hk/mithril/issues/2213): the PR [Implement a retry mechanism for the FileUploader #2244](https://github.com/input-output-hk/mithril/pull/2244) has been merged. The issue is closed
 * [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): the PR [Feat: implement client for CardanoDatabase in client library (list and get) #2255](https://github.com/input-output-hk/mithril/pull/2255) has been reviewed and merged. We have kept working on the issue and we will create a new PR shortly
 * [Implement Incremental Cardano DB in WASM client #2247](https://github.com/input-output-hk/mithril/issues/2247): we have started to work on the issue and the PR [Feat: implement CardanoDatabase in mithril-client WASM #2258](https://github.com/input-output-hk/mithril/pull/2258) has been created and is pending review. It will be merged shortly
 * [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
