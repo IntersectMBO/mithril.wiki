@@ -75,6 +75,17 @@ try to fix all links in the wiki at least
 ## 
 # January 2025
 
+## 2025-01-30
+
+* [release-mainnet was unavailable #2264](https://github.com/input-output-hk/mithril/issues/2264): the issue has been created and we have investigated the origin of the problem
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2214-client-library-cardano-database-restore](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2214-client-library-cardano-database-restore) branch
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): we will keep working on the issue shortly
+* [Create a manual workflow to test emails alert delivery #2251](https://github.com/input-output-hk/mithril/issues/2251): the PR [CI: move notify-on-failure to a dedicated workflow #2262](https://github.com/input-output-hk/mithril/pull/2262) has been reviwed and merged. The issue is closed
+* [Implement monitoring and dashboarding for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): the draft PR [monitoring for incremental cardano db #2265](https://github.com/input-output-hk/mithril/pull/2265) has been created
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the draft PR [Feat: Implement cardano-db-v2 command in client CLI #2266](https://github.com/input-output-hk/mithril/pull/2266) has been created
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have kept monitoring the adoption of the signer version compatible with the era switch
+
 ## 2025-01-29
 
 * [Incremental Cardano DB artifacts production enhancements #2234](https://github.com/input-output-hk/mithril/issues/2234): the PR [Permanent storage of immutables trio archives #2256](https://github.com/input-output-hk/mithril/pull/2256) has been merged. The issue is closed
