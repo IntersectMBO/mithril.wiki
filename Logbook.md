@@ -91,6 +91,7 @@ try to fix all links in the wiki at least
 * [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the PR [Feat: Implement cardano-db-v2 command in client CLI #2266](https://github.com/input-output-hk/mithril/pull/2266) has been updated and is pending review
 * [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
 * [Split mithril-common crate - Preliminary work #2253](https://github.com/input-output-hk/mithril/issues/2253): we have started to work on the issue and the developments have been pushed to the [sfa/2253/remove_mithril_common_circular_dependencies](https://github.com/input-output-hk/mithril/compare/main...sfa/2253/remove_mithril_common_circular_dependencies) branch. A draft PR will be created shortly
+* We have also rotated the KES keys of the `pre-release-preview` SPOs
 
 ## 2025-01-30
 
