@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [February 25](#february-2025)
 * [January 25](#january-2025)
 
 ### [2024-H2](https://github.com/input-output-hk/mithril/wiki/Logbook-2024-H2)
@@ -73,7 +74,23 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# February 2025
+
+## 2025-02-03
+
 # January 2025
+
+## 2025-01-31
+
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we have created the transaction to schedule the switch to the new era at epoch `539` (in 2 epochs)
+* [release-mainnet was unavailable #2264](https://github.com/input-output-hk/mithril/issues/2264): the issue has been investigated. There is no fix currently, but we will make some optimizations on the database size shortly to avoid the problem in the long run
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2214-client-library-cardano-database-restore](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2214-client-library-cardano-database-restore) branch
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): we will keep working on the issue shortly
+* [Implement monitoring and dashboarding for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): the PR [Monitoring for incremental cardano db #2265](https://github.com/input-output-hk/mithril/pull/2265) has been updated and is pending review
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the PR [Feat: Implement cardano-db-v2 command in client CLI #2266](https://github.com/input-output-hk/mithril/pull/2266) has been updated and is pending review
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): we have kept working on the issue and a PR will be created shortly
+* [Split mithril-common crate - Preliminary work #2253](https://github.com/input-output-hk/mithril/issues/2253): we have started to work on the issue and the developments have been pushed to the [sfa/2253/remove_mithril_common_circular_dependencies](https://github.com/input-output-hk/mithril/compare/main...sfa/2253/remove_mithril_common_circular_dependencies) branch. A draft PR will be created shortly
 
 ## 2025-01-30
 
