@@ -79,6 +79,14 @@ try to fix all links in the wiki at least
 
 ## 2025-02-03
 
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we are monitoring the `release-mainnet` network until the era switch is triggered
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2214-client-library-cardano-database-restore](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2214-client-library-cardano-database-restore) branch
+* [Implement monitoring and dashboarding for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): the PR [Monitoring for incremental cardano db #2265](https://github.com/input-output-hk/mithril/pull/2265) has been reviewed and merged
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the PR [Feat: Implement cardano-db-v2 command in client CLI #2266](https://github.com/input-output-hk/mithril/pull/2266) has been reviewed and merged
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): the PR [explorer: Add cardano db v2 support & rework tabs layout #2270](https://github.com/input-output-hk/mithril/pull/2270) has been created and is pending review
+* [Split mithril-common crate - Preliminary work #2253](https://github.com/input-output-hk/mithril/issues/2253): the draft PR [Remove mithril common circular dependencies and random feature #2269](https://github.com/input-output-hk/mithril/pull/2269) has been created and will be ready for review shortly
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): we will keep working on the issue shortly
+
 # January 2025
 
 ## 2025-01-31
