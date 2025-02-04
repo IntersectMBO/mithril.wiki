@@ -77,6 +77,18 @@ try to fix all links in the wiki at least
 
 # February 2025
 
+## 2025-02-04
+
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we are monitoring the `release-mainnet` network until the era switch is triggered
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2214-client-library-cardano-database-restore](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2214-client-library-cardano-database-restore) branch
+* [Update explorer for Incremental Cardano DB #2212](https://github.com/input-output-hk/mithril/issues/2212): the PR [explorer: Add cardano db v2 support & rework tabs layout #2270](https://github.com/input-output-hk/mithril/pull/2270) has reviewed and merged. The issue is closed
+* [Split mithril-common crate - Preliminary work #2253](https://github.com/input-output-hk/mithril/issues/2253): the PR [Remove mithril common circular dependencies and random feature #2269](https://github.com/input-output-hk/mithril/pull/2269) has been reviewed and merged. The issue is closed
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): we have created the PR [Add warning for linux requirements upgrade #2275](https://github.com/input-output-hk/mithril/pull/2275) which has been reviewed and merged. We will keep working on the issue shortly
+* [End of support for MacOS x64 builds in the CI #2250](https://github.com/input-output-hk/mithril/issues/2250): we have started to work on the issue and the developments have been pushed to the [https://github.com/input-output-hk/mithril/compare/main...dlachaume/2250/end-support-for-macos-x64-ci-builds](dlachaume/2250/end-support-for-macos-x64-ci-builds) branch. A PR will be created shortly
+* [Add command to create Era keypair in aggregator #2271](https://github.com/input-output-hk/mithril/issues/2271): the issue has been created and grooed. We have created the PR [Add an era subcommand to create keypair #2274](https://github.com/input-output-hk/mithril/pull/2274) which has been reviewed and is ready to be merged
+* [Implement monitoring and dashboarding for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): we will resume the implementation when #2214 is completed
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the developments have been pushed to the [dlachaume/2246/scaffold-download-cardano-db-client-cli](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2246/scaffold-download-cardano-db-client-cli) branch. A PR will be created once #2214 is completed
+
 ## 2025-02-03
 
 * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we are monitoring the `release-mainnet` network until the era switch is triggered
