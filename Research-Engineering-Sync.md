@@ -1,4 +1,32 @@
-## 2025/01/10
+## 2025/01/22
+- SNARKification Updates
+   - Work continues on SNARKification documents with inputs from Dimitar.
+   - Focus on making the document more understandable, reducing cryptographic complexity.
+   - Awaiting final constraints for foreign key arithmetic from the rSNARK team.
+   - Rediscovered that recursion is not needed for certificate verification, which simplifies the process.
+   - Proposed method allows for parallel proof creation, improving efficiency.
+   - Collaboration with the Midnight team on verifying SNARKs for Mithril.
+   - SNARKifying Mithril is complex due to multiple components (e.g., at least three hash functions, VRF for lottery, BLS verification).
+   - SNARK-based verification for Mithril may be feasible but computationally expensive.
+   - Reducing the number of hash functions or using alternative accumulator schemes could improve efficiency.
+   - Decision needed on whether VRF and certain eligibility checks should be included in the SNARK or handled separately.
+- Incentives Discussion
+   - Short-term goal: Provide incentives to help SPOs cover the expenses of running Mithril signers.
+   - Long-term goal: Develop an automated, on-chain incentive mechanism.
+   - Plan to increase participation without direct incentives by integrating Mithril into the Cardano node installation.
+   - Default installation of Mithril as an option during Cardano node setup.
+   - Initial funding will come from external sources (e.g., Cardano Foundation, Intersect).
+   - Need to estimate required budget based on scientific data.
+   - Ensuring an incentive model that accounts for the stake pools' represented stake.
+   - Plan to start with a centralized, manual incentive mechanism before transitioning to an on-chain solution.
+- Next steps:
+   - JP to prepare an estimate of Mithril signer usage and operational costs.
+   - Vangelis and Pyrros to adapt their theoretical paper to practical implementation.
+   - Reza to write a proposal document for incentives and share it for feedback.
+   - Vangelis to share slides related to the paper on incentives.
+   - Continue refining incentive mechanisms based on community feedback and participation trends.  
+
+## 2025/01/08
 - Work is ongoing to document the process of SNARKifying components of Alba and Mithril.
 - Recursive certificates and proof optimizations were explored, with detailed discussions on their implementation feasibility.
 - Key primitives include Merkle trees, accumulators, and polynomial commitment schemes like KZG.
