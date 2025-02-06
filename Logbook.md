@@ -77,6 +77,20 @@ try to fix all links in the wiki at least
 
 # February 2025
 
+## 2025-02-06
+
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we are monitoring the `release-mainnet` network until the era switch is triggered
+* [End of support for MacOS x64 builds in the CI #2250](https://github.com/input-output-hk/mithril/issues/2250): the draft PR [End support for MacOS x64 pre-built binaries #2277](https://github.com/input-output-hk/mithril/pull/2277) has been reviewed and will be be merged when the distribution `2506` has been released
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2214-client-library-cardano-database-restore](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2214-client-library-cardano-database-restore) branch
+* [Implement monitoring and dashboarding for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): we will resume the implementation when #2214 is completed
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the developments have been pushed to the [dlachaume/2246/scaffold-download-cardano-db-client-cli](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2246/scaffold-download-cardano-db-client-cli) branch. A PR will be created once #2214 is completed
+* [Flakiness in e2e tests in CI #2222](https://github.com/input-output-hk/mithril/issues/2222): we have kept investigating the sources of flakiness
+* [Release 2506 distribution #2207](https://github.com/input-output-hk/mithril/issues/2207): we have prepared the preliminary PRs and we plan to create the pre-release tomorrow
+* [Feat: add Accept-Encoding HTTP header for signer and client requests #2282](https://github.com/input-output-hk/mithril/pull/2282): the PR has been updated and is being reviewed
+* [Simplify dependency builder in aggregator #2254](https://github.com/input-output-hk/mithril/issues/2254): we have started to work on the issue and the developments have been pushed to the [djo/2254/aggregator/simplify-dependecy-builder](https://github.com/input-output-hk/mithril/compare/main...djo/2254/aggregator/simplify-dependecy-builder) branch
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): we will resume working on the issue shortly
+* We have also prepared the sprint planning for the next iteration
+
 ## 2025-02-05
 
 * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we are monitoring the `release-mainnet` network until the era switch is triggered
