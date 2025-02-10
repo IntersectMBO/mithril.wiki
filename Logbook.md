@@ -77,6 +77,28 @@ try to fix all links in the wiki at least
 
 # February 2025
 
+## 2025-02-10
+
+* [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: the era switch to Pythagoras has occurred at transition to epoch `539` :tada:. The issue is closed
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the draft PR [feat: client library for incremental Cardano database #2289](https://github.com/input-output-hk/mithril/pull/2289) 
+* [Implement monitoring and dashboarding for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): we will resume the implementation when #2214 is completed
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the developments have been pushed to the [dlachaume/2246/scaffold-download-cardano-db-client-cli](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2246/scaffold-download-cardano-db-client-cli) branch. A PR will be created once #2214 is completed
+* [Flakiness in e2e tests in CI #2222](https://github.com/input-output-hk/mithril/issues/2222): we have kept investigating the sources of flakiness
+* [Release 2506 distribution #2207](https://github.com/input-output-hk/mithril/issues/2207): we have created the `[2506.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2506.0-pre) pre-release distribution which has been deployed successfully on the `pre-release-preview` network
+* [Simplify dependency builder in aggregator #2254](https://github.com/input-output-hk/mithril/issues/2254): the PR [refactor(aggregator): simplify dependency builder #2288](https://github.com/input-output-hk/mithril/pull/2288) has been reviewed and merged. The issue is closed
+* [Fix aggregator stress test #2287](https://github.com/input-output-hk/mithril/pull/2287): the PR [refactor(aggregator): simplify dependency builder #2288](https://github.com/input-output-hk/mithril/pull/2288) has been reviewed and merged. The issue is closed
+* [End of support for MacOS x64 builds in the CI #2250](https://github.com/input-output-hk/mithril/issues/2250): the draft PR [End support for MacOS x64 pre-built binaries #2277](https://github.com/input-output-hk/mithril/pull/2277) has been reviewed and will be be merged when the distribution `2506` has been released
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): we will resume working on the issue shortly
+* [Aggregator stress test is failing #2299](https://github.com/input-output-hk/mithril/issues/2299): the PR [Fix aggregator stress test #2287](https://github.com/input-output-hk/mithril/pull/2287) has been created, reviewed and merged. The issue is closed
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): the bug issue has been created
+* [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): the issue has been created and groomed
+* [Enhance computation of required disk space for Incremental Cardano DB in client CLI #2292](https://github.com/input-output-hk/mithril/issues/2292): the issue has been created and groomed
+* [Support evolving cloud artifact locations type to avoid client breaking change #2293](https://github.com/input-output-hk/mithril/issues/2293): the issue has been created and groomed
+* [Split mithril-common crate - Phase 1 #2294](https://github.com/input-output-hk/mithril/issues/2294): the issue has been created and groomed
+* [testing-sanchonet network decommission #2296](https://github.com/input-output-hk/mithril/issues/2296): the issue has been created and groomed
+* [Document Cardano stake distribution signature in website #2297](https://github.com/input-output-hk/mithril/issues/2297): the issue has been created and groomed
+* [Document Cardano full database signature in website #2298](https://github.com/input-output-hk/mithril/issues/2298): the issue has been created and groomed
+
 ## 2025-02-07
 
 * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: we are monitoring the `release-mainnet` network until the era switch is triggered
