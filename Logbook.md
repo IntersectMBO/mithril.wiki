@@ -77,6 +77,17 @@ try to fix all links in the wiki at least
 
 # February 2025
 
+## 2025-02-11
+
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the draft PR [feat: client library for incremental Cardano database #2289](https://github.com/input-output-hk/mithril/pull/2289) 
+* [Implement monitoring and dashboarding for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): we will resume the implementation when #2214 is completed
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the developments have been pushed to the [dlachaume/2246/scaffold-download-cardano-db-client-cli](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2246/scaffold-download-cardano-db-client-cli) branch. A PR will be created once #2214 is completed
+* [Flakiness in e2e tests in CI #2222](https://github.com/input-output-hk/mithril/issues/2222): the PR [Reduce e2e flakiness by changing protocol parameters #2301](https://github.com/input-output-hk/mithril/pull/2301) has been created and is pending review
+* [Release 2506 distribution #2207](https://github.com/input-output-hk/mithril/issues/2207): we have kept monitoring the `2506.0-pre` pre-release distribution on the `pre-release-preview` network
+* [End of support for MacOS x64 builds in the CI #2250](https://github.com/input-output-hk/mithril/issues/2250): the draft PR [End support for MacOS x64 pre-built binaries #2277](https://github.com/input-output-hk/mithril/pull/2277) has been reviewed and will be be merged when the distribution `2506` has been released
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): we will resume working on the issue shortly
+* [testing-sanchonet network decommission #2296](https://github.com/input-output-hk/mithril/issues/2296): we have created the PR [testing-sanchonet network decommission #2300](https://github.com/input-output-hk/mithril/pull/2300) which is pending review
+
 ## 2025-02-10
 
 * [Activate Pythagoras Mithril era #2034](https://github.com/input-output-hk/mithril/issues/2034)]: the era switch to Pythagoras has occurred at transition to epoch `539` :tada:. The issue is closed
