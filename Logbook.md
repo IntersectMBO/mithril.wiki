@@ -77,6 +77,20 @@ try to fix all links in the wiki at least
 
 # February 2025
 
+## 2025-02-14
+
+* [Release 2506 distribution #2207](https://github.com/input-output-hk/mithril/issues/2207): we have released the [`2506.0`](https://github.com/input-output-hk/mithril/releases/tag/2506.0) and it has been deployed on the `release-mainnet` and `release-preprod` networks. We have also published a security advisory [GHSA-724h-fpm5-4qvr](https://github.com/input-output-hk/mithril/security/advisories/GHSA-724h-fpm5-4qvr) for the certificate chain. The issue is closed
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the draft PR [feat: client library for incremental Cardano database #2289](https://github.com/input-output-hk/mithril/pull/2289) 
+* [Implement monitoring and dashboarding for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): we have resumed working on the issue and a draft PR will be ready shortly
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): we have resumed working on the issue and a draft PR will be ready shortly
+* [End of support for MacOS x64 builds in the CI #2250](https://github.com/input-output-hk/mithril/issues/2250): the draft PR [End support for MacOS x64 pre-built binaries #2277](https://github.com/input-output-hk/mithril/pull/2277) has been reviewed and will be be merged when the distribution `2506` has been released
+* [Upgrade the deprecated ubuntu-20 builders in CI #2216](https://github.com/input-output-hk/mithril/issues/2216): we will resume working on the issue shortly
+* [testing-sanchonet network decommission #2296](https://github.com/input-output-hk/mithril/issues/2296): the PR [testing-sanchonet network decommission #2300](https://github.com/input-output-hk/mithril/pull/2300) is pending review and will be merged shortly
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we have started to investigate the issue
+* [Split mithril-common crate - Phase 1 #2294](https://github.com/input-output-hk/mithril/issues/2294): the PR [Split mithril-common crate by extracting some modules #2304](https://github.com/input-output-hk/mithril/pull/2304) has been validated and will be merged shortly
+* [Digests file for Incremental Cardano DB is not updated on the cloud location #2306](https://github.com/input-output-hk/mithril/issues/2306): we have created the PR [Use a unique name for the cloud location of digests artifacts Cardano database #2314](https://github.com/input-output-hk/mithril/pull/2314) which is pending review
+* We have made sure that no test SPO that we operate needed their KES keys to be rotated
+
 ## 2025-02-13
 
 * [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): we have kept working on the draft PR [feat: client library for incremental Cardano database #2289](https://github.com/input-output-hk/mithril/pull/2289) 
