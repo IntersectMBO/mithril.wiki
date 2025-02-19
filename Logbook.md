@@ -77,6 +77,19 @@ try to fix all links in the wiki at least
 
 # February 2025
 
+## 2025-02-19
+
+* [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): the PR [feat: client library for incremental Cardano database #2289](https://github.com/input-output-hk/mithril/pull/2289) has been merged. The issue is closed
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): we kept working on the draft PR [feat: incremental cardano database restoration with client CLI #2318](https://github.com/input-output-hk/mithril/pull/2318)
+* [Implement monitoring for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): we kept working on the draft PR [feat: incremental cardano database restoration with client CLI #2318](https://github.com/input-output-hk/mithril/pull/2318)
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we have kept investigating the issue
+* [Support evolving cloud artifact locations type to avoid client breaking change #2293](https://github.com/input-output-hk/mithril/issues/2293): the draft PR [feat: Implement an Unknown variant in the artifact locations #2320](https://github.com/input-output-hk/mithril/pull/2320) has updated with new features and is pending review
+* [Cleanup legacy code following Pythagoras era activation #2316](https://github.com/input-output-hk/mithril/issues/2316): we have kept working on the issue and a PR will be created shortly
+* [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): we have started to work on the issue
+* [Document Cardano stake distribution signature in website #2297](https://github.com/input-output-hk/mithril/issues/2297): we have started to work on the issue
+* [Document Cardano transactions signature and proving in website #1700](https://github.com/input-output-hk/mithril/issues/1700): we have started to work on the issue
+* [Document Cardano full database signature in website #2298](https://github.com/input-output-hk/mithril/issues/2298): we have started to work on the issue
+
 ## 2025-02-18
 
 * [Implement Incremental Cardano DB in client library #2214](https://github.com/input-output-hk/mithril/issues/2214): the PR [feat: client library for incremental Cardano database #2289](https://github.com/input-output-hk/mithril/pull/2289) has been reviewed and updated. It will be merged shortly
