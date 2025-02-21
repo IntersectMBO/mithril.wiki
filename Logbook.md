@@ -77,6 +77,20 @@ try to fix all links in the wiki at least
 
 # February 2025
 
+## 2025-02-21
+
+* [Build client WASM fails with Rust 1.85 #2325](https://github.com/input-output-hk/mithril/issues/2325): we have created the bug issue. The PR [Fix wasm build in rust 1.85 #2326](https://github.com/input-output-hk/mithril/pull/2326) has been created, reviewed and merged. The problem is now fixed and the issue is closed
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): we kept working on the draft PR [feat: incremental cardano database restoration with client CLI #2318](https://github.com/input-output-hk/mithril/pull/2318)
+* [Implement monitoring for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): we kept working on the draft PR [feat: incremental cardano database restoration with client CLI #2318](https://github.com/input-output-hk/mithril/pull/2318)
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we have kept investigating the issue
+* [Support evolving cloud artifact locations type to avoid client breaking change #2293](https://github.com/input-output-hk/mithril/issues/2293): the PR [feat: Implement an Unknown variant in the artifact locations #2320](https://github.com/input-output-hk/mithril/pull/2320) has merged. The issue is closed
+* [Cleanup legacy code following Pythagoras era activation #2316](https://github.com/input-output-hk/mithril/issues/2316): we have kept working on the issue and a PR will be created shortly
+* [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): we have kept working on the issue and the developments have been pushed to the [sfa/2291/enhance_artifact_structure_for_incremental_cardano_db](https://github.com/input-output-hk/mithril/compare/main...sfa/2291/enhance_artifact_structure_for_incremental_cardano_db) branch
+* [Document Cardano stake distribution signature in website #2297](https://github.com/input-output-hk/mithril/issues/2297): the PR [Docs: add new Mithril certification section in website #2324](https://github.com/input-output-hk/mithril/pull/2324) is pending review
+* [Document Cardano transactions signature and proving in website #1700](https://github.com/input-output-hk/mithril/issues/1700): the PR [Docs: add new Mithril certification section in website #2324](https://github.com/input-output-hk/mithril/pull/2324) is pending review
+* [Document Cardano full database signature in website #2298](https://github.com/input-output-hk/mithril/issues/2298): the PR [Docs: add new Mithril certification section in website #2324](https://github.com/input-output-hk/mithril/pull/2324) is pending review
+* We have also rotated the KES keys of the SPOs that we operate on `testing-preview` and `release-preprod`
+
 ## 2025-02-20
 
 * [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): we kept working on the draft PR [feat: incremental cardano database restoration with client CLI #2318](https://github.com/input-output-hk/mithril/pull/2318)
