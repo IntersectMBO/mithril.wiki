@@ -77,6 +77,25 @@ try to fix all links in the wiki at least
 
 # February 2025
 
+## 2025-02-24
+
+* [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the PR [feat: incremental cardano database restoration with client CLI #2318](https://github.com/input-output-hk/mithril/pull/2318) has been reviewed and is ready to be merged
+* [Implement monitoring for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): the PR [feat: incremental cardano database restoration with client CLI #2318](https://github.com/input-output-hk/mithril/pull/2318) has been reviewed and is ready to be merged
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we have kept investigating the issue
+* [Cleanup legacy code following Pythagoras era activation #2316](https://github.com/input-output-hk/mithril/issues/2316): we have kept working on the issue and a PR will be created shortly
+* [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): we have kept working on the issue and the developments have been pushed to the [sfa/2291/enhance_artifact_structure_for_incremental_cardano_db](https://github.com/input-output-hk/mithril/compare/main...sfa/2291/enhance_artifact_structure_for_incremental_cardano_db) branch
+* [Document Cardano stake distribution signature in website #2297](https://github.com/input-output-hk/mithril/issues/2297): the PR [Docs: add new Mithril certification section in website #2324](https://github.com/input-output-hk/mithril/pull/2324) has been merged. The issue is closed
+* [Document Cardano transactions signature and proving in website #1700](https://github.com/input-output-hk/mithril/issues/1700): the PR [Docs: add new Mithril certification section in website #2324](https://github.com/input-output-hk/mithril/pull/2324) has been merged. The issue is closed
+* [Document Cardano full database signature in website #2298](https://github.com/input-output-hk/mithril/issues/2298): the PR [Docs: add new Mithril certification section in website #2324](https://github.com/input-output-hk/mithril/pull/2324) has been merged. The issue is closed
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we have started to work on the issue and the PR [Feat: Support Cardano node 10.2.1 pre-release #2336](https://github.com/input-output-hk/mithril/pull/2336) has been created, reviewed and is ready to be merged
+* [Implement an example for Incremental Cardano DB #2330](https://github.com/input-output-hk/mithril/issues/2330): the issue has been created and groomed. The draft PR [Feat: add example crate for incremental Cardano database #2337](https://github.com/input-output-hk/mithril/pull/2337) has been created
+* [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): the issue has been created and groomed
+* [Add integration test for mode for the signer registration in the aggregator #2335](https://github.com/input-output-hk/mithril/issues/2335): the issue has been created and groomed
+* [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): the issue has been created and groomed
+* [Add integration test for Incremental Cardano DB client #2328](https://github.com/input-output-hk/mithril/issues/2328): the issue has been created and groomed
+* [Document Incremental Cardano DB usage in the clients #2329](https://github.com/input-output-hk/mithril/issues/2329): the issue has been created and groomed
+* [Release 2510 distribution #2332](https://github.com/input-output-hk/mithril/issues/2332): the issue has been created and groomed
+
 ## 2025-02-21
 
 * [Build client WASM fails with Rust 1.85 #2325](https://github.com/input-output-hk/mithril/issues/2325): we have created the bug issue. The PR [Fix wasm build in rust 1.85 #2326](https://github.com/input-output-hk/mithril/pull/2326) has been created, reviewed and merged. The problem is now fixed and the issue is closed
