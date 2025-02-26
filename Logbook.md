@@ -77,13 +77,23 @@ try to fix all links in the wiki at least
 
 # February 2025
 
+## 2025-02-26
+
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we have kept investigating the issue
+* [Cleanup legacy code following Pythagoras era activation #2316](https://github.com/input-output-hk/mithril/issues/2316): the PR [Cleanup legacy code from thales era #2340](https://github.com/input-output-hk/mithril/pull/2340) has been reviewed and merged. The issue is closed
+* [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): the draft PR [Enhance artifact structure for incremental cardano db #2341](https://github.com/input-output-hk/mithril/pull/2341) is almost ready for review
+* [Enhance computation of required disk space for Incremental Cardano DB in client CLI #2292](https://github.com/input-output-hk/mithril/issues/2292): we have started to work on the issue and the developments have been pushed to the [dlachaume/2292/enhance-computation-required-disk-space-client-cli](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2292/enhance-computation-required-disk-space-client-cli) branch
+* [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): we have started to work on the issue
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* We have also done the monthly demo
+
 ## 2025-02-25
 
 * [Implement Incremental Cardano DB in client CLI #2246](https://github.com/input-output-hk/mithril/issues/2246): the PR [feat: incremental cardano database restoration with client CLI #2318](https://github.com/input-output-hk/mithril/pull/2318) has been merged. The issue is closed
 * [Implement monitoring for Incremental Cardano DB #2249](https://github.com/input-output-hk/mithril/issues/2249): the PR [feat: incremental cardano database restoration with client CLI #2318](https://github.com/input-output-hk/mithril/pull/2318) has been merged. The issue is closed
 * [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we have kept investigating the issue
 * [Cleanup legacy code following Pythagoras era activation #2316](https://github.com/input-output-hk/mithril/issues/2316): the PR [Cleanup legacy code from thales era #2340](https://github.com/input-output-hk/mithril/pull/2340) has been created and is pending review
-* [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): the draft PR [Enhance artifact structure for incremental cardano db #2341](https://github.com/input-output-hk/mithril/pull/2341)
+* [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): the draft PR [Enhance artifact structure for incremental cardano db #2341](https://github.com/input-output-hk/mithril/pull/2341) has been created and will be ready for review shortly
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): the PR [Feat: Support Cardano node 10.2.1 pre-release #2336](https://github.com/input-output-hk/mithril/pull/2336) has been merged. We will resume the work once the Cardano node is released
 * [Implement an example for Incremental Cardano DB #2330](https://github.com/input-output-hk/mithril/issues/2330): the PR [Feat: add example crate for incremental Cardano database #2337](https://github.com/input-output-hk/mithril/pull/2337) has been reviewed and merged. The issue is closed
 * [Document Cardano incremental database signature in website #2331](https://github.com/input-output-hk/mithril/issues/2331): the PR [Docs: add page for Cardano node database v2 certification #2339](https://github.com/input-output-hk/mithril/pull/2339) has been created, reviewed and merged. The issue is closed
