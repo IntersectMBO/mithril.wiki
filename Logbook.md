@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [March 25](#march-2025)
 * [February 25](#february-2025)
 * [January 25](#january-2025)
 
@@ -75,6 +76,20 @@ try to fix all links in the wiki at least
 
 ## 
 
+# March 2025
+
+## 2025-03-03
+
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we have kept investigating the issue, but we hen't identified the source of the problem yet
+* [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): the PR [Enhance artifact structure for incremental cardano db #2341](https://github.com/input-output-hk/mithril/pull/2341) is pending review and it will be merged shortly
+* [Enhance computation of required disk space for Incremental Cardano DB in client CLI #2292](https://github.com/input-output-hk/mithril/issues/2292): the draft PR [Feat: improve disk space calculation for Incremental DB Restoration #2345](https://github.com/input-output-hk/mithril/pull/2345) has been created and is pending review
+* [Add integration test for Incremental Cardano DB client #2328](https://github.com/input-output-hk/mithril/issues/2328): the PR [Test: add integration test for incremental Cardano database in mithril-client #2344](https://github.com/input-output-hk/mithril/pull/2344) has been created and is pending review
+* [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): we have kept working on the issue. The developments have been pushed to the [jpraynaud/2334-aggregator-slave-registration-mode](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2334-aggregator-slave-registration-mode) branch
+* [Add integration test for mode for the signer registration in the aggregator #2335](https://github.com/input-output-hk/mithril/issues/2335): we have started to work on the issue and a PR will be created shortly
+* [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): the developments have been pushed to the [djo/2327/optimize_cardano_db_artifacts_download](https://github.com/input-output-hk/mithril/compare/main...djo/2327/optimize_cardano_db_artifacts_download) branch
+* [Create a Code ADR record in the repository #2342](https://github.com/input-output-hk/mithril/issues/2342): the PR [Code ADR for mithril-common #2343](https://github.com/input-output-hk/mithril/pull/2343) has been created and is pending review
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+
 # February 2025
 
 ## 2025-02-28
@@ -83,7 +98,7 @@ try to fix all links in the wiki at least
 * [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): the PR [Enhance artifact structure for incremental cardano db #2341](https://github.com/input-output-hk/mithril/pull/2341) is ready for review
 * [Enhance computation of required disk space for Incremental Cardano DB in client CLI #2292](https://github.com/input-output-hk/mithril/issues/2292): we have started to work on the issue and the developments have been pushed to the [dlachaume/2292/enhance-computation-required-disk-space-client-cli](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2292/enhance-computation-required-disk-space-client-cli) branch
 * [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): we have kept working on the issue. The developments have been pushed to the [jpraynaud/2334-aggregator-slave-registration-mode](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2334-aggregator-slave-registration-mode) branch
-* [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): we have started to work on the issue and the devlopements have been pushed to the [djo/2327/optimize_cardano_db_artifacts_download](https://github.com/input-output-hk/mithril/compare/main...djo/2327/optimize_cardano_db_artifacts_download) branch
+* [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): we have started to work on the issue and the developments have been pushed to the [djo/2327/optimize_cardano_db_artifacts_download](https://github.com/input-output-hk/mithril/compare/main...djo/2327/optimize_cardano_db_artifacts_download) branch
 * [Create a Code ADR record in the repository #2342](https://github.com/input-output-hk/mithril/issues/2342): the PR [Code ADR for mithril-common #2343](https://github.com/input-output-hk/mithril/pull/2343) has been created and is pending review
 * [Add integration test for Incremental Cardano DB client #2328](https://github.com/input-output-hk/mithril/issues/2328): the developments have been pushed to the [dlachaume/2328/add-integration-test-incremental-db-client](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2328/add-integration-test-incremental-db-client) branch
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
