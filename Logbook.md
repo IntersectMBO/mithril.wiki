@@ -78,9 +78,23 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-04
+
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we found the source of the problem which is due to the test ran by nix not finding the location of the TLS backend. We have created a fix with the usage of the `opensssl_probe` to locate the backend in that case in the draft PR [Fix: Hydra CI fails with OpenSSL error (Linux x86_64) #2348](https://github.com/input-output-hk/mithril/pull/2348)
+* [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): the PR [Enhance artifact structure for incremental cardano db #2341](https://github.com/input-output-hk/mithril/pull/2341) has been reviewed and merged. The fix PR [fix: not blocking when computing size #2346](https://github.com/input-output-hk/mithril/pull/2346) has been created, reviewed and merged. The issue is closed
+* [Enhance computation of required disk space for Incremental Cardano DB in client CLI #2292](https://github.com/input-output-hk/mithril/issues/2292): the PR [Feat: improve disk space calculation for Incremental DB Restoration #2345](https://github.com/input-output-hk/mithril/pull/2345) has been reviewed and merged. The issue is closed
+* [Add integration test for Incremental Cardano DB client #2328](https://github.com/input-output-hk/mithril/issues/2328): the PR [Test: add integration test for incremental Cardano database in mithril-client #2344](https://github.com/input-output-hk/mithril/pull/2344) is being reviewed and will be merged shortly
+* [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): we have kept working on the issue. The developments have been pushed to the [jpraynaud/2334-aggregator-slave-registration-mode](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2334-aggregator-slave-registration-mode) branch
+* [Add integration test for mode for the signer registration in the aggregator #2335](https://github.com/input-output-hk/mithril/issues/2335): we have started to work on the issue and a PR will be created shortly
+* [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): the developments have been pushed to the [djo/2327/optimize_cardano_db_artifacts_download](https://github.com/input-output-hk/mithril/compare/main...djo/2327/optimize_cardano_db_artifacts_download) branch
+* [Create a Code ADR record in the repository #2342](https://github.com/input-output-hk/mithril/issues/2342): the PR [Code ADR for mithril-common #2343](https://github.com/input-output-hk/mithril/pull/2343) is pending review
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [Use consistent naming in the client Cardano database APIs #2248](https://github.com/input-output-hk/mithril/issues/2248): the draft PR [use consistent naming in the client cardano database api #2347](https://github.com/input-output-hk/mithril/pull/2347) has been created
+* [Document Incremental Cardano DB usage in the clients #2329](https://github.com/input-output-hk/mithril/issues/2329): we have started to work on the issue. A PR will be created shortly
+
 ## 2025-03-03
 
-* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we have kept investigating the issue, but we hen't identified the source of the problem yet
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we have kept investigating the issue, but we haven't identified the source of the problem yet
 * [Enhance artifact structure for Incremental Cardano DB #2291](https://github.com/input-output-hk/mithril/issues/2291): the PR [Enhance artifact structure for incremental cardano db #2341](https://github.com/input-output-hk/mithril/pull/2341) is pending review and it will be merged shortly
 * [Enhance computation of required disk space for Incremental Cardano DB in client CLI #2292](https://github.com/input-output-hk/mithril/issues/2292): the draft PR [Feat: improve disk space calculation for Incremental DB Restoration #2345](https://github.com/input-output-hk/mithril/pull/2345) has been created and is pending review
 * [Add integration test for Incremental Cardano DB client #2328](https://github.com/input-output-hk/mithril/issues/2328): the PR [Test: add integration test for incremental Cardano database in mithril-client #2344](https://github.com/input-output-hk/mithril/pull/2344) has been created and is pending review
