@@ -78,6 +78,18 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-05
+
+* [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): the PR [Fix: Hydra CI fails with OpenSSL error (Linux x86_64) #2348](https://github.com/input-output-hk/mithril/pull/2348) has been reviewed and merged. The problem is fixed and the issue is closed
+* [Add integration test for Incremental Cardano DB client #2328](https://github.com/input-output-hk/mithril/issues/2328): the PR [Test: add integration test for incremental Cardano database in mithril-client #2344](https://github.com/input-output-hk/mithril/pull/2344) has been merged. The issue is closed
+* [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): the draft PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) has been created and it will be ready for review shortly
+* [Add integration test for mode for the signer registration in the aggregator #2335](https://github.com/input-output-hk/mithril/issues/2335): the draft PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) has been created and it will be ready for review shortly
+* [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): the developments have been pushed to the [djo/2327/optimize_cardano_db_artifacts_download](https://github.com/input-output-hk/mithril/compare/main...djo/2327/optimize_cardano_db_artifacts_download) branch
+* [Create a Code ADR record in the repository #2342](https://github.com/input-output-hk/mithril/issues/2342): the PR [Code ADR for mithril-common #2343](https://github.com/input-output-hk/mithril/pull/2343) has been reviewed. It will be merged shortly
+* [Use consistent naming in the client Cardano database APIs #2248](https://github.com/input-output-hk/mithril/issues/2248): the PR [use consistent naming in the client cardano database api #2347](https://github.com/input-output-hk/mithril/pull/2347) has been reviewed and is ready to be merged. It will be merged shortly
+* [Document Incremental Cardano DB usage in the clients #2329](https://github.com/input-output-hk/mithril/issues/2329): the PR [Docs: update clients documentation for incremental Cardano DB #2350](https://github.com/input-output-hk/mithril/pull/2350) has been created and is pending review
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+
 ## 2025-03-04
 
 * [Hydra CI fails with OpenSSL error on Linux x86_64 runners #2295](https://github.com/input-output-hk/mithril/issues/2295): we found the source of the problem which is due to the test ran by nix not finding the location of the TLS backend. We have created a fix with the usage of the `opensssl_probe` to locate the backend in that case in the draft PR [Fix: Hydra CI fails with OpenSSL error (Linux x86_64) #2348](https://github.com/input-output-hk/mithril/pull/2348)
