@@ -87,6 +87,8 @@ try to fix all links in the wiki at least
 * [Use consistent naming in the client Cardano database APIs #2248](https://github.com/input-output-hk/mithril/issues/2248): the PR [use consistent naming in the client cardano database api #2347](https://github.com/input-output-hk/mithril/pull/2347) has been merged. the issue is closed
 * [Document Incremental Cardano DB usage in the clients #2329](https://github.com/input-output-hk/mithril/issues/2329): the PR [Docs: update clients documentation for incremental Cardano DB #2350](https://github.com/input-output-hk/mithril/pull/2350) has been reviewed and merged. The issue is closed
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [Remove flakiness on should delay between retries tests #2352](https://github.com/input-output-hk/mithril/pull/2352): the draft PR has been created
+* [Alba proof out of STM signatures #2353](https://github.com/input-output-hk/mithril/issues/2353): the draft PR [Telescope-ALBA proof for STM #2354](https://github.com/input-output-hk/mithril/pull/2354) has been created
 
 ## 2025-03-05
 
