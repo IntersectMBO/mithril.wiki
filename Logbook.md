@@ -78,7 +78,7 @@ try to fix all links in the wiki at least
 
 # March 2025
 
-## 2025-03-06
+## 2025-03-07
 
 * [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) is ready to be merged and it will be merged shortly
 * [Add integration test for mode for the signer registration in the aggregator #2335](https://github.com/input-output-hk/mithril/issues/2335): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) is ready to be merged and it will be merged shortly
