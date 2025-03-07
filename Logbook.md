@@ -90,6 +90,7 @@ try to fix all links in the wiki at least
 * [Alba proof out of STM signatures #2353](https://github.com/input-output-hk/mithril/issues/2353): the draft PR [Telescope-ALBA proof for STM #2354](https://github.com/input-output-hk/mithril/pull/2354) has been updated
 * [Fix BLST bindings: Error handling for infinite values of sigs and vks #2322](https://github.com/input-output-hk/mithril/pull/2322): the PR has been updated and is being reviewed
 * [Database migration checks minimum node version if next migration is squashed #2357](https://github.com/input-output-hk/mithril/issues/2357): the issue has been created and groomed, and we have started to work on it
+* We have also checked that no test SPO that we run needed their KES keys rotated
 
 ## 2025-03-06
 
