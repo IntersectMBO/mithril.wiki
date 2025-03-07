@@ -80,6 +80,19 @@ try to fix all links in the wiki at least
 
 ## 2025-03-06
 
+* [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) is ready to be merged and it will be merged shortly
+* [Add integration test for mode for the signer registration in the aggregator #2335](https://github.com/input-output-hk/mithril/issues/2335): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) is ready to be merged and it will be merged shortly
+* [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): the PR [refactor(mithril-client): Optimize cardano db artifacts download #2359](https://github.com/input-output-hk/mithril/pull/2359) has been created and is pending review
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [Remove flakiness on should delay between retries tests #2352](https://github.com/input-output-hk/mithril/pull/2352): the PR has been reviewed and is ready to be merged
+* [Chore: enhance versions bump script #2355](https://github.com/input-output-hk/mithril/pull/2355): the PR has been merged
+* [Docs: add features documentation for mithril-client library #2358](https://github.com/input-output-hk/mithril/pull/2358): the PR has been created, reviewed and is ready to be merged
+* [Alba proof out of STM signatures #2353](https://github.com/input-output-hk/mithril/issues/2353): the draft PR [Telescope-ALBA proof for STM #2354](https://github.com/input-output-hk/mithril/pull/2354) has been updated
+* [Fix BLST bindings: Error handling for infinite values of sigs and vks #2322](https://github.com/input-output-hk/mithril/pull/2322): the PR has been updated and is being reviewed
+* [Database migration checks minimum node version if next migration is squashed #2357](https://github.com/input-output-hk/mithril/issues/2357): the issue has been created and groomed, and we have started to work on it
+
+## 2025-03-06
+
 * [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) is pending review and it will be merged shortly
 * [Add integration test for mode for the signer registration in the aggregator #2335](https://github.com/input-output-hk/mithril/issues/2335): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) is pending review and it will be merged shortly
 * [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): the developments have been pushed to the [djo/2327/optimize_cardano_db_artifacts_download](https://github.com/input-output-hk/mithril/compare/main...djo/2327/optimize_cardano_db_artifacts_download) branch
