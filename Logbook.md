@@ -78,6 +78,26 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-10
+
+* [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) has been merged. The issue is closed
+* [Add integration test for mode for the signer registration in the aggregator #2335](https://github.com/input-output-hk/mithril/issues/2335): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) has been merged. The issue is closed
+* [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): the PR [refactor(mithril-client): Optimize cardano db artifacts download #2359](https://github.com/input-output-hk/mithril/pull/2359) has been reviewed and is ready to be merged
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [Remove flakiness on should delay between retries tests #2352](https://github.com/input-output-hk/mithril/pull/2352): the PR has been merged
+* [Docs: add features documentation for mithril-client library #2358](https://github.com/input-output-hk/mithril/pull/2358): the PR has been merged
+* [Alba proof out of STM signatures #2353](https://github.com/input-output-hk/mithril/issues/2353): the draft PR [Telescope-ALBA proof for STM #2354](https://github.com/input-output-hk/mithril/pull/2354) has been updated
+* [Fix BLST bindings: Error handling for infinite values of sigs and vks #2322](https://github.com/input-output-hk/mithril/pull/2322): the PR has been updated and is being reviewed
+* [Database migration checks minimum node version if next migration is squashed #2357](https://github.com/input-output-hk/mithril/issues/2357): we have kept working on the issue and a draft PR will be created shortly
+* [Compress the digests file uploaded on GCP for Incremental Cardano DB #2356](https://github.com/input-output-hk/mithril/issues/2356): the issue has been created and groomed. The developments have been pushed to the [sfa/2356/compress_the_digests_file_uploaded_on_GCP](https://github.com/input-output-hk/mithril/compare/main...sfa/2356/compress_the_digests_file_uploaded_on_GCP) branch. A PR will be created shortly
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the issue has been created and groomed. The developments have been pushed to the [jpraynaud/2361-e2e-test-slave-aggregator](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2361-e2e-test-slave-aggregator) branch
+* [Some unit tests in the CI are flaky #2360](https://github.com/input-output-hk/mithril/issues/2360): the issue has been created and groomed
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the issue has been created and groomed
+* [Database vacuum is blocking aggregator API at epoch transition #2364](https://github.com/input-output-hk/mithril/issues/2364): the issue has been created and groomed
+* [Some error messages should be considered as warning in signer #2363](https://github.com/input-output-hk/mithril/issues/2363): the issue has been created and groomed
+* [Use a macro to implement the Source trait #2365](https://github.com/input-output-hk/mithril/issues/2365): the issue has been created and groomed
+* [Simplify dependency injection container structure in aggregator #2366](https://github.com/input-output-hk/mithril/issues/2366): the issue has been created and groomed
+
 ## 2025-03-07
 
 * [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) is ready to be merged and it will be merged shortly
