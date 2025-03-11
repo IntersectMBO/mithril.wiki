@@ -78,6 +78,16 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-11
+
+* [Optimize artifact downloads when restoring an Incremental Cardano DB #2327](https://github.com/input-output-hk/mithril/issues/2327): the PR [refactor(mithril-client): Optimize cardano db artifacts download #2359](https://github.com/input-output-hk/mithril/pull/2359) has been merged. The issue is closed
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [Fix BLST bindings: Error handling for infinite values of sigs and vks #2322](https://github.com/input-output-hk/mithril/pull/2322): the PR has been reviewed and is ready to be merged
+* [Database migration checks minimum node version if next migration is squashed #2357](https://github.com/input-output-hk/mithril/issues/2357): the draft PR [Feat: verify minimum node version with squash database migration #2368](https://github.com/input-output-hk/mithril/pull/2368)
+* [Compress the digests file uploaded on GCP for Incremental Cardano DB #2356](https://github.com/input-output-hk/mithril/issues/2356): the PR [compress the digests file uploaded on gcp #2367](https://github.com/input-output-hk/mithril/pull/2367) has been created and is pending review
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the updated developments have been pushed to the [jpraynaud/2361-e2e-test-slave-aggregator](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2361-e2e-test-slave-aggregator) branch
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): we have started to work on the issue
+
 ## 2025-03-10
 
 * [Implement a slave mode for the signer registration in the aggregator #2334](https://github.com/input-output-hk/mithril/issues/2334): the PR [Feat: implement aggregator slave signer registration mode #2351](https://github.com/input-output-hk/mithril/pull/2351) has been merged. The issue is closed
