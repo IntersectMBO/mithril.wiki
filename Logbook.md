@@ -78,6 +78,16 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-14
+
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the updated developments have been pushed to the [jpraynaud/2361-e2e-test-slave-aggregator](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2361-e2e-test-slave-aggregator) branch. A draft PR will be created shortly
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the developments have been pushed to the [djo/2362/adapt_snapshotter](https://github.com/input-output-hk/mithril/compare/main...djo/2362/adapt_snapshotter) branch
+* [Database vacuum is blocking aggregator API at epoch transition #2364](https://github.com/input-output-hk/mithril/issues/2364): we have kept working on the issue and the developments have been pushed to the [dlachaume/2364/avoid-database-vacuum-blocking-aggregator-api](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2364/avoid-database-vacuum-blocking-aggregator-api) branch
+* [Some unit tests in the CI are flaky #2360](https://github.com/input-output-hk/mithril/issues/2360): we have created the draft PR [Reduce flakiness in the ci #2370](https://github.com/input-output-hk/mithril/pull/2370)
+* We have also checked that no test SPOs we operate needed their KES keys rotated
+
+
 ## 2025-03-13
 
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
