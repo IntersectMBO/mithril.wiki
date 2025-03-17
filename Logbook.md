@@ -78,6 +78,16 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-17
+
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the updated developments have been pushed to the [jpraynaud/2361-e2e-test-slave-aggregator](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2361-e2e-test-slave-aggregator) branch. A draft PR will be created shortly
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [Refactor(aggregator): groundwork for ancillary signature #2372](https://github.com/input-output-hk/mithril/pull/2372) has been created, reviewed and merged. We have kept working on the issue and the developments have been pushed to the [ensemble/2362/cdb_v1/separate_location_for_ancillary](https://github.com/input-output-hk/mithril/compare/main...ensemble/2362/cdb_v1/separate_location_for_ancillary) branch
+* [Database vacuum is blocking aggregator API at epoch transition #2364](https://github.com/input-output-hk/mithril/issues/2364): the PR [Feat: move database vacuum to aggregator startup to avoid API interruptions during epoch transitions #2375](https://github.com/input-output-hk/mithril/pull/2375) has been created and is pending review
+* [Some unit tests in the CI are flaky #2360](https://github.com/input-output-hk/mithril/issues/2360): the PR [Reduce flakiness in the ci #2370](https://github.com/input-output-hk/mithril/pull/2370) has been reviewed and merged. The issue is closed
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM code #2373](https://github.com/input-output-hk/mithril/pull/2373) has been created and is pending review
+* [Use a macro to implement the Source trait #2365](https://github.com/input-output-hk/mithril/issues/2365): we have started to work on the issue and the developments have been pushed to the [sfa/2365/macro_to_implement_the_source_trait](https://github.com/input-output-hk/mithril/compare/main...sfa/2365/macro_to_implement_the_source_trait) branch
+
 ## 2025-03-14
 
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
