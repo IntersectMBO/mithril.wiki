@@ -78,6 +78,15 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-18
+
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the draft PR [Feat(e2e): support multiple aggregators in the e2e tests #2378](https://github.com/input-output-hk/mithril/pull/2378) has been created
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): we have kept working on the issue and the developments have been pushed to the [ensemble/2362/cdb_v1/separate_location_for_ancillary](https://github.com/input-output-hk/mithril/compare/main...ensemble/2362/cdb_v1/separate_location_for_ancillary) branch
+* [Database vacuum is blocking aggregator API at epoch transition #2364](https://github.com/input-output-hk/mithril/issues/2364): the PR [Feat: move database vacuum to aggregator startup to avoid API interruptions during epoch transitions #2375](https://github.com/input-output-hk/mithril/pull/2375) has been reviewed and merged. The issue is closed
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM code #2373](https://github.com/input-output-hk/mithril/pull/2373) has been reviewed and merged. We have kept working on the issue and created the draft PR [Organize STM code - Merkle Tree Module #2374](https://github.com/input-output-hk/mithril/pull/2374)
+* [Use a macro to implement the Source trait #2365](https://github.com/input-output-hk/mithril/issues/2365): the PR [Macro to implement the source trait #2377](https://github.com/input-output-hk/mithril/pull/2377) has been created and is pending review
+
 ## 2025-03-17
 
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
