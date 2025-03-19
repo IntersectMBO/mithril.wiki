@@ -78,6 +78,15 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-19
+
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the draft PR [Feat(e2e): support multiple aggregators in the e2e tests #2378](https://github.com/input-output-hk/mithril/pull/2378) has been updated and it will be ready for review shortly
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the draft PR [feat: Separate location for ancillary for cardano database v1 #2380](https://github.com/input-output-hk/mithril/pull/2380) has been created and is pending review
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the draft PR [Organize STM code - Merkle Tree Module #2374](https://github.com/input-output-hk/mithril/pull/2374) has been updated and will be ready for review shortly
+* [Use a macro to implement the Source trait #2365](https://github.com/input-output-hk/mithril/issues/2365): the PR [Macro to implement the source trait #2377](https://github.com/input-output-hk/mithril/pull/2377) has been validated and merged. The issue is closed
+* [Reduce flakiness in tests #2379](https://github.com/input-output-hk/mithril/pull/2379): the PR has been reviewed and merged
+
 ## 2025-03-18
 
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
