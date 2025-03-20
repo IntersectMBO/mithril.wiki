@@ -1,3 +1,47 @@
+## 2025/03/05
+- Alba-Mithril Integration
+  - Implemented filtering of duplicate signatures and using indices for telescope proof.
+  - Encountered an issue with duplicate elements in telescope proof, which is not acceptable for Mithril.
+  - Proposed creating a structure linking indices to signer indexes to resolve duplication issues.
+  - Discussion on tuning Alba-Mithril parameters for optimal performance.
+  - Decided to scale test parameters to speed up verification without compromising security.
+- Snarkification & Pixel Signatures
+  - Progress on implementing pairings in SNARK verification.
+  - Issues with using Pixel signatures due to nondeterminism, affecting forward security.
+  - Evaluating whether Pixel can be adapted for BLS-based verification while maintaining security guarantees.
+  - Further research needed to understand security implications.
+- Incentives & Cost Considerations
+  - Discussion on universal payments as a preferred model for incentive distribution.
+  - Addressing the issue of signers registering without contributing signatures.
+  - Proposed multiple layers of certification difficulty to encourage participation.
+  - Evaluating potential penalties for non-participation and funding sources.
+  - Initial cost estimation of around $3M per year for participation incentives.
+- Plugin Support for Signing Specific Data
+  - Proposal for allowing subset-based signing for specific types of data.
+  - Two approaches discussed:
+    1. Signers register their interest in plugins and are filtered accordingly.
+    2. Using verifiable computation to allow non-plugin runners to verify plugin results.
+  - Security concerns about reduced signer pools and increased computational overhead.
+  - Open question on whether plugin-based certificates should be integrated into Mithril’s main certificate chain.
+  - Need for further discussion and research on feasibility and security implications.
+
+## 2025/02/19
+- Alba-Mithril Integration
+  - Telescope Proofs in Alba: Implementing a centralized telescope proof scheme with `StmAggrSig` to store STM signatures, batch proof, and ensure quorum criteria.
+  - Implementation Enhancements: Created test scenarios, adjusted STM parameters, collected and verified signatures, constructed Alba proof, and filtered unique indices for quorum.
+  - Challenges & Adjustments: Ensuring unique indices, fine-tuning lottery parameters, and balancing quorum size with security constraints.
+  - Feedback & Next Steps: Raphael suggested hashing signatures with stake values for validation; adjustments in Alba needed to manage adversarial stakes.
+- Snarkification
+  - Exploring Pixel Signatures: Investigating Pixel, a BLS-based scheme with key rotation and succinct verification, for potential efficiency gains in Leios and Mithril.
+  - Efficiency Considerations: Focus on verification time and signature size for feasibility.
+  - Security Trade-offs: Evaluating differences in security guarantees across schemes.
+  - Integration Challenges: Ensuring compatibility with existing cryptographic setups.
+- Incentives
+  - Mithril Cost Analysis: Collected participation cost data from JP; initial modeling done with Vangelis to estimate overhead.
+  - Phased Incentive Approach: Gradually introducing incentives to balance cost and participation.
+  - Real-World Evaluation: Assessing actual cost implications and feasibility.
+  - Funding & Rewards: Developing proposals for funding sources and decentralized reward distribution.
+
 ## 2025/01/22
 - SNARKification Updates
    - Work continues on SNARKification documents with inputs from Dimitar.
