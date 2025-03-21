@@ -78,6 +78,15 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-21
+
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the PR [Feat(e2e): support multiple aggregators in the e2e tests #2378](https://github.com/input-output-hk/mithril/pull/2378) is being reviewed and has been updated
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Separate location for ancillary for cardano database v1 #2380](https://github.com/input-output-hk/mithril/pull/2380) has been updated and will be merged shortly. New developments have been pushed to the [ensemble/2362/sign_ancillary](https://github.com/input-output-hk/mithril/compare/main...ensemble/2362/sign_ancillary) branch.
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM code - Merkle Tree Module #2374](https://github.com/input-output-hk/mithril/pull/2374) has been reviewed and it will be merged shortly
+* [Some error messages should be considered as warning in signer registration to aggregator #2363](https://github.com/input-output-hk/mithril/issues/2363): the PR [Error messages as warning in signer #2381](https://github.com/input-output-hk/mithril/pull/2381) has been created, reviewed and is ready to be merged
+* We have also made sure that no test SPOs we operate needed to have their KES keys rotated
+
 ## 2025-03-20
 
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
