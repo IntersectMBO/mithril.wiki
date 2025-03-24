@@ -78,6 +78,23 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-24
+
+* [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): the PR [Feat: Support Cardano node 10.2.1 #2386](https://github.com/input-output-hk/mithril/pull/2386) has been created, reviewed and merged. The issue is closed
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the PR [Feat(e2e): support multiple aggregators in the e2e tests #2378](https://github.com/input-output-hk/mithril/pull/2378) is being updated and will be ready to merge shortly
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Separate location for ancillary for cardano database v1 #2380](https://github.com/input-output-hk/mithril/pull/2380) has been updated and will be merged shortly. New developments have been pushed to the [ensemble/2362/sign_ancillary](https://github.com/input-output-hk/mithril/compare/main...ensemble/2362/sign_ancillary) branch.
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM code - Merkle Tree Module #2374](https://github.com/input-output-hk/mithril/pull/2374) has been merged. We will keep working on the issue shortly
+* [Some error messages should be considered as warning in signer registration to aggregator #2363](https://github.com/input-output-hk/mithril/issues/2363): the PR [Error messages as warning in signer #2381](https://github.com/input-output-hk/mithril/pull/2381) has been merged. The issue is closed
+* [Release 2513 distribution #2332](https://github.com/input-output-hk/mithril/issues/2332): we have started to work on the issue and the following PRs have been created and are pending review:
+  * [Chore: bump glibc requirement to 2.35+ in one-line installer #2387](https://github.com/input-output-hk/mithril/pull/2387)
+  * [Chore: update dependencies for distribution 2513 #2388](https://github.com/input-output-hk/mithril/pull/2388)
+  * [Docs: update CHANGELOG for 2513.0 distribution release #2389](https://github.com/input-output-hk/mithril/pull/2389)
+  * [Docs: rotate documentation for 2513 distribution #2390](https://github.com/input-output-hk/mithril/pull/2390)
+* [Record origin of client requests in metrics #2382](https://github.com/input-output-hk/mithril/issues/2382): the issue has been created and groomed. We have started to work on it
+* [Simplify the configuration of commands in aggregator #2384](https://github.com/input-output-hk/mithril/issues/2384): the issue has been created and groomed
+* [Design re-organization of the modules in aggregator #2383](https://github.com/input-output-hk/mithril/issues/2383): the issue has been created and groomed
+* [Adapt infrastructure for multiple aggregators with master/slave signer registration #2391](https://github.com/input-output-hk/mithril/issues/2391): the issue has been created and groomed
+
 ## 2025-03-21
 
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): we will resume the work once the Cardano node is released
