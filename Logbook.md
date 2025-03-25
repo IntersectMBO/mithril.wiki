@@ -78,6 +78,16 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-25
+
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the PR [Feat(e2e): support multiple aggregators in the e2e tests #2378](https://github.com/input-output-hk/mithril/pull/2378) is being updated and will be ready to merge shortly
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [refactor: prepare ancillary signing #2393](https://github.com/input-output-hk/mithril/pull/2393) has been created and is pending review
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM code - Merkle Tree Module #2374](https://github.com/input-output-hk/mithril/pull/2374) has been merged. We will keep working on the issue shortly
+* [Release 2513 distribution #2332](https://github.com/input-output-hk/mithril/issues/2332): we have created the [`2513.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2513.0-pre) distribution pre-release which has been deployed to the `pre-release-preview` network. We expect to release the distribution by the end of the week
+* [Record origin of client requests in metrics #2382](https://github.com/input-output-hk/mithril/issues/2382): we have started to work on the issue and a draft PR will be created shortly
+* [Split mithril-common crate - Phase 2 #2392](https://github.com/input-output-hk/mithril/issues/2392): the issue has been created and groomed
+* We have also prepared the monthly review
+
 ## 2025-03-24
 
 * [Upgrade to Cardano 10.2 #2333](https://github.com/input-output-hk/mithril/issues/2333): the PR [Feat: Support Cardano node 10.2.1 #2386](https://github.com/input-output-hk/mithril/pull/2386) has been created, reviewed and merged. The issue is closed
