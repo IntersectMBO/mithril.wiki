@@ -86,6 +86,8 @@ try to fix all links in the wiki at least
 * [Release 2513 distribution #2332](https://github.com/input-output-hk/mithril/issues/2332): the [2513.0](https://github.com/input-output-hk/mithril/releases/tag/2513.0) distribution has been released and deployed on the `release-mainnet` and `release-preprod` networks. The issue is closed
 * [Record origin of client requests in metrics #2382](https://github.com/input-output-hk/mithril/issues/2382): the developments have been pushed to the [sfa/2382/record_origin_of_client_requests_in_metrics](https://github.com/input-output-hk/mithril/compare/main...sfa/2382/record_origin_of_client_requests_in_metrics) branch
 * [Adapt infrastructure for multiple aggregators with master/slave signer registration #2391](https://github.com/input-output-hk/mithril/issues/2391): we have started to work on the issue
+* [CIP-0137 | Update mini-protocols and implementation plan #1013](https://github.com/cardano-foundation/CIPs/pull/1013): the PR has been created on the Cardano Foundation CIP repository and is pending review
+* [Monthly report March 2025 #22](https://github.com/cardano-scaling/website/pull/22): the draft PR has been created on the Cardano Scaling website repository
 * We have also checked that no test SPO we operate needed to have their KES keys rotated
 
 ## 2025-03-27
