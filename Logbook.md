@@ -78,6 +78,16 @@ try to fix all links in the wiki at least
 
 # March 2025
 
+## 2025-03-28
+
+* [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the PR [Feat(e2e): support multiple aggregators in the e2e tests #2378](https://github.com/input-output-hk/mithril/pull/2378) has been merged. The issue is closed
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Sign ancillary files in aggregator #2394](https://github.com/input-output-hk/mithril/pull/2394) has been updated and is being reviewed. It will be merged shortly
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): we will resume working on the issue shortly
+* [Release 2513 distribution #2332](https://github.com/input-output-hk/mithril/issues/2332): the [2513.0](https://github.com/input-output-hk/mithril/releases/tag/2513.0) distribution has been released and deployed on the `release-mainnet` and `release-preprod` networks. The issue is closed
+* [Record origin of client requests in metrics #2382](https://github.com/input-output-hk/mithril/issues/2382): the developments have been pushed to the [sfa/2382/record_origin_of_client_requests_in_metrics](https://github.com/input-output-hk/mithril/compare/main...sfa/2382/record_origin_of_client_requests_in_metrics) branch
+* [Adapt infrastructure for multiple aggregators with master/slave signer registration #2391](https://github.com/input-output-hk/mithril/issues/2391): we have started to work on the issue
+* We have also checked that no test SPO we operate needed to have their KES keys rotated
+
 ## 2025-03-27
 
 * [E2e tests adaptation for multiple aggregators#2361](https://github.com/input-output-hk/mithril/issues/2361): the PR [Feat(e2e): support multiple aggregators in the e2e tests #2378](https://github.com/input-output-hk/mithril/pull/2378) has been updated and it will be merged shortly
@@ -85,7 +95,6 @@ try to fix all links in the wiki at least
 * [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM code - Merkle Tree Module #2374](https://github.com/input-output-hk/mithril/pull/2374) has been merged. We will keep working on the issue shortly
 * [Release 2513 distribution #2332](https://github.com/input-output-hk/mithril/issues/2332): we are monitoring the `pre-release-preview` network and we expect to release the distribution by the end of the week
 * [Record origin of client requests in metrics #2382](https://github.com/input-output-hk/mithril/issues/2382): the developments have been pushed to the [sfa/2382/record_origin_of_client_requests_in_metrics](https://github.com/input-output-hk/mithril/compare/main...sfa/2382/record_origin_of_client_requests_in_metrics) branch
-
 
 ## 2025-03-26
 
