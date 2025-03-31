@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [April 25](#april-2025)
 * [March 25](#march-2025)
 * [February 25](#february-2025)
 * [January 25](#january-2025)
@@ -76,7 +77,21 @@ try to fix all links in the wiki at least
 
 ## 
 
+# April 2025
+
+## 2025-04-01
+
 # March 2025
+
+## 2025-03-31
+
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Sign ancillary files in aggregator #2394](https://github.com/input-output-hk/mithril/pull/2394) has been merged. The fix PR [Fix(infra): fix aggregator crash at startup in testing-preview network #2399](https://github.com/input-output-hk/mithril/pull/2399) has been created, reviewed and merged. We have kept working on the implementation of the feature in the client and a draft PR will be created shortly
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): we will resume working on the issue shortly
+* [Record origin of client requests in metrics #2382](https://github.com/input-output-hk/mithril/issues/2382): the developments have been pushed to the [sfa/2382/record_origin_of_client_requests_in_metrics](https://github.com/input-output-hk/mithril/compare/main...sfa/2382/record_origin_of_client_requests_in_metrics) branch. A draft PR will be created shortly
+* [Adapt infrastructure for multiple aggregators with leader/follower signer registration #2391](https://github.com/input-output-hk/mithril/issues/2391): we have kept working on the issue
+* [Refactor: rename master/slave signer registration #2400](https://github.com/input-output-hk/mithril/pull/2400): the PR has been created, reviewed and merged
+* [CIP-0137 | Update mini-protocols and implementation plan #1013](https://github.com/cardano-foundation/CIPs/pull/1013): the PR is pending review and will be reviewed by the CIP editors shortly
+* [Monthly report March 2025 #22](https://github.com/cardano-scaling/website/pull/22): the draft PR is pending update and will be ready for review shortly
 
 ## 2025-03-28
 
