@@ -1,3 +1,17 @@
+## 2025/03/19
+- Mithril-ALBA Parameter Tuning:
+  - Pyrros presented the parameter tuning script used for configuring Mithril/Alba.
+  - Fixed `m` value, computed `k_honest` and `k_adv` values.
+  - Used binomial distributions (`logsf`, `cdf`) from SciPy to compute survival functions.
+  - Analyzed how many signatures adversaries and honest parties can expect to obtain under different adversarial stake and participation conditions.
+  - Trade-off: higher `m` increases security but worsens `n_p/n_f` ratio for Alba.
+  - Current implementation gives conservative but safe parameters.
+  - More advanced analysis in progress (centralized Telescope approach may improve bounds).
+  - Gamze will use current ratios to run certificate experiments under draft implementation.
+- Incentives:
+  - Pyrros working with Vangelis next week to formalize the early incentive proposal.
+  - A more theoretical foundation is being developed to refine script tuning for tighter bounds.
+
 ## 2025/03/05
 - Alba-Mithril Integration
   - Implemented filtering of duplicate signatures and using indices for telescope proof.
