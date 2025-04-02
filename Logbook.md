@@ -81,6 +81,17 @@ try to fix all links in the wiki at least
 
 ## 2025-04-01
 
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): We have kept working on the implementation of the feature in the client and the developments have been pushed to the [ensemble/2362/verify-ancillary-artifacts-in-client](https://github.com/input-output-hk/mithril/compare/main...ensemble/2362/verify-ancillary-artifacts-in-client) branch. The PR [Feat(infra): split ssh keys for testing/production #2401](https://github.com/input-output-hk/mithril/pull/2401) has also been reviewed and merged
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the draft PR [Organize STM - Blst multi_sig module #2405](https://github.com/input-output-hk/mithril/pull/2405) has been created
+* [Record origin of client requests in metrics #2382](https://github.com/input-output-hk/mithril/issues/2382): the developments have been pushed to the [sfa/2382/record_origin_of_client_requests_in_metrics](https://github.com/input-output-hk/mithril/compare/main...sfa/2382/record_origin_of_client_requests_in_metrics) branch. A draft PR will be created shortly
+* [Adapt infrastructure for multiple aggregators with leader/follower signer registration #2391](https://github.com/input-output-hk/mithril/issues/2391): we have kept working on the issue and the draft PR [Feat(infra): support follower aggregator in infra #2407](https://github.com/input-output-hk/mithril/pull/2407) has been created
+* [CIP-0137 | Update mini-protocols and implementation plan #1013](https://github.com/cardano-foundation/CIPs/pull/1013): the PR has been merged
+* [Monthly report March 2025 #22](https://github.com/cardano-scaling/website/pull/22): the draft PR has been updated and will be ready for review shortly
+* [DMQ signature diffusion prototype #2402](https://github.com/input-output-hk/mithril/issues/2402): the epic has been created
+* [Mithril/ALBA aggregation proof system PoC #2403](https://github.com/input-output-hk/mithril/issues/2403): the epic has been created
+
+## 2025-04-01
+
 * [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): We have kept working on the implementation of the feature in the client and the developments have been pushed to the [ensemble/2362/verify-ancillary-artifacts-in-client](https://github.com/input-output-hk/mithril/compare/main...ensemble/2362/verify-ancillary-artifacts-in-client) branch. The PR [Feat(infra): split ssh keys for testing/production #2401](https://github.com/input-output-hk/mithril/pull/2401) has also been created and is being reviewed
 * [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): we will resume working on the issue shortly
 * [Record origin of client requests in metrics #2382](https://github.com/input-output-hk/mithril/issues/2382): the developments have been pushed to the [sfa/2382/record_origin_of_client_requests_in_metrics](https://github.com/input-output-hk/mithril/compare/main...sfa/2382/record_origin_of_client_requests_in_metrics) branch. A draft PR will be created shortly
