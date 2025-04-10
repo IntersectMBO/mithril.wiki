@@ -79,6 +79,17 @@ try to fix all links in the wiki at least
 
 # April 2025
 
+## 2025-04-10
+
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Verify ancillary artifacts in client #2414](https://github.com/input-output-hk/mithril/pull/2414) has been created and is being reviewed. The PR [explorer: support latest ancillary & cardano database v2 developments #2418](https://github.com/input-output-hk/mithril/pull/2418) has been created and is pending review
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Blst multi_sig module #2405](https://github.com/input-output-hk/mithril/pull/2405) has been reviewed and merged. The PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) has been created and is being reviewed
+* [Record origin of client requests in metrics #2382](https://github.com/input-output-hk/mithril/issues/2382): the PR [Feat: record origin of client requests in metrics #2411](https://github.com/input-output-hk/mithril/pull/2411) has been merged. The issue is closed
+* [Adapt infrastructure for multiple aggregators with leader/follower signer registration #2391](https://github.com/input-output-hk/mithril/issues/2391): we have kept working on the issue and the PR [Feat(infra): support follower aggregator in infra #2407](https://github.com/input-output-hk/mithril/pull/2407) is ready for review
+* [Monthly report March 2025 #22](https://github.com/cardano-scaling/website/pull/22): the PR has been merged
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we have started to work on the issue. The draft PR [Docs: blog post for the Cardano node database v2 certification #2417](https://github.com/input-output-hk/mithril/pull/2417) has been created
+* [Average and total size of immutables in cardano db v2 artefact are 0 #2415](https://github.com/input-output-hk/mithril/issues/2415): the bug issue has been created and we have started to work on a fix
+* [Simplify the configuration of commands in aggregator #2384](https://github.com/input-output-hk/mithril/issues/2384)]: we have started to work on the issue
+
 ## 2025-04-04
 
 * [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): We have kept working on the implementation of the feature in the client and the developments have been pushed to the [ensemble/2362/verify-ancillary-artifacts-in-client](https://github.com/input-output-hk/mithril/compare/main...ensemble/2362/verify-ancillary-artifacts-in-client) branch
