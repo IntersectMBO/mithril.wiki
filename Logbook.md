@@ -79,6 +79,16 @@ try to fix all links in the wiki at least
 
 # April 2025
 
+## 2025-04-11
+
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Verify ancillary artifacts in client #2414](https://github.com/input-output-hk/mithril/pull/2414) is being reviewed. The PR [explorer: support latest ancillary & cardano database v2 developments #2418](https://github.com/input-output-hk/mithril/pull/2418) has been reviewed and merged
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is being reviewed
+* [Adapt infrastructure for multiple aggregators with leader/follower signer registration #2391](https://github.com/input-output-hk/mithril/issues/2391): the PR [Feat(infra): support follower aggregator in infra #2407](https://github.com/input-output-hk/mithril/pull/2407) is being reviewed and will be merged shortly
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we have started to work on the issue. The PR [Docs: blog post for the Cardano node database v2 certification #2417](https://github.com/input-output-hk/mithril/pull/2417) is being reviewed. We plan to activate the certification on the `pre-release-preview` network next Monday
+* [Average and total size of immutables in cardano db v2 artefact are 0 #2415](https://github.com/input-output-hk/mithril/issues/2415): the PR [fix(aggregator): incorrect immutable files average and total size in cardano database v2 #2419](https://github.com/input-output-hk/mithril/pull/2419) has been created, reviewed and merged. The issue is closed
+* [Simplify the configuration of commands in aggregator #2384](https://github.com/input-output-hk/mithril/issues/2384)]: we have kept working on the issue and a draft PR will be created shortly
+* Additionally, we have checked that no test SPO we run needed their KES keys rotated
+
 ## 2025-04-10
 
 * [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Verify ancillary artifacts in client #2414](https://github.com/input-output-hk/mithril/pull/2414) has been created and is being reviewed. The PR [explorer: support latest ancillary & cardano database v2 developments #2418](https://github.com/input-output-hk/mithril/pull/2418) has been created and is pending review
