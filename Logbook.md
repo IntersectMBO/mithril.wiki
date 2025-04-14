@@ -79,6 +79,17 @@ try to fix all links in the wiki at least
 
 # April 2025
 
+## 2025-04-14
+
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Verify ancillary artifacts in client #2414](https://github.com/input-output-hk/mithril/pull/2414) will be merged shortly
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is being reviewed
+* [Adapt infrastructure for multiple aggregators with leader/follower signer registration #2391](https://github.com/input-output-hk/mithril/issues/2391): the PR [Feat(infra): support follower aggregator in infra #2407](https://github.com/input-output-hk/mithril/pull/2407) has been merged. The issue is closed
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we have activated the certification on the `pre-release-preview` network and we expect to have the first certificates produced at the next epoch (tomorrow). The PR [Docs: blog post for the Cardano node database v2 certification #2417](https://github.com/input-output-hk/mithril/pull/2417) has been merged
+* [Simplify the configuration of commands in aggregator #2384](https://github.com/input-output-hk/mithril/issues/2384)]: we have kept working on the issue and the developments have been pushed to the [dlachaume/2384/simplify-configuration-of-commands-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2384/simplify-configuration-of-commands-in-aggregator) branch
+* [Aggregator stress test is failing #2408](https://github.com/input-output-hk/mithril/issues/2408): we have started to work on the issue and the developments have been pushed to the [ensemble/2408/fix_aggregator_stress_test](https://github.com/input-output-hk/mithril/compare/main...ensemble/2408/fix_aggregator_stress_test) branch
+* We have also adapted the Grafana dashboard of the aggregator to support origin tags
+* Finally, we have worked with the Cardano networking team on refining the design of the n2c message notification mini-protocol of the CIP-0137
+
 ## 2025-04-11
 
 * [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Verify ancillary artifacts in client #2414](https://github.com/input-output-hk/mithril/pull/2414) is being reviewed. The PR [explorer: support latest ancillary & cardano database v2 developments #2418](https://github.com/input-output-hk/mithril/pull/2418) has been reviewed and merged
