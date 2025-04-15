@@ -79,6 +79,15 @@ try to fix all links in the wiki at least
 
 # April 2025
 
+## 2025-04-15
+
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Verify ancillary artifacts in client #2414](https://github.com/input-output-hk/mithril/pull/2414) has been merged. We have kept working on the implementation of a HSM ancillary signer. A PR will be created shortly
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is under review
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): the `pre-release-preview` network has started to produce certificates for Cardano database v2
+* [Simplify the configuration of commands in aggregator #2384](https://github.com/input-output-hk/mithril/issues/2384)]: we have kept working on the issue and the developments have been pushed to the [dlachaume/2384/simplify-configuration-of-commands-in-aggregator](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2384/simplify-configuration-of-commands-in-aggregator) branch
+* [Aggregator stress test is failing #2408](https://github.com/input-output-hk/mithril/issues/2408): we have started to work on the issue and the draft PR [Fix aggregator path in stress test #2421](https://github.com/input-output-hk/mithril/pull/2421) has been created
+* [DMQ signature diffusion prototype #2402](https://github.com/input-output-hk/mithril/issues/2402): we have groomed the epic and prepared the slicing of the issues
+
 ## 2025-04-14
 
 * [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Verify ancillary artifacts in client #2414](https://github.com/input-output-hk/mithril/pull/2414) will be merged shortly
