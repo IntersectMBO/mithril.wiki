@@ -1,3 +1,31 @@
+## 2025-04-02
+- Alba parameters and tuning
+  - Pyrros is finalizing the parameter analysis, a first script version is expected by Friday.
+  - The main concern lies in assumptions about the `u` value derived from honest winners. If incorrect, the model might result in inefficient proofs.
+  - There may be a fallback plan to increase `m` or modify bounds if values don't align with security targets (e.g., aiming for 128-bit soundness).
+  - Stake bias in Cardano could help minimize real communication costs despite parameter changes.
+  - Raphael aims to build a simulation tool to evaluate mean certificate sizes relative to participation levels.
+  - Discussions ongoing about bridging Mithril and Alba using witness-complete techniques.
+  - Coordination required with Nicolas, Tolik (?), and others to progress toward a formal research paper.
+- Incentives design
+  - Ongoing document writing with Vangelis on defining fair incentives.
+  - Initial proposal: pay participants cost + minor overhead.
+  - Discussed threat of Sybil attacks through stake splitting. Proposed cutoff for stake minimum (e.g., 1/2000th of total stake).
+  - Updates and a draft expected by the next meeting.
+- BLS Key reuse across protocols
+  - JP raised the idea of reusing the same BLS key across Cardano protocols to reduce registration costs.
+  - Pyrros cautioned about theoretical risks and proof incompatibility if key material is reused improperly.
+  - Suggested use of key derivation (KDF) from a master key as a safer alternative.
+  - Pixel/Pixel++ signature schemes lack uniqueness, still unclear if they can support the required lottery properties.
+- Batch aggregation and signature verification
+  - Clarified that batch verification with randomness (for security) is correctly implemented using `BLST` unsafe helpers in STM.
+  - Current implementation handles batch verification for different messages, not for same-message aggregation with weights.
+  - Can be easily extended if needed.
+- Bootstrapping and cross-protocol use
+  - Concerns over bootstrapping Peras certificates using Mithril's existing structure.
+  - Suggested minimal coupling between protocols to avoid cascading failures.
+  - Joint key registration might help alleviate complexity, but shared certificates are likely infeasible.
+
 ## 2025/03/19
 - Mithril-ALBA Parameter Tuning:
   - Pyrros presented the parameter tuning script used for configuring Mithril/Alba.
