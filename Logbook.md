@@ -79,6 +79,15 @@ try to fix all links in the wiki at least
 
 # April 2025
 
+## 2025-04-16
+
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): we have kept working on the implementation of a HSM ancillary signer and the developments have been pushed to the [djo/2362/ancillary-hsm-signing](https://github.com/input-output-hk/mithril/compare/main...djo/2362/ancillary-hsm-signing) branch
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is under review
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we have kept monitoring the `pre-release-preview` network
+* [Simplify the configuration of commands in aggregator #2384](https://github.com/input-output-hk/mithril/issues/2384)]: the draft PR [Refactor: Simplify the configuration of commands in aggregator #2423](https://github.com/input-output-hk/mithril/pull/2423) has been created
+* [Aggregator stress test is failing #2408](https://github.com/input-output-hk/mithril/issues/2408): the PR [Fix aggregator path in stress test #2421](https://github.com/input-output-hk/mithril/pull/2421) has been reviewed and merged. The issue is closed
+* [Mithril/ALBA aggregation proof system PoC #2403](https://github.com/input-output-hk/mithril/issues/2403): we have kept working on the issue and the developments have been pushed to the [ensemble/2403-alba-aggregation-proof-system-stm](https://github.com/input-output-hk/mithril/compare/main...ensemble/2403-alba-aggregation-proof-system-stm) branch
+
 ## 2025-04-15
 
 * [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [feat: Verify ancillary artifacts in client #2414](https://github.com/input-output-hk/mithril/pull/2414) has been merged. We have kept working on the implementation of a HSM ancillary signer. A PR will be created shortly
