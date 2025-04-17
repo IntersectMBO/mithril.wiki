@@ -79,6 +79,17 @@ try to fix all links in the wiki at least
 
 # April 2025
 
+## 2025-04-17
+
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): we have kept working on the implementation of a KMS based ancillary signer and the developments have been pushed to the [djo/2362/ancillary-hsm-signing](https://github.com/input-output-hk/mithril/compare/main...djo/2362/ancillary-hsm-signing) branch
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is under review
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we have kept monitoring the `pre-release-preview` network and we plan to activate on the `release-preprod` network next week
+* [Simplify the configuration of commands in aggregator #2384](https://github.com/input-output-hk/mithril/issues/2384)]: the draft PR [Refactor: Simplify the configuration of commands in aggregator #2423](https://github.com/input-output-hk/mithril/pull/2423) has been reviewed and is being modified
+* [Mithril/ALBA aggregation proof system PoC #2403](https://github.com/input-output-hk/mithril/issues/2403): we have kept working on the issue and the developments have been pushed to the [ensemble/2403-alba-aggregation-proof-system-stm](https://github.com/input-output-hk/mithril/compare/main...ensemble/2403-alba-aggregation-proof-system-stm) branch
+* [Simplify dependency injection container structure in aggregator #2366](https://github.com/input-output-hk/mithril/issues/2366): we have started to work on the issue and the developments have been pushed on the [ensemble/2366/simplify_injection_container_in_aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/2366/simplify_injection_container_in_aggregator) branch
+* [Mithril signer should have a unique protocol initializer for an epoch #2424](https://github.com/input-output-hk/mithril/issues/2424): the issue has been created and groomed
+* We have also prepared the sprint planning for the next iteration
+
 ## 2025-04-16
 
 * [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): we have kept working on the implementation of a HSM ancillary signer and the developments have been pushed to the [djo/2362/ancillary-hsm-signing](https://github.com/input-output-hk/mithril/compare/main...djo/2362/ancillary-hsm-signing) branch
