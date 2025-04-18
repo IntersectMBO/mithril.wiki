@@ -79,6 +79,21 @@ try to fix all links in the wiki at least
 
 # April 2025
 
+## 2025-04-18
+
+* [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the PR [fix(aggregator): ancillary signing on evolving files #2425](https://github.com/input-output-hk/mithril/pull/2425) has been created and reviewed, and it is ready to merge. The PR [feat(aggregator): Sign ancillary with GCP Kms #2431](https://github.com/input-output-hk/mithril/pull/2431) has been created and is pending review
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is being updated
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we have kept monitoring the `pre-release-preview` network and we plan to activate on the `release-preprod` network next week
+* [Simplify the configuration of commands in aggregator #2384](https://github.com/input-output-hk/mithril/issues/2384)]: the draft PR [Refactor: Simplify the configuration of commands in aggregator #2423](https://github.com/input-output-hk/mithril/pull/2423) has been updated and is pending review
+* [Mithril/ALBA aggregation proof system PoC #2403](https://github.com/input-output-hk/mithril/issues/2403): we have kept working on the issue and the developments have been pushed to the [ensemble/2403-alba-aggregation-proof-system-stm](https://github.com/input-output-hk/mithril/compare/main...ensemble/2403-alba-aggregation-proof-system-stm) branch
+* [Simplify dependency injection container structure in aggregator #2366](https://github.com/input-output-hk/mithril/issues/2366): we have started to work on the issue and the developments have been pushed on the [ensemble/2366/simplify_injection_container_in_aggregator](https://github.com/input-output-hk/mithril/compare/main...ensemble/2366/simplify_injection_container_in_aggregator) branch
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): the issue has been created and groomed
+* [Implement a publisher abstraction for publication of signatures in signer #2427](https://github.com/input-output-hk/mithril/issues/2427): the issue has been created and groomed
+* [Optimize run intervals handling in signer and aggregator state machines #2428](https://github.com/input-output-hk/mithril/issues/2428): the issue has been created and groomed
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): the issue has been created and groomed
+* [Accelerate Rust compilation time with workspace dependencies #2430](https://github.com/input-output-hk/mithril/issues/2430): the issue has been created and groomed
+* We have also rotated the KES keys of the SPO we operate on the `pre-release-preview` network
+
 ## 2025-04-17
 
 * [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): we have kept working on the implementation of a KMS based ancillary signer and the developments have been pushed to the [djo/2362/ancillary-hsm-signing](https://github.com/input-output-hk/mithril/compare/main...djo/2362/ancillary-hsm-signing) branch
