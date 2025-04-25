@@ -89,6 +89,7 @@ try to fix all links in the wiki at least
 * [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is being updated
 * [Implement a publisher abstraction for publication of signatures in signer #2427](https://github.com/input-output-hk/mithril/issues/2427): the PR [refactor: move SignaturePublisher to a dedicated module #2437](https://github.com/input-output-hk/mithril/pull/2437) has been reviewed and is ready to be merged
 * [Hydra CI is flaky #2436](https://github.com/input-output-hk/mithril/issues/2436): we have started to work on the issue
+* THe CIP-0137 has been updated with a new version of the design of th en2c local messsage notiifcation mini-protocol
 * We have also rotated the KES keys of the SPOs in `testing-preview` and `release-preprod` networks
 
 ## 2025-04-24
