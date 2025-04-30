@@ -79,6 +79,17 @@ try to fix all links in the wiki at least
 
 # April 2025
 
+## 2025-04-30
+
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we expect to activate the certification on `release-mainnet` with the release of the distribution `2517`
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): we have kept working on a fix and the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is being updated
+* [Release 2517 distribution #2410](https://github.com/input-output-hk/mithril/issues/2410): we expect to release the distribution early next week
+* [Upgrade to Cardano 10.3 #2446](https://github.com/input-output-hk/mithril/issues/2446): we have kept working on the issue
+* [Fix aggregator commands automatic documentation #2450](https://github.com/input-output-hk/mithril/issues/2450): we have worked on the issue and the developments have been pushed to the [ensemble/2384/extend-documentation-tool-for-subcommand-configurations](https://github.com/input-output-hk/mithril/compare/main...ensemble/2384/extend-documentation-tool-for-subcommand-configurations) branch
+* [Optimize run intervals handling in signer and aggregator state machines #2428](https://github.com/input-output-hk/mithril/issues/2428): we have worked on the issue the PR [Optimise signer and aggregator state machines run interval #2454](https://github.com/input-output-hk/mithril/pull/2454) has been created and is pending review
+* [Terraform deployment should fail if the era adapter parameters computation fails #2451](https://github.com/input-output-hk/mithril/issues/2451): the PR [Fix: better error handling for era reader adapter parameters in infra #2452](https://github.com/input-output-hk/mithril/pull/2452) has been created and is pending review
+
 ## 2025-04-29
 
 * [Sign ancillary files with IOG key #2362](https://github.com/input-output-hk/mithril/issues/2362): the issue is closed
