@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [May 25](#may-2025)
 * [April 25](#april-2025)
 * [March 25](#march-2025)
 * [February 25](#february-2025)
@@ -76,6 +77,22 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# May 2025
+
+## 2025-05-05
+
+* [Release 2517 distribution #2410](https://github.com/input-output-hk/mithril/issues/2410): we have released the [`2517.0`](https://github.com/input-output-hk/mithril/releases/tag/2517.0) distribution which has been deployed on the `release-mainnet` and `release-preprod` networks. 
+* [Upgrade to Cardano 10.3 #2446](https://github.com/input-output-hk/mithril/issues/2446): the issue is closed
+* [Fix aggregator commands automatic documentation #2450](https://github.com/input-output-hk/mithril/issues/2450): the PR [Feat: extend documentation tool for subcommand configurations #2455](https://github.com/input-output-hk/mithril/pull/2455) has been created, reviewed and merged. The issue is closed
+* [Optimize run intervals handling in signer and aggregator state machines #2428](https://github.com/input-output-hk/mithril/issues/2428): the PR [Optimise signer and aggregator state machines run interval #2454](https://github.com/input-output-hk/mithril/pull/2454) has reviewed and merged. The issue is closed
+* [Terraform deployment should fail if the era adapter parameters computation fails #2451](https://github.com/input-output-hk/mithril/issues/2451): the PR [Fix: better error handling for era reader adapter parameters in infra #2452](https://github.com/input-output-hk/mithril/pull/2452) has been reviewed and merged. The issue is closed
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we expect to activate the certification on `release-mainnet` with the release of the distribution `2517`
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): we have kept working on a fix and the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is being updated
+* [Implement delayer and retrier decorators of the signature publisher in signer #2461](https://github.com/input-output-hk/mithril/issues/2461): the issue has been created and groomed, and we have started to work on it
+* [Add warning in client when not downloading ancillary files #2459](https://github.com/input-output-hk/mithril/issues/2459): the issue has been created and groomed, and the developments have been pushed to the [ctl/2459/Add_warning_in_client_when_not_downloading_ancillary_files](https://github.com/input-output-hk/mithril/compare/main...ctl/2459/Add_warning_in_client_when_not_downloading_ancillary_files) branch
+* [Re-implement the GCPBackendUploader with cloud-storage crate in aggregator #2460](https://github.com/input-output-hk/mithril/issues/2460): the issue has been created and groomed
 
 # April 2025
 
