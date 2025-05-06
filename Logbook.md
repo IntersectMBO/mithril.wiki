@@ -80,6 +80,16 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-06
+
+* [Release 2517 distribution #2410](https://github.com/input-output-hk/mithril/issues/2410): the issue is closed
+* [Missing protocolMagicId file in client restoration for Cardano DB v1 #2464](https://github.com/input-output-hk/mithril/issues/2464): the bug issue has been created and a hotfix has been created. The fixed distribution [`2517.1`](https://github.com/input-output-hk/mithril/releases/tag/2517.1) has been created and deployed to the `release-mainnet`, `release-preprod` and `pre-release-preview` networks. The issue is closed
+* [Implement delayer and retrier decorators of the signature publisher in signer #2461](https://github.com/input-output-hk/mithril/issues/2461): the draft PR [Feat: implement signature publisher decorators in signer #2468](https://github.com/input-output-hk/mithril/pull/2468) has been created
+* [Add warning in client when not downloading ancillary files #2459](https://github.com/input-output-hk/mithril/issues/2459): the issue has been created and groomed, and the developments have been pushed to the [ctl/2459/Add_warning_in_client_when_not_downloading_ancillary_files](https://github.com/input-output-hk/mithril/compare/main...ctl/2459/Add_warning_in_client_when_not_downloading_ancillary_files) branch
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we expect to activate the certification on `release-mainnet` with the release of the distribution `2517`
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): we have kept working on a fix and the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is being updated
+
 ## 2025-05-05
 
 * [Release 2517 distribution #2410](https://github.com/input-output-hk/mithril/issues/2410): we have released the [`2517.0`](https://github.com/input-output-hk/mithril/releases/tag/2517.0) distribution which has been deployed on the `release-mainnet` and `release-preprod` networks. 
