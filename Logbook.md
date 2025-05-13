@@ -80,6 +80,19 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-13
+
+* [Implement delayer and retrier decorators of the signature publisher in signer #2461](https://github.com/input-output-hk/mithril/issues/2461): the PR [Feat: implement signature publisher decorators in signer #2468](https://github.com/input-output-hk/mithril/pull/2468) has been reviewed and merged. The issue is closed
+* [Add warning in client when not downloading ancillary files #2459](https://github.com/input-output-hk/mithril/issues/2459): the PR [Add warning in client about ancillary files #2473](https://github.com/input-output-hk/mithril/pull/2473) has been created and is being reviewed
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we expect to activate the certification on `release-mainnet` at transition to epoch 558
+* [Implement a signature processor for DMQ node in aggregator #2470](https://github.com/input-output-hk/mithril/issues/2470): the developments have been pushed to the [jpraynaud/2470-signature-processor-dmq](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2470-signature-processor-dmq) branch
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is being updated
+* [Add a Cardano node startup check step in the manual client test workflow #2471](https://github.com/input-output-hk/mithril/issues/2471): the draft PR [Test: add Cardano node startup check to Mithril Client multi-platform test workflow #2476](https://github.com/input-output-hk/mithril/pull/2476) has been created
+* [Re-implement the GCPBackendUploader with cloud-storage crate in aggregator #2460](https://github.com/input-output-hk/mithril/issues/2460): the PR [Aggregator: Re-implement the CloudBackendUploader with gcloud-storage crate #2475](https://github.com/input-output-hk/mithril/pull/2475) has been created and reviwed. It will be merged shortly
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): we have started to work on the issue
+* [Some Cardano DB snapshots require full chain replay #2474](https://github.com/input-output-hk/mithril/issues/2474): the bug issue has been created
+
 ## 2025-05-07
 
 * [Mithril snapshots for Cardano database could be compromised by an adversary](https://github.com/input-output-hk/mithril/security/advisories/GHSA-qv97-5qr8-2266): we have published a security advisory for the client restoration of the Cardano database
