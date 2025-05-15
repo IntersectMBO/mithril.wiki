@@ -80,6 +80,20 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-15
+
+* [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we have activated the certification on the `release-mainnet` network and the network has produced the first snapshots. The issue is closed
+* [Implement a signature processor for DMQ node in aggregator #2470](https://github.com/input-output-hk/mithril/issues/2470): the PR [Feat: implement a signature processor for DMQ #2477](https://github.com/input-output-hk/mithril/pull/2477) has been merged. The issue is closed
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is pending review
+* [Add a Cardano node startup check step in the manual client test workflow #2471](https://github.com/input-output-hk/mithril/issues/2471): the PR [Test: add Cardano node startup check to Mithril Client multi-platform test workflow #2476](https://github.com/input-output-hk/mithril/pull/2476) has been reviewed and merged. The issue is closed
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): we have kept workingon the issue
+* [Fix: improve error handling in mithril-install script #2481](https://github.com/input-output-hk/mithril/pull/2481): the PR has been reviewed and merged
+* [Record signatures origin in the signature processor of aggregator #2478](https://github.com/input-output-hk/mithril/issues/2478): we have kept working on the issue
+* [Some Cardano DB snapshots require full chain replay #2474](https://github.com/input-output-hk/mithril/issues/2474): the PR [Fix: include the two latest ledger state snapshots in the ancillary archive #2484](https://github.com/input-output-hk/mithril/pull/2484) has been created and is being reviewed
+* [chore: anticipate rust 1.87 #2483](https://github.com/input-output-hk/mithril/pull/2483): the PR has been created, reviewed and merged
+* We have also prepared the sprint planning for the next iteration
+
 ## 2025-05-14
 
 * [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we have activated the certification on the `release-mainnet` network and we expect to have the first snapshot created at epoch 558
