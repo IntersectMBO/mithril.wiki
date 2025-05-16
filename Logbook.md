@@ -80,6 +80,17 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-16
+
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) has been reviewed and merged
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): we have kept working on the issue. The developments have been pushed to the [djo/2429/cleanup-unexpected-immutables-after-download](https://github.com/input-output-hk/mithril/compare/main...djo/2429/cleanup-unexpected-immutables-after-download) branch
+* [Record signatures origin in the signature processor of aggregator #2478](https://github.com/input-output-hk/mithril/issues/2478): we have kept working on the issue and the developments have been pushed to the [ctl/2478-record-signatures-origin-in-the-signature-processor](https://github.com/input-output-hk/mithril/compare/main...ctl/2478-record-signatures-origin-in-the-signature-processor) branch
+* [Some Cardano DB snapshots require full chain replay #2474](https://github.com/input-output-hk/mithril/issues/2474): the PR [Fix: include the two latest ledger state snapshots in the ancillary archive #2484](https://github.com/input-output-hk/mithril/pull/2484) has been merged. The issue is closed
+* [Run internal crates tests on MacOS/Windows in the CI #2486](https://github.com/input-output-hk/mithril/issues/2486): the issue has been created and groomed. The PR [Test: execute full workspace tests on macOS/Windows excluding unsupported packages #2485](https://github.com/input-output-hk/mithril/pull/2485) has been created, reviewed and merged. The issue is closed
+* [Upgrade to Cardano 10.4 #2487](https://github.com/input-output-hk/mithril/issues/2487): the issue has been created and groomed
+* [Release 2522 distribution #2488](https://github.com/input-output-hk/mithril/issues/2488): the issue has been created and groomed
+
 ## 2025-05-15
 
 * [Rollout Cardano Database v2 feature #2409](https://github.com/input-output-hk/mithril/issues/2409): we have activated the certification on the `release-mainnet` network and the network has produced the first snapshots. The issue is closed
@@ -87,7 +98,7 @@ try to fix all links in the wiki at least
 * [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
 * [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module participant #2412](https://github.com/input-output-hk/mithril/pull/2412) is pending review
 * [Add a Cardano node startup check step in the manual client test workflow #2471](https://github.com/input-output-hk/mithril/issues/2471): the PR [Test: add Cardano node startup check to Mithril Client multi-platform test workflow #2476](https://github.com/input-output-hk/mithril/pull/2476) has been reviewed and merged. The issue is closed
-* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): we have kept workingon the issue
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): we have kept working on the issue
 * [Fix: improve error handling in mithril-install script #2481](https://github.com/input-output-hk/mithril/pull/2481): the PR has been reviewed and merged
 * [Record signatures origin in the signature processor of aggregator #2478](https://github.com/input-output-hk/mithril/issues/2478): we have kept working on the issue
 * [Some Cardano DB snapshots require full chain replay #2474](https://github.com/input-output-hk/mithril/issues/2474): the PR [Fix: include the two latest ledger state snapshots in the ancillary archive #2484](https://github.com/input-output-hk/mithril/pull/2484) has been created and is being reviewed
