@@ -80,6 +80,18 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-19
+
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): we have kept working on the issue. The developments have been pushed to the [djo/2429/cleanup-unexpected-immutables-after-download](https://github.com/input-output-hk/mithril/compare/main...djo/2429/cleanup-unexpected-immutables-after-download) branch
+* [Record signatures origin in the signature processor of aggregator #2478](https://github.com/input-output-hk/mithril/issues/2478): the PR [Record signatures origin in the signature processor #2489](https://github.com/input-output-hk/mithril/pull/2489) has been created and is being reviewed
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
+* [Fix: Simplify TestHttpServer Drop logic to prevent test flakiness #2495](https://github.com/input-output-hk/mithril/pull/2495): the draft PR has been created
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the issue has been created and groomed. We have started to work on it
+* [Adapt ledger state snapshot artifact creation in Cardano database certification #2497](https://github.com/input-output-hk/mithril/issues/2497): the issue has been created and groomed
+* [Add support for ancillary verification key in config files of client CLI #2491](https://github.com/input-output-hk/mithril/issues/2491): the issue has been created and groomed
+* [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the issue has been created and groomed
+* [Record usage of client type in metrics #2494](https://github.com/input-output-hk/mithril/issues/2494): the issue has been created and groomed
+
 ## 2025-05-16
 
 * [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
