@@ -80,6 +80,15 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-20
+
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): we have kept working on the issue. The developments have been pushed to the [djo/2429/cleanup-unexpected-immutables-after-download](https://github.com/input-output-hk/mithril/compare/main...djo/2429/cleanup-unexpected-immutables-after-download) branch
+* [Record signatures origin in the signature processor of aggregator #2478](https://github.com/input-output-hk/mithril/issues/2478): the PR [Record signatures origin in the signature processor #2489](https://github.com/input-output-hk/mithril/pull/2489) has been merged. The issue is closed
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): the developments have been pushed to the [jpraynaud/2426-fix-chain-reader-client-cache](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2426-fix-chain-reader-client-cache) branch
+* [Fix: Simplify TestHttpServer Drop logic to prevent test flakiness #2495](https://github.com/input-output-hk/mithril/pull/2495): the draft PR has been updated and is pending review
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): we have kept working on the issue
+* [Add support for ancillary verification key in config files of client CLI #2491](https://github.com/input-output-hk/mithril/issues/2491): we have started to work on the issue
+
 ## 2025-05-19
 
 * [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): we have kept working on the issue. The developments have been pushed to the [djo/2429/cleanup-unexpected-immutables-after-download](https://github.com/input-output-hk/mithril/compare/main...djo/2429/cleanup-unexpected-immutables-after-download) branch
