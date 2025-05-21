@@ -80,6 +80,16 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-21
+
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): the PR [feat: cleanup unexpected files in immutable folder after download #2502](https://github.com/input-output-hk/mithril/pull/2502) has been created and is pending review
+* [Signer fails to access Cardano node after it has rebooted #2426](https://github.com/input-output-hk/mithril/issues/2426): the PR [Fix: chain reader client cache drop on error #2501](https://github.com/input-output-hk/mithril/pull/2501) has been created, reviewed and merged. The issue is closed
+* [Fix: Simplify TestHttpServer Drop logic to prevent test flakiness #2495](https://github.com/input-output-hk/mithril/pull/2495): the PR has been reviewed and merged
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the developments have been pushed to the [dlachaume/2492/add-client-cli-command-for-utxo-hd-ledger-state-snapshot-conversion](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2492/add-client-cli-command-for-utxo-hd-ledger-state-snapshot-conversion) branch
+* [Add support for ancillary verification key in config files of client CLI #2491](https://github.com/input-output-hk/mithril/issues/2491): the PR [feat: cleanup unexpected files in immutable folder after download #2502](https://github.com/input-output-hk/mithril/pull/2502) has been created and is being reviewed
+* [Upgrade to Cardano 10.4 #2487](https://github.com/input-output-hk/mithril/issues/2487): the draft PR [Feat: support Cardano node 10.4 #2498](https://github.com/input-output-hk/mithril/pull/2498) has been created
+* [Cardano transaction database is locked in aggregator #2500](https://github.com/input-output-hk/mithril/issues/2500): the issue has been created
+
 ## 2025-05-20
 
 * [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): we have kept working on the issue. The developments have been pushed to the [djo/2429/cleanup-unexpected-immutables-after-download](https://github.com/input-output-hk/mithril/compare/main...djo/2429/cleanup-unexpected-immutables-after-download) branch
