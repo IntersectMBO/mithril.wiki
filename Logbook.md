@@ -80,6 +80,15 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-22
+
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): the PR [feat: cleanup unexpected files in immutable folder after download #2502](https://github.com/input-output-hk/mithril/pull/2502) has been validated and will be merged shortly
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the developments have been pushed to the [dlachaume/2492/add-client-cli-command-for-utxo-hd-ledger-state-snapshot-conversion](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2492/add-client-cli-command-for-utxo-hd-ledger-state-snapshot-conversion) branch
+* [Add support for ancillary verification key in config files of client CLI #2491](https://github.com/input-output-hk/mithril/issues/2491): the PR [feat: cleanup unexpected files in immutable folder after download #2502](https://github.com/input-output-hk/mithril/pull/2502) has been reviewed and merged. The issue is closed
+* [Upgrade to Cardano 10.4 #2487](https://github.com/input-output-hk/mithril/issues/2487): the draft PR [Feat: support Cardano node 10.4 #2498](https://github.com/input-output-hk/mithril/pull/2498) is blocked
+* [Record usage of client type in metrics #2494](https://github.com/input-output-hk/mithril/issues/2494): we started to work on the issue
+* We have also investigated the implementation of the n2c min-protocols for the DMQ node in Pallas
+
 ## 2025-05-21
 
 * [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): the PR [feat: cleanup unexpected files in immutable folder after download #2502](https://github.com/input-output-hk/mithril/pull/2502) has been created and is pending review
