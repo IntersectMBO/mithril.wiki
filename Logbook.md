@@ -80,6 +80,17 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-23
+
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): the PR [feat: cleanup unexpected files in immutable folder after download #2502](https://github.com/input-output-hk/mithril/pull/2502) has been merged. We have noticed some problem in the nightly CI workflow and we suspect that it is due to the merge of this PR. We are investigating and working on a fix
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the developments have been pushed to the [dlachaume/2492/add-client-cli-command-for-utxo-hd-ledger-state-snapshot-conversion](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2492/add-client-cli-command-for-utxo-hd-ledger-state-snapshot-conversion) branch
+* [Upgrade to Cardano 10.4 #2487](https://github.com/input-output-hk/mithril/issues/2487): the draft PR [Feat: support Cardano node 10.4 #2498](https://github.com/input-output-hk/mithril/pull/2498) has been updated with the support for all the networks. The issue is blocked by #2497. We will resume working on it when it is unblocked
+* [Record usage of client type in metrics #2494](https://github.com/input-output-hk/mithril/issues/2494): the developments have been pushed to the [ctl/2494-record-uage-of-client-type-in-metrics](https://github.com/input-output-hk/mithril/compare/main...ctl/2494-record-uage-of-client-type-in-metrics) branch
+* [Adapt ledger state snapshot artifact creation in Cardano database certification #2497](https://github.com/input-output-hk/mithril/issues/2497): we have started to work on the issue and the developments have been pushed to the [djo/2497/adapt_ledger_snapshot_to_utxo-hd](https://github.com/input-output-hk/mithril/compare/main...djo/2497/adapt_ledger_snapshot_to_utxo-hd) branch
+* [Implement the n2c Local Message Submission mini-protocol in Pallas #2515](https://github.com/input-output-hk/mithril/issues/2515): the issue has been created and groomed. The PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) has been created on the Pallas repository and is pending review
+* [Implement the n2c Local Message Notification mini-protocol in Pallas #2516](https://github.com/input-output-hk/mithril/issues/2516): the issue has been created and groomed. The PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) has been created on the Pallas repository and is pending review
+* We have also checked that none of the test SPOs we operate needed their KES keys to be rotated
+
 ## 2025-05-22
 
 * [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): the PR [feat: cleanup unexpected files in immutable folder after download #2502](https://github.com/input-output-hk/mithril/pull/2502) has been validated and will be merged shortly
