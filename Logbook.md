@@ -80,6 +80,17 @@ try to fix all links in the wiki at least
 
 # May 2025
 
+## 2025-05-26
+
+* [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): the PR [fix: check of unexpected file too eager on all network except devnet #2517](https://github.com/input-output-hk/mithril/pull/2517) has been created, reviewed and merged. The issue is closed
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the draft PR [Feat: add mithril-client CLI command for UTxO-HD ledger state snapshot conversion #2518](https://github.com/input-output-hk/mithril/pull/2518) has been created
+* [Upgrade to Cardano 10.4 #2487](https://github.com/input-output-hk/mithril/issues/2487): the draft PR [Feat: support Cardano node 10.4 #2498](https://github.com/input-output-hk/mithril/pull/2498) is blocked by #2497. We will resume working on it when it is unblocked
+* [Record usage of client type in metrics #2494](https://github.com/input-output-hk/mithril/issues/2494): the developments have been pushed to the [ctl/2494-record-uage-of-client-type-in-metrics](https://github.com/input-output-hk/mithril/compare/main...ctl/2494-record-uage-of-client-type-in-metrics) branch
+* [Adapt ledger state snapshot artifact creation in Cardano database certification #2497](https://github.com/input-output-hk/mithril/issues/2497): the PR [feat: support in memory UTxO-HD ledger state snapshots #2521](https://github.com/input-output-hk/mithril/pull/2521) has been created and is being reviewed
+* [Implement the n2c Local Message Submission mini-protocol in Pallas #2515](https://github.com/input-output-hk/mithril/issues/2515): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) is pending review
+* [Implement the n2c Local Message Notification mini-protocol in Pallas #2516](https://github.com/input-output-hk/mithril/issues/2516): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) is pending review
+* [Cardano DB v2 restoration is missing 00000 immutables #2519](https://github.com/input-output-hk/mithril/issues/2519): the bug issue has been created. The PR [fix: missing 00000 immutable files with Cardano DB v2 #2520](https://github.com/input-output-hk/mithril/pull/2520) has been created, reviewed and merged. The issue is closed
+
 ## 2025-05-23
 
 * [Cleanup unexpected immutable files in archive in client #2429](https://github.com/input-output-hk/mithril/issues/2429): the PR [feat: cleanup unexpected files in immutable folder after download #2502](https://github.com/input-output-hk/mithril/pull/2502) has been merged. We have noticed some problem in the nightly CI workflow and we suspect that it is due to the merge of this PR. We are investigating and working on a fix
