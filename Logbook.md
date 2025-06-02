@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [June 25](#june-2025)
 * [May 25](#may-2025)
 * [April 25](#april-2025)
 * [March 25](#march-2025)
@@ -77,6 +78,22 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# June 2025
+
+## 2025-06-02
+
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the draft PR [Feat: add mithril-client CLI command for UTxO-HD ledger state snapshot conversion #2518](https://github.com/input-output-hk/mithril/pull/2518) has been updated
+* [Record usage of client type in metrics #2494](https://github.com/input-output-hk/mithril/issues/2494): the developments have been pushed to the [ctl/2494-record-uage-of-client-type-in-metrics](https://github.com/input-output-hk/mithril/compare/main...ctl/2494-record-uage-of-client-type-in-metrics) branch
+* [Implement the n2c Local Message Submission mini-protocol in Pallas #2515](https://github.com/input-output-hk/mithril/issues/2515): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) is pending review
+* [Implement the n2c Local Message Notification mini-protocol in Pallas #2516](https://github.com/input-output-hk/mithril/issues/2516): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) is pending review
+* [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the developments have been pushed to the [djo/2493/merge-cdb-v1-v2-in-client-cli](https://github.com/input-output-hk/mithril/compare/main...djo/2493/merge-cdb-v1-v2-in-client-cli) branch
+* [fix(ci): reactivate Darwin x86_64 build in Hydra CI #2538](https://github.com/input-output-hk/mithril/pull/2538): the PR has been created and is pending review
+* [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the issue has been created and groomed, and we have started to work on it
+* [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534): the issue has been created and groomed
+* [Loose enforcement of OpenAPI compatibility #2535](https://github.com/input-output-hk/mithril/issues/2535): the issue has been created and groomed
+* [Implement a consumer with the n2c Local Message Notification mini-protocol with Pallas #2540](https://github.com/input-output-hk/mithril/issues/2540): the issue has been created and groomed
+* [Implement a publisher with the n2c Local Message Submission mini-protocol with Pallas #2539](https://github.com/input-output-hk/mithril/issues/2539): the issue has been created and groomed
 
 # May 2025
 
