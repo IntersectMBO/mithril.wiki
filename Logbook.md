@@ -81,12 +81,23 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-04
+
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the draft PR [Feat: add mithril-client CLI command for UTxO-HD ledger state snapshot conversion #2518](https://github.com/input-output-hk/mithril/pull/2518) has been updated
+* [Record usage of client type in metrics #2494](https://github.com/input-output-hk/mithril/issues/2494): the draft PR [WIP: Record uage of client type in metrics #2546](https://github.com/input-output-hk/mithril/pull/2546) has been created
+* [Implement the n2c Local Message Submission mini-protocol in Pallas #2515](https://github.com/input-output-hk/mithril/issues/2515): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) has been reviewed and merged. The issue is closed
+* [Implement the n2c Local Message Notification mini-protocol in Pallas #2516](https://github.com/input-output-hk/mithril/issues/2516): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) has been reviewed and merged. The issue is closed
+* [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the draft PR [client-cli: merge cardano-database-v2 command into 'v1' command #2547](https://github.com/input-output-hk/mithril/pull/2547) has been created and is pending review
+* [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the developments have been pushed to the [jpraynaud/2356-support-binary-encoding](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2356-support-binary-encoding) branch
+* [Release 2523 distribution #2488](https://github.com/input-output-hk/mithril/issues/2488): the PR [Chore: update dependencies for distribution 2523 #2544](https://github.com/input-output-hk/mithril/pull/2544) has been reviewed and merged
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module Single Signature #2545](https://github.com/input-output-hk/mithril/pull/2545) has been reviewed and merged. The PR [Organize STM - Module Aggregate Signature #2548](https://github.com/input-output-hk/mithril/pull/2548) has been reviewed and merged
+
 ## 2025-06-03
 
 * [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the draft PR [Feat: add mithril-client CLI command for UTxO-HD ledger state snapshot conversion #2518](https://github.com/input-output-hk/mithril/pull/2518) has been updated
 * [Record usage of client type in metrics #2494](https://github.com/input-output-hk/mithril/issues/2494): the draft PR [WIP: Record uage of client type in metrics #2546](https://github.com/input-output-hk/mithril/pull/2546) has been created
-* [Implement the n2c Local Message Submission mini-protocol in Pallas #2515](https://github.com/input-output-hk/mithril/issues/2515): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) will be done in TxPipe office hours
-* [Implement the n2c Local Message Notification mini-protocol in Pallas #2516](https://github.com/input-output-hk/mithril/issues/2516): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) will be done in TxPipe office hours
+* [Implement the n2c Local Message Submission mini-protocol in Pallas #2515](https://github.com/input-output-hk/mithril/issues/2515): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) review will be done in TxPipe office hours
+* [Implement the n2c Local Message Notification mini-protocol in Pallas #2516](https://github.com/input-output-hk/mithril/issues/2516): the PR [feat: n2c local message submission and notification mini protocols #659](https://github.com/txpipe/pallas/pull/659) review will be done in TxPipe office hours
 * [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the developments have been pushed to the [djo/2493/merge-cdb-v1-v2-in-client-cli](https://github.com/input-output-hk/mithril/compare/main...djo/2493/merge-cdb-v1-v2-in-client-cli) branch
 * [fix(ci): reactivate Darwin x86_64 build in Hydra CI #2538](https://github.com/input-output-hk/mithril/pull/2538): the PR has been updated, reviewed and merged
 * [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the developments have been pushed to the [jpraynaud/2356-support-binary-encoding](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2356-support-binary-encoding) branch
