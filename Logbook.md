@@ -81,6 +81,15 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-05
+
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the PR [Feat: add mithril-client CLI command for UTxO-HD ledger state snapshot conversion #2518](https://github.com/input-output-hk/mithril/pull/2518) has been reviewed and will be merged shortly
+* [Record usage of client type in metrics #2494](https://github.com/input-output-hk/mithril/issues/2494): the draft PR [Record usage of client type in metrics #2546](https://github.com/input-output-hk/mithril/pull/2546) has been reviewed and is ready to be merged
+* [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the PR [client-cli: merge cardano-database-v2 command into 'v1' command #2547](https://github.com/input-output-hk/mithril/pull/2547) is pending review
+* [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the developments have been pushed to the [jpraynaud/2356-support-binary-encoding](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2356-support-binary-encoding) branch
+* [Release 2523 distribution #2488](https://github.com/input-output-hk/mithril/issues/2488): we will resume preparing the distribution once the issue #2492 is closed
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module Parameters #2553](https://github.com/input-output-hk/mithril/pull/2553) has been created and reviewed
+
 ## 2025-06-04
 
 * [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the draft PR [Feat: add mithril-client CLI command for UTxO-HD ledger state snapshot conversion #2518](https://github.com/input-output-hk/mithril/pull/2518) has been updated
