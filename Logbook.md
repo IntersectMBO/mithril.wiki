@@ -81,6 +81,17 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-10
+
+* [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the PR [Feat: documentation and CI tests for UTxO-HD ledger state snapshot conversion mithril-client CLI command #2554](https://github.com/input-output-hk/mithril/pull/2554/files) has been reviewed and merged. The issue is closed
+* [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the PR [client-cli: merge cardano-database-v2 command into 'v1' command #2547](https://github.com/input-output-hk/mithril/pull/2547) has been merged. The PR 
+* [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the draft PRs [fix: bytes codec in STM library #2556](https://github.com/input-output-hk/mithril/pull/2556) and [feat: support bytes codec in ProtocolKey #2557](https://github.com/input-output-hk/mithril/pull/2557) have been reviewed and are being updated
+* [Release 2524 distribution #2488](https://github.com/input-output-hk/mithril/issues/2488): we have completed the preparation phase and we expect to create the pre-release of the distribution tomorrow
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module Parameters #2553](https://github.com/input-output-hk/mithril/pull/2553) will be merged shortly
+* [Verify an existing Cardano database with client CLI #2537](https://github.com/input-output-hk/mithril/issues/2537): the developments have been pushed to the [ctl/2537-adding-command-to-verify-cardano-database](https://github.com/input-output-hk/mithril/compare/main...ctl/2537-adding-command-to-verify-cardano-database) branch
+* [Loose enforcement of OpenAPI compatibility #2535](https://github.com/input-output-hk/mithril/issues/2535): we have started to work on the issue
+* [Split mithril-common crate - Phase 2 #2392](https://github.com/input-output-hk/mithril/issues/2392): we have started to work on the issue
+
 ## 2025-06-06
 
 * [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the PR [Feat: add mithril-client CLI command for UTxO-HD ledger state snapshot conversion #2518](https://github.com/input-output-hk/mithril/pull/2518) has been merged. The draft PR [Feat: documentation and CI tests for UTxO-HD ledger state snapshot conversion mithril-client CLI command #2554](https://github.com/input-output-hk/mithril/pull/2554/files) has been created
@@ -88,7 +99,7 @@ try to fix all links in the wiki at least
 * [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the PR [client-cli: merge cardano-database-v2 command into 'v1' command #2547](https://github.com/input-output-hk/mithril/pull/2547) has been updated, reviewed and is ready to be merged
 * [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the draft PRs [fix: bytes codec in STM library #2556](https://github.com/input-output-hk/mithril/pull/2556) and [feat: support bytes codec in ProtocolKey #2557](https://github.com/input-output-hk/mithril/pull/2557) have been created
 * [Release 2523 distribution #2488](https://github.com/input-output-hk/mithril/issues/2488): we will resume preparing the distribution once the issue #2492 is closed
-* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module Parameters #2553](https://github.com/input-output-hk/mithril/pull/2553) has reviewed and it will be merged shortly
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module Parameters #2553](https://github.com/input-output-hk/mithril/pull/2553) has been reviewed and it will be merged shortly
 * [Verify an existing Cardano database with client CLI #2537](https://github.com/input-output-hk/mithril/issues/2537): we have started to work on the issue
 * We have also made sure no test SPO we operate needed to have their KES keys rotated
 
