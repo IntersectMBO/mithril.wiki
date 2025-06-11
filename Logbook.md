@@ -81,6 +81,16 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-11
+
+* [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the PR [feat(mithril-client lib): stabilize cardano-database-v2 #2563](https://github.com/input-output-hk/mithril/pull/2563) has been reviewed and is ready to be merged
+* [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the draft PRs [fix: bytes codec in STM library #2556](https://github.com/input-output-hk/mithril/pull/2556) and [feat: support bytes codec in ProtocolKey #2557](https://github.com/input-output-hk/mithril/pull/2557) have been updated
+* [Release 2524 distribution #2488](https://github.com/input-output-hk/mithril/issues/2488): the pre-release distribution [`2524.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2524.0-pre) has been created and deployed on `pre-release-preview` network. We expect to release the distribution early next week
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the PR [Organize STM - Module Parameters #2553](https://github.com/input-output-hk/mithril/pull/2553) has been merged
+* [Verify an existing Cardano database with client CLI #2537](https://github.com/input-output-hk/mithril/issues/2537): the developments have been pushed to the [ctl/2537-adding-command-to-verify-cardano-database](https://github.com/input-output-hk/mithril/compare/main...ctl/2537-adding-command-to-verify-cardano-database) branch
+* [Loose enforcement of OpenAPI compatibility #2535](https://github.com/input-output-hk/mithril/issues/2535): we have started to work on the issue
+* [Split mithril-common crate - Phase 2 #2392](https://github.com/input-output-hk/mithril/issues/2392): the PRs [Split mithril-common phase 2: extract Mithril ticker #2565](https://github.com/input-output-hk/mithril/pull/2565) and [Split mithril-common phase 2: extract Mithril era #2569](https://github.com/input-output-hk/mithril/pull/2569) have been created and are pending review
+
 ## 2025-06-10
 
 * [Add a Mithril client CLI command for UTxO-HD ledger state snapshot conversion #2492](https://github.com/input-output-hk/mithril/issues/2492): the PR [Feat: documentation and CI tests for UTxO-HD ledger state snapshot conversion mithril-client CLI command #2554](https://github.com/input-output-hk/mithril/pull/2554/files) has been reviewed and merged. The issue is closed
