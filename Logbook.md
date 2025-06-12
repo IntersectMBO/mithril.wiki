@@ -81,6 +81,17 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-12
+
+* [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the PR [feat(mithril-client lib): stabilize cardano-database-v2 #2563](https://github.com/input-output-hk/mithril/pull/2563) has been merged. The issue is closed
+* [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the PR [fix: bytes codec in STM library #2556](https://github.com/input-output-hk/mithril/pull/2556) has been merged and the draft PR [feat: support bytes codec in ProtocolKey #2557](https://github.com/input-output-hk/mithril/pull/2557) has been updated
+* [Release 2524 distribution #2488](https://github.com/input-output-hk/mithril/issues/2488): we are monitoring the pre-release distribution [`2524.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2524.0-pre) and we expect to release the distribution early next week
+* [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): we will resume working on the issue shortly
+* [Verify an existing Cardano database with client CLI #2537](https://github.com/input-output-hk/mithril/issues/2537): the developments have been pushed to the [ctl/2537-adding-command-to-verify-cardano-database](https://github.com/input-output-hk/mithril/compare/main...ctl/2537-adding-command-to-verify-cardano-database) branch
+* [Loose enforcement of OpenAPI compatibility #2535](https://github.com/input-output-hk/mithril/issues/2535): the developments have been puhsed to the [https://github.com/input-output-hk/mithril/compare/main...dlachaume/2535/loose-enforcement-of-openapi-compatibility](dlachaume/2535/loose-enforcement-of-openapi-compatibility) branch
+* [Split mithril-common crate - Phase 2 #2392](https://github.com/input-output-hk/mithril/issues/2392): the PRs [Split mithril-common phase 2: extract Mithril ticker #2565](https://github.com/input-output-hk/mithril/pull/2565) and [Split mithril-common phase 2: extract Mithril era #2569](https://github.com/input-output-hk/mithril/pull/2569) have been reviewed and merged. The PR [Split mithril-common phase 2: extract Mithril cardano node chain #2570](https://github.com/input-output-hk/mithril/pull/2570) has been created and is pending review
+* We have also prepared the sprint planning for the next iteration
+
 ## 2025-06-11
 
 * [Stabilize Cardano DB v2 client CLI/library #2493](https://github.com/input-output-hk/mithril/issues/2493): the PR [feat(mithril-client lib): stabilize cardano-database-v2 #2563](https://github.com/input-output-hk/mithril/pull/2563) has been reviewed and is ready to be merged
