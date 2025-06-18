@@ -81,6 +81,16 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-18
+
+* [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the PR [feat: support bytes codec in ProtocolKey #2557](https://github.com/input-output-hk/mithril/pull/2557) has been reviewed and merged. The issue is closed
+* [Verify an existing Cardano database with client CLI #2537](https://github.com/input-output-hk/mithril/issues/2537): the draft PR [Adding command to verify cardano database #2574](https://github.com/input-output-hk/mithril/pull/2574) is ready to be merged
+* [Split mithril-common crate - Phase 2 #2392](https://github.com/input-output-hk/mithril/issues/2392): the PR [Split mithril-common phase 2: extract Mithril cardano node internal database #2586](https://github.com/input-output-hk/mithril/pull/2586) has been reviewed and will be merged shortly. The PR [Split mithril-common phase 2: extract Mithril api spec #2593](https://github.com/input-output-hk/mithril/pull/2593) has been created and is pending review
+* [Enhance ledger state snapshot converter command in client CLI #2571](https://github.com/input-output-hk/mithril/issues/2571): the PR [feat: enhance tools utxo-hd snapshot-converter Mithril client CLI command #2589](https://github.com/input-output-hk/mithril/pull/2589) has been merged. The issue is closed
+* [Split Docker client download and snapshot convert in manual client test in CI #2578](https://github.com/input-output-hk/mithril/issues/2578): the PR [ci: split Cardano DB download and ledger state snapshot conversion in test-docker job #2592](https://github.com/input-output-hk/mithril/pull/2592) has been created, reviewed and merged
+* [Implement a publisher with the n2c Local Message Submission mini-protocol with Pallas #2539](https://github.com/input-output-hk/mithril/issues/2539): the developments have been pushed to the [jpraynaud/2402-publisher-consumer-dmq](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2402-publisher-consumer-dmq) branch
+* [Implement a consumer with the n2c Local Message Notification mini-protocol with Pallas #2540](https://github.com/input-output-hk/mithril/issues/2540): the developments have been pushed to the [jpraynaud/2402-publisher-consumer-dmq](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2402-publisher-consumer-dmq) branch
+
 ## 2025-06-17
 
 * [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the PR [feat: support bytes codec in ProtocolKey #2557](https://github.com/input-output-hk/mithril/pull/2557) is pending review
