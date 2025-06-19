@@ -81,6 +81,16 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-19
+
+* [Verify an existing Cardano database with client CLI #2537](https://github.com/input-output-hk/mithril/issues/2537): the PR [Adding command to verify cardano database #2574](https://github.com/input-output-hk/mithril/pull/2574) has been merged. The issue is closed
+* [Split mithril-common crate - Phase 2 #2392](https://github.com/input-output-hk/mithril/issues/2392): the PR [Split mithril-common phase 2: extract Mithril cardano node internal database #2586](https://github.com/input-output-hk/mithril/pull/2586) has been reviewed and merged. The PR [feat: enhance tools utxo-hd snapshot-converter Mithril client CLI command #2589](https://github.com/input-output-hk/mithril/pull/2589) has been merged. The PR [Split mithril-common phase 2: extract Mithril test http server #2594](https://github.com/input-output-hk/mithril/pull/2594) has been created and is pending review
+* [Implement a publisher with the n2c Local Message Submission mini-protocol with Pallas #2539](https://github.com/input-output-hk/mithril/issues/2539): the developments have been pushed to the [jpraynaud/2402-publisher-consumer-dmq](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2402-publisher-consumer-dmq) branch
+* [Implement a consumer with the n2c Local Message Notification mini-protocol with Pallas #2540](https://github.com/input-output-hk/mithril/issues/2540): the developments have been pushed to the [jpraynaud/2402-publisher-consumer-dmq](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2402-publisher-consumer-dmq) branch
+* [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): we have started to work on the issue and the draft PR [Remove cardano-db-v2 and make cardano-db --backend v2 stable #2595](https://github.com/input-output-hk/mithril/pull/2595) has been created
+* [docs site redesign #2597](https://github.com/input-output-hk/mithril/pull/2597): the PR has been created and is pending review
+* [Refactor CardanoNetwork entity #2590](https://github.com/input-output-hk/mithril/issues/2590): the issue has been created and groomed
+
 ## 2025-06-18
 
 * [Switch messages encoding to binary hex #2536](https://github.com/input-output-hk/mithril/issues/2536): the PR [feat: support bytes codec in ProtocolKey #2557](https://github.com/input-output-hk/mithril/pull/2557) has been reviewed and merged. The issue is closed
