@@ -88,8 +88,8 @@ try to fix all links in the wiki at least
 * [docs site redesign #2597](https://github.com/input-output-hk/mithril/pull/2597): the PR has been reviewed and is pending update
 * [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534): we have started to work on the issue
 * [Re-organize STM library structure #2369](https://github.com/input-output-hk/mithril/issues/2369): the draft PR [remove batch verify aggr and rename gen to generate #2598](https://github.com/input-output-hk/mithril/pull/2598) has been created 
-* [Implement a publisher with the n2c Local Message Submission mini-protocol with Pallas #2539](https://github.com/input-output-hk/mithril/issues/2539): the developments have been pushed to the [jpraynaud/2402-publisher-consumer-dmq](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2402-publisher-consumer-dmq) branch
-* [Implement a consumer with the n2c Local Message Notification mini-protocol with Pallas #2540](https://github.com/input-output-hk/mithril/issues/2540): the developments have been pushed to the [jpraynaud/2402-publisher-consumer-dmq](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2402-publisher-consumer-dmq) branch
+* [Implement a publisher with the n2c Local Message Submission mini-protocol with Pallas #2539](https://github.com/input-output-hk/mithril/issues/2539): the draft PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) has been created
+* [Implement a consumer with the n2c Local Message Notification mini-protocol with Pallas #2540](https://github.com/input-output-hk/mithril/issues/2540): the draft PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) has been created
 * We have also made sure that no test SPO we operate needed their KES keys rotated
 
 ## 2025-06-19
