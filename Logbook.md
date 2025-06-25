@@ -81,6 +81,16 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-25
+
+* [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): we have kept working on the issue  
+* [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534): we have kept working on the issue
+* [Implement a publisher with the n2c Local Message Submission mini-protocol with Pallas #2539](https://github.com/input-output-hk/mithril/issues/2539): the draft PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) has been updated. The PR [feat: abstract KES signature process #2606](https://github.com/input-output-hk/mithril/pull/2606) is being reviewed
+* [Implement a consumer with the n2c Local Message Notification mini-protocol with Pallas #2540](https://github.com/input-output-hk/mithril/issues/2540): the draft PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) has been updated
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568):  the draft PR [Enhance STM library readability - Rename Structs #2602](https://github.com/input-output-hk/mithril/pull/2602) has been updated
+* [Upgrade to Rust 2024 edition #2582](https://github.com/input-output-hk/mithril/issues/2582): the PR [Transitioning to Rust 2024 edition #2608](https://github.com/input-output-hk/mithril/pull/2608) has been created and is pending review
+* We have also presented the monthly review demo
+
 ## 2025-06-24
 
 * [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): we have kept working on the issue 
@@ -92,6 +102,7 @@ try to fix all links in the wiki at least
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): we have started to work on the issue and the draft PR [Enhance STM library readability - Rename Structs #2602](https://github.com/input-output-hk/mithril/pull/2602) has been created
 * [Reactivate v2 version of action-gh-release GitHub in the CI #2581](https://github.com/input-output-hk/mithril/issues/2581): the PR [ci: reactivate action-gh-release v2 in CI and pre-release workflows #2603](https://github.com/input-output-hk/mithril/pull/2603) has been created, reviewed and merged. The issue is closed
 * [Upgrade to Rust 2024 edition #2582](https://github.com/input-output-hk/mithril/issues/2582): we have started to work on the issue
+* We have also prepared the monthly review demo path
 
 ## 2025-06-23
 
