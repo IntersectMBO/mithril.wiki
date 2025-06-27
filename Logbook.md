@@ -81,6 +81,17 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-27
+
+* [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): the draft PR [Stabilisation of cardano db v2 (aggregator) #2610](https://github.com/input-output-hk/mithril/pull/2610) has been updated
+* [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534): we have kept working on the issue and the developments has been pushed to the [djo/2534/aggregator-sync-master_follower](https://github.com/input-output-hk/mithril/compare/main...djo/2534/aggregator-sync-master_follower) branch
+* [Implement a publisher with the n2c Local Message Submission mini-protocol with Pallas #2539](https://github.com/input-output-hk/mithril/issues/2539): the PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) is being reviewed
+* [Implement a consumer with the n2c Local Message Notification mini-protocol with Pallas #2540](https://github.com/input-output-hk/mithril/issues/2540): the PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) is being reviewed
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568):  the PR [Enhance STM library readability - Rename Structs #2602](https://github.com/input-output-hk/mithril/pull/2602) has been updated, reviewed and will be merged shortly
+* [Upgrade to Rust 2024 edition #2582](https://github.com/input-output-hk/mithril/issues/2582): the draft PR [Upgrade to Rust 2024 edition #2613](https://github.com/input-output-hk/mithril/pull/2613) has been created and will be updated when we will proceed to the switch
+* [Create and store artifacts for the headless tests in the client CI workflow #2579](https://github.com/input-output-hk/mithril/issues/2579): we have kept working on the issue
+* We have also rotated the KES keys of the `testing-preview`, `pre-release-previwe` and `release-preprod` SPOs we operate
+
 ## 2025-06-26
 
 * [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): the draft PR [Stabilisation of cardano db v2 (aggregator) #2610](https://github.com/input-output-hk/mithril/pull/2610) has been created
