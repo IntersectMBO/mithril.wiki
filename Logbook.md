@@ -81,6 +81,26 @@ try to fix all links in the wiki at least
 
 # June 2025
 
+## 2025-06-30
+
+* [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): the PR [Stabilization of cardano db v2 (aggregator) #2610](https://github.com/input-output-hk/mithril/pull/2610) has been reviewed and is ready to be merged
+* [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534): the PR [test:enhance certificate chain builder and mock build #2615](https://github.com/input-output-hk/mithril/pull/2615) has been reviewed and is ready to be merged. We have kept working on the issue
+* [Implement a publisher with the n2c Local Message Submission mini-protocol with Pallas #2539](https://github.com/input-output-hk/mithril/issues/2539): the PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) has been reviewed and is ready to be merged
+* [Implement a consumer with the n2c Local Message Notification mini-protocol with Pallas #2540](https://github.com/input-output-hk/mithril/issues/2540): the PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) has been reviewed and is ready to be merged
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568):  the PR [Enhance STM library readability - Rename Structs #2602](https://github.com/input-output-hk/mithril/pull/2602) has been merged
+* [Upgrade to Rust 2024 edition #2582](https://github.com/input-output-hk/mithril/issues/2582): we will merge the PR [Upgrade to Rust 2024 edition #2613](https://github.com/input-output-hk/mithril/pull/2613) on Wednesday morning
+* [Create and store artifacts for the headless tests in the client CI workflow #2579](https://github.com/input-output-hk/mithril/issues/2579): the PR [ci: improve test-mithril-client-wasm job debugging by uploading logs as artifacts #2614](https://github.com/input-output-hk/mithril/pull/2614) has been created, reviewed and merged
+* [Build Linux ARM binaries in the CI #2178](https://github.com/input-output-hk/mithril/issues/2178): we have started to work on the issue
+* [Use alternative to Sendgrid for email notifications in CI #2617](https://github.com/input-output-hk/mithril/issues/2617): we have started to work on the issue
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): the issue has been created and groomed
+* [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): the issue has been created and groomed
+* [Clients support Mithril era transition #2619](https://github.com/input-output-hk/mithril/issues/2619): the issue has been created and groomed
+* [Add client CLI version in stderr #2620](https://github.com/input-output-hk/mithril/issues/2620): the issue has been created and groomed
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the issue has been created and partially groomed
+* [Setup origin tags in projects using Mithril client #2624](https://github.com/input-output-hk/mithril/issues/2624): the issue has been created and groomed
+* [Future-proof maintainability for the new website #2622](https://github.com/input-output-hk/mithril/issues/2622): the issue has been created and groomed
+* [Document that immutable folder discovery is recursive #2621](https://github.com/input-output-hk/mithril/issues/2621): the issue has been created and groomed
+
 ## 2025-06-27
 
 * [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): the draft PR [Stabilisation of cardano db v2 (aggregator) #2610](https://github.com/input-output-hk/mithril/pull/2610) has been updated
