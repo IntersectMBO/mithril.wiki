@@ -96,5 +96,6 @@ try to fix all links in the wiki at least
 * [Build Linux ARM binaries in the CI #2178](https://github.com/input-output-hk/mithril/issues/2178): we have kept working on the issue and a draft PR will be created shortly
 * [Use alternative to Sendgrid for email notifications in CI #2617](https://github.com/input-output-hk/mithril/issues/2617): the PR [ci: replace Sendgrid usage in Test Notify on Failure GitHub workflow #2626](https://github.com/input-output-hk/mithril/pull/2626) has been created and is pending review
 * [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we have started to work on the issue and the developments have been pushed to the [jpraynaud/2623-upgrade-cardano-node-10.5](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2623-upgrade-cardano-node-10.5) branch
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): the issue has been created and groomed. We have started to work on the issue
 
 
