@@ -88,4 +88,13 @@ try to fix all links in the wiki at least
 ## 2025-07-01
 
 
+* [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): the PR [Stabilization of cardano db v2 (aggregator) #2610](https://github.com/input-output-hk/mithril/pull/2610) is ready to be merged
+* [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534): the PR [test:enhance certificate chain builder and mock build #2615](https://github.com/input-output-hk/mithril/pull/2615) has been merged. We have kept working on the issue and the developments have been pushed to the [djo/2534/aggregator-sync-master_follower](https://github.com/input-output-hk/mithril/compare/main...djo/2534/aggregator-sync-master_follower) branch
+* [Implement a publisher with the n2c Local Message Submission mini-protocol with Pallas #2539](https://github.com/input-output-hk/mithril/issues/2539): the PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) has been merged. The issue is closed
+* [Implement a consumer with the n2c Local Message Notification mini-protocol with Pallas #2540](https://github.com/input-output-hk/mithril/issues/2540): the PR [feat: add DMQ publisher/consumer in signer/aggregator #2599](https://github.com/input-output-hk/mithril/pull/2599) has been merged. The issue is closed
+* [Upgrade to Rust 2024 edition #2582](https://github.com/input-output-hk/mithril/issues/2582): we will merge the PR [Upgrade to Rust 2024 edition #2613](https://github.com/input-output-hk/mithril/pull/2613) on Wednesday
+* [Build Linux ARM binaries in the CI #2178](https://github.com/input-output-hk/mithril/issues/2178): we have kept working on the issue and a draft PR will be created shortly
+* [Use alternative to Sendgrid for email notifications in CI #2617](https://github.com/input-output-hk/mithril/issues/2617): the PR [ci: replace Sendgrid usage in Test Notify on Failure GitHub workflow #2626](https://github.com/input-output-hk/mithril/pull/2626) has been created and is pending review
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we have started to work on the issue and the developments have been pushed to the [jpraynaud/2623-upgrade-cardano-node-10.5](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2623-upgrade-cardano-node-10.5) branch
+
 
