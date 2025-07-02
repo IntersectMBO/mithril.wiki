@@ -85,8 +85,20 @@ try to fix all links in the wiki at least
 
 # July 2025
 
-## 2025-07-01
+## 2025-07-02
 
+* [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): the PR [Stabilization of cardano db v2 (aggregator) #2610](https://github.com/input-output-hk/mithril/pull/2610) has been merged. The issue is closed
+* [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534):we have kept working on the issue and the developments have been pushed to the [djo/2534/aggregator-sync-master_follower](https://github.com/input-output-hk/mithril/compare/main...djo/2534/aggregator-sync-master_follower) branch
+* [Upgrade to Rust 2024 edition #2582](https://github.com/input-output-hk/mithril/issues/2582): we have merged the PR [Upgrade to Rust 2024 edition #2613](https://github.com/input-output-hk/mithril/pull/2613). The issue is closed
+* [Build Linux ARM binaries in the CI #2178](https://github.com/input-output-hk/mithril/issues/2178): the PR [ci: add Linux arm64 support #2628](https://github.com/input-output-hk/mithril/pull/2628) has been created, reviewed and is ready to be merged
+* [Use alternative to Sendgrid for email notifications in CI #2617](https://github.com/input-output-hk/mithril/issues/2617): the PR [ci: replace Sendgrid usage in Test Notify on Failure GitHub workflow #2626](https://github.com/input-output-hk/mithril/pull/2626) has been merged. The issue is closed
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released. The developments have been pushed to the [jpraynaud/2623-upgrade-cardano-node-10.5](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2623-upgrade-cardano-node-10.5) branch
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have started to work on the issue, and the developments have been pushed to the [jpraynaud/2627-fake-dmq-node-in-relay](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2627-fake-dmq-node-in-relay) branch
+* [Clients support Mithril era transition #2619](https://github.com/input-output-hk/mithril/issues/2619): we have started to work on the issue
+* [Monthly report June 2025 #28](https://github.com/cardano-scaling/website/pull/28): the PR has been created with the Mithril sections
+* [CIP-0137 | Fix mini-protocols and update implementation plan #1047](https://github.com/cardano-foundation/CIPs/pull/1047): the PR has been created and is pending review
+
+## 2025-07-01
 
 * [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): the PR [Stabilization of cardano db v2 (aggregator) #2610](https://github.com/input-output-hk/mithril/pull/2610) is ready to be merged
 * [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534): the PR [test:enhance certificate chain builder and mock build #2615](https://github.com/input-output-hk/mithril/pull/2615) has been merged. We have kept working on the issue and the developments have been pushed to the [djo/2534/aggregator-sync-master_follower](https://github.com/input-output-hk/mithril/compare/main...djo/2534/aggregator-sync-master_follower) branch
