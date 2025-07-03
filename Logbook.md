@@ -85,6 +85,17 @@ try to fix all links in the wiki at least
 
 # July 2025
 
+## 2025-07-03
+
+* [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534):we have kept working on the issue and the developments have been pushed to the [djo/2534/aggregator-sync-master_follower](https://github.com/input-output-hk/mithril/compare/main...djo/2534/aggregator-sync-master_follower) branch
+* [Build Linux ARM binaries in the CI #2178](https://github.com/input-output-hk/mithril/issues/2178): the PR [ci: add Linux arm64 support #2628](https://github.com/input-output-hk/mithril/pull/2628) has been merged. The issue is closed
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released. The developments have been pushed to the [jpraynaud/2623-upgrade-cardano-node-10.5](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2623-upgrade-cardano-node-10.5) branch
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have started to work on the issue, and the developments have been pushed to the [jpraynaud/2627-fake-dmq-node-in-relay](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2627-fake-dmq-node-in-relay) branch
+* [Clients support Mithril era transition #2619](https://github.com/input-output-hk/mithril/issues/2619): the developments have been pushed to the [dlachaume/2619/client-era-support](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2619/client-era-support) branch
+* [Add client CLI version in stderr #2620](https://github.com/input-output-hk/mithril/issues/2620): the PR [Add print in output of the client CLI version at each command execution #2630](https://github.com/input-output-hk/mithril/pull/2630) has been created and will be ready for review shortly
+* [Monthly report June 2025 #28](https://github.com/cardano-scaling/website/pull/28): the PR has been created with the Mithril sections
+* [CIP-0137 | Fix mini-protocols and update implementation plan #1047](https://github.com/cardano-foundation/CIPs/pull/1047): the PR has been created and is pending review
+
 ## 2025-07-02
 
 * [Stabilize Cardano DB v2 client CLI/library - Phase 2 #2577](https://github.com/input-output-hk/mithril/issues/2577): the PR [Stabilization of cardano db v2 (aggregator) #2610](https://github.com/input-output-hk/mithril/pull/2610) has been merged. The issue is closed
