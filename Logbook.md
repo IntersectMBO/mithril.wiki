@@ -85,6 +85,18 @@ try to fix all links in the wiki at least
 
 # July 2025
 
+## 2025-07-04
+
+* [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534):we have kept working on the issue and the developments have been pushed to the [djo/2534/aggregator-sync-master_follower](https://github.com/input-output-hk/mithril/compare/main...djo/2534/aggregator-sync-master_follower) branch
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released. The developments have been pushed to the [jpraynaud/2623-upgrade-cardano-node-10.5](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2623-upgrade-cardano-node-10.5) branch
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have started to work on the issue, and the developments have been pushed to the [jpraynaud/2627-fake-dmq-node-in-relay](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2627-fake-dmq-node-in-relay) branch
+* [Clients support Mithril era transition #2619](https://github.com/input-output-hk/mithril/issues/2619): the developments have been pushed to the [dlachaume/2619/client-era-support](https://github.com/input-output-hk/mithril/compare/main...dlachaume/2619/client-era-support) branch
+* [Add client CLI version in stderr #2620](https://github.com/input-output-hk/mithril/issues/2620): the PR [Add print in output of the client CLI version at each command execution #2630](https://github.com/input-output-hk/mithril/pull/2630) has been reviewed and merged
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the PR [Enhance STM library readability - Deprecate Old Structs #2629](https://github.com/input-output-hk/mithril/pull/2629) has been reviewed and merged. The draft PR [Enhance STM library readability - Rename functions #2632](https://github.com/input-output-hk/mithril/pull/2632) has been created
+* [Monthly report June 2025 #28](https://github.com/cardano-scaling/website/pull/28): the PR has been created with the Mithril sections
+* [CIP-0137 | Fix mini-protocols and update implementation plan #1047](https://github.com/cardano-foundation/CIPs/pull/1047): the PR has been created and is pending review
+* We have also checked that no test SPO we operate needed to have their KES keys rotated
+
 ## 2025-07-03
 
 * [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534):we have kept working on the issue and the developments have been pushed to the [djo/2534/aggregator-sync-master_follower](https://github.com/input-output-hk/mithril/compare/main...djo/2534/aggregator-sync-master_follower) branch
