@@ -85,6 +85,18 @@ try to fix all links in the wiki at least
 
 # July 2025
 
+## 2025-07-07
+
+* [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534):we have kept working on the issue and the developments have been pushed to the [djo/2534/aggregator-sync-master_follower](https://github.com/input-output-hk/mithril/compare/main...djo/2534/aggregator-sync-master_follower) branch
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released. The developments have been pushed to the [jpraynaud/2623-upgrade-cardano-node-10.5](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2623-upgrade-cardano-node-10.5) branch
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have started to work on the issue, and the developments have been pushed to the [jpraynaud/2627-fake-dmq-node-in-relay](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2627-fake-dmq-node-in-relay) branch
+* [Clients support Mithril era transition #2619](https://github.com/input-output-hk/mithril/issues/2619): the PR [feat: add support for Mithril era transition in clients #2633](https://github.com/input-output-hk/mithril/pull/2633) has been created, reviewed and is ready to be merged
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): he draft PR [Enhance STM library readability - Rename functions #2632](https://github.com/input-output-hk/mithril/pull/2632) has been updated
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): we have started to work on the issue
+* [Monthly report June 2025 #28](https://github.com/cardano-scaling/website/pull/28): the PR has been created with the Mithril sections
+* [CIP-0137 | Fix mini-protocols and update implementation plan #1047](https://github.com/cardano-foundation/CIPs/pull/1047): the PR has been created and is pending review
+* [fix(network): add missing KES period in DMQ message #671](https://github.com/txpipe/pallas/pull/671): the PR has been created and is pending review
+
 ## 2025-07-04
 
 * [Synchronize certificate chain of follower aggregator #2534](https://github.com/input-output-hk/mithril/issues/2534):we have kept working on the issue and the developments have been pushed to the [djo/2534/aggregator-sync-master_follower](https://github.com/input-output-hk/mithril/compare/main...djo/2534/aggregator-sync-master_follower) branch
