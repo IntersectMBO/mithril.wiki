@@ -85,6 +85,17 @@ try to fix all links in the wiki at least
 
 # July 2025
 
+## 2025-07-17
+
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) has been updated
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) has been created
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) has been updated
+* [Refactor CardanoNetwork entity #2590](https://github.com/input-output-hk/mithril/issues/2590): the PR [refactor: unify and extend CardanoNetwork implementation #2643](https://github.com/input-output-hk/mithril/pull/2643) has been merged. The issue is closed
+* [Release 2530 distribution #2625](https://github.com/input-output-hk/mithril/issues/2625): the PR [Chore: update dependencies for distribution 2530 #2644](https://github.com/input-output-hk/mithril/pull/2644) has been created, reviewed and merged
+* [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): we have kept investigating the available options for creating a composite Docker image
+* [Refactor test_utils module in mithril-common crate #2580](https://github.com/input-output-hk/mithril/issues/2580): we have started to work on the issue
+
 ## 2025-07-16
 
 * [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released
