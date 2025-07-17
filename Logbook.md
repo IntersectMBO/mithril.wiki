@@ -95,6 +95,7 @@ try to fix all links in the wiki at least
 * [Release 2530 distribution #2625](https://github.com/input-output-hk/mithril/issues/2625): the PR [Chore: update dependencies for distribution 2530 #2644](https://github.com/input-output-hk/mithril/pull/2644) has been created, reviewed and merged
 * [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): we have kept investigating the available options for creating a composite Docker image
 * [Refactor test_utils module in mithril-common crate #2580](https://github.com/input-output-hk/mithril/issues/2580): we have started to work on the issue
+* [Add one line installer Docker images sections in release note #2638](https://github.com/input-output-hk/mithril/issues/2638): we have started to work on the issue
 
 ## 2025-07-16
 
