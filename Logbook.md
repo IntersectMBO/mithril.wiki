@@ -85,7 +85,7 @@ try to fix all links in the wiki at least
 
 # July 2025
 
-## 2025-07-21
+## 2025-07-22
 
 * [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released
 * [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) has been updated
