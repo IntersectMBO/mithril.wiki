@@ -90,6 +90,16 @@ try to fix all links in the wiki at least
 * [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released
 * [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) has been updated
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) has been updated and is being reviewed
+* [Release 2530 distribution #2625](https://github.com/input-output-hk/mithril/issues/2625): we have kept working on the issue
+* [Refactor test_utils module in mithril-common crate #2580](https://github.com/input-output-hk/mithril/issues/2580): the PR [refactor: rethink dummies test doubles #2647](https://github.com/input-output-hk/mithril/pull/2647) has been created, reviewed and merged
+* [Add one line installer Docker images sections in release note #2638](https://github.com/input-output-hk/mithril/issues/2638): the PR [ci: add extra information to release notes #2646](https://github.com/input-output-hk/mithril/pull/2646) has been reviewed and merged. The issue is closed
+
+## 2025-07-21
+
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) has been updated
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
 * [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) has been updated
 * [Release 2530 distribution #2625](https://github.com/input-output-hk/mithril/issues/2625): we have kept working on the issue
 * [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): we have kept investigating the available options for creating a composite Docker image
