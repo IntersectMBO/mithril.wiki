@@ -85,6 +85,24 @@ try to fix all links in the wiki at least
 
 # July 2025
 
+## 2025-07-25
+
+* [Refactor `test_utils` module in `mithril-common` crate #2580](https://github.com/input-output-hk/mithril/issues/2580): the PR [refactor: common test utils #2650](https://github.com/input-output-hk/mithril/pull/2650) have been reviewed and merged
+* [Convert from to try_from for Certificate and CertificateRecord #2651](https://github.com/input-output-hk/mithril/issues/2651): the PR [refactor: use `TryFrom` for `Certificate` and `CertificateRecord` conversions #2652](https://github.com/input-output-hk/mithril/pull/2652) have been created and is waiting for reviews
+* [Document that immutable folder discovery is recursive #2621](https://github.com/input-output-hk/mithril/issues/2621): work on the issue have started
+
+## 2025-07-24
+
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) modification path have been proposed to address the remaining PR comments
+* [Replace serde_yaml unmaintained crate #2639](https://github.com/input-output-hk/mithril/issues/2639): the PR [chore: replace `serde_yaml` with `serde_yml` #2649](https://github.com/input-output-hk/mithril/pull/2649) have been merged
+* [Refactor `test_utils` module in `mithril-common` crate #2580](https://github.com/input-output-hk/mithril/issues/2580): the PR [refactor: common test utils #2650](https://github.com/input-output-hk/mithril/pull/2650) have been created and is waiting for reviews
+
+## 2025-07-23
+
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) has been updated following reviews
+* [Replace serde_yaml unmaintained crate #2639](https://github.com/input-output-hk/mithril/issues/2639): the PR [chore: replace `serde_yaml` with `serde_yml` #2649](https://github.com/input-output-hk/mithril/pull/2649) have been created and reviewed
+* [Refactor `test_utils` module in `mithril-common` crate #2580](https://github.com/input-output-hk/mithril/issues/2580): we have kept working on the issue
+
 ## 2025-07-22
 
 * [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we will resume working on the issue once the `10.5.0` version is released
