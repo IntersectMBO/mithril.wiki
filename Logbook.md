@@ -85,10 +85,23 @@ try to fix all links in the wiki at least
 
 # July 2025
 
+## 2025-07-29
+
+* [Document that immutable folder discovery is recursive #2621](https://github.com/input-output-hk/mithril/issues/2621): the PR [Document immutables folder discovery is recursive #2656](https://github.com/input-output-hk/mithril/pull/2656) have been reviewed and merged. The issue is closed but some work is remaining and was split to [Document immutables folder discovery is recursive (part2)#2657](https://github.com/input-output-hk/mithril/issues/2657)
+* [Enhance backward compatibility workflow #2093](https://github.com/input-output-hk/mithril/issues/2093): the PR [ci: add support for testing a specific release in Backward compatibility workflow #2658 ](https://github.com/input-output-hk/mithril/pull/2658) have been created, reviewed and merged. The issue is closed
+* [Add one line installer Docker images sections in release note #2638](https://github.com/input-output-hk/mithril/issues/2638): the PR [fix: restore missing section in unstable release notes #2659](https://github.com/input-output-hk/mithril/pull/2659) has been reviewed and merged.
+* [Implement a common aggregator client #2640](https://github.com/input-output-hk/mithril/issues/2640): we have started to work on the issue
+
+## 2025-07-28
+
+* [Convert from to try_from for Certificate and CertificateRecord #2651](https://github.com/input-output-hk/mithril/issues/2651): the PR [refactor: use `TryFrom` for `Certificate` and `CertificateRecord` conversions #2652](https://github.com/input-output-hk/mithril/pull/2652) have been reviewed and merged. The issue is closed
+* [Document that immutable folder discovery is recursive #2621](https://github.com/input-output-hk/mithril/issues/2621): the draft PR [Document immutables folder discovery is recursive #2656](https://github.com/input-output-hk/mithril/pull/2656) have been created
+* [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): we have kept investigating the available options for creating a composite Docker image and a state of the investigation was written
+ 
 ## 2025-07-25
 
 * [Refactor `test_utils` module in `mithril-common` crate #2580](https://github.com/input-output-hk/mithril/issues/2580): the PR [refactor: common test utils #2650](https://github.com/input-output-hk/mithril/pull/2650) have been reviewed and merged
-* [Convert from to try_from for Certificate and CertificateRecord #2651](https://github.com/input-output-hk/mithril/issues/2651): the PR [refactor: use `TryFrom` for `Certificate` and `CertificateRecord` conversions #2652](https://github.com/input-output-hk/mithril/pull/2652) have been created and is waiting for reviews
+* [Convert from to try_from for Certificate and CertificateRecord #2651](https://github.com/input-output-hk/mithril/issues/2651): the PR [refactor: use `TryFrom` for `Certificate` and `CertificateRecord` conversions #2652](https://github.com/input-output-hk/mithril/pull/2652) have been created and is waiting for reviews. The issue is closed
 * [Document that immutable folder discovery is recursive #2621](https://github.com/input-output-hk/mithril/issues/2621): work on the issue have started
 
 ## 2025-07-24
