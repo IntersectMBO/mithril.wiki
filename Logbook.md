@@ -85,6 +85,16 @@ try to fix all links in the wiki at least
 
 # July 2025
 
+
+## 2025-07-31
+
+* [Implement a common aggregator client #2640](https://github.com/input-output-hk/mithril/issues/2640): a first PR, [add shared aggregator client #2661](https://github.com/input-output-hk/mithril/pull/2661), have been created, reviewed, and merged
+
+## 2025-07-30
+
+* [Implement a common aggregator client #2640](https://github.com/input-output-hk/mithril/issues/2640): we have keep working on the issue
+* [fix: add write access check for install path in one-line installer #2660](https://github.com/input-output-hk/mithril/pull/2660): the PR have been created, reviewed and merged
+
 ## 2025-07-29
 
 * [Document that immutable folder discovery is recursive #2621](https://github.com/input-output-hk/mithril/issues/2621): the PR [Document immutables folder discovery is recursive #2656](https://github.com/input-output-hk/mithril/pull/2656) have been reviewed and merged. The issue is closed but some work is remaining and was split to [Document immutables folder discovery is recursive (part2)#2657](https://github.com/input-output-hk/mithril/issues/2657)
