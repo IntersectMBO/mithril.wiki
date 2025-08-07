@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [August 25](#august-2025)
 * [July 25](#july-2025)
 
 ### [2025-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H1)
@@ -82,6 +83,19 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# August 2025
+
+
+## 2025-08-06
+
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): we have worked on the issue and the PR [feat: support Cardano node 10.5 #2664](https://github.com/input-output-hk/mithril/pull/2664) has been created and is pending review
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we will resume the work on this issue shortly
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending review
+* [Remove features test_tools and full from mithril-client #2662](https://github.com/input-output-hk/mithril/issues/2662): the PR [chore: add dev adr for guidelines on writting test utilities + remove test_tools and full features from mithril-common #2653](https://github.com/input-output-hk/mithril/pull/2653) is pending review
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* [chore: update nightly workflow schedule #2663](https://github.com/input-output-hk/mithril/pull/2663): the PR has been created and is pending review
+
 
 # July 2025
 
