@@ -86,6 +86,16 @@ try to fix all links in the wiki at least
 
 # August 2025
 
+## 2025-08-07
+
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): the PR [feat: support Cardano node 10.5 #2664](https://github.com/input-output-hk/mithril/pull/2664) has been updated and reviewed, it will be merged shortly
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have resumed the work on the issue and the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) has been updated. We have noticed some difficulties in the computation of the KES signature that relies on the operational certificate for legacy reasons and that needs to be updated
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending review
+* [Remove features test_tools and full from mithril-client #2662](https://github.com/input-output-hk/mithril/issues/2662): the PR [chore: add dev adr for guidelines on writting test utilities + remove test_tools and full features from mithril-common #2653](https://github.com/input-output-hk/mithril/pull/2653) is pending review
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* [chore: update nightly workflow schedule #2663](https://github.com/input-output-hk/mithril/pull/2663): the PR has been reviewed and merged
+* [fix: Rust 1.89 clippy warnings #2665](https://github.com/input-output-hk/mithril/pull/2665): the PR has been created, reviewed and merged
+* We have also made sure that no test SPO we operate needed to have their KES keys rotated
 
 ## 2025-08-06
 
