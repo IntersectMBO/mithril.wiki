@@ -86,6 +86,14 @@ try to fix all links in the wiki at least
 
 # August 2025
 
+## 2025-08-18
+
+* [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): the PR [feat: support Cardano node 10.5 #2664](https://github.com/input-output-hk/mithril/pull/2664) has been reviewed and merged. The Cardano node `10.5.1` has been deployed to all the test/dev networks. The issue is closed
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) has been updated. We are stabilizing the notification server/client implementation in the e2e test
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending review
+* [Remove features test_tools and full from mithril-client #2662](https://github.com/input-output-hk/mithril/issues/2662): the PR [chore: add dev adr for guidelines on writting test utilities + remove test_tools and full features from mithril-common #2653](https://github.com/input-output-hk/mithril/pull/2653) is pending review
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+
 ## 2025-08-07
 
 * [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): the PR [feat: support Cardano node 10.5 #2664](https://github.com/input-output-hk/mithril/pull/2664) has been updated and reviewed, it will be merged shortly
