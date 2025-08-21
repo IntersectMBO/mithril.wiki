@@ -86,10 +86,18 @@ try to fix all links in the wiki at least
 
 # August 2025
 
-## 2025-08-19
+## 2025-08-20
+
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) which has been updated. We have added integration tests that characterized the communication issue between consumer client and server which occurs when a client is disconnected and tries to reconnect. We have added the same lost connection tests for the publisher client and server (they did not require modifications to work). We will keep stabilizing the e2e test
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending update
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* We have discussed about implementing the Mithril signer in the Amaru node and about what is missing on both sides to make it work
+* We have also prepared the sprint planning of the next iteration
+
+## 2025-08-20
 
 * [Upgrade to Cardano 10.5 #2623](https://github.com/input-output-hk/mithril/issues/2623): We have fixed the problem with the deployment on the `testing-preview` network where the block producers stopped creating new immutable files after updating to `10.5.1`. The PR [fix: block producer infrastructure configuration #2667](https://github.com/input-output-hk/mithril/pull/2667) has been created, reviewed and merged. The issue is closed
-* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) has been updated. We have added integration tests that characterized a problem which prevented the notification of messages multiple times. We have noticed that problems still occur in the e2e test where a communication issue between consumer client and server occurs after the aggregator is restarted. We will keep stabilizing the e2e test
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) which has been updated. We have added integration tests that characterized a problem which prevented the notification of messages multiple times. We have noticed that problems still occur in the e2e test where a communication issue between consumer client and server occurs after the aggregator is restarted. We will keep stabilizing the e2e test
 * [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending update
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
 
