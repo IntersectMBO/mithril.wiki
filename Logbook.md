@@ -86,7 +86,14 @@ try to fix all links in the wiki at least
 
 # August 2025
 
-## 2025-08-20
+## 2025-08-22
+
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) which has been updated. We have finally achieved the run of a full e2e test with the signature diffusion through the fake DMQ network :tada: 
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending update
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* We have also made sure that no test SPO we operate needed to have their KES keys rotated
+
+## 2025-08-21
 
 * [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) which has been updated. We have added integration tests that characterized the communication issue between consumer client and server which occurs when a client is disconnected and tries to reconnect. We have added the same lost connection tests for the publisher client and server (they did not require modifications to work). We will keep stabilizing the e2e test
 * [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending update
