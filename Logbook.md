@@ -86,12 +86,20 @@ try to fix all links in the wiki at least
 
 # August 2025
 
+## 2025-08-25
+
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) will be ready for review shortly
+* [Remove Operational Certificate circular dependency in KES signature #2668](https://github.com/input-output-hk/mithril/issues/2668): the issue has been created and groomed. The PR [fix: Operational Certificate circular dependency in KES signature #2669](https://github.com/input-output-hk/mithril/pull/2669) has been created and is pending review. It will be merged shortly and it will unlock the final review for the PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635)
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending update
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* We have kept preparing the next monthly demo
+
 ## 2025-08-22
 
 * [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the draft PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) which has been updated. We have finally achieved the run of a full e2e test with the signature diffusion through the fake DMQ network :tada: 
 * [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending update
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
-* We have worked on preparing the next demo
+* We have started to prepare the next monthly demo
 * We have also made sure that no test SPO we operate needed to have their KES keys rotated
 
 ## 2025-08-21
