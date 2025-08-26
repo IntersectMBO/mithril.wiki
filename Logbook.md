@@ -86,6 +86,15 @@ try to fix all links in the wiki at least
 
 # August 2025
 
+## 2025-08-26
+
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) will is almost ready for review
+* [Remove Operational Certificate circular dependency in KES signature #2668](https://github.com/input-output-hk/mithril/issues/2668): the PR [fix: Operational Certificate circular dependency in KES signature #2669](https://github.com/input-output-hk/mithril/pull/2669) has been reviewed and merged. The issue is closed
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending update
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the issue has been created and groomed
+* We have also kept preparing the next monthly demo
+
 ## 2025-08-25
 
 * [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) will be ready for review shortly
