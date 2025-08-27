@@ -86,6 +86,16 @@ try to fix all links in the wiki at least
 
 # August 2025
 
+## 2025-08-27
+
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) which has been updated and we are still investigating some flakiness
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending update
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the issue has been created and groomed
+* We have kept investigating the SNARK experimentation by the innovation team for the Mithril certificates
+* We have also attended an ecosystem meeting about the Canonical Ledger State 
+* Finally, we have presented the August monthly demo
+
 ## 2025-08-26
 
 * [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): we have kept working on the issue and the PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) will is almost ready for review
