@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [September 25](#september-2025)
 * [August 25](#august-2025)
 * [July 25](#july-2025)
 
@@ -84,7 +85,21 @@ try to fix all links in the wiki at least
 
 ## 
 
+# September 2025
+
+## 2025-09-01
+
 # August 2025
+
+## 2025-08-29
+
+* [Implement a fake DMQ node with Mithril relay #2627](https://github.com/input-output-hk/mithril/issues/2627): the PR [feat: implement fake DMQ node #2635](https://github.com/input-output-hk/mithril/pull/2635) has been reviewed and merged. The issue is closed
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) is pending update
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): we have kept working on the issue
+* We have noticed that the `testing-preview` network was not producing any certificate since the beginning of the epoch 1039. After investigation, we have found out that a SPO with 23M ADA (90% of the stake on the network) had briefly joined the network for few epochs and stopped signing since epoch 1039. This means that the quorum can't be reached with the protocol parameters we run on this network. We will have to regenesis the network at epoch 1090 so that it resumes creating certificates at epoch 1091 
+* We have also kept reviewing the SNARK experimentation by the innovation team for the Mithril certificates
+* Finally, we have made sure that the KES keys of the test SPOs we run did not need to have their KES keys rotated
 
 ## 2025-08-28
 
