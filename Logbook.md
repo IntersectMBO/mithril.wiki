@@ -89,6 +89,12 @@ try to fix all links in the wiki at least
 
 ## 2025-09-01
 
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) has been updated and it will be ready to be merged shortly. We will address a small refactoring to make the proving part of the code more readable in a new PR
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the draft PR [CIP-0137 | Fix messages specification](https://github.com/cardano-scaling/CIPs/pull/15) has been created and is being reviewed by the networking team. Once ready, it will be moved to the Cardano Foundation CIP repository for review by the community
+* The `testing-preview` network has resumed producing certificates following the re-genesis
+* We have also kept reviewing the SNARK experimentation by the innovation team for the Mithril certificates
+
 # August 2025
 
 ## 2025-08-29
