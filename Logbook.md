@@ -87,6 +87,13 @@ try to fix all links in the wiki at least
 
 # September 2025
 
+## 2025-09-02
+
+* [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) has been reviewed and merged. We have worked on the new draft PR [refactor: listing of invalid or missing immutable files in verify command #2671](https://github.com/input-output-hk/mithril/pull/2671) to slightly refactor the client API interface which was not completely satisfactory
+* [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the draft PR [CIP-0137 | Fix messages specification](https://github.com/cardano-scaling/CIPs/pull/15) has been updated and is being reviewed by the networking team. Once ready, it will be moved to the Cardano Foundation CIP repository for review by the community. The modifications for the pallas library have been pushed to the [jpraynaud/update-dmq-message](https://github.com/txpipe/pallas/compare/main...cardano-scaling:pallas:jpraynaud/update-dmq-message) branch. The draft PR [refactor: update DMQ message structure #2672](https://github.com/input-output-hk/mithril/pull/2672) has also been created
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* We have also kept reviewing the SNARK experimentation by the innovation team for the Mithril certificates
+
 ## 2025-09-01
 
 * [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [List invalid or tampered immutable files in verify command #2637](https://github.com/input-output-hk/mithril/pull/2637) has been updated and it will be ready to be merged shortly. We will address a small refactoring to make the proving part of the code more readable in a new PR
