@@ -87,6 +87,15 @@ try to fix all links in the wiki at least
 
 # September 2025
 
+## 2025-09-04
+
+* [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the draft PR [CIP-0137 | Fix messages specification](https://github.com/cardano-scaling/CIPs/pull/15) has been updated and is pending review. Once reviewed by the networking team, it will be moved to the Cardano Foundation CIP repository for review by the community. The modifications for the pallas library have been pushed to the [jpraynaud/update-dmq-message](https://github.com/txpipe/pallas/compare/main...cardano-scaling:pallas:jpraynaud/update-dmq-message) branch. The draft PR [refactor: update DMQ message structure #2672](https://github.com/input-output-hk/mithril/pull/2672) has also been updated and is pending review
+* [Update the n2c Local Message Notification mini-protocol in DMQ #2673](https://github.com/input-output-hk/mithril/issues/2673): the modifications have been handled in the PRs of the issue [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670)
+* [Release 2537 distribution #2625](https://github.com/input-output-hk/mithril/issues/2625): we have resumed our work on this issue. The PRs [chore: update SSH keys #2675](https://github.com/input-output-hk/mithril/pull/2675) is pending merge. The PR [Chore: update dependencies for distribution 2537 #2677](https://github.com/input-output-hk/mithril/pull/2677) has been reviewed and merged
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* We have kept working the SNARK experimentation by the innovation team for the Mithril certificates to define a plan to implement the modifications required to make the STM library SNARK friendly
+* We have also checked if some of our test SPOs needed to have KES keys rotated
+
 ## 2025-09-03
 
 * [List the invalid/missing immutable files in the verify command in client CLI #2618](https://github.com/input-output-hk/mithril/issues/2618): the PR [refactor: listing of invalid or missing immutable files in verify command #2671](https://github.com/input-output-hk/mithril/pull/2671) has been reviewed and merged. The issue is closed
