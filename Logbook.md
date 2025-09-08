@@ -87,6 +87,15 @@ try to fix all links in the wiki at least
 
 # September 2025
 
+## 2025-09-08
+
+* [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the draft PR [CIP-0137 | Fix messages specification](https://github.com/cardano-scaling/CIPs/pull/15) has been updated and reviewed by the networking team. We will move it to the Cardano Foundation CIP repository for review by the community. The modifications for the pallas library have been pushed to the PR [refactor(network): update DMQ message #696](https://github.com/txpipe/pallas/pull/696). The draft PR [refactor: update DMQ message structure #2672](https://github.com/input-output-hk/mithril/pull/2672) is pending review
+* [Update the n2c Local Message Notification mini-protocol in DMQ #2673](https://github.com/input-output-hk/mithril/issues/2673): the modifications have been handled in the PRs of the issue [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670)
+* [Release 2537 distribution #2625](https://github.com/input-output-hk/mithril/issues/2625): the PR [feat: stable tools utxo-hd commands in client CLI #2681](https://github.com/input-output-hk/mithril/pull/2681) has been created, reviewed and merged
+* [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): we have resumed our work on the issue and the developments have been pushed to the [ctl/2616-prototype-mithril-cardano-bundle-in-docker](https://github.com/input-output-hk/mithril/compare/main...ctl/2616-prototype-mithril-cardano-bundle-in-docker) branch
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* We have created the [August monthly report](https://cardano-scaling.org/monthly/2025-08) on the Cardano Scaling website
+
 ## 2025-09-04
 
 * [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the draft PR [CIP-0137 | Fix messages specification](https://github.com/cardano-scaling/CIPs/pull/15) has been updated and is pending review. Once reviewed by the networking team, it will be moved to the Cardano Foundation CIP repository for review by the community. The modifications for the pallas library have been pushed to the [jpraynaud/update-dmq-message](https://github.com/txpipe/pallas/compare/main...cardano-scaling:pallas:jpraynaud/update-dmq-message) branch. The draft PR [refactor: update DMQ message structure #2672](https://github.com/input-output-hk/mithril/pull/2672) has also been updated and is pending review
