@@ -94,6 +94,9 @@ try to fix all links in the wiki at least
 * [Release 2537 distribution #2625](https://github.com/input-output-hk/mithril/issues/2625): the PR [feat: stable tools utxo-hd commands in client CLI #2681](https://github.com/input-output-hk/mithril/pull/2681) has been created, reviewed and merged
 * [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): we have resumed our work on the issue and the developments have been pushed to the [ctl/2616-prototype-mithril-cardano-bundle-in-docker](https://github.com/input-output-hk/mithril/compare/main...ctl/2616-prototype-mithril-cardano-bundle-in-docker) branch
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the issue has been created and groomed
+* [Add verification of a tampered Cardano database in the CI #2678](https://github.com/input-output-hk/mithril/issues/2678): the issue has been created and groomed
+* [Add fast bootstrap of Cardano node with LMDB UTxO-HD verification in CI #2679](https://github.com/input-output-hk/mithril/issues/2679): the issue has been created and groomed
 * We have created the [August monthly report](https://cardano-scaling.org/monthly/2025-08) on the Cardano Scaling website
 
 ## 2025-09-04
