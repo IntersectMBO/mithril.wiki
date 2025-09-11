@@ -96,6 +96,7 @@ try to fix all links in the wiki at least
 * [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): the developments have been pushed to the [ctl/2616-prototype-mithril-cardano-bundle-in-docker](https://github.com/input-output-hk/mithril/compare/main...ctl/2616-prototype-mithril-cardano-bundle-in-docker) branch
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
 * [Add verification of a tampered Cardano database in the CI #2678](https://github.com/input-output-hk/mithril/issues/2678): the PR [Execute cardano database v2 command verify on a invalid dat… #2685](https://github.com/input-output-hk/mithril/pull/2685) has been merged. The issue is closed
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): we have started to work on the issue and the developments have been pushed to the [jpraynaud/2680-stm-multiple-proof-system](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2680-stm-multiple-proof-system) branch
 * We have also worked on the design of the decentralization of the configuration parameters of the protocol
 
 ## 2025-09-10
