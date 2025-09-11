@@ -87,7 +87,7 @@ try to fix all links in the wiki at least
 
 # September 2025
 
-## 2025-09-09
+## 2025-09-10
 
 * [Flakiness in e2e tests in CI #2687](https://github.com/input-output-hk/mithril/issues/2687): the bug issue has been created. The problem has been identified and fixed in the PR [fix: flakiness in e2e tests in the CI #2688](fix: flakiness in e2e tests in the CI #2688) which is pending review
 * [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the PR [CIP-0137 | Fix protocol specifications #1085](https://github.com/cardano-foundation/CIPs/pull/1085) is pending review. The PR [refactor(network): update DMQ message #696](https://github.com/txpipe/pallas/pull/696) is pending review. The draft PR [refactor: update DMQ message structure #2672](https://github.com/input-output-hk/mithril/pull/2672) will be merged once the changes on the pallas repository have been merged
@@ -96,6 +96,15 @@ try to fix all links in the wiki at least
 * [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): the developments have been pushed to the [ctl/2616-prototype-mithril-cardano-bundle-in-docker](https://github.com/input-output-hk/mithril/compare/main...ctl/2616-prototype-mithril-cardano-bundle-in-docker) branch
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
 * [Add verification of a tampered Cardano database in the CI #2678](https://github.com/input-output-hk/mithril/issues/2678): we have started to work on the issue and the draft PR [Execute cardano database v2 command verify on a invalid dat… #2685](https://github.com/input-output-hk/mithril/pull/2685) has been reviewed and is ready to be merged
+
+## 2025-09-09
+
+* [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the PR [CIP-0137 | Fix protocol specifications #1085](https://github.com/cardano-foundation/CIPs/pull/1085) has been created on the CIP repository and is pending review. The PR [refactor(network): update DMQ message #696](https://github.com/txpipe/pallas/pull/696) is pending review. The draft PR [refactor: update DMQ message structure #2672](https://github.com/input-output-hk/mithril/pull/2672) has been reviewed and will be merged once the changes on the pallas repository have been merged
+* [Update the n2c Local Message Notification mini-protocol in DMQ #2673](https://github.com/input-output-hk/mithril/issues/2673): the modifications have been handled in the PRs of the issue [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670)
+* [Release 2537 distribution #2625](https://github.com/input-output-hk/mithril/issues/2625): the PR [chore: bump STM minor to 0.5.0 #2684](https://github.com/input-output-hk/mithril/pull/2684) has been created, reviewed and merged. We have kept preparing the pre-release of the distribution
+* [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): the developments have been pushed to the [ctl/2616-prototype-mithril-cardano-bundle-in-docker](https://github.com/input-output-hk/mithril/compare/main...ctl/2616-prototype-mithril-cardano-bundle-in-docker) branch
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* [Add verification of a tampered Cardano database in the CI #2678](https://github.com/input-output-hk/mithril/issues/2678): we have started to work on the issue and the draft PR [Execute cardano database v2 command verify on a invalid dat… #2685](https://github.com/input-output-hk/mithril/pull/2685) has been created
 
 ## 2025-09-08
 
