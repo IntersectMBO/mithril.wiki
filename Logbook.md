@@ -87,6 +87,20 @@ try to fix all links in the wiki at least
 
 # September 2025
 
+## 2025-09-12
+
+* [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the PR [CIP-0137 | Fix protocol specifications #1085](https://github.com/cardano-foundation/CIPs/pull/1085) is pending review. The PR [refactor(network): update DMQ message #696](https://github.com/txpipe/pallas/pull/696) is pending review. The draft PR [refactor: update DMQ message structure #2672](https://github.com/input-output-hk/mithril/pull/2672) will be merged once the changes on the pallas repository have been merged
+* [Update the n2c Local Message Notification mini-protocol in DMQ #2673](https://github.com/input-output-hk/mithril/issues/2673): the modifications have been handled in the PRs of the issue [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670)
+* [Release 2537 distribution #2625](https://github.com/input-output-hk/mithril/issues/2625): we are monitoring the `pre-release-preview` and we expect to release the distribution early next week
+* [Prototype Mithril/Cardano bundle in Docker image #2616](https://github.com/input-output-hk/mithril/issues/2616): the developments are available at the [ctl/2616-prototype-mithril-cardano-bundle-in-docker](https://github.com/input-output-hk/mithril/compare/main...ctl/2616-prototype-mithril-cardano-bundle-in-docker) branch
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being updated
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the draft PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) has been created
+* [Decentralization of configuration parameters - Phase 0 #2691](https://github.com/input-output-hk/mithril/issues/2691): the issue has been created and groomed. We have also started to work on it and the developments have been pushed to the [ctl/2691-prepare-decentralization-parameters](https://github.com/input-output-hk/mithril/compare/main...ctl/2691-prepare-decentralization-parameters) branch
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the issue has been created and groomed
+* [Decentralization of configuration parameters - Phase 2
+[#2693](https://github.com/input-output-hk/mithril/issues/2693): the issue has been created and groomed
+* We have also updated the KES keys of the SPOs we operate on the `testing-preview` and `pre-release-preview` networks
+
 ## 2025-09-11
 
 * [Flakiness in e2e tests in CI #2687](https://github.com/input-output-hk/mithril/issues/2687): the PR [fix: flakiness in e2e tests in the CI #2688](fix: flakiness in e2e tests in the CI #2688) has been reviewed and merged. The issue is closed
