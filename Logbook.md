@@ -87,6 +87,15 @@ try to fix all links in the wiki at least
 
 # September 2025
 
+## 2025-09-25
+
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is being reviewed review
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702)
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have started to work on the issue
+* [Enhance protocol security page on website #2703](https://github.com/input-output-hk/mithril/issues/2703): the issue has been created and groomed
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): the issue has been created and needs to be groomed
+
 ## 2025-09-24
 
 * [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the PR [refactor(network): update DMQ message #696](https://github.com/txpipe/pallas/pull/696) has been reviewed and merged. The PR [refactor: update DMQ message structure #2672](https://github.com/input-output-hk/mithril/pull/2672) has been updated and merged. The issue is closed
