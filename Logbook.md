@@ -87,9 +87,18 @@ try to fix all links in the wiki at least
 
 # September 2025
 
+## 2025-09-26
+
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is being reviewed
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has been updated
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have started a local network of 3 DMQ nodes which are connecting to each other, but none of them is opening a local socket file to communicate with. We will keep implemeting the DMQ nodes in the Mithril devnet
+* [Replace serde_yml unmaintained crate #2700](https://github.com/input-output-hk/mithril/issues/2700): we have started to work on the issue and the developments have been pushed to the [jpraynaud/2700-replace-serde-yml-dependency](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2700-replace-serde-yml-dependency) branch
+* We have also made sure that none of our test SPOs needed to have their KES keys rotated
+
 ## 2025-09-25
 
-* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is being reviewed review
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is being reviewed
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702)
 * [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have started to work on the issue
@@ -101,7 +110,7 @@ try to fix all links in the wiki at least
 * [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670): the PR [refactor(network): update DMQ message #696](https://github.com/txpipe/pallas/pull/696) has been reviewed and merged. The PR [refactor: update DMQ message structure #2672](https://github.com/input-output-hk/mithril/pull/2672) has been updated and merged. The issue is closed
 * [Update the n2c Local Message Notification mini-protocol in DMQ #2673](https://github.com/input-output-hk/mithril/issues/2673): the modifications have been handled in the PRs of the issue [Update the DMQ message structure #2670](https://github.com/input-output-hk/mithril/issues/2670). The issue is closed
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
-* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is being reviewed review
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is being reviewed
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): we have started to work on the issue and the developments have been pushed to the [ctl/2692-decentralization-of-configuration-parameters-phase-1](https://github.com/input-output-hk/mithril/compare/main...ctl/2692-decentralization-of-configuration-parameters-phase-1) branch
 * We have also presented the September monthly demo
 
