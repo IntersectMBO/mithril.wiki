@@ -87,6 +87,16 @@ try to fix all links in the wiki at least
 
 # September 2025
 
+## 2025-09-29
+
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is being updated
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has been updated
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have worked with the networking team to connect to the socket file of the DMQ node in a test environment. We are able to connect to a DMQ node, but we are not able to publish a message yet and we are investigating the problem
+* [Replace serde_yml unmaintained crate #2700](https://github.com/input-output-hk/mithril/issues/2700): we have kept working on the issue and we have identified a difficulty with the `saphyr` library as it does not provide serde support. We are investigating the problem. The developments have been pushed to the [jpraynaud/2700-replace-serde-yml-dependency](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2700-replace-serde-yml-dependency) branch
+* [Stabilize Cardano DB v2 client CLI/library - Phase 3 #2701](https://github.com/input-output-hk/mithril/issues/2701): we have started to work on the issue and we have created the PR [Make cardano-db backend v2 as default #2706](https://github.com/input-output-hk/mithril/pull/2706) which is almost ready for review
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): we have groomed the issue
+
 ## 2025-09-26
 
 * [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is being reviewed
