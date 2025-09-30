@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [October 25](#october-2025)
 * [September 25](#september-2025)
 * [August 25](#august-2025)
 * [July 25](#july-2025)
@@ -85,7 +86,20 @@ try to fix all links in the wiki at least
 
 ## 
 
+# October 2025
+
+## 2025-10-01
+
 # September 2025
+
+## 2025-09-30
+
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is pending review
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has been updated
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have activated the tracing for the new n2c mini protocols of the DMQ node, but we don't have any communication traceavailable yet except the handshake when it fails. We will keep investigating the problem. We have also created the draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710)
+* [Replace serde_yml unmaintained crate #2700](https://github.com/input-output-hk/mithril/issues/2700): we have kept working on the issue with the `saphyr` library which does not provide serde support. The developments have been pushed to the [jpraynaud/2700-replace-serde-yml-dependency](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2700-replace-serde-yml-dependency) branch
+* [Stabilize Cardano DB v2 client CLI/library - Phase 3 #2701](https://github.com/input-output-hk/mithril/issues/2701): the PR [Make cardano-db backend v2 as default #2706](https://github.com/input-output-hk/mithril/pull/2706) has been reviewed and . The issue is closed
 
 ## 2025-09-29
 
