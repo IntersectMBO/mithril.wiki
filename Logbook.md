@@ -90,6 +90,13 @@ try to fix all links in the wiki at least
 
 ## 2025-10-01
 
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is pending review
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending update
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has been updated
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we are still investigating the in the connection to the DMQ node. The draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) will be updated shortly
+* [Replace serde_yml unmaintained crate #2700](https://github.com/input-output-hk/mithril/issues/2700): we have found a way to fix the problem with the missing serde support from the `saphyr` crate by manually implementing the conversion from Yaml data to serde_json Value. The developments have been pushed to the [jpraynaud/2700-replace-serde-yml-dependency](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2700-replace-serde-yml-dependency) branch
+* We have also prepared the sprint planning for the next iteration
+
 # September 2025
 
 ## 2025-09-30
