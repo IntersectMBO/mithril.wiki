@@ -88,6 +88,16 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-03
+
+* [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is pending review
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is being completed and will be merged shortly
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has been updated
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have detected new discrepancy in the codec of the DMQ message in the Haskell node which are being fixed. The end to end test is now plugged on the DMQ network and there are minor refactoring that need to be done to support properly the DMQ network which is currently represented as a Cardano network. The draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) has been updated
+* [Replace serde_yml unmaintained crate #2700](https://github.com/input-output-hk/mithril/issues/2700): the PR [refactor: replace unmaintained serde_yml dependency #2711](https://github.com/input-output-hk/mithril/pull/2711) has been reviewed and is ready to be merged
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): we have started to work on the issue
+* We have also checked if our test SPOs needed to have their KES keys rotated
+
 ## 2025-10-02
 
 * [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) is pending review
