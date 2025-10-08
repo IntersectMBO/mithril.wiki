@@ -88,6 +88,15 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-08
+
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) has been updated and is pending final review
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has been reviewed and is pending update
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have kept investigating with the network team why we don't receive any notifications on the nodes. The draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) has been updated. The draft PR [CIP-0137 | Fix protocol specifications #21](https://github.com/cardano-scaling/CIPs/pull/21) has been created. The update of Pallas library has been pushed to the [cardano-scaling:pallas:jpraynaud/fix-dmq-facade](https://github.com/txpipe/pallas/compare/main...cardano-scaling:pallas:jpraynaud/fix-dmq-facade) branch
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): the developments have been pushed to the [djo/2704/cdb-by-epoch-route](https://github.com/input-output-hk/mithril/compare/main...djo/2704/cdb-by-epoch-route) branch
+* [DMQ integration tests are flaky in CI #2728](https://github.com/input-output-hk/mithril/issues/2728): the fix PR [fix: flakiness in DMQ integration tests in CI #2729](https://github.com/input-output-hk/mithril/pull/2729) has been reviewed and merged. The issue is closed
+* [Backward compatibility with latest release is broken #2730](https://github.com/input-output-hk/mithril/issues/2730): the bug issue has been created and the fix PR [Fix backward compatibilty issues #2731](https://github.com/input-output-hk/mithril/pull/2731) has been created, reviewed and merged. The issue is closed
+
 ## 2025-10-07
 
 * [Support multiple aggregation proof systems in STM library #2680](https://github.com/input-output-hk/mithril/issues/2680): the PR [feat: support multiple proof systems in STM #2689](https://github.com/input-output-hk/mithril/pull/2689) has been reviewed and merged. The issue is closed
@@ -95,7 +104,6 @@ try to fix all links in the wiki at least
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has been updated and is pending review
 * [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have been able to publish a message on the DMQ network, and we are investigating why we don't receive any notifications on the nodes. The draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) has been updated. The draft PR [CIP-0137 | Fix protocol specifications #21](https://github.com/cardano-scaling/CIPs/pull/21) has been created. The update of Pallas library has been pushed to the [cardano-scaling:pallas:jpraynaud/fix-dmq-facade](https://github.com/txpipe/pallas/compare/main...cardano-scaling:pallas:jpraynaud/fix-dmq-facade) branch
 * [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): we have kept working on the issue and the developments have been pushed to the [djo/2704/cdb-by-epoch-route](https://github.com/input-output-hk/mithril/compare/main...djo/2704/cdb-by-epoch-route) branch
-* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the issue has been created and groomed
 * [DMQ integration tests are flaky in CI #2728](https://github.com/input-output-hk/mithril/issues/2728): the bug issue has been created and the fix PR [fix: flakiness in DMQ integration tests in CI #2729](https://github.com/input-output-hk/mithril/pull/2729) has been created and is pending review
 
 ## 2025-10-06
