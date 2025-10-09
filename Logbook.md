@@ -88,6 +88,14 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-09
+
+* [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending final review
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has is being updated
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have fixed the messages diffusion problem on the p2p network. We are now investigating a problem in the n2c notification mini-protocol. The draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) has been updated. The draft PR [CIP-0137 | Fix protocol specifications #21](https://github.com/cardano-scaling/CIPs/pull/21) is pending update. The update of Pallas library is on the [cardano-scaling:pallas:jpraynaud/fix-dmq-facade](https://github.com/txpipe/pallas/compare/main...cardano-scaling:pallas:jpraynaud/fix-dmq-facade) branch, and a PR will be created once the full end to end test is working
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): the developments have been pushed to the [djo/2704/cdb-by-epoch-route](https://github.com/input-output-hk/mithril/compare/main...djo/2704/cdb-by-epoch-route) branch
+* We have also worked with the Cardano consensus team on designing the process to snapshot a canonical ledger state to be snapshotted by Mithril
+
 ## 2025-10-08
 
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the draft PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) has been updated and is pending final review
