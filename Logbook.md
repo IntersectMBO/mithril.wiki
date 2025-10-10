@@ -88,6 +88,15 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-10
+
+* [Enhance STM library readability 1/2 #2568](https://github.com/input-output-hk/mithril/issues/2568): the PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending final review
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has been updated and is being reviewed. It will be merged shortly
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): we have been able to run a full end to end tests with the DMQ node successfully. The draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) has been updated. The draft PR [CIP-0137 | Fix protocol specifications #21](https://github.com/cardano-scaling/CIPs/pull/21) has been updated. The update of Pallas library is on the [cardano-scaling:pallas:jpraynaud/fix-dmq-facade](https://github.com/txpipe/pallas/compare/main...cardano-scaling:pallas:jpraynaud/fix-dmq-facade) branch, and a PR will be created shortly
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): the PR [feat: add /artifact/cardano-database/epoch/{epoch} route + support epoch expansion from latest in some routes #2734](https://github.com/input-output-hk/mithril/pull/2734) has been created and is pending review
+* [fix: do not build rug when targeting musl env #2735](https://github.com/input-output-hk/mithril/pull/2735): the PR has been created and is pending review
+* We have also checked that no test SPOs we operate needed to have KES keys rotation
+
 ## 2025-10-09
 
 * [Enhance STM library readability #2568](https://github.com/input-output-hk/mithril/issues/2568): the PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending final review
