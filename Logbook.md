@@ -88,6 +88,18 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-13
+
+* [Enhance STM library readability 1/2 #2568](https://github.com/input-output-hk/mithril/issues/2568): the PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) has been reviewed and merged. The issue is closed
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 #2702](https://github.com/input-output-hk/mithril/pull/2702) has been merged. The draft PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been created
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): the draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) has been updated. The draft PR [CIP-0137 | Fix protocol specifications #21](https://github.com/cardano-scaling/CIPs/pull/21) has been updated. The update of Pallas library is on the [cardano-scaling:pallas:jpraynaud/fix-dmq-facade](https://github.com/txpipe/pallas/compare/main...cardano-scaling:pallas:jpraynaud/fix-dmq-facade) branch, and a PR will be created shortly
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): the PR [feat: add /artifact/cardano-database/epoch/{epoch} route + support epoch expansion from latest in some routes #2734](https://github.com/input-output-hk/mithril/pull/2734) has been reviewed and merged
+* [fix: do not build rug when targeting musl env #2735](https://github.com/input-output-hk/mithril/pull/2735): the PR has been reviewed and merged
+* [feat(client lib): add missing Dummy re-export #2737](https://github.com/input-output-hk/mithril/pull/2737): the PR has been created, reviewed and merged
+* [Implement a common aggregator client - Phase 1 #2640](https://github.com/input-output-hk/mithril/issues/2640): the PR [chore(client-lib): deprecate current aggregator client and related builder functions #2738](https://github.com/input-output-hk/mithril/pull/2738) has been created and is pending review
+* [Mithril signer should have a unique protocol initializer for an epoch #2424](https://github.com/input-output-hk/mithril/issues/2424): the PR [feat: use unique ProtocolInitializer per epoch in signer #2739](https://github.com/input-output-hk/mithril/pull/2739) has been created and is pending review
+* We have also published the monthly report of [September 2025](https://cardano-scaling.org/monthly/2025-09)
+
 ## 2025-10-10
 
 * [Enhance STM library readability 1/2 #2568](https://github.com/input-output-hk/mithril/issues/2568): the PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) is pending final review
