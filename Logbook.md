@@ -88,6 +88,14 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-14
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been updated. We have noticed a design issue when implementing the modifications in the aggregator, and we have paired on a solution. We have prepared a preliminary list of complementary steps to be done to fix the problem
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): the draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) is pending review. The PR [CIP-0137 | Fix protocol specifications #1094](https://github.com/cardano-foundation/CIPs/pull/1094) has been created and is pending review. The PR [refactor(network): finalize DMQ implementation #706](https://github.com/txpipe/pallas/pull/706) has been created and is pending review
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): we have kept working on the issue
+* [Implement a common aggregator client - Phase 1 #2640](https://github.com/input-output-hk/mithril/issues/2640): the PR [chore(client-lib): deprecate current aggregator client and related builder functions #2738](https://github.com/input-output-hk/mithril/pull/2738) has been reviewed and merged
+* [Mithril signer should have a unique protocol initializer for an epoch #2424](https://github.com/input-output-hk/mithril/issues/2424): the PR [feat: use unique ProtocolInitializer per epoch in signer #2739](https://github.com/input-output-hk/mithril/pull/2739) reviewed and merged. The issue is closed
+
 ## 2025-10-13
 
 * [Enhance STM library readability 1/2 #2568](https://github.com/input-output-hk/mithril/issues/2568): the PR [Enhance STM library readability - Golden tests #2642](https://github.com/input-output-hk/mithril/pull/2642) has been reviewed and merged. The issue is closed
