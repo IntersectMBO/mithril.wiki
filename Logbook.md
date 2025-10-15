@@ -88,6 +88,13 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-15
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): we have worked on fixing the design issue when implementing the modifications in the aggregator, and we have paired on a solution. A new draft PR will be created shortly
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): the draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) is pending review. The PR [CIP-0137 | Fix protocol specifications #1094](https://github.com/cardano-foundation/CIPs/pull/1094) has been reviewed and merged. The PR [refactor(network): finalize DMQ implementation #706](https://github.com/txpipe/pallas/pull/706) is pending review
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): we have kept working on the issue and the development have been pushed to the [https://github.com/input-output-hk/mithril/compare/main...djo/2704/cdb-by-epoch-in-client](https://github.com/input-output-hk/mithril/compare/main...djo/2704/cdb-by-epoch-in-client) branch
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): the issue has been groomed and we have started to work on it
+
 ## 2025-10-14
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been updated. We have noticed a design issue when implementing the modifications in the aggregator, and we have paired on a solution. We have prepared a preliminary list of complementary steps to be done to fix the problem
