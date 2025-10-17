@@ -88,6 +88,15 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-17
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) has been created
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): the draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) is pending review. The PR [refactor(network): finalize DMQ implementation #706](https://github.com/txpipe/pallas/pull/706) is pending review
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): the developments have been pushed to the [https://github.com/input-output-hk/mithril/compare/main...djo/2704/cdb-by-epoch-in-client](https://github.com/input-output-hk/mithril/compare/main...djo/2704/cdb-by-epoch-in-client) branch
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): the PR [chore: update dependencies for distribution `2543`](https://github.com/input-output-hk/mithril/pull/2740) is pending review
+* [Cardano node compatibility in GitHub release notes #2743](https://github.com/input-output-hk/mithril/issues/2743): the issue has been created and groomed. The PR [feat: add Cardano compatibility in release notes #2742](https://github.com/input-output-hk/mithril/pull/2742) has been created and is pending review
+* We have also verified than none of our test SPOs needed to have KES keys rotated
+
 ## 2025-10-16
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): we have worked on fixing the design issue when implementing the modifications in the aggregator, and we have paired on a solution. A new draft PR will be created shortly
