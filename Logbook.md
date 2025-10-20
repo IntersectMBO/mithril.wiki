@@ -88,6 +88,16 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-18
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) has been updated
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): the draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) is pending review. The PR [refactor(network): finalize DMQ implementation #706](https://github.com/txpipe/pallas/pull/706) is pending review
+* [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): the PR [feat: add fetching cardano database snapshots by epoch in client and cli #2744](https://github.com/input-output-hk/mithril/pull/2744) has been created and is being reviewed
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): the PR [chore: update dependencies for distribution `2543`](https://github.com/input-output-hk/mithril/pull/2740) is reviewed and merged. We will resume working on the issue once the final list of features to be added to the distribution is complete
+* [Cardano node compatibility in GitHub release notes #2743](https://github.com/input-output-hk/mithril/issues/2743): the PR [feat: add Cardano compatibility in release notes #2742](https://github.com/input-output-hk/mithril/pull/2742) is being reviewed
+* [Support NPM security changes with trusted publisher tokens #2745](https://github.com/input-output-hk/mithril/issues/2745): the issue has been created and groomed
+* [Check external crates license compatibility in CI #2746](https://github.com/input-output-hk/mithril/issues/2746): the issue has been created and groomed
+
 ## 2025-10-17
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) has been created
