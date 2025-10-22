@@ -88,12 +88,19 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-20
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) has been updated
+* [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): the PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) has been merged. The PR [refactor(network): finalize DMQ implementation #706](https://github.com/txpipe/pallas/pull/706) has been reviewed and merged. The issue is closed
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): we have prepared the preliminary steps and we expect to create the pre-release tomorrow
+* [Cardano node compatibility in GitHub release notes #2743](https://github.com/input-output-hk/mithril/issues/2743): the PR [feat: add Cardano compatibility in release notes #2742](https://github.com/input-output-hk/mithril/pull/2742) has been reviewed and merged. The issue is closed
+
 ## 2025-10-19
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) has been updated
 * [Integrate the Haskell DMQ node in the infrastructure, e2e and documentation #2674](https://github.com/input-output-hk/mithril/issues/2674): the draft PR [feat: integrate real DMQ network in the devnet and e2e tests #2710](https://github.com/input-output-hk/mithril/pull/2710) has been reviewed. The PR [refactor(network): finalize DMQ implementation #706](https://github.com/txpipe/pallas/pull/706) is pending review
 * [Provide Cardano database incremental snapshots needed for Amaru bootstrap #2704](https://github.com/input-output-hk/mithril/issues/2704): the PR [feat: add fetching cardano database snapshots by epoch in client and cli #2744](https://github.com/input-output-hk/mithril/pull/2744) has been reviewed and merged. The issue is closed
-* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): ee will resume working on the issue once the final list of features to be added to the distribution is complete
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): we will resume working on the issue once the final list of features to be added to the distribution is complete
 * [Cardano node compatibility in GitHub release notes #2743](https://github.com/input-output-hk/mithril/issues/2743): the PR [feat: add Cardano compatibility in release notes #2742](https://github.com/input-output-hk/mithril/pull/2742) has been reviewed and merged. The issue is closed
 
 ## 2025-10-18
