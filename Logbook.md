@@ -88,6 +88,14 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-21
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) has been updated. We have decided to change the format of the `MithrilNetworkConfiguration` struct to provide the protocol parameters/signing configs for the different epochs/usage: signer registration, next aggregation, current aggregation. This will help simplify the handling of epoch offsets
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): we have created the [`2543.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2543.0-pre) pre-release distribution and it has been deployed on the `pre-release-preview` network. We plan to release of the distribution next week
+* [Support NPM security changes with trusted publisher tokens #2745](https://github.com/input-output-hk/mithril/issues/2745): we have started to work on the issue 
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): we have started to work on the issue 
+* We have also kept designing the implementation of the Mithril SNARKs 
+
 ## 2025-10-20
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) has been updated
