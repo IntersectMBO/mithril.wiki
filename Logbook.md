@@ -88,6 +88,14 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-27
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) is pending review and it will be merged shortly
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): we have kept monitoring the [`2543.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2543.0-pre) pre-release distribution on the `pre-release-preview` network. We plan to release of the distribution this week
+* [Support NPM security changes with trusted publisher tokens #2745](https://github.com/input-output-hk/mithril/issues/2745): we have identified a problem with the new security framework of npmjs which is not compatible yet with our deployment pipeline (where we publish the next version labeled as `next` when we pre-release a distribution and promote `next` to `latest` when we release a distribution). We have decided to use a token which will expire after 90 days (thus needs to be rotated before we create a new distribution) until the security framework of npmjs matches our pipeline. The PR [ci: enhance npm publish workflow #2753](https://github.com/input-output-hk/mithril/pull/2753) has been created and is being reviewed
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): we have kept working on the issue 
+* We have also kept designing the implementation of the Mithril SNARKs 
+
 ## 2025-10-21
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) has been updated. We have decided to change the format of the `MithrilNetworkConfiguration` struct to provide the protocol parameters/signing configs for the different epochs/usage: signer registration, next aggregation, current aggregation. This will help simplify the handling of epoch offsets
