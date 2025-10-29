@@ -88,6 +88,16 @@ try to fix all links in the wiki at least
 
 # October 2025
 
+## 2025-10-29
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) has been merged. The draft PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been updated
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): we have kept monitoring the [`2543.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2543.0-pre) pre-release distribution on the `pre-release-preview` network. We plan to release of the distribution later this week
+* [Support NPM security changes with trusted publisher tokens #2745](https://github.com/input-output-hk/mithril/issues/2745): the PR [ci: enhance npm publish workflow #2753](https://github.com/input-output-hk/mithril/pull/2753) has been reviewed and is ready to be merged. It will be merged once the new `2543` distribution is released
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2726-simple-aggregator-discovery](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2726-simple-aggregator-discovery) branch
+* [Snapshot download fails when both IPv4 and IPv6 are enabled #2750](https://github.com/input-output-hk/mithril/issues/2750): we have investigated the problem reported in this issue, but we have not been ableto reproduced it. We are waiting for an answer from the creator of the issue
+* [Implement a common aggregator client - Phase 1 #2640](https://github.com/input-output-hk/mithril/issues/2640): the developments have been pushed to the [djo/2640/shared-aggregator-client-for-signer-aggregrator](https://github.com/input-output-hk/mithril/compare/main...djo/2640/shared-aggregator-client-for-signer-aggregrator) branch
+* We have also kept designing the implementation of the Mithril SNARKs 
+
 ## 2025-10-28
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 - new aggregator route #2741](https://github.com/input-output-hk/mithril/pull/2741) is being updated and will be merged shortly
