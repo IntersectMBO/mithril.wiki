@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [November 25](#november-2025)
 * [October 25](#october-2025)
 * [September 25](#september-2025)
 * [August 25](#august-2025)
@@ -86,7 +87,22 @@ try to fix all links in the wiki at least
 
 ## 
 
+# November 2025
+
+## 2025-11-03
+
 # October 2025
+
+## 2025-10-31
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been updated
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): we have kept monitoring the [`2543.0-pre`](https://github.com/input-output-hk/mithril/releases/tag/2543.0-pre) pre-release distribution on the `pre-release-preview` network. We plan to release of the distribution early next week
+* [Support NPM security changes with trusted publisher tokens #2745](https://github.com/input-output-hk/mithril/issues/2745): the PR [ci: enhance npm publish workflow #2753](https://github.com/input-output-hk/mithril/pull/2753) has been reviewed and is ready to be merged. It will be merged once the new `2543` distribution is released
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the developments have been pushed to the [jpraynaud/2726-simple-aggregator-discovery](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2726-simple-aggregator-discovery) branch
+* [Implement a common aggregator client - Phase 1 #2640](https://github.com/input-output-hk/mithril/issues/2640): the PR [refactor: use shared aggregator client for signer and aggregrator #2755](https://github.com/input-output-hk/mithril/pull/2755) has been reviewed and is ready to be merged
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the issue has been created and needs further grooming. We have started to work on it
+* We have also started to work on prototyping the refactoring of the STM library for the implementation of the Mithril SNARKs
+* Finally, we have checked if some of our test SPOs needed to get rotation of their KES keys
 
 ## 2025-10-30
 
