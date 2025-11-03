@@ -91,6 +91,17 @@ try to fix all links in the wiki at least
 
 ## 2025-11-03
 
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been updated
+* [Release 2543 distribution #2727](https://github.com/input-output-hk/mithril/issues/2727): we have released the [`2543.0`](https://github.com/input-output-hk/mithril/releases/tag/2543.0) distribution which has been deployed on the `release-mainnet` and `release-preprod` networks. The issue is closed
+* [Support NPM security changes with trusted publisher tokens #2745](https://github.com/input-output-hk/mithril/issues/2745): the PR [ci: enhance npm publish workflow #2753](https://github.com/input-output-hk/mithril/pull/2753) has been merged
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2726-simple-aggregator-discovery](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2726-simple-aggregator-discovery) branch
+* [Implement a common aggregator client - Phase 1 #2640](https://github.com/input-output-hk/mithril/issues/2640): the PR [refactor: use shared aggregator client for signer and aggregrator #2755](https://github.com/input-output-hk/mithril/pull/2755) has been merged. The issue is closed
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the draft PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been created
+* [Enhance reliability of backward compatibility test #2760](https://github.com/input-output-hk/mithril/issues/2760): the issue has been created and groomed
+* [Refactor AggregatorClient trait in signer #2759](https://github.com/input-output-hk/mithril/issues/2759): the issue has been created and groomed
+* [Stabilize Cardano DB v2 client CLI/library - Phase 4 #2758](https://github.com/input-output-hk/mithril/issues/2758): the issue has been created and groomed
+* We have also kept working on prototyping the refactoring of the STM library for the implementation of the Mithril SNARKs
+
 # October 2025
 
 ## 2025-10-31
