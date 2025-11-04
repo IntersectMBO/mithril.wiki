@@ -89,6 +89,14 @@ try to fix all links in the wiki at least
 
 # November 2025
 
+## 2025-11-04
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been updated
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the developments have been pushed to the [jpraynaud/2726-simple-aggregator-discovery](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2726-simple-aggregator-discovery) branch
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the draft PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated
+* [Architecture of the SNARK-friendly STM library #2763](https://github.com/input-output-hk/mithril/issues/2763): the issue has been created and groomed. The developments have been pushed to the [jpraynaud/prototype-snark-friendly-stm](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/prototype-snark-friendly-stm) branch
+* [Refactor errors in STM library #2764](https://github.com/input-output-hk/mithril/issues/2764): the issue has been created and groomed
+
 ## 2025-11-03
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been updated
