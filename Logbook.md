@@ -89,6 +89,16 @@ try to fix all links in the wiki at least
 
 # November 2025
 
+## 2025-11-07
+
+* [Some signers have KES errors during key registration #2771](https://github.com/input-output-hk/mithril/issues/2771): we have created the bug issue for a problem that prevents the signer released with the `2543.0` distribution to sign after a restart. We have created a fix for the problem which has been deployed in a hotfix distribution [2543.1-hotfix](https://github.com/input-output-hk/mithril/releases/tag/2543.1-hotfix) which has been deployed on the `pre-release-preview` network
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been updated and is pending review
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the developments have been pushed to the [jpraynaud/2726-simple-aggregator-discovery](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2726-simple-aggregator-discovery) branch
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the draft PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated
+* [Architecture of the SNARK-friendly STM library #2763](https://github.com/input-output-hk/mithril/issues/2763): the developments have been pushed to the [jpraynaud/prototype-snark-friendly-stm](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/prototype-snark-friendly-stm) branch
+* [Refactor errors in STM library #2764](https://github.com/input-output-hk/mithril/issues/2764): the draft PR [Stm error handling with anyhow #2765](https://github.com/input-output-hk/mithril/pull/2765) has been updated
+* We have also made sure that the KES keys of our test SPOs did not need to be rotated
+
 ## 2025-11-06
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the draft PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been updated and is pending review
