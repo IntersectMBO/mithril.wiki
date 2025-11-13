@@ -89,6 +89,17 @@ try to fix all links in the wiki at least
 
 # November 2025
 
+## 2025-11-13
+
+* [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been reviewed and merged. The issue is closed
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the developments are available on the [jpraynaud/2726-simple-aggregator-discovery](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2726-simple-aggregator-discovery) branch
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the draft PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated
+* [Architecture of the SNARK-friendly STM library #2763](https://github.com/input-output-hk/mithril/issues/2763): the developments have been pushed to the [jpraynaud/prototype-snark-friendly-stm](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/prototype-snark-friendly-stm) branch
+* [Refactor errors in STM library #2764](https://github.com/input-output-hk/mithril/issues/2764): the draft PR [Stm error handling with anyhow #2765](https://github.com/input-output-hk/mithril/pull/2765) is being updated
+* [Refactor AggregatorClient trait in signer #2759](https://github.com/input-output-hk/mithril/issues/2759): the PR [refactor(signer): split signer aggregator client into several small business services #2775](https://github.com/input-output-hk/mithril/pull/2775) has been merged. The issue is closed
+* [Add fast bootstrap of Cardano node with LMDB UTxO-HD verification in CI #2679](https://github.com/input-output-hk/mithril/issues/2679): the developments have been pushed to the [djo/2679/ci/test-client-check-fast-bootstrap-after-lmdb-conversion](https://github.com/input-output-hk/mithril/compare/main...djo/2679/ci/test-client-check-fast-bootstrap-after-lmdb-conversion) branch
+* We have also prepared the sprint planning for the next iteration
+
 ## 2025-11-12
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) is pending review
