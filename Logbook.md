@@ -89,6 +89,16 @@ try to fix all links in the wiki at least
 
 # November 2025
 
+## 2025-11-14
+
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been created
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the draft PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated
+* [Architecture of the SNARK-friendly STM library #2763](https://github.com/input-output-hk/mithril/issues/2763): the developments are being updated on the [jpraynaud/prototype-snark-friendly-stm](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/prototype-snark-friendly-stm) branch
+* [Refactor errors in STM library #2764](https://github.com/input-output-hk/mithril/issues/2764): the draft PR [Stm error handling with anyhow #2765](https://github.com/input-output-hk/mithril/pull/2765) is being updated
+* [Add fast bootstrap of Cardano node with LMDB UTxO-HD verification in CI #2679](https://github.com/input-output-hk/mithril/issues/2679): the PR [ci(test-client): check fast bootstrap after lmdb conversion #2778](https://github.com/input-output-hk/mithril/pull/2778) has been created and is pending review
+* [ Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the draft PR has been created and is pending completion by the Hydra team
+* We have also checked if some of our test SPOs needed their KES keys to be rotated which was not the case
+
 ## 2025-11-13
 
 * [Decentralization of configuration parameters - Phase 1 #2692](https://github.com/input-output-hk/mithril/issues/2692): the PR [Decentralization of configuration parameters phase 1 - Aggregator local parameters #2736](https://github.com/input-output-hk/mithril/pull/2736) has been reviewed and merged. The issue is closed
