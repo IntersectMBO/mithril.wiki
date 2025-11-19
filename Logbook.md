@@ -89,7 +89,19 @@ try to fix all links in the wiki at least
 
 # November 2025
 
-## 2025-11-178
+## 2025-11-19
+
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the draft PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated
+* [Architecture of the SNARK-friendly STM library #2763](https://github.com/input-output-hk/mithril/issues/2763): the prototype at [jpraynaud/prototype-snark-friendly-stm](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/prototype-snark-friendly-stm) branch is being reviewed
+* [Refactor errors in STM library #2764](https://github.com/input-output-hk/mithril/issues/2764): the PR [Stm error handling with anyhow #2765](https://github.com/input-output-hk/mithril/pull/2765) has been reviewed and is ready to be merged
+* [Support optional cardano_transactions_signing_config #2780](https://github.com/input-output-hk/mithril/issues/2780): the PR [refactor: support optional cardano transaction signing config #2789](https://github.com/input-output-hk/mithril/pull/2789) has been created, reviewed and is ready to be merged
+* [Test Haskell DMQ node message authentication (KES signature) #2786](https://github.com/input-output-hk/mithril/issues/2786): we have successfully tested the KES verification of the messages in the n2n mini-protocol implemented by the DMQ node
+* [fix(ci): support hotfix branches in backcompat workflow #2787](https://github.com/input-output-hk/mithril/pull/2787): the PR has been created, reviewed and merged
+* [fix: docs and explorer websites vulnerabilities #2788](https://github.com/input-output-hk/mithril/pull/2788): the PR has been created, reviewed and merged
+* [Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the draft PR is pending completion by the Hydra team
+
+## 2025-11-18
 
 * [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
 * [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the draft PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated
