@@ -96,6 +96,7 @@ try to fix all links in the wiki at least
 * [Architecture of the SNARK-friendly STM library #2763](https://github.com/input-output-hk/mithril/issues/2763): the issue is closed
 * [Refactor errors in STM library #2764](https://github.com/input-output-hk/mithril/issues/2764): the PR [Stm error handling with anyhow #2765](https://github.com/input-output-hk/mithril/pull/2765) has been merged. The issue is closed
 * [Support optional cardano_transactions_signing_config #2780](https://github.com/input-output-hk/mithril/issues/2780): the PR [refactor: support optional cardano transaction signing config #2789](https://github.com/input-output-hk/mithril/pull/2789) has been merged. The issue is closed
+* [Enhance e2e test to support the introduction of new features #2781](https://github.com/input-output-hk/mithril/issues/2781): we have started to work on the issue
 * [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the issue has been created and groomed. We have started to work on it
 * [Refactoring STM library for SNARK-friendliness #2791](https://github.com/input-output-hk/mithril/issues/2791): the epic has been created and groomed
 * [Prepare Halo2 circuit implementation MVP #2796](https://github.com/input-output-hk/mithril/issues/2796): the epic has been created and groomed
