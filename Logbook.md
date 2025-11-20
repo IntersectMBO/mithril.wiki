@@ -89,6 +89,29 @@ try to fix all links in the wiki at least
 
 # November 2025
 
+## 2025-11-20
+
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the draft PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated
+* [Architecture of the SNARK-friendly STM library #2763](https://github.com/input-output-hk/mithril/issues/2763): the issue is closed
+* [Refactor errors in STM library #2764](https://github.com/input-output-hk/mithril/issues/2764): the PR [Stm error handling with anyhow #2765](https://github.com/input-output-hk/mithril/pull/2765) has been merged. The issue is closed
+* [Support optional cardano_transactions_signing_config #2780](https://github.com/input-output-hk/mithril/issues/2780): the PR [refactor: support optional cardano transaction signing config #2789](https://github.com/input-output-hk/mithril/pull/2789) has been merged. The issue is closed
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the issue has been created and groomed. We have started to work on it
+* [Refactoring STM library for SNARK-friendliness #2791](https://github.com/input-output-hk/mithril/issues/2791): the epic has been created and groomed
+* [Prepare Halo2 circuit implementation MVP #2796](https://github.com/input-output-hk/mithril/issues/2796): the epic has been created and groomed
+* [Re-organize modules of STM library #2793](https://github.com/input-output-hk/mithril/issues/2793): the issue has been created and groomed
+* [Simplify code of STM library #2794](https://github.com/input-output-hk/mithril/issues/2794): the issue has been created and groomed
+* [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the issue has been created and groomed
+* [Implement SNARK pre-aggregation primitives in STM library #2792](https://github.com/input-output-hk/mithril/issues/2792): the issue has been created and groomed
+* [Prepare specifications for the Mithril circuit #2797](https://github.com/input-output-hk/mithril/issues/2797): the issue has been created and groomed
+* [Support test mode for the Halo2 circuit #2798](https://github.com/input-output-hk/mithril/issues/2798): the issue has been created and groomed
+* [Assess constraints on Halo2 circuit verification #2799](https://github.com/input-output-hk/mithril/issues/2799): the issue has been created and groomed
+* [Trusted setup for Mithril Halo2 SNARKs #2800](https://github.com/input-output-hk/mithril/issues/2800): the issue has been created and groomed
+* [Detect an under constrained Halo2 circuit #2801](https://github.com/input-output-hk/mithril/issues/2801): the issue has been created and groomed
+* [Midnight ZK library audit status #2802](https://github.com/input-output-hk/mithril/issues/2802): the issue has been created and groomed
+* [Impact of SNARK on Mithril protocol security #2803](https://github.com/input-output-hk/mithril/issues/2803): the issue has been created and groomed
+* [Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the draft PR is pending completion by the Hydra team
+
 ## 2025-11-19
 
 * [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
@@ -96,7 +119,7 @@ try to fix all links in the wiki at least
 * [Architecture of the SNARK-friendly STM library #2763](https://github.com/input-output-hk/mithril/issues/2763): the prototype at [jpraynaud/prototype-snark-friendly-stm](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/prototype-snark-friendly-stm) branch is being reviewed
 * [Refactor errors in STM library #2764](https://github.com/input-output-hk/mithril/issues/2764): the PR [Stm error handling with anyhow #2765](https://github.com/input-output-hk/mithril/pull/2765) has been reviewed and is ready to be merged
 * [Support optional cardano_transactions_signing_config #2780](https://github.com/input-output-hk/mithril/issues/2780): the PR [refactor: support optional cardano transaction signing config #2789](https://github.com/input-output-hk/mithril/pull/2789) has been created, reviewed and is ready to be merged
-* [Test Haskell DMQ node message authentication (KES signature) #2786](https://github.com/input-output-hk/mithril/issues/2786): we have successfully tested the KES verification of the messages in the n2n mini-protocol implemented by the DMQ node
+* [Test Haskell DMQ node message authentication (KES signature) #2786](https://github.com/input-output-hk/mithril/issues/2786): we have successfully tested the KES verification of the messages in the n2n mini-protocol implemented by the DMQ node. The issue is closed
 * [fix(ci): support hotfix branches in backcompat workflow #2787](https://github.com/input-output-hk/mithril/pull/2787): the PR has been created, reviewed and merged
 * [fix: docs and explorer websites vulnerabilities #2788](https://github.com/input-output-hk/mithril/pull/2788): the PR has been created, reviewed and merged
 * [Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the draft PR is pending completion by the Hydra team
