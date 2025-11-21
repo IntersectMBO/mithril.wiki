@@ -89,6 +89,17 @@ try to fix all links in the wiki at least
 
 # November 2025
 
+## 2025-11-21
+
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the draft PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated
+* [Enhance e2e test to support the introduction of new features #2781](https://github.com/input-output-hk/mithril/issues/2781): we have started to work on the issue
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the issue has been created and groomed. We have started to work on it
+* [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): the bug issue has been created and we have worked on it. We are waiting for the networks to resume certification
+* [Enhance reliability of backward compatibility test #2760](https://github.com/input-output-hk/mithril/issues/2760): we have started to work on the issue
+* [Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the draft PR is pending completion by the Hydra team
+* We have also made sure that no test SPOs we operate needed to have their KES keys rotated
+
 ## 2025-11-20
 
 * [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
