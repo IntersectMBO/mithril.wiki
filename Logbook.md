@@ -89,6 +89,23 @@ try to fix all links in the wiki at least
 
 # November 2025
 
+## 2025-11-25
+
+* [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): we have fixed the problem we had on the the preview Cardano nodes by temporarily falling back on the Praos consensus. The `testing-preview` has resumed certification, the `pre-release-preview` has been re-genesis and should resume certification tomorrow
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated and reviewed. It will be ready to be merged shortly
+* [Enhance e2e test to support the introduction of new features #2781](https://github.com/input-output-hk/mithril/issues/2781): the developments have been pushed to the [djo/2781/e2e-backcompat](https://github.com/input-output-hk/mithril/compare/main...djo/2781/e2e-backcompat) branch
+* [Enhance reliability of backward compatibility test #2760](https://github.com/input-output-hk/mithril/issues/2760): we have kept working on the issue
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): we have postponed the work on Cardano `10.6` until a version is created which embeds the fix from `10.5.2`
+* [Adapt the certificate chain for SNARK proof system #2810](https://github.com/input-output-hk/mithril/issues/2810): the epic has been created and groomed
+* [Prepare new Lagrange Mithril era for SNARK support #2809](https://github.com/input-output-hk/mithril/issues/2809): the issue has been created and groomed
+* [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): the issue has been created and groomed
+* [Prepare SNARK support in Mithril nodes #2812](https://github.com/input-output-hk/mithril/issues/2812): the epic has been created and groomed
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): the issue has been created and groomed
+* [Activate future_snark feature by default #2814](https://github.com/input-output-hk/mithril/issues/2814): the issue has been created and groomed
+* [Add a new guide on how to setup a follower aggregator #2815](https://github.com/input-output-hk/mithril/issues/2815): the issue has been created and groomed
+* [Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the draft PR is pending completion by the Hydra team
+
 ## 2025-11-24
 
 * [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): the certification has resumed on the `release-mainnet` network. We are still experiencing difficulties to have the Cardano nodes we operate on the `preview` network select the correct fork and we have been investigating the problem: it appears that this could be fixed by temporary switching to Praos mode. We are working on a fix
