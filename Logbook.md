@@ -89,9 +89,22 @@ try to fix all links in the wiki at least
 
 # November 2025
 
+## 2025-11-26
+
+* [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): we are still experimenting problems with the `pre-release-preview` network which needs few more epochs before being able to resume certification
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated and reviewed. It is ready to be merged
+* [Enhance e2e test to support the introduction of new features #2781](https://github.com/input-output-hk/mithril/issues/2781): the PR [ci: add a backward compatibility checks to the end-to-end runner #2816](https://github.com/input-output-hk/mithril/pull/2816) has been created and reviewed. It is ready to be merged
+* [Enhance reliability of backward compatibility test #2760](https://github.com/input-output-hk/mithril/issues/2760): we have kept working on the issue
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): we have postponed the work on Cardano `10.6` until a version is created which embeds the fix from `10.5.2`
+* [Implement Jubjub/Poseidon backends wrappers in Schnorr signature scheme #2817](https://github.com/input-output-hk/mithril/issues/2817): the issue has been created and groomed
+* [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): the issue has been created and groomed
+* [Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the draft PR is pending completion by the Hydra team
+
+
 ## 2025-11-25
 
-* [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): we have fixed the problem we had on the the preview Cardano nodes by temporarily falling back on the Praos consensus. The `testing-preview` has resumed certification, the `pre-release-preview` has been re-genesis and should resume certification tomorrow
+* [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): we have fixed the problem we had on the preview Cardano nodes by temporarily falling back on the Praos consensus. The `testing-preview` has resumed certification, the `pre-release-preview` has been re-genesis and should resume certification tomorrow
 * [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
 * [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been updated and reviewed. It will be ready to be merged shortly
 * [Enhance e2e test to support the introduction of new features #2781](https://github.com/input-output-hk/mithril/issues/2781): the developments have been pushed to the [djo/2781/e2e-backcompat](https://github.com/input-output-hk/mithril/compare/main...djo/2781/e2e-backcompat) branch
