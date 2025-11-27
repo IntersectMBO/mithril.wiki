@@ -89,6 +89,20 @@ try to fix all links in the wiki at least
 
 # November 2025
 
+## 2025-11-27
+
+* [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): we are still experimenting problems with the `pre-release-preview` network which needs few more epoch before being able to resume certification
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated
+* [Implement Schnorr signature scheme in STM #2756](https://github.com/input-output-hk/mithril/issues/2756): the PR [Added file structure for Schnorr signature module. #2761](https://github.com/input-output-hk/mithril/pull/2761) has been reviewed and merged. The issue is closed
+* [Enhance e2e test to support the introduction of new features #2781](https://github.com/input-output-hk/mithril/issues/2781): the PR [ci: add a backward compatibility checks to the end-to-end runner #2816](https://github.com/input-output-hk/mithril/pull/2816) has been reviewed. We are still working on a problem due to nix filesystem. We will merge the PR shortly
+* [Enhance reliability of backward compatibility test #2760](https://github.com/input-output-hk/mithril/issues/2760): we have kept working on the issue
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): we have postponed the work on Cardano `10.6` until a version is created which embeds the fix from `10.5.2`
+* [Implement Jubjub/Poseidon backends wrappers in Schnorr signature scheme #2817](https://github.com/input-output-hk/mithril/issues/2817): we have started to work on the issue
+* [Re-organize modules of STM library #2793](https://github.com/input-output-hk/mithril/issues/2793): the PR [SNARK-friendly STM: Re-organize modules #2804](https://github.com/input-output-hk/mithril/pull/2804) has been created and is being reviewed
+* [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): we have started to work on the issue and investigate the creation of a Halo2 to Groth16 proof converter with risc0
+* [Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the draft PR is pending completion by the Hydra team
+* We have also prepared the sprint planning for the next iteration
+
 ## 2025-11-26
 
 * [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): we are still experimenting problems with the `pre-release-preview` network which needs few more epochs before being able to resume certification
@@ -100,7 +114,6 @@ try to fix all links in the wiki at least
 * [Implement Jubjub/Poseidon backends wrappers in Schnorr signature scheme #2817](https://github.com/input-output-hk/mithril/issues/2817): the issue has been created and groomed
 * [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): the issue has been created and groomed
 * [Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the draft PR is pending completion by the Hydra team
-
 
 ## 2025-11-25
 
