@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [December 25](#december-2025)
 * [November 25](#november-2025)
 * [October 25](#october-2025)
 * [September 25](#september-2025)
@@ -87,7 +88,25 @@ try to fix all links in the wiki at least
 
 ## 
 
+# December 2025
+
+## 2025-12-01
+
 # November 2025
+
+## 2025-11-28
+
+* [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): we are still experimenting problems with the `pre-release-preview` network which has resumed certification but not on all signed entity types. We need to have the SPOs running on this network reset their Cardano database cache before the service can resume consistently
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated and will be ready for review shortly
+* [Enhance e2e test to support the introduction of new features #2781](https://github.com/input-output-hk/mithril/issues/2781): the PR [ci: add a backward compatibility checks to the end-to-end runner #2816](https://github.com/input-output-hk/mithril/pull/2816) has been merged. The issue is closed
+* [Enhance reliability of backward compatibility test #2760](https://github.com/input-output-hk/mithril/issues/2760): the issue is closed
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): we have postponed the work on Cardano `10.6` until a version is created which embeds the fix from `10.5.2`
+* [Implement Jubjub/Poseidon backends wrappers in Schnorr signature scheme #2817](https://github.com/input-output-hk/mithril/issues/2817): we have kept working on the issue
+* [Re-organize modules of STM library #2793](https://github.com/input-output-hk/mithril/issues/2793): the PR [SNARK-friendly STM: Re-organize modules #2804](https://github.com/input-output-hk/mithril/pull/2804) is being reviewed and will be ready to be merged shortly
+* [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): we have been able to generate a Groth16 proof from a Halo2 proof with risc0 in 35 minutes with GPU acceleration :tada: We are investigating how to accelerate further the proof generation
+* [feat: stabilize cardano database v2 - phase4 - wasm client](https://github.com/input-output-hk/mithril/pull/2821): the PR has been create d and is pending review
+* [Monthly report October 2025 #32](https://github.com/cardano-scaling/website/pull/32): the PR has been reviewed and merged
+* We have also rotated the KES keys of the test SPOs we operate on the `release-preprod`, `pre-release-preview` and `testing-preview` networks
 
 ## 2025-11-27
 
