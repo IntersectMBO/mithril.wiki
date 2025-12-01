@@ -92,6 +92,14 @@ try to fix all links in the wiki at least
 
 ## 2025-12-01
 
+* [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): all networks have resumed certification. The issue is closed
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the draft PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated and will be ready for review shortly
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): we have postponed the work on Cardano `10.6` until a version is created which embeds the fix from `10.5.2`
+* [Implement Jubjub/Poseidon backends wrappers in Schnorr signature scheme #2817](https://github.com/input-output-hk/mithril/issues/2817): the draft PR [SNARK-friendly STM: jubjub wrapper #2828](https://github.com/input-output-hk/mithril/pull/2828) has been created
+* [Re-organize modules of STM library #2793](https://github.com/input-output-hk/mithril/issues/2793): the PR [SNARK-friendly STM: Re-organize modules #2804](https://github.com/input-output-hk/mithril/pull/2804) has been merged. The issue is closed
+* [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): we have been able to generate a Groth16 proof from a Halo2 proof with risc0 in 4 minutes with GPU acceleration
+* [feat: stabilize cardano database v2 - phase4 - wasm client](https://github.com/input-output-hk/mithril/pull/2821): the PR has been reviewed and is pending merge
+
 # November 2025
 
 ## 2025-11-28
