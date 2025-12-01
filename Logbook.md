@@ -99,6 +99,16 @@ try to fix all links in the wiki at least
 * [Re-organize modules of STM library #2793](https://github.com/input-output-hk/mithril/issues/2793): the PR [SNARK-friendly STM: Re-organize modules #2804](https://github.com/input-output-hk/mithril/pull/2804) has been merged. The issue is closed
 * [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): we have been able to generate a Groth16 proof from a Halo2 proof with risc0 in 4 minutes with GPU acceleration
 * [feat: stabilize cardano database v2 - phase4 - wasm client](https://github.com/input-output-hk/mithril/pull/2821): the PR has been reviewed and is pending merge
+* [Accelerate Hydra CI builds #2822](https://github.com/input-output-hk/mithril/issues/2822): the issue has been created and groomed
+* [Add Cardano start Docker command in the snapshot converter command of client CLI #2823](https://github.com/input-output-hk/mithril/issues/2823): the issue has been created and groomed
+* [Crates publication fails if one crate is already published #2824](https://github.com/input-output-hk/mithril/issues/2824): the issue has been created and groomed
+* [Enhance signer/signature registration error logs in aggregator #2825](https://github.com/input-output-hk/mithril/issues/2825): the issue has been created and groomed
+* [Revise expiration delays for signed entity types #2826](https://github.com/input-output-hk/mithril/issues/2826): the issue has been created and groomed
+* [Implement a common aggregator client - Phase 2 #2827](https://github.com/input-output-hk/mithril/issues/2827): the issue has been created and groomed
+* [Release 2551 distribution #2830](https://github.com/input-output-hk/mithril/issues/2830): the issue has been created and groomed
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): the issue has been created and groomed
+* [Test Haskell DMQ node message authentication (Pool authentication) #2832](https://github.com/input-output-hk/mithril/issues/2832): the issue has been created and groomed
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): the issue has been created and groomed
 
 # November 2025
 
