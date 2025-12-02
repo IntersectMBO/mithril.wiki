@@ -90,6 +90,15 @@ try to fix all links in the wiki at least
 
 # December 2025
 
+## 2025-12-02
+
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated and is pending review
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): we have resumed the work on the issue as Cardano `10.6.1` pre-release has been created
+* [Implement Jubjub/Poseidon backends wrappers in Schnorr signature scheme #2817](https://github.com/input-output-hk/mithril/issues/2817): the draft PR [SNARK-friendly STM: jubjub wrapper #2828](https://github.com/input-output-hk/mithril/pull/2828) is pending update
+* [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): we have kept working on the issue to assess the risk of working with risc0 for the Bitcoin Defi usecase
+* [feat: stabilize cardano database v2 - phase4 - wasm client](https://github.com/input-output-hk/mithril/pull/2821): the PR has merged
+* [fix: websites vulnerabilities #2834](https://github.com/input-output-hk/mithril/pull/2834): the PR has been created and merged
+
 ## 2025-12-01
 
 * [Certification stopped on mainnet and preview network #2805](https://github.com/input-output-hk/mithril/issues/2805): all networks have resumed certification. The issue is closed
