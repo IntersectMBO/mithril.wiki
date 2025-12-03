@@ -98,6 +98,7 @@ try to fix all links in the wiki at least
 * [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): we have kept working on the issue to assess the risk of working with risc0 for the Bitcoin Defi usecase
 * [Prepare new Lagrange Mithril era for SNARK support #2809](https://github.com/input-output-hk/mithril/issues/2809): the PR [feat: create new Lagrange Mithril era #2839](https://github.com/input-output-hk/mithril/pull/2839) has been created and reviewed. It will be merged shortly
 * [fix: client wasm ci-test using removed snapshot function #2840](https://github.com/input-output-hk/mithril/pull/2840): the PR has been created, reviewed and merged
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we have kept working on the issue
 * [Assess constraints on Halo2 circuit verification #2799](https://github.com/input-output-hk/mithril/issues/2799): we have kept working on the issue 
 * [Support test mode for the Halo2 circuit #2798](https://github.com/input-output-hk/mithril/issues/2798): we have started to work on the issue
 * [Full review of SNARK circuit prototype #2769](https://github.com/input-output-hk/mithril/issues/2769): we have started to work on the issue
