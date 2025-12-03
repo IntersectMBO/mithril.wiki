@@ -90,6 +90,21 @@ try to fix all links in the wiki at least
 
 # December 2025
 
+## 2025-12-03
+
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been reviewed and is pending update. It will be merged shortly
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been created and is pending review
+* [Implement Jubjub/Poseidon backends wrappers in Schnorr signature scheme #2817](https://github.com/input-output-hk/mithril/issues/2817): the draft PR [SNARK-friendly STM: jubjub wrapper #2828](https://github.com/input-output-hk/mithril/pull/2828) is pending update
+* [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): we have kept working on the issue to assess the risk of working with risc0 for the Bitcoin Defi usecase
+* [Prepare new Lagrange Mithril era for SNARK support #2809](https://github.com/input-output-hk/mithril/issues/2809): the PR [feat: create new Lagrange Mithril era #2839](https://github.com/input-output-hk/mithril/pull/2839) has been created and reviewed. It will be merged shortly
+* [fix: client wasm ci-test using removed snapshot function #2840](https://github.com/input-output-hk/mithril/pull/2840): the PR has been created, reviewed and merged
+* [Assess constraints on Halo2 circuit verification #2799](https://github.com/input-output-hk/mithril/issues/2799): we have kept working on the issue 
+* [Support test mode for the Halo2 circuit #2798](https://github.com/input-output-hk/mithril/issues/2798): we have started to work on the issue
+* [Full review of SNARK circuit prototype #2769](https://github.com/input-output-hk/mithril/issues/2769): we have started to work on the issue
+* [Prototype Bitcoin Defi Groth16 proof generation with Risc Zero #2835](https://github.com/input-output-hk/mithril/issues/2835): the issue has been created and groomed
+* [Prototype Bitcoin Defi Groth16 proof generation with circuit #2836](https://github.com/input-output-hk/mithril/issues/2836): the issue has been created and groomed
+* [Halo2 SNARK verified on chain PoC #2837](https://github.com/input-output-hk/mithril/issues/2837): the issue has been created and groomed
+
 ## 2025-12-02
 
 * [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated and is pending review
