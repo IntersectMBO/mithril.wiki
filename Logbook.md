@@ -90,6 +90,17 @@ try to fix all links in the wiki at least
 
 # December 2025
 
+## 2025-12-05
+
+* [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been reviewed and merged. The issue is closed
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated. We are waiting for Cardano `10.6` to be released before moving forward
+* [Implement Jubjub/Poseidon backends wrappers in Schnorr signature scheme #2817](https://github.com/input-output-hk/mithril/issues/2817): the PR [SNARK-friendly STM: jubjub wrapper #2828](https://github.com/input-output-hk/mithril/pull/2828) is pending review
+* [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): we have kept working on the issue to assess the risk of working with risc0 for the Bitcoin Defi usecase
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we have kept working on the issue
+* [Assess constraints on Halo2 circuit verification #2799](https://github.com/input-output-hk/mithril/issues/2799): we have kept working on the issue 
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and we have noticed that the problem is likely due to the synchronization of the certificate chain by a follower aggregator
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
+
 ## 2025-12-04
 
 * [Implement a simple aggregator discovery mechanism #2726](https://github.com/input-output-hk/mithril/issues/2726): the PR [feat: simple aggregator discovery #2779](https://github.com/input-output-hk/mithril/pull/2779) has been updated and is pending final review. It will be merged shortly
