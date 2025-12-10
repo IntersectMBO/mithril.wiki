@@ -90,6 +90,21 @@ try to fix all links in the wiki at least
 
 # December 2025
 
+## 2025-12-10
+
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated. We are waiting for Cardano `10.6.2` to be released before moving forward
+* [Implement Jubjub/Poseidon backends wrappers in Schnorr signature scheme #2817](https://github.com/input-output-hk/mithril/issues/2817): the PR [SNARK-friendly STM: jubjub wrapper #2828](https://github.com/input-output-hk/mithril/pull/2828) is pending update
+* [Feasibility of Bitcoin Defi usecase #2818](https://github.com/input-output-hk/mithril/issues/2818): we have completed the work on the issue which is now closed
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we are pending final validation of protocol parameters before moving forward
+* [Assess constraints on Halo2 circuit verification #2799](https://github.com/input-output-hk/mithril/issues/2799): we have kept working on the issue 
+* [Support test mode for the Halo2 circuit #2798](https://github.com/input-output-hk/mithril/issues/2798): we have kept working on the issue 
+* [Simplify code of STM library #2794](https://github.com/input-output-hk/mithril/issues/2794): the PR [SNARK-friendly STM: Remove basic verifier #2845](https://github.com/input-output-hk/mithril/pull/2845) is pending review. The PR [msnark/simplify code](https://github.com/input-output-hk/mithril/pull/2850) has been created and is pending review
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
+* [Crates publication fails if one crate is already published #2824](https://github.com/input-output-hk/mithril/issues/2824): the PR [ci: Check external crates licenses compatibility #2848](https://github.com/input-output-hk/mithril/pull/2848) has been reviewed and merged. The issue is closed
+* [Check external crates license compatibility in CI #2746](https://github.com/input-output-hk/mithril/issues/2746): the PR [ci: Check external crates licenses compatibility #2848](https://github.com/input-output-hk/mithril/pull/2848) has been created, reviewed and merged. The issue is closed
+* [Accelerate Hydra CI builds #2822](https://github.com/input-output-hk/mithril/issues/2822): the PR [ci: accelerate hydra ci #2851](https://github.com/input-output-hk/mithril/pull/2851) has been created, reviewed and merged. The issue is closed
+
 ## 2025-12-09
 
 * [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated. We are waiting for Cardano `10.6.2` to be released before moving forward
