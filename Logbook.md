@@ -100,7 +100,7 @@ try to fix all links in the wiki at least
 * [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
 * [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
 * [Add Cardano start Docker command in the snapshot converter command of client CLI #2823](https://github.com/input-output-hk/mithril/issues/2823): the PR [feat(client-cli): add cardano docker run command to snapshot converter output #2852](https://github.com/input-output-hk/mithril/pull/2852) has been reviewed and merged. The issue is closed
-* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): we have started to work on the issue
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): we have started to work on the issue and the developments have been pushed to the [jpraynaud/2833-dmq-dev-preview-infra](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2833-dmq-dev-preview-infra) branch
 * [Test Haskell DMQ node message authentication (Pool authentication) #2832](https://github.com/input-output-hk/mithril/issues/2832): we have started to work on the issue
 * We have also checked none of our test SPOs needed to have their KES keys rotated
 
