@@ -90,6 +90,20 @@ try to fix all links in the wiki at least
 
 # December 2025
 
+## 2025-12-15
+
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated. We are waiting for Cardano `10.6.2` to be released before moving forward
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we are pending final validation of protocol parameters before moving forward
+* [Assess constraints on Halo2 circuit verification #2799](https://github.com/input-output-hk/mithril/issues/2799): we have kept working on the issue 
+* [Support test mode for the Halo2 circuit #2798](https://github.com/input-output-hk/mithril/issues/2798): we have kept working on the issue 
+* [Simplify code of STM library #2794](https://github.com/input-output-hk/mithril/issues/2794): the PR [SNARK-friendly STM: Remove basic verifier #2845](https://github.com/input-output-hk/mithril/pull/2845) has been updated. The PR [Moving mithril-stm errors into corresponding module #2850](https://github.com/input-output-hk/mithril/pull/2850) has been reviewed and merged
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
+* [fix: Rust 1.92 clippy warnings #2853](https://github.com/input-output-hk/mithril/pull/2853): the PR has been created, reviewed and merged
+* [Enhance signer/signature registration error logs in aggregator #2825](https://github.com/input-output-hk/mithril/issues/2825): the PR [chore: enhance and align usage of the anyhow across crates #2858](https://github.com/input-output-hk/mithril/pull/2858) has been created, reviewed and merged
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2833-dmq-dev-preview-infra](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2833-dmq-dev-preview-infra) branch
+* [Test Haskell DMQ node message authentication (Pool authentication) #2832](https://github.com/input-output-hk/mithril/issues/2832): we have kept working on the issue
+
 ## 2025-12-12
 
 * [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated. We are waiting for Cardano `10.6.2` to be released before moving forward
