@@ -103,6 +103,9 @@ try to fix all links in the wiki at least
 * [Enhance signer/signature registration error logs in aggregator #2825](https://github.com/input-output-hk/mithril/issues/2825): the PR [chore: enhance and align usage of the anyhow across crates #2858](https://github.com/input-output-hk/mithril/pull/2858) has been created, reviewed and merged
 * [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2833-dmq-dev-preview-infra](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2833-dmq-dev-preview-infra) branch
 * [Test Haskell DMQ node message authentication (Pool authentication) #2832](https://github.com/input-output-hk/mithril/issues/2832): we have kept working on the issue
+* [Enhance signer/signature registration metrics in aggregator #2855](https://github.com/input-output-hk/mithril/issues/2855): the issue has been created and groomed
+* [Design strategy for enhanced support of Cardano versions #2856](https://github.com/input-output-hk/mithril/issues/2856): the issue has been created and groomed
+* [Enhance e2e tests logs in CI #2857](https://github.com/input-output-hk/mithril/issues/2857): the issue has been created and groomed
 
 ## 2025-12-12
 
