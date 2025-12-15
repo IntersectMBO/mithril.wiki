@@ -106,6 +106,7 @@ try to fix all links in the wiki at least
 * [Enhance signer/signature registration metrics in aggregator #2855](https://github.com/input-output-hk/mithril/issues/2855): the issue has been created and groomed
 * [Design strategy for enhanced support of Cardano versions #2856](https://github.com/input-output-hk/mithril/issues/2856): the issue has been created and groomed
 * [Enhance e2e tests logs in CI #2857](https://github.com/input-output-hk/mithril/issues/2857): the issue has been created and groomed
+* [Evaluate SNARK infrastructure for production/testing #2860](https://github.com/input-output-hk/mithril/issues/2860): the issue has been created and groomed
 
 ## 2025-12-12
 
