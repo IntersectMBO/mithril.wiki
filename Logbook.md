@@ -90,6 +90,19 @@ try to fix all links in the wiki at least
 
 # December 2025
 
+## 2025-12-17
+
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated. We are waiting for Cardano `10.6.2` to be released before moving forward
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we are pending final validation of protocol parameters before moving forward
+* [Assess constraints on Halo2 circuit verification #2799](https://github.com/input-output-hk/mithril/issues/2799): the proposals are pending review
+* [Support test mode for the Halo2 circuit #2798](https://github.com/input-output-hk/mithril/issues/2798): we have kept working on the issue 
+* [Simplify code of STM library #2794](https://github.com/input-output-hk/mithril/issues/2794): the PR [SNARK-friendly STM: Remove basic verifier #2845](https://github.com/input-output-hk/mithril/pull/2845) has been merged. The PR [SNARK-friendly STM: Revise Generic Digest to support multiple hash functions #2864](https://github.com/input-output-hk/mithril/pull/2864) has been created and is pending review
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2833-dmq-dev-preview-infra](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2833-dmq-dev-preview-infra) branch
+* [Enhance signer/signature registration metrics in aggregator #2855](https://github.com/input-output-hk/mithril/issues/2855): the PR [feat: add "total successful" metrics for signature and signer registrations #2865](https://github.com/input-output-hk/mithril/pull/2865) has been created, reviewed and merged. The issue is closed
+* [Design strategy for enhanced support of Cardano versions #2856](https://github.com/input-output-hk/mithril/issues/2856): we have started to work on the issue
+
 ## 2025-12-16
 
 * [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated. We are waiting for Cardano `10.6.2` to be released before moving forward
