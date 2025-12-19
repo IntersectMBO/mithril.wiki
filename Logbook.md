@@ -90,6 +90,20 @@ try to fix all links in the wiki at least
 
 # December 2025
 
+## 2025-12-19
+
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated. We are waiting for Cardano `10.6.2` to be released before moving forward
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we are pending final validation of protocol parameters before moving forward
+* [Assess constraints on Halo2 circuit verification #2799](https://github.com/input-output-hk/mithril/issues/2799): the proposals are being reviewed and will be updated shortly
+* [Support test mode for the Halo2 circuit #2798](https://github.com/input-output-hk/mithril/issues/2798): the proposals are being reviewed and will be updated shortly 
+* [Simplify code of STM library #2794](https://github.com/input-output-hk/mithril/issues/2794): the PR [SNARK-friendly STM: Revise Generic Digest to support multiple hash functions #2864](https://github.com/input-output-hk/mithril/pull/2864) has been reviewed and merged. The issue is closed
+* [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the draft PR [SNARK-friendly STM: Support multiple Merkle Tree leaves #2866](https://github.com/input-output-hk/mithril/pull/2866) has been reviewed and is being updated 
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): the draft PR [feat: DMQ node infrastructure #2870](https://github.com/input-output-hk/mithril/pull/2870) has been created. The PR [fix: KES signer period #2867](https://github.com/input-output-hk/mithril/pull/2867) has been reviewed and merged, and the PR [fix: avoid DMQ node flooding on consumer error #2868](https://github.com/input-output-hk/mithril/pull/2868) has been reviewed and is merged. The draft PR [refactor: introduce KesEvolutions type #2869](https://github.com/input-output-hk/mithril/pull/2869) has been created
+* [Design strategy for enhanced support of Cardano versions #2856](https://github.com/input-output-hk/mithril/issues/2856): the issue has been updated with the strategy which is being reviewed
+* We have also checked if some of our test SPOs needed their KES keys to be rotated
+
 ## 2025-12-18
 
 * [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the draft PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated. We are waiting for Cardano `10.6.2` to be released before moving forward
