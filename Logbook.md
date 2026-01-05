@@ -15,12 +15,12 @@ try to fix all links in the wiki at least
 
 ## History
 
-* [December 25](#december-2025)
-* [November 25](#november-2025)
-* [October 25](#october-2025)
-* [September 25](#september-2025)
-* [August 25](#august-2025)
-* [July 25](#july-2025)
+* [December 25](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H2#december-2025)
+* [November 25](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H2#november-2025)
+* [October 25](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H2#october-2025)
+* [September 25](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H2#september-2025)
+* [August 25](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H2#august-2025)
+* [July 25](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H2#july-2025)
 
 ### [2025-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H1)
 
