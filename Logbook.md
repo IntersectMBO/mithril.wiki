@@ -94,6 +94,19 @@ try to fix all links in the wiki at least
 
 # January 2026
 
+## 2026-01-07
+
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): we are waiting for Cardano `10.6.2` to be released before moving forward
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): the protocol parameters have been validated, we will start rolling out the new protocol parameters
+* [Assess constraints on Halo2 circuit verification #2799](https://github.com/input-output-hk/mithril/issues/2799): the proposals have been reviewed, the issue is closed
+* [Support test mode for the Halo2 circuit #2798](https://github.com/input-output-hk/mithril/issues/2798): the proposals have been reviewed, the issue is closed
+* [Detect an under constrained Halo2 circuit #2801](https://github.com/input-output-hk/mithril/issues/2801): the proposals have been reviewed, the issue is closed
+* [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the PRs [SNARK-friendly STM: Single signature of concatenation proof #2875](https://github.com/input-output-hk/mithril/pull/2875) and [SNARK-friendly STM: Remove Deprecated Items #2881](https://github.com/input-output-hk/mithril/pull/2881) have been reviewed and merged. The PR , [SNARK-friendly STM: New Key Registration #2880](https://github.com/input-output-hk/mithril/pull/2880)is being updated
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
+* [Replace SPO ticker API in aggregator #2878](https://github.com/input-output-hk/mithril/issues/2878): we have kept working on the issue and the developments have been pushed to the [djo/2878/aggregator-replace-spo-ticker](https://github.com/input-output-hk/mithril/compare/main...djo/2878/aggregator-replace-spo-ticker) branch
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): the draft PR [feat: DMQ node infrastructure #2870](https://github.com/input-output-hk/mithril/pull/2870) has been updated. The PRs [docs: add dev blog post for DMQ testing program with SPOs #2883](https://github.com/input-output-hk/mithril/pull/2883) and [docs: add dev blog post for multiple aggregators testing program #2884](https://github.com/input-output-hk/mithril/pull/2884) are being reviewed. The PR [feat: use final DMQ magic numbers #2885](https://github.com/input-output-hk/mithril/pull/2885) has been created, reviewed and merged
+
 ## 2026-01-06
 
 * [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): we are waiting for Cardano `10.6.2` to be released before moving forward
