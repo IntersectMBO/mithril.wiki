@@ -103,6 +103,17 @@ try to fix all links in the wiki at least
 * [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
 * [Replace SPO ticker API in aggregator #2878](https://github.com/input-output-hk/mithril/issues/2878): the PR [feat(aggregator): replace cexplorer pools ticker retriever with a blockfrost based implementation #2896](https://github.com/input-output-hk/mithril/pull/2896) has been created and is pending review
 * [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): the draft PR [feat: DMQ node infrastructure #2870](https://github.com/input-output-hk/mithril/pull/2870) has been updated. The PRs [docs: add dev blog post for DMQ testing program with SPOs #2883](https://github.com/input-output-hk/mithril/pull/2883) is being reviewed. The PR [docs: add dev blog post for multiple aggregators testing program #2884](https://github.com/input-output-hk/mithril/pull/2884) is being reviewed
+* [Prepare recursive Halo2 circuit implementation MVP #2886](https://github.com/input-output-hk/mithril/issues/2886): the issue has been created
+* [Implement SNARK aggregation primitives in STM library #2887](https://github.com/input-output-hk/mithril/issues/2887): the issue has been created
+* [Use Midnight ZK backends for Jubjub and Poseidon in STM #2888](https://github.com/input-output-hk/mithril/issues/2888): the issue has been created
+* [Implement SNARK primitives in STM #2889](https://github.com/input-output-hk/mithril/issues/2889): the issue has been created
+* [SNARK-friendly STM MVP - Phase 2 #2890](https://github.com/input-output-hk/mithril/issues/2890): the issue has been created
+* [Feasibility of Bitcoin Defi usecase - Phase 2 #2891](https://github.com/input-output-hk/mithril/issues/2891): the issue has been created
+* [SNARK-friendly Mithril nodes #2892](https://github.com/input-output-hk/mithril/issues/2892): the issue has been created
+* [Prepare Mithril nodes for recursive SNARK #2893](https://github.com/input-output-hk/mithril/issues/2893): the issue has been created
+* [Upgrade to Cardano 10.7 #2894](https://github.com/input-output-hk/mithril/issues/2894): the issue has been created
+* [Implement Halo2 circuit in STM library #2895](https://github.com/input-output-hk/mithril/issues/2895): the issue has been created
+* [Extract Merkle forest modules in new crate #2897](https://github.com/input-output-hk/mithril/issues/2897): the issue has been created
 * We have also prepared the sprint planning for the next iteration
 
 ## 2026-01-07
