@@ -94,9 +94,22 @@ try to fix all links in the wiki at least
 
 # January 2026
 
+## 2026-01-09
+
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): the protocol parameters have been validated, we will start rolling out the new protocol parameters
+* [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the PR [SNARK-friendly STM: New Key Registration #2880](https://github.com/input-output-hk/mithril/pull/2880) is being updated. The PR [Golden test for Closed Key Registration #2901](https://github.com/input-output-hk/mithril/pull/2901) has been created and reviewed, it is ready to be merged
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
+* [Replace SPO ticker API in aggregator #2878](https://github.com/input-output-hk/mithril/issues/2878): the PR [feat(aggregator): replace cexplorer pools ticker retriever with a blockfrost based implementation #2896](https://github.com/input-output-hk/mithril/pull/2896) has been reviewed and is being updated
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): the draft PR [feat: DMQ node infrastructure #2870](https://github.com/input-output-hk/mithril/pull/2870) has been updated. The PRs [docs: add dev blog post for DMQ testing program with SPOs #2883](https://github.com/input-output-hk/mithril/pull/2883) has been reviewed and merged
+* [Nightly tests does not fetch latest main artifacts #2879](https://github.com/input-output-hk/mithril/issues/2879): the PR [ci: fix aggregator stress test parameters handling #2900](https://github.com/input-output-hk/mithril/pull/2900) has been created, reviewed and merged. The issue is closed
+* [Release 2603 distribution #2830](https://github.com/input-output-hk/mithril/issues/2830): we have started to work on the issue
+* [Use Midnight ZK backends for Jubjub and Poseidon in STM #2888](https://github.com/input-output-hk/mithril/issues/2888): the PR [Rename mithril-stm schnorr module #2903](https://github.com/input-output-hk/mithril/pull/2903) has been created and is pending review. The PR [Change jubjub and poseidon backend from Dusk to MidnightZK #2898](https://github.com/input-output-hk/mithril/pull/2898) has been created and is pending review
+* We have also made sure that none of our test SPOs needed their KES keys rotated
+
 ## 2026-01-08
 
-* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the issue is closed as `10.6` will likely never be releases
+* [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): the issue is closed as `10.6` will likely never be released
 * [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): the protocol parameters have been validated, we will start rolling out the new protocol parameters
 * [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the PR [SNARK-friendly STM: New Key Registration #2880](https://github.com/input-output-hk/mithril/pull/2880) is being updated
 * [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
