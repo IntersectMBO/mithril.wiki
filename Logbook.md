@@ -94,6 +94,29 @@ try to fix all links in the wiki at least
 
 # January 2026
 
+## 2026-01-10
+
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): the protocol parameters have been validated, we will start rolling out the new protocol parameters
+* [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the PR [SNARK-friendly STM: New Key Registration #2880](https://github.com/input-output-hk/mithril/pull/2880) is being updated. The PR [Golden test for Closed Key Registration #2901](https://github.com/input-output-hk/mithril/pull/2901) is ready to be merged
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have kept working on the issue
+* [Replace SPO ticker API in aggregator #2878](https://github.com/input-output-hk/mithril/issues/2878): the PR [feat(aggregator): replace cexplorer pools ticker retriever with a blockfrost based implementation #2896](https://github.com/input-output-hk/mithril/pull/2896) is being updated and will be merged shortly
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): the draft PR [feat: DMQ node infrastructure #2870](https://github.com/input-output-hk/mithril/pull/2870) has been updated
+* [Release 2603 distribution #2830](https://github.com/input-output-hk/mithril/issues/2830): we have kept working on the issue
+* [Use Midnight ZK backends for Jubjub and Poseidon in STM #2888](https://github.com/input-output-hk/mithril/issues/2888): the PR [Rename mithril-stm schnorr module #2903](https://github.com/input-output-hk/mithril/pull/2903) is pending review. The PR [Change jubjub and poseidon backend from Dusk to MidnightZK #2898](https://github.com/input-output-hk/mithril/pull/2898) is pending review
+* [No more available disk space on GitHub runners #2906](https://github.com/input-output-hk/mithril/issues/2906): the bug issue has been created. The PR [ci: optimize rust test disk space usage #2916](https://github.com/input-output-hk/mithril/pull/2916) has been created, reviewed and merged. The issue is closed
+* [Create new signed entity type for Cardano Blocks and Transactions #2905](https://github.com/input-output-hk/mithril/issues/2905): the issue has been created and groomed
+* [Import Blocks and Transactions in new store for Cardano Blocks and Transactions #2907](https://github.com/input-output-hk/mithril/issues/2907): the issue has been created and groomed
+* [Implement signable builder for Cardano Blocks and Transactions #2908](https://github.com/input-output-hk/mithril/issues/2908): the issue has been created and groomed
+* [Add throttling to Blocks and Transactions preloader #2909](https://github.com/input-output-hk/mithril/issues/2909): the issue has been created and groomed
+* [Update the Midnight library dependency in circuit prototype #2910](https://github.com/input-output-hk/mithril/issues/2910): the issue has been created and groomed
+* [Create SNARK circuit new module in STM #2911](https://github.com/input-output-hk/mithril/issues/2911): the issue has been created and groomed
+* [Add golden tests for Halo2 circuit prototype #2912](https://github.com/input-output-hk/mithril/issues/2912): the issue has been created and groomed
+* [Keep track of signers involved in the SNARK proof with committed instance #2913](https://github.com/input-output-hk/mithril/issues/2913): the issue has been created and groomed
+* [Test wrapper circuit proof in Risc Zero #2914](https://github.com/input-output-hk/mithril/issues/2914): the issue has been created and groomed
+* [Support for authenticated signer registration for SNARK #2915](https://github.com/input-output-hk/mithril/issues/2915): the issue has been created and groomed
+
+
 ## 2026-01-09
 
 * [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): the protocol parameters have been validated, we will start rolling out the new protocol parameters
