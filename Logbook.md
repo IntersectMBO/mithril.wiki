@@ -94,6 +94,17 @@ try to fix all links in the wiki at least
 
 # January 2026
 
+## 2026-01-15
+
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we have started preparing the rolling out the new protocol parameters to `dev-*` networks
+* [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the PR [SNARK-friendly STM: New Key Registration #2880](https://github.com/input-output-hk/mithril/pull/2880) is being updated and it will be merged shortly
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): the PR [feat: DMQ node infrastructure #2870](https://github.com/input-output-hk/mithril/pull/2870) is ready to be merged. It will be merged once [Inconsistent diffusion of messages #10](https://github.com/IntersectMBO/dmq-node/issues/10) and [N2c local notification MsgReplyMessagesBlocking does not follow CDDL specification #15](https://github.com/IntersectMBO/dmq-node/issues/15) are closed
+* [Release 2603 distribution #2830](https://github.com/input-output-hk/mithril/issues/2830): the draft PRs [docs: rotate documentation for 2603 distribution #2924](https://github.com/input-output-hk/mithril/pull/2924) and [docs: update CHANGELOG with '2603.0' distribution #2925](https://github.com/input-output-hk/mithril/pull/2925) have been created and reviewed
+* [Use Midnight ZK backends for Jubjub and Poseidon in STM #2888](https://github.com/input-output-hk/mithril/issues/2888): the PR [Change jubjub and poseidon backend from Dusk to MidnightZK #2898](https://github.com/input-output-hk/mithril/pull/2898) is being reviewed and will be merged shortly
+* [Create new signed entity type for Cardano Blocks and Transactions #2905](https://github.com/input-output-hk/mithril/issues/2905): the PR [feat: add new CardanoBlocksTransactions to SignedEntityTypes #2922](https://github.com/input-output-hk/mithril/pull/2922) has been merged. The issue is closed
+* [Import Blocks and Transactions in new store for Cardano Blocks and Transactions #2907](https://github.com/input-output-hk/mithril/issues/2907): we have kept working on the issue
+
 ## 2026-01-14
 
 * [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we have started preparing the rolling out the new protocol parameters to `dev-*` networks
