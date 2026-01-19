@@ -94,7 +94,19 @@ try to fix all links in the wiki at least
 
 # January 2026
 
-## 2026-01-15
+## 2026-01-19
+
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we have updated the protocol parameters of the `dev-mainnet` network and will keep rolling out the new protocol parameters to the other networks. The PR [feat: update protocol parameters for dev networks #2926](https://github.com/input-output-hk/mithril/pull/2926) has been created and is pending review
+* [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the PR [SNARK-friendly STM: New Key Registration #2880](https://github.com/input-output-hk/mithril/pull/2880) has been updated and is ready to be merged
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [DMQ testing with SPOs on preview #2833](https://github.com/input-output-hk/mithril/issues/2833): the issue is closed
+* [Release 2603 distribution #2830](https://github.com/input-output-hk/mithril/issues/2830): we have created some enhancement PRs and we expect the pre-release to be created on Wednesday
+* [Use Midnight ZK backends for Jubjub and Poseidon in STM #2888](https://github.com/input-output-hk/mithril/issues/2888): the PR [Change jubjub and poseidon backend from Dusk to MidnightZK #2898](https://github.com/input-output-hk/mithril/pull/2898) merged. The issue is closed
+* [Import Blocks and Transactions in new store for Cardano Blocks and Transactions #2907](https://github.com/input-output-hk/mithril/issues/2907): the PR [refactor(signer): add test module #2929](https://github.com/input-output-hk/mithril/pull/2929) has been created, reviewed and merged. The PR [refactor: Shared transaction importer for signer and aggregator #2930](https://github.com/input-output-hk/mithril/pull/2930) has been created and is being reviewed
+* [Implement SNARK pre-aggregation primitives in STM library #2792](https://github.com/input-output-hk/mithril/issues/2792): the draft PR [feat(stm): Add key registration support for pre-aggregation primitives #2932](https://github.com/input-output-hk/mithril/pull/2932) has been created
+* We have also created issues and milestones in the [DMQ node repository](https://github.com/IntersectMBO/dmq-node/milestones)
+
+## 2026-01-16
 
 * [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we have updated the protocol parameters of the `dev-preview` network and will keep rolling out the new protocol parameters to the other networks
 * [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the PR [SNARK-friendly STM: New Key Registration #2880](https://github.com/input-output-hk/mithril/pull/2880) is being updated and it will be merged shortly
