@@ -103,6 +103,7 @@ try to fix all links in the wiki at least
 * [Import Blocks and Transactions in new store for Cardano Blocks and Transactions #2907](https://github.com/input-output-hk/mithril/issues/2907): we have kept working on the issue and the developments have been pushed to the [djo/2907/add_blocks_to_chain_data_import](https://github.com/input-output-hk/mithril/compare/main...djo/2907/add_blocks_to_chain_data_import) branch
 * [Implement Digest for Poseidon hash from Midnight ZK #2942](https://github.com/input-output-hk/mithril/issues/2942): the PR [feat(stm): Implementation of the digest trait for the Poseidon hash from Midnight #2936](https://github.com/input-output-hk/mithril/pull/2936) is being reviewed and will be merged shortly
 * [Create SNARK circuit new module in STM #2911](https://github.com/input-output-hk/mithril/issues/2911): the PR [core(stm/snark): integrate certificate circuit prototype as it is (future_snark) #2938](https://github.com/input-output-hk/mithril/pull/2938) has been reviewed and will be merged shortly
+* [Signer node version header is not sent by signer #2948](https://github.com/input-output-hk/mithril/issues/2948): the bug issue has been created, reviewed and merged
 
 ## 2026-01-21
 
