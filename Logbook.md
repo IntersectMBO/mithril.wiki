@@ -94,16 +94,28 @@ try to fix all links in the wiki at least
 
 # January 2026
 
+## 2026-01-23
+
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we are waiting for all the networks of phase 1 to switch to the new protocol parameters
+* [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the PR [SNARK-friendly STM: New Key Registration #2880](https://github.com/input-output-hk/mithril/pull/2880) has been reviewed and merged. The fix PR for AVKs [refactor: SNARK-friendly version of Aggregate Verification Key #2951](https://github.com/input-output-hk/mithril/pull/2951) has been been reviewed and merged. The issue is closed
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [Release 2603 distribution #2830](https://github.com/input-output-hk/mithril/issues/2830): we have created a new [2603.1-pre](https://github.com/input-output-hk/mithril/releases/tag/2603.1-pre) and deployed it to the `pre-release-network`. We expect to release the distribution mid next week
+* [Import Blocks and Transactions in new store for Cardano Blocks and Transactions #2907](https://github.com/input-output-hk/mithril/issues/2907): we have kept working on the issue and the developments have been pushed to the [djo/2907/add_blocks_to_chain_data_import](https://github.com/input-output-hk/mithril/compare/main...djo/2907/add_blocks_to_chain_data_import) branch
+* [Implement Digest for Poseidon hash from Midnight ZK #2942](https://github.com/input-output-hk/mithril/issues/2942): the PR [feat(stm): Implementation of the digest trait for the Poseidon hash from Midnight #2936](https://github.com/input-output-hk/mithril/pull/2936) has been merged. The issue is closed
+* [Create SNARK circuit new module in STM #2911](https://github.com/input-output-hk/mithril/issues/2911): the PR [core(stm/snark): integrate certificate circuit prototype as it is (future_snark) #2938](https://github.com/input-output-hk/mithril/pull/2938) has been merged. The issue is closed
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): we have resumed working on the proposal
+* We have also verified that none of our test SPOs needed to have their KES keys rotated
+
 ## 2026-01-22
 
-* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we are wiating for all the networks of phase 1 to switch to the new protocol parameters
+* [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we are waiting for all the networks of phase 1 to switch to the new protocol parameters
 * [Implement SNARK-friendly changes in STM library #2795](https://github.com/input-output-hk/mithril/issues/2795): the PR [SNARK-friendly STM: New Key Registration #2880](https://github.com/input-output-hk/mithril/pull/2880) has been updated. The fix PR for AVKs [refactor: SNARK-friendly version of Aggregate Verification Key #2951](https://github.com/input-output-hk/mithril/pull/2951) has been created and is being reviewed
 * [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
 * [Release 2603 distribution #2830](https://github.com/input-output-hk/mithril/issues/2830): we have identified a problem and created a fix. We will release a new pre-release tomorrow
 * [Import Blocks and Transactions in new store for Cardano Blocks and Transactions #2907](https://github.com/input-output-hk/mithril/issues/2907): we have kept working on the issue and the developments have been pushed to the [djo/2907/add_blocks_to_chain_data_import](https://github.com/input-output-hk/mithril/compare/main...djo/2907/add_blocks_to_chain_data_import) branch
 * [Implement Digest for Poseidon hash from Midnight ZK #2942](https://github.com/input-output-hk/mithril/issues/2942): the PR [feat(stm): Implementation of the digest trait for the Poseidon hash from Midnight #2936](https://github.com/input-output-hk/mithril/pull/2936) is being reviewed and will be merged shortly
 * [Create SNARK circuit new module in STM #2911](https://github.com/input-output-hk/mithril/issues/2911): the PR [core(stm/snark): integrate certificate circuit prototype as it is (future_snark) #2938](https://github.com/input-output-hk/mithril/pull/2938) has been reviewed and will be merged shortly
-* [Signer node version header is not sent by signer #2948](https://github.com/input-output-hk/mithril/issues/2948): the bug issue has been created, reviewed and merged
+* [Signer node version header is not sent by signer #2948](https://github.com/input-output-hk/mithril/issues/2948): the bug issue has been created, reviewed and merged. The issue is closed
 
 ## 2026-01-21
 
