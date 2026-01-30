@@ -94,6 +94,19 @@ try to fix all links in the wiki at least
 
 # January 2026
 
+## 2026-01-30
+
+* [Update protocol parameters to SNARK friendly values - Phase 1 #2813](https://github.com/input-output-hk/mithril/issues/2813): all the networks of phase 1 have switched to the new protocol parameters. The issue is closed
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): we have kept investigating the problem and working on a fix
+* [Pallas DMQ publisher keeps open connection to DMQ node #2961](https://github.com/input-output-hk/mithril/issues/2961): the draft PR [fix: DMQ publisher error on rejected local submission response #2972](https://github.com/input-output-hk/mithril/pull/2972) has been created and is pending review. The PR [fix(network): incomplete CBOR support for DMQ local submission rejection](https://github.com/txpipe/pallas/pull/725) has been created on Pallas repository and is pending review
+* [Proposals for Mithril/DMQ as optout feature of Cardano #2831](https://github.com/input-output-hk/mithril/issues/2831): the proposals have been reviewed. The issue is closed
+* [Implement SNARK pre-aggregation primitives in STM library - Phase 1 #2792](https://github.com/input-output-hk/mithril/issues/2792): the draft PR [feat(stm): Lottery target value computation for snark proof #2958](https://github.com/input-output-hk/mithril/pull/2958) is pending update, the PR [feat(stm): Implementing pre-aggregation primitives and fixes #2964](https://github.com/input-output-hk/mithril/pull/2964) has been reviewed and will be merged shortly
+* [Avoid panic in AggregateVerificationKeyForConcatenation conversion #2954](https://github.com/input-output-hk/mithril/issues/2954): the PR [refactor(stm): Remove possibility of panic during conversion from KeyRegistration to MerkleTree #2959](https://github.com/input-output-hk/mithril/pull/2959) has been merged. The issue is closed
+* [Add golden tests for Halo2 circuit prototype #2912](https://github.com/input-output-hk/mithril/issues/2912): the draft PR [test(snark): Golden tests for the STM Halo2 circuit #2968](https://github.com/input-output-hk/mithril/pull/2968) has been created and is being reviewed
+* [Implement artifacts builder for Cardano Blocks and Transactions #2955](https://github.com/input-output-hk/mithril/issues/2955): the PR [Implement artifacts builder for cardano blocks and transactions #2963](https://github.com/input-output-hk/mithril/pull/2963) has been reviewed and is pending update
+* [Add throttling to Blocks and Transactions preloader #2909](https://github.com/input-output-hk/mithril/issues/2909): the PR [feat: optional throttling when reading blocks from the chain #2966](https://github.com/input-output-hk/mithril/pull/2966) has been created and is being reviewed
+* We have also verified that we didn't need to rotate the KES keys of our test SPOs
+
 ## 2026-01-29
 
 * [Update protocol parameters to SNARK friendly values #2813](https://github.com/input-output-hk/mithril/issues/2813): we are waiting for all the networks of phase 1 to switch to the new protocol parameters
