@@ -95,6 +95,16 @@ try to fix all links in the wiki at least
 
 # February 2026
 
+## 2026-02-04
+
+* [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): the PR [feat: implement a DMQ consumer deduplicator #2977](https://github.com/input-output-hk/mithril/pull/2977) has been merged and the PR [fix: synchronization from incomplete certificate chain in follower aggregator #2978](https://github.com/input-output-hk/mithril/pull/2978) has been merged. The issue is closed
+* [Pallas DMQ publisher keeps open connection to DMQ node #2961](https://github.com/input-output-hk/mithril/issues/2961): the draft PR [fix: DMQ publisher error on rejected local submission response #2972](https://github.com/input-output-hk/mithril/pull/2972) has been reviewed and will be merged once the new version of pallas has been created. The PR [fix(network): incomplete CBOR support for DMQ local submission rejection](https://github.com/txpipe/pallas/pull/725) has been merged. The PR [Backport DMQ protocol fix to v0 #727](https://github.com/txpipe/pallas/pull/727) has been created and is pending review
+* [Implement SNARK pre-aggregation primitives in STM library - Phase 1 #2792](https://github.com/input-output-hk/mithril/issues/2792): the draft PR [feat(stm): SNARK Key registration #2976](https://github.com/input-output-hk/mithril/pull/2976) has been reviewed and updated
+* [Add golden tests for Halo2 circuit prototype #2912](https://github.com/input-output-hk/mithril/issues/2912): the draft PR [test(snark): Golden tests for the STM Halo2 circuit #2968](https://github.com/input-output-hk/mithril/pull/2968) is pending reviewed and updated
+* [Compute Lottery Target Value for SNARK #2974](https://github.com/input-output-hk/mithril/issues/2974): the draft PR [feat(stm): Lottery target value computation for snark proof #2958](https://github.com/input-output-hk/mithril/pull/2958) is being updated
+* [Implement signable builder for Cardano Blocks and Transactions #2908](https://github.com/input-output-hk/mithril/issues/2908): we have kept working on the issue and the developments have been pushed to the [djo/2908/cardano_blocks_tx_signable_builder](https://github.com/input-output-hk/mithril/compare/main...djo/2908/cardano_blocks_tx_signable_builder) branch
+* [Implement artifact routes for Cardano Blocks and Transactions in aggregator REST API #2956](https://github.com/input-output-hk/mithril/issues/2956): we have started to work on the issue and the PR [implement artifact rest api routes for cardano blocks and transactions #2980](https://github.com/input-output-hk/mithril/pull/2980) is pending review
+
 ## 2026-02-03
 
 * [Follower aggregator panics in e2e tests in run-only mode #2770](https://github.com/input-output-hk/mithril/issues/2770): the PR [feat: implement a DMQ consumer deduplicator #2977](https://github.com/input-output-hk/mithril/pull/2977) has been updated and is pending review and the PR [fix: synchronization from incomplete certificate chain in follower aggregator #2978](https://github.com/input-output-hk/mithril/pull/2978) has been created and is pending review
