@@ -95,6 +95,18 @@ try to fix all links in the wiki at least
 
 # February 2026
 
+## 2026-02-11
+
+* [Implement SNARK pre-aggregation primitives in STM library - Phase 1 #2792](https://github.com/input-output-hk/mithril/issues/2792): the draft PR [feat(stm): SNARK Key registration #2976](https://github.com/input-output-hk/mithril/pull/2976) is pending update to fix some problems with backward compatibility with the codecs
+* [Compute Lottery Target Value for SNARK #2974](https://github.com/input-output-hk/mithril/issues/2974): the draft PR [feat(stm): Lottery target value computation for snark proof #2958](https://github.com/input-output-hk/mithril/pull/2958) is pending update
+* [Implement signable builder for Cardano Blocks and Transactions #2908](https://github.com/input-output-hk/mithril/issues/2908): the PR [feat: compute and persist blocks transactions block range roots #2995](https://github.com/input-output-hk/mithril/pulls) is being reviewed
+* [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2811-snark-friendly-certificate-chain](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2811-snark-friendly-certificate-chain) branch
+* [Implement signing configuration for Cardano Blocks and Transactions #2971](https://github.com/input-output-hk/mithril/issues/2971): the PR [implement signing configuration for cardano blocks and transactions#2991](https://github.com/input-output-hk/mithril/pull/2991) is being reviewed
+* [Hash to curve CPU/circuit discrepancy for message signature in Schnorr signature](https://github.com/input-output-hk/mithril/issues/2993): the draft PR [fix(stm): Fix the implementation difference for schnorr signature between cpu and circuit #2994](https://github.com/input-output-hk/mithril/pull/2994) has been reviewed and merged. The issue is closed
+* [Implement proof route for Cardano Blocks and Transactions in aggregator REST API](https://github.com/input-output-hk/mithril/issues/2988): we have started to work on the issue
+* [Implement static build of Mithril nodes in CI](https://github.com/input-output-hk/mithril/issues/2989): we have started to work on the issue, the draft PR [WIP: implement static build for mithril nodes in ci #2998](https://github.com/input-output-hk/mithril/pull/2998) has been created
+* [Balance constraints between certificate and IVC circuits](https://github.com/input-output-hk/mithril/issues/3000): the issue has been created and groomed
+
 ## 2026-02-10
 
 * [Pallas DMQ publisher keeps open connection to DMQ node #2961](https://github.com/input-output-hk/mithril/issues/2961): the PR [fix: DMQ publisher error on rejected local submission response #2972](https://github.com/input-output-hk/mithril/pull/2972) has been merged following the merge of the PR [Backport DMQ protocol fix to v0 #727](https://github.com/txpipe/pallas/pull/727) and the release of the version `0.35.0` of Pallas on crates.io. The issue is closed
@@ -103,7 +115,7 @@ try to fix all links in the wiki at least
 * [Implement signable builder for Cardano Blocks and Transactions #2908](https://github.com/input-output-hk/mithril/issues/2908): the PR [refactor: preliminary works before addition of CardanoBlocksTransactions signable builder](https://github.com/input-output-hk/mithril/pull/2992) has been reviewed and merged. The PR [feat: compute and persist blocks transactions block range roots #2995](https://github.com/input-output-hk/mithril/pulls) has been created and is pending review
 * [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2811-snark-friendly-certificate-chain](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2811-snark-friendly-certificate-chain) branch
 * [Implement signing configuration for Cardano Blocks and Transactions #2971](https://github.com/input-output-hk/mithril/issues/2971): the draft PR [implement signing configuration for cardano blocks and transactions#2991](https://github.com/input-output-hk/mithril/pull/2991) has been updated and is pending review
-* [Hash to curve CPU/circuit discrepancy for message signature in Schnorr signature](https://github.com/input-output-hk/mithril/issues/2993): the issue has been created and the daft PR [fix(stm): Fix the implementation difference for schnorr signature between cpu and circuit #2994](https://github.com/input-output-hk/mithril/pull/2994) has been created
+* [Hash to curve CPU/circuit discrepancy for message signature in Schnorr signature](https://github.com/input-output-hk/mithril/issues/2993): the issue has been created and the draft PR [fix(stm): Fix the implementation difference for schnorr signature between cpu and circuit #2994](https://github.com/input-output-hk/mithril/pull/2994) has been created
 
 ## 2026-02-09
 
