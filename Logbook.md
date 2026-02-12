@@ -95,6 +95,16 @@ try to fix all links in the wiki at least
 
 # February 2026
 
+## 2026-02-12
+
+* [Implement SNARK pre-aggregation primitives in STM library - Phase 1 #2792](https://github.com/input-output-hk/mithril/issues/2792): the PR [feat(stm): SNARK Key registration #2976](https://github.com/input-output-hk/mithril/pull/2976) has been reviewed and will be merged shortly
+* [Compute Lottery Target Value for SNARK #2974](https://github.com/input-output-hk/mithril/issues/2974): the draft PR [feat(stm): Lottery target value computation for snark proof #2958](https://github.com/input-output-hk/mithril/pull/2958) is pending update
+* [Implement signable builder for Cardano Blocks and Transactions #2908](https://github.com/input-output-hk/mithril/issues/2908): the PR [feat: compute and persist blocks transactions block range roots #2995](https://github.com/input-output-hk/mithril/pulls) has been merged
+* [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2811-snark-friendly-certificate-chain](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2811-snark-friendly-certificate-chain) branch
+* [Implement signing configuration for Cardano Blocks and Transactions #2971](https://github.com/input-output-hk/mithril/issues/2971): the PR [implement signing configuration for cardano blocks and transactions#2991](https://github.com/input-output-hk/mithril/pull/2991) has been reviewed and will be merged shortly
+* [Implement proof route for Cardano Blocks and Transactions in aggregator REST API](https://github.com/input-output-hk/mithril/issues/2988): we have kept working on the issue
+* [Implement static build of Mithril nodes in CI](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [WIP: implement static build for mithril nodes in ci #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
+
 ## 2026-02-11
 
 * [Implement SNARK pre-aggregation primitives in STM library - Phase 1 #2792](https://github.com/input-output-hk/mithril/issues/2792): the draft PR [feat(stm): SNARK Key registration #2976](https://github.com/input-output-hk/mithril/pull/2976) is pending update to fix some problems with backward compatibility with the codecs
