@@ -95,6 +95,19 @@ try to fix all links in the wiki at least
 
 # February 2026
 
+## 2026-02-13
+
+* [Implement SNARK pre-aggregation primitives in STM library - Phase 1 #2792](https://github.com/input-output-hk/mithril/issues/2792): the PR [feat(stm): SNARK Key registration #2976](https://github.com/input-output-hk/mithril/pull/2976) has been merged. The issue is closed
+* [Compute Lottery Target Value for SNARK #2974](https://github.com/input-output-hk/mithril/issues/2974): the draft PR [feat(stm): Lottery target value computation for snark proof #2958](https://github.com/input-output-hk/mithril/pull/2958) is pending update
+* [Implement signable builder for Cardano Blocks and Transactions #2908](https://github.com/input-output-hk/mithril/issues/2908): the PR [feat: add cardano blocks transactions signable builder#3003](https://github.com/input-output-hk/mithril/pull/3003) has been created and is pending review
+* [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): we have kept working on the issue and the developments have been pushed to the [jpraynaud/2811-snark-friendly-certificate-chain](https://github.com/input-output-hk/mithril/compare/main...jpraynaud/2811-snark-friendly-certificate-chain) branch
+* [Remove off-circuit module in Halo2 circuit](https://github.com/input-output-hk/mithril/issues/2945): the PR [refactor(snark): remove halo2/off-circuit and switch to STM types #3002](https://github.com/input-output-hk/mithril/pull/3002) has been created and is pending review
+* [Implement signing configuration for Cardano Blocks and Transactions #2971](https://github.com/input-output-hk/mithril/issues/2971): the PR [implement signing configuration for cardano blocks and transactions#2991](https://github.com/input-output-hk/mithril/pull/2991) has been merged. The issue is closed
+* [Implement proof route for Cardano Blocks and Transactions in aggregator REST API](https://github.com/input-output-hk/mithril/issues/2988): we have kept working on the issue
+* [Implement static build of Mithril nodes in CI](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [WIP: implement static build for mithril nodes in ci #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
+* [Upgrade to Cardano 10.6](https://github.com/input-output-hk/mithril/issues/2790): the PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been updated to support the Cardano node `10.6.2` and is being reviewed. It will be merged shortly
+* We have also rotated the KES keys of our test SPOs for `testing-preview`, `pre-release-preview` and `release-preprod`
+
 ## 2026-02-12
 
 * [Implement SNARK pre-aggregation primitives in STM library - Phase 1 #2792](https://github.com/input-output-hk/mithril/issues/2792): the PR [feat(stm): SNARK Key registration #2976](https://github.com/input-output-hk/mithril/pull/2976) has been reviewed and will be merged shortly
