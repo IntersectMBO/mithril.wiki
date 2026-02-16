@@ -95,6 +95,18 @@ try to fix all links in the wiki at least
 
 # February 2026
 
+## 2026-02-16
+
+* [Compute Lottery Target Value for SNARK #2974](https://github.com/input-output-hk/mithril/issues/2974): the PR [feat(stm): Lottery target value computation for snark proof #2958](https://github.com/input-output-hk/mithril/pull/2958) is pending review
+* [Implement signable builder for Cardano Blocks and Transactions #2908](https://github.com/input-output-hk/mithril/issues/2908): the PR [feat: add cardano blocks transactions signable builder#3003](https://github.com/input-output-hk/mithril/pull/3003) has been reviewed and merged. The issue is closed
+* [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): we have kept working on the issue 
+* [Remove off-circuit module in Halo2 circuit](https://github.com/input-output-hk/mithril/issues/2945): the PR [refactor(snark): remove halo2/off-circuit and switch to STM types #3002](https://github.com/input-output-hk/mithril/pull/3002) is being reviewed and is pending update
+* [Implement proof route for Cardano Blocks and Transactions in aggregator REST API](https://github.com/input-output-hk/mithril/issues/2988): the PR [feat(aggregator): implement v2 routes for cardano transaction and block proofs](https://github.com/input-output-hk/mithril/pull/3005) has been created and is pending review
+* [Implement static build of Mithril nodes in CI](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [WIP: implement static build for mithril nodes in ci #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
+* [Upgrade to Cardano 10.6](https://github.com/input-output-hk/mithril/issues/2790): the PR [feat: support Cardano node 10.6 #2838](https://github.com/input-output-hk/mithril/pull/2838) has been merged. We have noticed a breaking change in the `snapshot-converter` that we need to address
+* [Implement new prover for blocks and transactions](https://github.com/input-output-hk/mithril/issues/2987): we have started to work on the issue
+* [Fix crates and npm packages publications GitHub workflows](https://github.com/input-output-hk/mithril/issues/2970): the PR [ci: fix publish to crates and package promote to npm #3007](https://github.com/input-output-hk/mithril/pull/3007) has been created, reviewed and merged. The issue is closed
+
 ## 2026-02-13
 
 * [Implement SNARK pre-aggregation primitives in STM library - Phase 1 #2792](https://github.com/input-output-hk/mithril/issues/2792): the PR [feat(stm): SNARK Key registration #2976](https://github.com/input-output-hk/mithril/pull/2976) has been merged. The issue is closed
