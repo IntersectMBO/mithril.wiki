@@ -107,6 +107,8 @@ try to fix all links in the wiki at least
 * [Implement new prover for blocks and transactions](https://github.com/input-output-hk/mithril/issues/2987): we have kept working on the issue
 * [Implement SNARK pre-aggregation primitives in STM library - Phase 2](https://github.com/input-output-hk/mithril/issues/2943): the draft PR [feat(stm): Signer and Signature for SNARK Proof System#3009](https://github.com/input-output-hk/mithril/pull/3009) is being reviewed
 * [Full review of recursive SNARK circuit prototype](https://github.com/input-output-hk/mithril/issues/2982): we are working on this issue
+* [Update protocol parameters to SNARK friendly values - Phase 2](https://github.com/input-output-hk/mithril/issues/2969): the PR [docs: update CHANGELOG with 2608.0 distribution #3021](https://github.com/input-output-hk/mithril/pull/3021) has been created, reviewed and merged. The issue is closed
+* [Release 2608 distribution](https://github.com/input-output-hk/mithril/issues/2967): we have started to work on the issue. The PR [chore: update dependencies for distribution 2608 #3018](https://github.com/input-output-hk/mithril/pull/3018) has been created, reviewed and merged
 * We have also prepared the planning for the next iteration
 
 ## 2026-02-18
