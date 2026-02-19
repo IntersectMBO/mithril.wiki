@@ -95,11 +95,25 @@ try to fix all links in the wiki at least
 
 # February 2026
 
+## 2026-02-19
+
+* [Compute Lottery Target Value for SNARK #2974](https://github.com/input-output-hk/mithril/issues/2974): the PR [feat(stm): Lottery target value computation for snark proof #2958](https://github.com/input-output-hk/mithril/pull/2958) has been merged. The issue is closed
+* [Support for authenticated signer registration for SNARK #2915](https://github.com/input-output-hk/mithril/issues/2915): the draft PR [feat: authenticated SNARK signer registration #3016](https://github.com/input-output-hk/mithril/pull/3016) has been updated
+* [Remove off-circuit module in Halo2 circuit](https://github.com/input-output-hk/mithril/issues/2945): the PR [refactor(snark): remove halo2/off-circuit and switch to STM types #3002](https://github.com/input-output-hk/mithril/pull/3002) has been merged. The issue is closed
+* [Implement proof route for Cardano Blocks and Transactions in aggregator REST API](https://github.com/input-output-hk/mithril/issues/2988): the PR [feat(aggregator): implement v2 routes for cardano transaction and block proofs](https://github.com/input-output-hk/mithril/pull/3005) is pending update
+* [Implement static build of Mithril nodes in CI](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [WIP: implement static build for mithril nodes in ci #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
+* [Upgrade to Cardano 10.6](https://github.com/input-output-hk/mithril/issues/2790): we are rolling out the new version of the Cardano node to the dev networks
+* [Fix snapshot-converter breaking change in 10.6.2](https://github.com/input-output-hk/mithril/issues/3010): The PR [[fix snapshot converter breaking change in 10 6 2](fix: snapshot converter breaking change since cardano version 10.6.2) #3014](https://github.com/input-output-hk/mithril/pull/3014) has been merged. The issue is closed
+* [Implement new prover for blocks and transactions](https://github.com/input-output-hk/mithril/issues/2987): we have kept working on the issue
+* [Implement SNARK pre-aggregation primitives in STM library - Phase 2](https://github.com/input-output-hk/mithril/issues/2943): the draft PR [feat(stm): Signer and Signature for SNARK Proof System#3009](https://github.com/input-output-hk/mithril/pull/3009) is being reviewed
+* [Full review of recursive SNARK circuit prototype](https://github.com/input-output-hk/mithril/issues/2982): we are working on this issue
+* We have also prepared the planning for the next iteration
+
 ## 2026-02-18
 
 * [Compute Lottery Target Value for SNARK #2974](https://github.com/input-output-hk/mithril/issues/2974): the PR [feat(stm): Lottery target value computation for snark proof #2958](https://github.com/input-output-hk/mithril/pull/2958) has been reviewed and updated. It will be merged shortly
 * [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): we have kept working on the issue 
-* [Support for authenticated signer registration for SNARK #2915](https://github.com/input-output-hk/mithril/issues/2915): the draft PR [feat: authenticated SNARK signer registration #3016](https://github.com/input-output-hk/mithril/pull/3016)
+* [Support for authenticated signer registration for SNARK #2915](https://github.com/input-output-hk/mithril/issues/2915): the draft PR [feat: authenticated SNARK signer registration #3016](https://github.com/input-output-hk/mithril/pull/3016) has been created
 * [Remove off-circuit module in Halo2 circuit](https://github.com/input-output-hk/mithril/issues/2945): the PR [refactor(snark): remove halo2/off-circuit and switch to STM types #3002](https://github.com/input-output-hk/mithril/pull/3002) has been reviewed and is ready to be merged
 * [Implement proof route for Cardano Blocks and Transactions in aggregator REST API](https://github.com/input-output-hk/mithril/issues/2988): the PR [feat(aggregator): implement v2 routes for cardano transaction and block proofs](https://github.com/input-output-hk/mithril/pull/3005) is pending update
 * [Implement static build of Mithril nodes in CI](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [WIP: implement static build for mithril nodes in ci #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
