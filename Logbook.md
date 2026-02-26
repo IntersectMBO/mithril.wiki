@@ -95,6 +95,24 @@ try to fix all links in the wiki at least
 
 # February 2026
 
+## 2026-02-26
+
+- [Support for authenticated signer registration for SNARK #2915](https://github.com/input-output-hk/mithril/issues/2915): the PR [feat: authenticated SNARK signer registration #3016](https://github.com/input-output-hk/mithril/pull/3016) is pending update
+- [Implement proof route for Cardano Blocks and Transactions in aggregator REST API #2988](https://github.com/input-output-hk/mithril/issues/2988): the PR [feat(aggregator): implement v2 routes for cardano transaction and block proofs #3005](https://github.com/input-output-hk/mithril/pull/3005) has been approved. It will be merged shortly
+- [Implement static build of Mithril nodes in CI #2989](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [WIP: implement static build for mithril nodes in ci #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
+- [Upgrade to Cardano 10.6 #2790](https://github.com/input-output-hk/mithril/issues/2790): we are still rolling out the new version of the Cardano node to the dev networks
+- [Implement SNARK pre-aggregation primitives in STM library - Phase 2 #2943](https://github.com/input-output-hk/mithril/issues/2943): the PR [feat(stm): Signer and Signature for SNARK Proof System #3009](https://github.com/input-output-hk/mithril/pull/3009) is pending update
+- [Implement new prover for blocks and transactions #2987](https://github.com/input-output-hk/mithril/issues/2987): we have kept working on the issue
+- [Full review of recursive SNARK circuit prototype #2982](https://github.com/input-output-hk/mithril/issues/2982): we have kept working on the issue
+- [Release 2608 distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue. We have kept imvestigating a blocking problem. We expect to release early next week
+- [Calibrate precision and Taylor expansion iterations for Lottery Target value computation #3034](https://github.com/input-output-hk/mithril/issues/3034): the PR [refactor(stm): Fix the number of iterations for lottery target computation #3046](https://github.com/input-output-hk/mithril/pull/3046) is pending review
+- [Add negative tests in STM #2946](https://github.com/input-output-hk/mithril/issues/2946): the PR [test(stm): add negative single-signature tests #2985](https://github.com/input-output-hk/mithril/pull/2985) is pending review
+- [Cardano blocks and transaction import stalled in `dev` aggregators #3050](https://github.com/input-output-hk/mithril/issues/3050): the PR [fix: add timeout to Pallas chainsync calls in Pallas chain reader #3052](https://github.com/input-output-hk/mithril/pull/3052) has been created, reviewed and merged. We have finally identified the source of the problem and a PR will be created shortly
+- [Refactor SNARK circuit - Domain Separation Tag alignment #3022](https://github.com/input-output-hk/mithril/issues/3022): the PR [refactor(stm): align circuit domain separation tags #3051](https://github.com/input-output-hk/mithril/pull/3051) has been created and is pending review
+- [Decentralize Signer Registration - Feasibility #3049](https://github.com/input-output-hk/mithril/issues/3049): the issue has been created and groomed
+- [Test DMQ node `0.3.0` pre-release in Mithril nodes #3053](https://github.com/input-output-hk/mithril/issues/3053): the issue has been created and groomed
+- [Update DMQ node to `0.3.0` #3054](https://github.com/input-output-hk/mithril/issues/3054): the issue has been created and groomed
+
 ## 2026-02-25
 
 - [Support for authenticated signer registration for SNARK #2915](https://github.com/input-output-hk/mithril/issues/2915): the PR [feat: authenticated SNARK signer registration #3016](https://github.com/input-output-hk/mithril/pull/3016) has been reviewed and is pending update
