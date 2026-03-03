@@ -8,6 +8,7 @@ This file contains the **Mithril Project Charter**, including but not limited to
 1. Merging code is  **not allowed** from **Monday to Thursday after 5pm CET, on Friday after 12pm CET and during the week-end**.
 1. When merging a PR, a teammate must make sure that the merge is successfully deployed, and escalate with other teammates if needed.
 1. Teammates should be able to connect to the Mithril networks machines and operate runbooks processes.
+1. Apply the following [Pull Request Guidelines](https://github.com/input-output-hk/mithril/wiki/Pull-Request-Guidelines)
 
 # External Contributor Process
 1. Express your interest in contributing by commenting on an issue labeled [good first issue](https://github.com/input-output-hk/mithril/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue+%3Awave%3A%22). A core team member will then assign you to the ticket.
