@@ -1,4 +1,3 @@
-# Pull Request Guidelines
 
 This document defines the team conventions for creating, reviewing, and merging pull requests on the Mithril project.
 It complements the general [Contributing Guidelines](./CONTRIBUTING.md) and focuses on the day-to-day workflow
