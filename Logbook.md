@@ -117,6 +117,7 @@ try to fix all links in the wiki at least
 - [Refactoring and enhancements for SNARK-friendly STM #3066](https://github.com/input-output-hk/mithril/issues/3066): the issue has been created and groomed
 - [Switch transcript hash function of circuit #3067](https://github.com/input-output-hk/mithril/issues/3067): the issue has been created and groomed
 - [Compute the Lottery Target Value in MerkleTreeSnarkLeaf #3068](https://github.com/input-output-hk/mithril/issues/3068): the issue has been created and groomed
+- We have also created a new guide with [Pull Request Guidelines](https://github.com/input-output-hk/mithril/wiki/Pull-Request-Guidelines)
 
 ## 2026-03-04
 
