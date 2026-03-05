@@ -96,6 +96,21 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-06
+
+- [SNARK pre-aggregation primitives in STM library - Phase 2 #2943](https://github.com/input-output-hk/mithril/issues/2943): the PR [feat(stm): Signer and Signature for SNARK Proof System #3009](https://github.com/input-output-hk/mithril/pull/3009) has been reviewed and merged. The issue is closed
+- [Improve DMQ node setup documentation #3062](https://github.com/input-output-hk/mithril/issues/3062): the PR [docs: fix DMQ setup documentation #3063](https://github.com/input-output-hk/mithril/pull/3063) has been reviewed and merged. The issue is closed
+- [Refactor SNARK circuit - Error handling #3035](https://github.com/input-output-hk/mithril/issues/3035): the PR [refactor(stm): error handling #3055](https://github.com/input-output-hk/mithril/pull/3055) has been reviewed and is pending update
+- [Refactor SNARK circuit - Type consistency #3036](https://github.com/input-output-hk/mithril/issues/3036): we have kept working on the issue
+- [Implement static build of Mithril nodes in CI #2989](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [feat: implement static builds for Mithril nodes in CI #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
+- [Implement new prover for blocks and transactions #2987](https://github.com/input-output-hk/mithril/issues/2987): we have kept working on the issue
+- [Prepare technical report for recursive Halo2 circuit #2981](https://github.com/input-output-hk/mithril/issues/2981): we have kept working on the issue
+- [Full review of recursive SNARK circuit prototype #2982](https://github.com/input-output-hk/mithril/issues/2982): we have kept working on the issue
+- [Release 2608 distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+- [Implement Cardano Blocks and Transactions in client library #3031](https://github.com/input-output-hk/mithril/issues/3031): we have kept working on the issue
+- [Integrate Mithril into the Cardano developer documentation website #3012](https://github.com/input-output-hk/mithril/issues/3012): the PRs [Add Mithril builder tool #1735](https://github.com/cardano-foundation/developer-portal/pull/1735) and [Integrate Mithril into the Cardano Developer Portal #1736](https://github.com/cardano-foundation/developer-portal/pull/1736) are being reviewed
+- [Update release process to anticipate on unreleased Cardano node #3070](https://github.com/input-output-hk/mithril/issues/3070): the issue has been created and groomed
+
 ## 2026-03-05
 
 - [Refactor SNARK circuit - Domain Separation Tag alignment #3022](https://github.com/input-output-hk/mithril/issues/3022): the PR [refactor(stm): align circuit domain separation tags #3051](https://github.com/input-output-hk/mithril/pull/3051) has been merged. The issue is closed
