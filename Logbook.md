@@ -96,8 +96,28 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-09
+
+- [Refactor SNARK circuit - Type consistency #3036](https://github.com/input-output-hk/mithril/issues/3036): the PR [refactor(stm): Ensuring type consistency for SNARK circuit #3071](https://github.com/input-output-hk/mithril/pull/3071) has been created, reviewed and merged. The issue is closed
+- [Implement new prover for blocks and transactions #2987](https://github.com/input-output-hk/mithril/issues/2987): the PR [refactor+test: prover preparatory work #3072](https://github.com/input-output-hk/mithril/pull/3072) is ready to be merged
+- [Refactor SNARK circuit - Midnight library decoupling #3037](https://github.com/input-output-hk/mithril/issues/3037): the PR [refactor(halo2): Decouple circuit from Midnight types #3076](https://github.com/input-output-hk/mithril/pull/3076) has been created and is pending review
+- [SNARK aggregation primitives: Prepare prover witness #2887](https://github.com/input-output-hk/mithril/issues/2887): the draft PR [feat(stm): Prepare Prover Witness #3075](https://github.com/input-output-hk/mithril/pull/3075) has been updated
+- [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): the draft PR [feat: SNARK-friendly certificate chain #3073](https://github.com/input-output-hk/mithril/pull/3073) has been updated
+- [Cardano blocks and transaction import very slow in `dev` aggregators #3050](https://github.com/input-output-hk/mithril/issues/3050): the issue has been reopened
+- [Implement static build of Mithril nodes in CI #2989](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [feat: implement static builds for Mithril nodes in CI #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
+- [Full review of recursive SNARK circuit prototype #2982](https://github.com/input-output-hk/mithril/issues/2982): we have kept working on the issue
+- [Release 2608 distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+- [Implement Cardano Blocks and Transactions in client library #3031](https://github.com/input-output-hk/mithril/issues/3031): we have kept working on the issue
+- The PR [fix: apply cargo sort -w following release of version 2.1.1 #3077](https://github.com/input-output-hk/mithril/pull/3077) has been created, reviewed and merged
+- [Implement Cardano Blocks and Transactions in WASM client #3078](https://github.com/input-output-hk/mithril/issues/3078): the issue has been created and groomed
+- [Update explorer for Cardano Blocks and Transactions #3079](https://github.com/input-output-hk/mithril/issues/3079): the issue has been created and groomed
+- [Remove v1 backend for Cardano database in client library and CLI #3080](https://github.com/input-output-hk/mithril/issues/3080): the issue has been created and groomed
+
 ## 2026-03-07
 
+- [Integrate Mithril into the Cardano developer documentation website #3012](https://github.com/input-output-hk/mithril/issues/3012): the PRs [Add Mithril builder tool #1735](https://github.com/cardano-foundation/developer-portal/pull/1735) and [Integrate Mithril into the Cardano Developer Portal #1736](https://github.com/cardano-foundation/developer-portal/pull/1736) have been reviewed and merged. The issue is closed
+- [SNARK pre-aggregation primitives in STM library - Phase 2 #2943](https://github.com/input-output-hk/mithril/issues/2943): the PR [feat(stm): Signer and Signature for SNARK Proof System #3009](https://github.com/input-output-hk/mithril/pull/3009) has been reviewed and merged. The issue is closed
+- [Improve DMQ node setup documentation #3062](https://github.com/input-output-hk/mithril/issues/3062): the PR [docs: fix DMQ setup documentation #3063](https://github.com/input-output-hk/mithril/pull/3063) has been reviewed and merged. The issue is closed
 - [Refactor SNARK circuit - Error handling #3035](https://github.com/input-output-hk/mithril/issues/3035): the PR [refactor(stm): error handling #3055](https://github.com/input-output-hk/mithril/pull/3055) has been updated, reviewed and merged. The issue is closed
 - [Integrate Mithril into the Cardano developer documentation website #3012](https://github.com/input-output-hk/mithril/issues/3012): the PRs [Add Mithril builder tool #1735](https://github.com/cardano-foundation/developer-portal/pull/1735) and [Integrate Mithril into the Cardano Developer Portal #1736](https://github.com/cardano-foundation/developer-portal/pull/1736) have been reviewed and merged. The issue is closed
 - [Refactor SNARK circuit - Type consistency #3036](https://github.com/input-output-hk/mithril/issues/3036): the PR [refactor(stm): Ensuring type consistency for SNARK circuit #3071](https://github.com/input-output-hk/mithril/pull/3071) has been created and is pending review
