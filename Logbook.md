@@ -96,6 +96,20 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-10
+
+- [Refactor the prototype recursive circuit state transition functions #3069](https://github.com/input-output-hk/mithril/issues/3069): the issue is closed
+- [Implement new prover for blocks and transactions #2987](https://github.com/input-output-hk/mithril/issues/2987): the PR [refactor+test: prover preparatory work #3072](https://github.com/input-output-hk/mithril/pull/3072) has been merged
+- [Refactor SNARK circuit - Midnight library decoupling #3037](https://github.com/input-output-hk/mithril/issues/3037): the PR [refactor(halo2): Decouple circuit from Midnight types #3076](https://github.com/input-output-hk/mithril/pull/3076) is being reviewed and is pending update
+- [SNARK aggregation primitives: Prepare prover witness #2887](https://github.com/input-output-hk/mithril/issues/2887): the PR [feat(stm): Prepare Prover Witness #3075](https://github.com/input-output-hk/mithril/pull/3075) is being reviewed
+- [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): the draft PR [feat: SNARK-friendly certificate chain #3073](https://github.com/input-output-hk/mithril/pull/3073) has been updated
+- [Cardano blocks and transaction import very slow in `dev` aggregators #3050](https://github.com/input-output-hk/mithril/issues/3050): the PR [perf: fix cardano blocks with transactions retrieval in `mainnet` network #3081](https://github.com/input-output-hk/mithril/pull/3081) has been created, reviewed and merged
+- [Implement static build of Mithril nodes in CI #2989](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [feat: implement static builds for Mithril nodes in CI #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
+- [Full review of recursive SNARK circuit prototype #2982](https://github.com/input-output-hk/mithril/issues/2982): we have kept working on the issue
+- [Implement Cardano Blocks and Transactions in client library #3031](https://github.com/input-output-hk/mithril/issues/3031): we have kept working on the issue
+- [Compute the Lottery Target Value in `MerkleTreeSnarkLeaf` #3068](https://github.com/input-output-hk/mithril/issues/3068): the draft PR [feat(stm): Lottery Target Value in `MerkleTreeSnarkLeaf` #3082](https://github.com/input-output-hk/mithril/pull/3082) has been created
+- [Refactor SNARK circuit - Naming alignment #3038](https://github.com/input-output-hk/mithril/issues/3038): we have started to work on the issue
+
 ## 2026-03-09
 
 - [Refactor SNARK circuit - Type consistency #3036](https://github.com/input-output-hk/mithril/issues/3036): the PR [refactor(stm): Ensuring type consistency for SNARK circuit #3071](https://github.com/input-output-hk/mithril/pull/3071) has been created, reviewed and merged. The issue is closed
