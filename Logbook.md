@@ -96,6 +96,22 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-16
+
+- [Refactor SNARK circuit - Naming alignment #3038](https://github.com/input-output-hk/mithril/issues/3038): the PR [refactor(halo2): align circuit's naming to STM #3084](https://github.com/input-output-hk/mithril/pull/3084) has been merged. The issue is closed
+- [Adapt certificate chain to support SNARK AVK #2811](https://github.com/input-output-hk/mithril/issues/2811): the PR [feat: SNARK-friendly certificate chain #3073](https://github.com/input-output-hk/mithril/pull/3073) has been reviewed and merged. The issue is closed
+- [Implement new prover for blocks and transactions #2987](https://github.com/input-output-hk/mithril/issues/2987): the PR [feat: add "v2" prover for blocks and transactions #3085](https://github.com/input-output-hk/mithril/pull/3085) has been reviewed and approved
+- [SNARK aggregation primitives: Prepare prover witness #2887](https://github.com/input-output-hk/mithril/issues/2887): the PR [feat(stm): Prepare Prover Witness #3075](https://github.com/input-output-hk/mithril/pull/3075) has been updated and reviewed. It will be merged shortly
+- [Implement Cardano Blocks and Transactions in client library #3031](https://github.com/input-output-hk/mithril/issues/3031): we have kept working on the issue
+- [Test DMQ node `0.3.0` pre-release in Mithril nodes #3053](https://github.com/input-output-hk/mithril/issues/3053): we have kept working on the issue
+- [Remove `v1` backend for Cardano database in client library and CLI #3080](https://github.com/input-output-hk/mithril/issues/3080): we have kept working on the issue
+- [Implement static build of Mithril nodes in CI #2989](https://github.com/input-output-hk/mithril/issues/2989): the draft PR [feat: implement static builds for Mithril nodes in CI #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated
+- [Full review of recursive SNARK circuit prototype #2982](https://github.com/input-output-hk/mithril/issues/2982): we have kept working on the issue
+- [Release `2608` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+- [Refactor SNARK circuit - Modularity enhancement with gadgets #3039](https://github.com/input-output-hk/mithril/issues/3039): we have started to work on the issue
+- [SNARK aggregation primitives: Verify SNARK proof #3041](https://github.com/input-output-hk/mithril/issues/3041): we have started to work on the issue
+- The PR [docs: add dev blog post about new mainnet protocol parameters #3087](https://github.com/input-output-hk/mithril/pull/3087) has been created and is pending review
+
 ## 2026-03-13
 
 - [Refactor SNARK circuit - Naming alignment #3038](https://github.com/input-output-hk/mithril/issues/3038): the PR [refactor(halo2): align circuit's naming to STM #3084](https://github.com/input-output-hk/mithril/pull/3084) has been approved and will be merged shortly
