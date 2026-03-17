@@ -111,7 +111,6 @@ try to fix all links in the wiki at least
 - The PR [docs: add dev blog post about new mainnet protocol parameters #3087](https://github.com/input-output-hk/mithril/pull/3087) has been reviewed and merged
 - [Cardano database artifacts on IPFS - MVP #3091](https://github.com/input-output-hk/mithril/issues/3091): the roadmap issue has been created
 
-
 ## 2026-03-16
 
 - [Refactor SNARK circuit - Naming alignment #3038](https://github.com/input-output-hk/mithril/issues/3038): the PR [refactor(halo2): align circuit's naming to STM #3084](https://github.com/input-output-hk/mithril/pull/3084) has been merged. The issue is closed
