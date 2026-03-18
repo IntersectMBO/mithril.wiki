@@ -96,6 +96,21 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-18
+
+- [Test DMQ node `0.3.0` pre-release in Mithril nodes #3053](https://github.com/input-output-hk/mithril/issues/3053): the PR [feat: upgrade DMQ node to `0.3.0.0-pre` #3086](https://github.com/input-output-hk/mithril/pull/3086) has been reviewed and merged. The issue is closed
+- [Prepare technical report for recursive Halo2 circuit #2981](https://github.com/input-output-hk/mithril/issues/2981): the issue is closed
+- [Update Midnight ZK library audit status #2983](https://github.com/input-output-hk/mithril/issues/2983): the issue is closed
+- [SNARK aggregation primitives: Verify SNARK proof #3041](https://github.com/input-output-hk/mithril/issues/3041): the PR [feat(stm): Verify SNARK proof #3090](https://github.com/input-output-hk/mithril/pull/3090) has been reviewed and is pending update
+- [Refactor SNARK circuit - Modularity enhancement with gadgets #3039](https://github.com/input-output-hk/mithril/issues/3039): the PR [refactor(halo2): modularity enhancement #3089](https://github.com/input-output-hk/mithril/pull/3089) has been updated and is being reviewed
+- [Remove `v1` backend for Cardano database in client library and CLI #3080](https://github.com/input-output-hk/mithril/issues/3080): the PR [feat(client): decommission Cardano DB v1 backend in client library and CLI #3088](https://github.com/input-output-hk/mithril/pull/3088) has been updated and is being reviewed
+- [Implement static build of Mithril nodes in CI #2989](https://github.com/input-output-hk/mithril/issues/2989): the PR [feat: implement static builds for Mithril nodes in CI #2998](https://github.com/input-output-hk/mithril/pull/2998) has been updated and reviewed. It will be merged shortly
+- [SNARK aggregation primitives: Create SNARK proof with circuit #3040](https://github.com/input-output-hk/mithril/issues/3040): the draft PR [feat(stm): Create SNARK proof with circuit #3093](https://github.com/input-output-hk/mithril/pull/3093) has been created
+- [Implement new prover for blocks and transactions #2987](https://github.com/input-output-hk/mithril/issues/2987): we have kept working on the issue
+- [Implement Cardano Blocks and Transactions in client library #3031](https://github.com/input-output-hk/mithril/issues/3031): we have kept working on the issue
+- [Full review of recursive SNARK circuit prototype #2982](https://github.com/input-output-hk/mithril/issues/2982): we have kept working on the issue
+- The PR [infra: upgrade `pre-release-preview` and `dev-preview` VM #3092](https://github.com/input-output-hk/mithril/pull/3092) has been created, reviewed and merged
+
 ## 2026-03-17
 
 - [SNARK aggregation primitives: Prepare prover witness #2887](https://github.com/input-output-hk/mithril/issues/2887): the PR [feat(stm): Prepare Prover Witness #3075](https://github.com/input-output-hk/mithril/pull/3075) has been merged. The issue is closed
