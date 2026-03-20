@@ -96,6 +96,16 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-20
+
+- [Switch transcript hash function of circuit #3067](https://github.com/input-output-hk/mithril/issues/3067): the PR [feat(halo2): switch Halo2 transcript hash to Poseidon #3096](https://github.com/input-output-hk/mithril/pull/3096) has been created, reviewed and merged. The issue is closed
+- [SNARK aggregation primitives: Verify SNARK proof #3041](https://github.com/input-output-hk/mithril/issues/3041): the PR [feat(stm): Verify SNARK proof #3090](https://github.com/input-output-hk/mithril/pull/3090) has been updated and is being reviewed
+- [Enhance the support for signed entity types with configuration #3030](https://github.com/input-output-hk/mithril/issues/3030): the PR [feat: avoid storage and diffusion of unconsistent network configuration and epoch settings #3095](https://github.com/input-output-hk/mithril/pull/3095) has been created and is pending review
+- [Remove `v1` backend for Cardano database in client library and CLI #3080](https://github.com/input-output-hk/mithril/issues/3080): the PR [feat(client): decommission Cardano DB v1 backend in client library and CLI #3088](https://github.com/input-output-hk/mithril/pull/3088) is pending update
+- [Implement Cardano Blocks and Transactions in client library #3031](https://github.com/input-output-hk/mithril/issues/3031): the draft PR [WIP: implement list of transactions proofs and artifacts v2 in client #3083](https://github.com/input-output-hk/mithril/pull/3083) has been updated
+- [SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3042](https://github.com/input-output-hk/mithril/issues/3042): we have kept working on the issue
+- [Full review of recursive SNARK circuit prototype #2982](https://github.com/input-output-hk/mithril/issues/2982): we have kept working on the issue
+
 ## 2026-03-19
 
 - [Implement static build of Mithril nodes in CI #2989](https://github.com/input-output-hk/mithril/issues/2989): the PR [feat: implement static builds for Mithril nodes in CI #2998](https://github.com/input-output-hk/mithril/pull/2998) has been merged. The issue is closed
