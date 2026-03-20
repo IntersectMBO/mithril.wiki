@@ -104,6 +104,7 @@ try to fix all links in the wiki at least
 - [Remove `v1` backend for Cardano database in client library and CLI #3080](https://github.com/input-output-hk/mithril/issues/3080): the PR [feat(client): decommission Cardano DB v1 backend in client library and CLI #3088](https://github.com/input-output-hk/mithril/pull/3088) is pending update
 - [Implement Cardano Blocks and Transactions in client library #3031](https://github.com/input-output-hk/mithril/issues/3031): the draft PR [WIP: implement list of transactions proofs and artifacts v2 in client #3083](https://github.com/input-output-hk/mithril/pull/3083) has been updated
 - [SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3042](https://github.com/input-output-hk/mithril/issues/3042): we have kept working on the issue
+- [Update release process to anticipate on unreleased Cardano node #3070](https://github.com/input-output-hk/mithril/issues/3070): we have started to work on the issue
 - [Full review of recursive SNARK circuit prototype #2982](https://github.com/input-output-hk/mithril/issues/2982): we have kept working on the issue
 
 ## 2026-03-19
