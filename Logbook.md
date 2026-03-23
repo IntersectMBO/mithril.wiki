@@ -96,6 +96,22 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-23
+
+- [Enhance the support for signed entity types with configuration #3030](https://github.com/input-output-hk/mithril/issues/3030): the PR [feat: avoid storage and diffusion of unconsistent network configuration and epoch settings #3095](https://github.com/input-output-hk/mithril/pull/3095) has been reviewed and merged. The issue is closed
+- [Implement Cardano Blocks and Transactions in client library #3031](https://github.com/input-output-hk/mithril/issues/3031): the PR [implement list of transactions proofs and artifacts v2 in client #3083](https://github.com/input-output-hk/mithril/pull/3083) has been reviewed and merged. The issue is closed
+- [SNARK aggregation primitives: Verify SNARK proof #3041](https://github.com/input-output-hk/mithril/issues/3041): the PR [feat(stm): Verify SNARK proof #3090](https://github.com/input-output-hk/mithril/pull/3090) has been updated and is being reviewed
+- [SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3042](https://github.com/input-output-hk/mithril/issues/3042): the draft PR [feat: wire SNARK proof in aggregate signature #3103](https://github.com/input-output-hk/mithril/pull/3103) has been created
+- [Implement Cardano Blocks and Transactions in client CLI #3032](https://github.com/input-output-hk/mithril/issues/3032): we have started to work on the issue
+- [Update release process to anticipate on unreleased Cardano node #3070](https://github.com/input-output-hk/mithril/issues/3070): we have kept working on the issue
+- [Release `2614` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+- [Remove `v1` backend for Cardano database in client library and CLI #3080](https://github.com/input-output-hk/mithril/issues/3080): the PR [feat(client): decommission Cardano DB v1 backend in client library and CLI #3088](https://github.com/input-output-hk/mithril/pull/3088) is pending update
+- [Implement example(s) for Cardano Blocks and Transactions #3100](https://github.com/input-output-hk/mithril/issues/3100): the issue has been created and groomed. The draft PR [Implement examples for block and transactions #3102](https://github.com/input-output-hk/mithril/pull/3102) has been created
+- [Document Cardano Blocks and Transactions signature in website #3101](https://github.com/input-output-hk/mithril/issues/3101): the issue has been created and groomed
+- [Sign security parameter offset in ProtocolMessage for Blocks and Transactions #3098](https://github.com/input-output-hk/mithril/issues/3098): the issue has been created and groomed
+- [Support partial block range in Cardano blocks and transactions #3099](https://github.com/input-output-hk/mithril/issues/3099): the issue has been created and groomed
+- [SNARK registration is slow #3097](https://github.com/input-output-hk/mithril/issues/3097): the issue has been created and groomed
+
 ## 2026-03-20
 
 - [Switch transcript hash function of circuit #3067](https://github.com/input-output-hk/mithril/issues/3067): the PR [feat(halo2): switch Halo2 transcript hash to Poseidon #3096](https://github.com/input-output-hk/mithril/pull/3096) has been created, reviewed and merged. The issue is closed
