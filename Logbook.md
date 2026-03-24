@@ -96,6 +96,17 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-24
+
+- [SNARK aggregation primitives: Verify SNARK proof #3041](https://github.com/input-output-hk/mithril/issues/3041): the PR [feat(stm): Verify SNARK proof #3090](https://github.com/input-output-hk/mithril/pull/3090) has been reviewed and merged. The issue is closed
+- [SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3042](https://github.com/input-output-hk/mithril/issues/3042): the PR [feat: wire SNARK proof in aggregate signature #3103](https://github.com/input-output-hk/mithril/pull/3103) is pending review
+- [Remove `v1` backend for Cardano database in client library and CLI #3080](https://github.com/input-output-hk/mithril/issues/3080): the PR [feat(client): decommission Cardano DB v1 backend in client library and CLI #3088](https://github.com/input-output-hk/mithril/pull/3088) has been approved and will be merged shortly
+- [Implement example(s) for Cardano Blocks and Transactions #3100](https://github.com/input-output-hk/mithril/issues/3100): the PR [Implement examples for block and transactions #3102](https://github.com/input-output-hk/mithril/pull/3102) has been reviewed and is pending update
+- [Activate SNARK prover in `dev` network #3104](https://github.com/input-output-hk/mithril/issues/3104): the issue has been created and groomed. The draft PR [feat: deploy SNARK prover in `dev` networks #3105](https://github.com/input-output-hk/mithril/pull/3105) has been created
+- [Implement Cardano Blocks and Transactions in client CLI #3032](https://github.com/input-output-hk/mithril/issues/3032): we have kept working on the issue
+- [Update release process to anticipate on unreleased Cardano node #3070](https://github.com/input-output-hk/mithril/issues/3070): we have kept working on the issue
+- [Release `2614` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+
 ## 2026-03-23
 
 - [Enhance the support for signed entity types with configuration #3030](https://github.com/input-output-hk/mithril/issues/3030): the PR [feat: avoid storage and diffusion of unconsistent network configuration and epoch settings #3095](https://github.com/input-output-hk/mithril/pull/3095) has been reviewed and merged. The issue is closed
