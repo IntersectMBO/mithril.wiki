@@ -96,6 +96,20 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-26
+
+- [`testing-preview` certification stopped #3106](https://github.com/input-output-hk/mithril/issues/3106): the PR [fix: diffusion of inconsistents network configs from leader aggregator #3111](https://github.com/input-output-hk/mithril/pull/3111) has been reviewed and merged. The issue is closed
+- [SNARK registration is slow #3097](https://github.com/input-output-hk/mithril/issues/3097): the PR [fix(stm): fixed `compute_snark_avk` test taking too long #3109](https://github.com/input-output-hk/mithril/pull/3109) has been reviewed and merged. The issue is closed
+- [Update DMQ node to `0.3.0.0` #3054](https://github.com/input-output-hk/mithril/issues/3054): the PR [feat: upgrade DMQ node to `0.3.0.1` #3108](https://github.com/input-output-hk/mithril/pull/3108) has been reviewed and merged. The issue is closed
+- [Implement example(s) for Cardano Blocks and Transactions #3100](https://github.com/input-output-hk/mithril/issues/3100): the PR [Implement examples for block and transactions #3102](https://github.com/input-output-hk/mithril/pull/3102) has been reviewed and merged. The issue is closed
+- [SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3042](https://github.com/input-output-hk/mithril/issues/3042): the PR [feat: wire SNARK proof in aggregate signature #3103](https://github.com/input-output-hk/mithril/pull/3103) has been updated and is pending review
+- [Implement Cardano Blocks and Transactions in client CLI #3032](https://github.com/input-output-hk/mithril/issues/3032): the draft PR [implement cardano blocks and transaction in client CLI #3112](https://github.com/input-output-hk/mithril/pull/3112) has been created
+- [Implement SNARK proof generation and verification in end to end tests #3107](https://github.com/input-output-hk/mithril/issues/3107): the draft PR [feat: support SNARK prover in e2e tests #3110](https://github.com/input-output-hk/mithril/pull/3110) has been updated
+- [Activate SNARK prover in `dev` network #3104](https://github.com/input-output-hk/mithril/issues/3104): the draft PR [feat: deploy SNARK prover in `dev` networks #3105](https://github.com/input-output-hk/mithril/pull/3105) has been updated
+- [Implement Cardano Blocks and Transactions in WASM client #3078](https://github.com/input-output-hk/mithril/issues/3078): we have kept working on the issue
+- [Update release process to anticipate on unreleased Cardano node #3070](https://github.com/input-output-hk/mithril/issues/3070): we have kept working on the issue
+- [Release `2614` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+
 ## 2026-03-25
 
 - [Remove `v1` backend for Cardano database in client library and CLI #3080](https://github.com/input-output-hk/mithril/issues/3080): the PR [feat(client): decommission Cardano DB v1 backend in client library and CLI #3088](https://github.com/input-output-hk/mithril/pull/3088) has been reviewed and merged. The issue is closed
