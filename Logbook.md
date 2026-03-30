@@ -96,6 +96,17 @@ try to fix all links in the wiki at least
 
 # March 2026
 
+## 2026-03-30
+
+- [SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3042](https://github.com/input-output-hk/mithril/issues/3042): the PR [feat: wire SNARK proof in aggregate signature #3103](https://github.com/input-output-hk/mithril/pull/3103) has been reviewed and merged. The issue is closed
+- [Update release process to anticipate on unreleased Cardano node #3070](https://github.com/input-output-hk/mithril/issues/3070): the PR [feat: upgrade release process #3113](https://github.com/input-output-hk/mithril/pull/3113) has been created and is pending review
+- [Activate SNARK prover in `dev` network #3104](https://github.com/input-output-hk/mithril/issues/3104): the PR [feat: deploy SNARK prover in `dev` networks #3105](https://github.com/input-output-hk/mithril/pull/3105) is pending review
+- [Implement Cardano Blocks and Transactions in client CLI #3032](https://github.com/input-output-hk/mithril/issues/3032): the PR [implement cardano blocks and transaction in client CLI #3112](https://github.com/input-output-hk/mithril/pull/3112) is being reviewed
+- [Implement SNARK proof generation and verification in end to end tests #3107](https://github.com/input-output-hk/mithril/issues/3107): the draft PR [feat: support SNARK prover in e2e tests #3110](https://github.com/input-output-hk/mithril/pull/3110) has been updated
+- [Sign security parameter offset in ProtocolMessage for Blocks and Transactions #3098](https://github.com/input-output-hk/mithril/issues/3098): we have kept working on the issue
+- [Support partial block range in Cardano blocks and transactions #3099](https://github.com/input-output-hk/mithril/issues/3099): we have kept working on the issue
+- [Release `2614` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+
 ## 2026-03-27
 
 - [SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3042](https://github.com/input-output-hk/mithril/issues/3042): the PR [feat: wire SNARK proof in aggregate signature #3103](https://github.com/input-output-hk/mithril/pull/3103) has been reviewed and updated. It will be merged shortly
