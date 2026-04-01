@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [April 26](#april-2026)
 * [March 26](#march-2026)
 * [February 26](#february-2026)
 * [January 26](#january-2026)
@@ -93,6 +94,20 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# April 2026
+
+## 2026-04-01
+
+- [Implement Cardano Blocks and Transactions in client CLI #3032](https://github.com/input-output-hk/mithril/issues/3032): the PR [implement cardano blocks and transaction in client CLI #3112](https://github.com/input-output-hk/mithril/pull/3112) has been reviewed and merged. The issue is closed
+- [Upgrade `reqwest` to `0.13` #3033](https://github.com/input-output-hk/mithril/issues/3033): the PR [chore: upgrade reqwest to `0.13` #3117](https://github.com/input-output-hk/mithril/pull/3117) has been created, reviewed and merged. The issue is closed
+- [Support partial block range in Cardano blocks and transactions #3099](https://github.com/input-output-hk/mithril/issues/3099): the PR [feat: support partial block ranges for blocks transactions certifications #3116](https://github.com/input-output-hk/mithril/pull/3116) has been created and is pending review
+- [Implement SNARK proof generation and verification in end to end tests #3107](https://github.com/input-output-hk/mithril/issues/3107): the draft PR [feat: support SNARK proof generation #3115](https://github.com/input-output-hk/mithril/pull/3115) has been approved and will be merged shortly
+- [Update DMQ node to `0.4.0.0` #3114](https://github.com/input-output-hk/mithril/issues/3114): we have started to work on the issue
+- [Sign security parameter offset in ProtocolMessage for Blocks and Transactions #3098](https://github.com/input-output-hk/mithril/issues/3098): we have kept working on the issue
+- [Refactor bytes codec in STM library for forward/backward compatibility #3065](https://github.com/input-output-hk/mithril/issues/3065): we have kept working on the issue
+- [Support test mode for the recursive circuit #2984](https://github.com/input-output-hk/mithril/issues/2984): we have kept working on the issue
+- [Release `2615` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
 
 # March 2026
 
