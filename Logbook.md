@@ -97,6 +97,20 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-02
+
+- [Implement SNARK proof generation and verification in end to end tests #3107](https://github.com/input-output-hk/mithril/issues/3107): the PR [feat: support SNARK proof generation #3115](https://github.com/input-output-hk/mithril/pull/3115) has been reviewed and merged. The issue is closed
+- [Support partial block range in Cardano blocks and transactions #3099](https://github.com/input-output-hk/mithril/issues/3099): the PR [feat: support partial block ranges for blocks transactions certifications #3116](https://github.com/input-output-hk/mithril/pull/3116) has been approved and will be merged shortly
+- [Refactor bytes codec in STM library for forward/backward compatibility #3065](https://github.com/input-output-hk/mithril/issues/3065): the PR [refactor: add versioned CBOR codec to STM #3169](https://github.com/input-output-hk/mithril/pull/3169) has been created and is pending review
+- [Sign security parameter offset in ProtocolMessage for Blocks and Transactions #3098](https://github.com/input-output-hk/mithril/issues/3098): the draft PR [Sign security parameter offset #3168](https://github.com/input-output-hk/mithril/pull/3168) has been created
+- [Prepare production readiness for circuit keys and trusted setup in STM #3165](https://github.com/input-output-hk/mithril/issues/3165): the issue has been created and groomed
+- [Deterministic proof generation in golden tests #3164](https://github.com/input-output-hk/mithril/issues/3164): the issue has been created and groomed
+- [Accelerate SNARK circuit tests in CI #3162](https://github.com/input-output-hk/mithril/issues/3162): the issue has been created and groomed
+- [Mithril node build fails in Hydra CI #3161](https://github.com/input-output-hk/mithril/issues/3161): the bug issue has been created
+- [Update DMQ node to `0.4.0.0` #3114](https://github.com/input-output-hk/mithril/issues/3114): we have kept working on the issue
+- [Support test mode for the recursive circuit #2984](https://github.com/input-output-hk/mithril/issues/2984): we have kept working on the issue
+- [Release `2615` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+
 ## 2026-04-01
 
 - [Implement Cardano Blocks and Transactions in client CLI #3032](https://github.com/input-output-hk/mithril/issues/3032): the PR [implement cardano blocks and transaction in client CLI #3112](https://github.com/input-output-hk/mithril/pull/3112) has been reviewed and merged. The issue is closed
