@@ -97,6 +97,19 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-07
+
+- [Update explorer for Cardano Blocks and Transactions #3079](https://github.com/input-output-hk/mithril/issues/3079): the PR [explorer: upgrade, fix lints and most vulnerabilities #3166](https://github.com/input-output-hk/mithril/pull/3166) has been reviewed and merged
+- [Sign security parameter offset in ProtocolMessage for Blocks and Transactions #3098](https://github.com/input-output-hk/mithril/issues/3098): the PR [Sign security parameter offset #3168](https://github.com/input-output-hk/mithril/pull/3168) has been updated and has been approved. It will be merged shortly
+- [Support partial block range in Cardano blocks and transactions #3099](https://github.com/input-output-hk/mithril/issues/3099): the PR [feat: support partial block ranges for blocks transactions certifications #3116](https://github.com/input-output-hk/mithril/pull/3116) is approved and will be merged shortly
+- [Refactor bytes codec in STM library for forward/backward compatibility #3065](https://github.com/input-output-hk/mithril/issues/3065): the PR [refactor: add versioned CBOR codec to STM #3169](https://github.com/input-output-hk/mithril/pull/3169) is being reviewed and updated
+- [Update DMQ node to `0.4.0.0` #3114](https://github.com/input-output-hk/mithril/issues/3114): the PR [feat: upgrade DMQ node to `0.4.1.0` #3170](https://github.com/input-output-hk/mithril/pull/3170) has been created and is pending review
+- [Support test mode for the recursive circuit #2984](https://github.com/input-output-hk/mithril/issues/2984): we have kept working on the issue
+- [Prepare production readiness for circuit keys and trusted setup in STM #3165](https://github.com/input-output-hk/mithril/issues/3165): we have started to work on the issue
+- [Deterministic proof generation in golden tests #3164](https://github.com/input-output-hk/mithril/issues/3164): we have started to work on the issue
+- [Prepare Testing plan for IVC circuit #3124](https://github.com/input-output-hk/mithril/issues/3124): we have started to work on the issue
+- [Release `2615` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+
 ## 2026-04-02
 
 - [Implement SNARK proof generation and verification in end to end tests #3107](https://github.com/input-output-hk/mithril/issues/3107): the PR [feat: support SNARK proof generation #3115](https://github.com/input-output-hk/mithril/pull/3115) has been reviewed and merged. The issue is closed
