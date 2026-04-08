@@ -97,6 +97,18 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-08
+
+- [Update DMQ node to `0.4.1.0` #3114](https://github.com/input-output-hk/mithril/issues/3114): the PR [feat: upgrade DMQ node to `0.4.1.0` #3170](https://github.com/input-output-hk/mithril/pull/3170) has been reviewed and merged. The issue is closed
+- [Support partial block range in Cardano blocks and transactions #3099](https://github.com/input-output-hk/mithril/issues/3099): the PR [feat: support partial block ranges for blocks transactions certifications #3116](https://github.com/input-output-hk/mithril/pull/3116) has been reviewed and merged. The issue is closed
+- [Sign security parameter offset in ProtocolMessage for Blocks and Transactions #3098](https://github.com/input-output-hk/mithril/issues/3098): the PR [Sign security parameter offset #3168](https://github.com/input-output-hk/mithril/pull/3168) has been reviewed and merged. The issue is closed
+- [Create recursive SNARK circuit new module in STM #3123](https://github.com/input-output-hk/mithril/issues/3123): the PR [feat: add feature-gated halo2_ivc prototype module #3171](https://github.com/input-output-hk/mithril/pull/3171) has been created and has been approved
+- [Refactor bytes codec in STM library for forward/backward compatibility #3065](https://github.com/input-output-hk/mithril/issues/3065): the PR [refactor: add versioned CBOR codec to STM #3169](https://github.com/input-output-hk/mithril/pull/3169) is being reviewed and will be merged shortly
+- [Prepare Testing plan for IVC circuit #3124](https://github.com/input-output-hk/mithril/issues/3124): we have kept working on the issue
+- [Support test mode for the recursive circuit #2984](https://github.com/input-output-hk/mithril/issues/2984): we have kept working on the issue
+- [Prepare production readiness for circuit keys and trusted setup in STM #3165](https://github.com/input-output-hk/mithril/issues/3165): we have kept working on the issue
+- [Update explorer for Cardano Blocks and Transactions #3079](https://github.com/input-output-hk/mithril/issues/3079): we have kept working on the issue
+
 ## 2026-04-07
 
 - [Update explorer for Cardano Blocks and Transactions #3079](https://github.com/input-output-hk/mithril/issues/3079): the PR [explorer: upgrade, fix lints and most vulnerabilities #3166](https://github.com/input-output-hk/mithril/pull/3166) has been reviewed and merged
