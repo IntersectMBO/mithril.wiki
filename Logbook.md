@@ -97,6 +97,17 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-09
+
+- [Refactor bytes codec in STM library for forward/backward compatibility #3065](https://github.com/input-output-hk/mithril/issues/3065): the PR [refactor: add versioned CBOR codec to STM #3169](https://github.com/input-output-hk/mithril/pull/3169) has been reviewed and merged. The issue is closed
+- [Create recursive SNARK circuit new module in STM #3123](https://github.com/input-output-hk/mithril/issues/3123): the PR [feat: add feature-gated halo2_ivc prototype module #3171](https://github.com/input-output-hk/mithril/pull/3171) has been reviewed and merged. The issue is closed
+- [Synchronize updates of non recursive circuit prototype to STM library #3121](https://github.com/input-output-hk/mithril/issues/3121): the PR [refactor(stm): Sync non-recursive circuit, reduce bit length of `lower_than` #3174](https://github.com/input-output-hk/mithril/pull/3174) is being reviewed
+- [Prepare production readiness for circuit keys and trusted setup in STM #3165](https://github.com/input-output-hk/mithril/issues/3165): we have kept working on the issue
+- [Prepare Testing plan for IVC circuit #3124](https://github.com/input-output-hk/mithril/issues/3124): we have kept working on the issue
+- [Support test mode for the recursive circuit #2984](https://github.com/input-output-hk/mithril/issues/2984): we have kept working on the issue
+- [Mithril node build fails in Hydra CI #3161](https://github.com/input-output-hk/mithril/issues/3161): we have started to work on the issue
+- [Update explorer for Cardano Blocks and Transactions #3079](https://github.com/input-output-hk/mithril/issues/3079): we have kept working on the issue
+
 ## 2026-04-08
 
 - [Update DMQ node to `0.4.1.0` #3114](https://github.com/input-output-hk/mithril/issues/3114): the PR [feat: upgrade DMQ node to `0.4.1.0` #3170](https://github.com/input-output-hk/mithril/pull/3170) has been reviewed and merged. The issue is closed
