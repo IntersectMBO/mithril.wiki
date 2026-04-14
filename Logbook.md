@@ -97,6 +97,17 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-14
+
+- [Implement Cardano Blocks and Transactions in WASM client #3078](https://github.com/input-output-hk/mithril/issues/3078): the PR [Implement cardano blocks and transactions in WASM client #3179](https://github.com/input-output-hk/mithril/pull/3179) has been reviewed and merged. The issue is closed
+- [Update DMQ node to `0.4.2.0` #3196](https://github.com/input-output-hk/mithril/issues/3196): the issue has been created, the PR [feat: upgrade DMQ node to `0.4.2.0` #3197](https://github.com/input-output-hk/mithril/pull/3197) has been reviewed and merged. The issue is closed
+- [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): the PR [feat: support for Cardano `10.7` snapshot converter #3186](https://github.com/input-output-hk/mithril/pull/3186) has been reviewed and merged, the PR [feat: support for Cardano `10.7` ledger state snapshot structure #3180](https://github.com/input-output-hk/mithril/pull/3180) has been reviewed and merged, and the draft PR [feat: support for Cardano `10.7` configuration #3187](https://github.com/input-output-hk/mithril/pull/3187) is pending review
+- [Prepare Testing plan for IVC circuit #3124](https://github.com/input-output-hk/mithril/issues/3124): we have completed the work on the issue
+- [Document Cardano Blocks and Transactions signature in website #3101](https://github.com/input-output-hk/mithril/issues/3101): we have started to work on the issue
+- [Update client test in CI to check blocks and transactions #3159](https://github.com/input-output-hk/mithril/issues/3159): the draft PR [Run cardano transaction v2 and cardano block commands in ci #3198](https://github.com/input-output-hk/mithril/pull/3198) has been created and we have started to work on the issue
+- [Update explorer for Cardano Blocks and Transactions #3079](https://github.com/input-output-hk/mithril/issues/3079): we have kept working on the issue
+- [SNARK aggregator certification stopped on `dev-follower-preview` #3183](https://github.com/input-output-hk/mithril/issues/3183): we have kept working on the issue
+
 ## 2026-04-13
 
 - [Synchronize updates of non recursive circuit prototype to STM library #3121](https://github.com/input-output-hk/mithril/issues/3121): the PR [refactor(stm): Sync non-recursive circuit, reduce bit length of `lower_than` #3174](https://github.com/input-output-hk/mithril/pull/3174) has been reviewed and merged. The issue is closed
