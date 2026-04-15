@@ -97,6 +97,18 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+- [Update client test in CI to check blocks and transactions #3159](https://github.com/input-output-hk/mithril/issues/3159): the PR [Run cardano transaction v2 and cardano block commands in CI #3198](https://github.com/input-output-hk/mithril/pull/3198) has been reviewed and merged. The issue is closed
+- [Prepare Testing plan for IVC circuit #3124](https://github.com/input-output-hk/mithril/issues/3124): the issue is closed
+- [Document Cardano Blocks and Transactions signature in website #3101](https://github.com/input-output-hk/mithril/issues/3101): the PR [docs: add documentation for Cardano Blocks and Transactions in website #3203](https://github.com/input-output-hk/mithril/pull/3203) has been created and is pending review
+- [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): the draft PR [feat: support for Cardano `10.7` configuration #3187](https://github.com/input-output-hk/mithril/pull/3187) has been updated
+- [Enhance preparation of witness for the non-recursive prover in STM #3178](https://github.com/input-output-hk/mithril/issues/3178): the PR [refactor(stm): Enhance selection in witness prep #3190](https://github.com/input-output-hk/mithril/pull/3190) has been approved and is pending review
+- [SNARK aggregator certification stopped on `dev-follower-preview` #3183](https://github.com/input-output-hk/mithril/issues/3183): the draft PR [feat(stm): fixing merkle depth for all circuits #3194](https://github.com/input-output-hk/mithril/pull/3194) has been updated and is being reviewed
+- [Update explorer for Cardano Blocks and Transactions #3079](https://github.com/input-output-hk/mithril/issues/3079): we have kept working on the issue
+- [Refactor golden tests with STM certificate circuit #3195](https://github.com/input-output-hk/mithril/issues/3195): the issue has been created
+- The PR [fix: anticipate Rust `1.95` clippy warnings #3201](https://github.com/input-output-hk/mithril/pull/3201) has been reviewed and merged
+- The PR [docs(website): improve homepage SEO metadata and messaging #3199](https://github.com/input-output-hk/mithril/pull/3199) has been reviewed and is pending update
+- The PR [docs(website): add Use Cases section with Wallet integration guide #3200](https://github.com/input-output-hk/mithril/pull/3200) has been reviewed and is pending update
+
 ## 2026-04-14
 
 - [Implement Cardano Blocks and Transactions in WASM client #3078](https://github.com/input-output-hk/mithril/issues/3078): the PR [Implement cardano blocks and transactions in WASM client #3179](https://github.com/input-output-hk/mithril/pull/3179) has been reviewed and merged. The issue is closed
