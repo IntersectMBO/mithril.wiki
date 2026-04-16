@@ -97,6 +97,18 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-16
+
+- [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): the draft PR [feat: support for Cardano `10.7` configuration #3187](https://github.com/input-output-hk/mithril/pull/3187) has been approved
+- [Document Cardano Blocks and Transactions signature in website #3101](https://github.com/input-output-hk/mithril/issues/3101): the PR [docs: add documentation for Cardano Blocks and Transactions in website #3203](https://github.com/input-output-hk/mithril/pull/3203) has been created and is being reviewed
+- [SNARK aggregator certification stopped on `dev-follower-preview` #3183](https://github.com/input-output-hk/mithril/issues/3183): the PR [feat(stm): fixing merkle depth for all circuits #3194](https://github.com/input-output-hk/mithril/pull/3194) is pending review
+- [Prepare plan to sunset Cardano transaction signed entity type #3158](https://github.com/input-output-hk/mithril/issues/3158): we have started to work on the issue
+- [Release `2615` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we resumed work on the issue
+- [End to end tests are flaky #3205](https://github.com/input-output-hk/mithril/issues/3205): the bug issue has been created and we have started to work on it
+- [Update explorer for Cardano Blocks and Transactions #3079](https://github.com/input-output-hk/mithril/issues/3079): we have kept working on the issue
+
+## 2026-04-15
+
 - [Update client test in CI to check blocks and transactions #3159](https://github.com/input-output-hk/mithril/issues/3159): the PR [Run cardano transaction v2 and cardano block commands in CI #3198](https://github.com/input-output-hk/mithril/pull/3198) has been reviewed and merged. The issue is closed
 - [Prepare Testing plan for IVC circuit #3124](https://github.com/input-output-hk/mithril/issues/3124): the issue is closed
 - [Document Cardano Blocks and Transactions signature in website #3101](https://github.com/input-output-hk/mithril/issues/3101): the PR [docs: add documentation for Cardano Blocks and Transactions in website #3203](https://github.com/input-output-hk/mithril/pull/3203) has been created and is pending review
