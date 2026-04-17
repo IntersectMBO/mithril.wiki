@@ -97,6 +97,17 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-17
+
+- [Document Cardano Blocks and Transactions signature in website #3101](https://github.com/input-output-hk/mithril/issues/3101): the PR [docs: add documentation for Cardano Blocks and Transactions in website #3203](https://github.com/input-output-hk/mithril/pull/3203) has been reviewed and merged. The issue is closed
+- [Prepare plan to sunset Cardano transaction signed entity type #3158](https://github.com/input-output-hk/mithril/issues/3158): the issue is closed
+- [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): the PR [feat: support for Cardano `10.7` configuration #3187](https://github.com/input-output-hk/mithril/pull/3187) has been reviewed and merged. We have kept working on the issue
+- [Update explorer for Cardano Blocks and Transactions #3079](https://github.com/input-output-hk/mithril/issues/3079): the PR [feature: cardano blocks transactions certification in explorer #3207](https://github.com/input-output-hk/mithril/pull/3207) has been created, reviewed and merged. The issue is closed
+- [SNARK aggregator certification stopped on `dev-follower-preview` #3183](https://github.com/input-output-hk/mithril/issues/3183): the PR [feat(stm): fixing merkle depth for all circuits #3194](https://github.com/input-output-hk/mithril/pull/3194) is being reviewed and is pending update
+- [Support multiple tiers for tests in CI #3206](https://github.com/input-output-hk/mithril/issues/3206): the issue has been created and groomed and we have started to work on it
+- [End to end tests are flaky #3205](https://github.com/input-output-hk/mithril/issues/3205): we have kept working on the issue and the draft PR [refactor(end-to-end): read transaction and block hashes from immutables files](https://github.com/input-output-hk/mithril/pull/3208) has been created
+- [Release `2617` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+
 ## 2026-04-16
 
 - [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): the draft PR [feat: support for Cardano `10.7` configuration #3187](https://github.com/input-output-hk/mithril/pull/3187) has been approved
