@@ -97,6 +97,18 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-20
+
+- [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): the PR [fix: e2e compatibility rules for Cardano `10.7` #3209](https://github.com/input-output-hk/mithril/pull/3209) has been reviewed and merged. We have kept working on the issue
+- [End to end tests are flaky #3205](https://github.com/input-output-hk/mithril/issues/3205): the PR [refactor(end-to-end): read transaction and block hashes from immutables files #3208](https://github.com/input-output-hk/mithril/pull/3208) has been approved
+- [Release `2617` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): the PR [chore: update dependencies for distribution `2617` #3214](https://github.com/input-output-hk/mithril/pull/3214) has been created and is pending review
+- [Nightly tests are flaky #3210](https://github.com/input-output-hk/mithril/issues/3210): the bug issue has been created and we have started to work on it
+- [Support for stable/unstable versions of Open API #3211](https://github.com/input-output-hk/mithril/issues/3211): the issue has been created and groomed
+- [Rust doc.rs built targets breaking-change #3212](https://github.com/input-output-hk/mithril/issues/3212): the issue has been created and groomed
+- [Test the ledger snapshot conversion in the e2e test #3213](https://github.com/input-output-hk/mithril/issues/3213): the issue has been created and groomed
+- [SNARK aggregator certification stopped on `dev-follower-preview` #3183](https://github.com/input-output-hk/mithril/issues/3183): we have kept working on the issue
+- [Support multiple tiers for tests in CI #3206](https://github.com/input-output-hk/mithril/issues/3206): we have kept working on the issue
+
 ## 2026-04-17
 
 - [Document Cardano Blocks and Transactions signature in website #3101](https://github.com/input-output-hk/mithril/issues/3101): the PR [docs: add documentation for Cardano Blocks and Transactions in website #3203](https://github.com/input-output-hk/mithril/pull/3203) has been reviewed and merged. The issue is closed
