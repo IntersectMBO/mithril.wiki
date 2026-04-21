@@ -97,6 +97,19 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-21
+
+- [Release `2617` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): the PR [chore: update dependencies for distribution `2617` #3214](https://github.com/input-output-hk/mithril/pull/3214) has been reviewed and merged. We have kept working on the issue
+- [Prepare production readiness for circuit keys and trusted setup in STM #3165](https://github.com/input-output-hk/mithril/issues/3165): the issue is closed
+- [test(halo2_ivc): Add minimal golden tests #3125](https://github.com/input-output-hk/mithril/issues/3125): the PR [Add golden tests for IVC #3204](https://github.com/input-output-hk/mithril/pull/3204) has been approved and will be merged shortly
+- [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): we have kept working on the issue
+- [Deterministic proof generation in golden tests #3164](https://github.com/input-output-hk/mithril/issues/3164): we have resumed work on the issue
+- [Detect SNARK circuit modifications in STM #3216](https://github.com/input-output-hk/mithril/issues/3216): the issue has been created and groomed
+- [SNARK aggregator certification stopped on `dev-follower-preview` #3183](https://github.com/input-output-hk/mithril/issues/3183): we have kept working on the issue
+- [End to end tests are flaky #3205](https://github.com/input-output-hk/mithril/issues/3205): we have kept working on the issue
+- [Support multiple tiers for tests in CI #3206](https://github.com/input-output-hk/mithril/issues/3206): we have kept working on the issue
+- [Nightly tests are flaky #3210](https://github.com/input-output-hk/mithril/issues/3210): we have kept working on the issue
+
 ## 2026-04-20
 
 - [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): the PR [fix: e2e compatibility rules for Cardano `10.7` #3209](https://github.com/input-output-hk/mithril/pull/3209) has been reviewed and merged. We have kept working on the issue
