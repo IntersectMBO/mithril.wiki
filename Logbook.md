@@ -97,6 +97,17 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-22
+
+- [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): the PR [fix: conversion of ledger state snapshot to LSM flavour #3220](https://github.com/input-output-hk/mithril/pull/3220) has been reviewed and merged. The issue is closed
+- [End to end tests are flaky #3205](https://github.com/input-output-hk/mithril/issues/3205): the PR [refactor(end-to-end): read transaction and block hashes from immutables files #3208](https://github.com/input-output-hk/mithril/pull/3208) has been reviewed and merged. The issue is closed
+- [Release `2617` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): the PR [chore: make signer stable with `1.0.0` version #3219](https://github.com/input-output-hk/mithril/pull/3219) has been reviewed and merged, and the draft PR [docs: dev blog posts for `2617` distribution #3218](https://github.com/input-output-hk/mithril/pull/3218) has been approved. We have kept working on the issue
+- [Support multiple tiers for tests in CI #3206](https://github.com/input-output-hk/mithril/issues/3206): the draft PR [ci/test: multi speed tiers for tests #3221](https://github.com/input-output-hk/mithril/pull/3221) has been created and is pending review
+- [Accelerate SNARK circuit tests in CI #3162](https://github.com/input-output-hk/mithril/issues/3162): the draft PR [refactor(stm): Accelerate snark tests #3217](https://github.com/input-output-hk/mithril/pull/3217) is pending update
+- [Add data encoding and state transition tests for recursive SNARK circuit prototype #3191](https://github.com/input-output-hk/mithril/issues/3191): we have kept working on the issue
+- [SNARK aggregator certification stopped on `dev-follower-preview` #3183](https://github.com/input-output-hk/mithril/issues/3183): we have kept working on the issue
+- [Add golden tests for recursive SNARK circuit prototype #3125](https://github.com/input-output-hk/mithril/issues/3125): we have kept working on the issue
+
 ## 2026-04-21
 
 - [Release `2617` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): the PR [chore: update dependencies for distribution `2617` #3214](https://github.com/input-output-hk/mithril/pull/3214) has been reviewed and merged. We have kept working on the issue
