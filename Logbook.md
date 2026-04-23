@@ -97,6 +97,16 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-23
+
+- [SNARK aggregator certification stopped on `dev-follower-preview` #3183](https://github.com/input-output-hk/mithril/issues/3183): the PR [feat(stm): fixing merkle depth for all circuits #3194](https://github.com/input-output-hk/mithril/pull/3194) has been reviewed and merged. The issue is closed
+- [Release `2617` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): the [2617.0](https://github.com/input-output-hk/mithril/releases/tag/2617.0) distribution pre-release has been created and deployed on the `pre-release-preview` network. We expect to release early next week
+- [Add golden tests for recursive SNARK circuit prototype #3125](https://github.com/input-output-hk/mithril/issues/3125): the PR [Add golden tests for IVC #3204](https://github.com/input-output-hk/mithril/pull/3204) has been reviewed and merged. The issue is closed
+- [Enhance preparation of witness for the non-recursive prover in STM #3178](https://github.com/input-output-hk/mithril/issues/3178): the PR [refactor(stm): Enhance selection in witness prep #3190](https://github.com/input-output-hk/mithril/pull/3190) has been reviewed and merged. The issue is closed
+- [Add data encoding and state transition tests for recursive SNARK circuit prototype #3191](https://github.com/input-output-hk/mithril/issues/3191): the PR [test(halo2_ivc): add Layer A encoding and state tests #3222](https://github.com/input-output-hk/mithril/pull/3222) has been created and is pending review
+- [Support multiple tiers for tests in CI #3206](https://github.com/input-output-hk/mithril/issues/3206): the PR [ci/test: multi speed tiers for tests #3221](https://github.com/input-output-hk/mithril/pull/3221) has been approved
+- [Detect SNARK circuit modifications in STM #3216](https://github.com/input-output-hk/mithril/issues/3216): we have kept working on the issue
+
 ## 2026-04-22
 
 - [Upgrade to Cardano `10.7` #2894](https://github.com/input-output-hk/mithril/issues/2894): the PR [fix: conversion of ledger state snapshot to LSM flavour #3220](https://github.com/input-output-hk/mithril/pull/3220) has been reviewed and merged. The issue is closed
