@@ -97,6 +97,16 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-24
+
+- [Support multiple tiers for tests in CI #3206](https://github.com/input-output-hk/mithril/issues/3206): the PR [ci/test: multi speed tiers for tests #3221](https://github.com/input-output-hk/mithril/pull/3221) has been reviewed and merged, and the PR [ci: run rusts tests in nightly dispatcher #3226](https://github.com/input-output-hk/mithril/pull/3226) has been created and is pending review
+- [Add data encoding and state transition tests for recursive SNARK circuit prototype #3191](https://github.com/input-output-hk/mithril/issues/3191): the PR [test(halo2_ivc): add Layer A encoding and state tests #3222](https://github.com/input-output-hk/mithril/pull/3222) has been approved and will be merged shortly
+- [Detect SNARK circuit modifications in STM #3216](https://github.com/input-output-hk/mithril/issues/3216): the PR [feat(stm): detect circuit modification #3225](https://github.com/input-output-hk/mithril/pull/3225) has been created and is pending review
+- [Extract Merkle tree modules in new crate #2897](https://github.com/input-output-hk/mithril/issues/2897): the PR [refactor: create internal crate for Merkle tree and map #3223](https://github.com/input-output-hk/mithril/pull/3223) is pending review
+- [Signer version is not recorded in the aggregator monitoring store #3227](https://github.com/input-output-hk/mithril/issues/3227): the bug issue has been created, and the PR [fix: authorize headers in signer relay in infra #3228](https://github.com/input-output-hk/mithril/pull/3228) has been created, reviewed and will be merged shortly
+- [Release `2617` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue and we expect to release the distribution next Monday
+
+
 ## 2026-04-23
 
 - [SNARK aggregator certification stopped on `dev-follower-preview` #3183](https://github.com/input-output-hk/mithril/issues/3183): the PR [feat(stm): fixing merkle depth for all circuits #3194](https://github.com/input-output-hk/mithril/pull/3194) has been reviewed and merged. The issue is closed
