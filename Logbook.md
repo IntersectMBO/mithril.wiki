@@ -97,6 +97,18 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-27
+
+- [Signer version is not recorded in the aggregator monitoring store #3227](https://github.com/input-output-hk/mithril/issues/3227): the PR [fix: authorize headers in signer relay in infra #3228](https://github.com/input-output-hk/mithril/pull/3228) has been reviewed and merged. The issue is closed
+- [Support multiple tiers for tests in CI #3206](https://github.com/input-output-hk/mithril/issues/3206): the PR [ci: run rusts tests in nightly dispatcher #3226](https://github.com/input-output-hk/mithril/pull/3226) has been reviewed and merged. The issue is closed
+- [Detect SNARK circuit modifications in STM #3216](https://github.com/input-output-hk/mithril/issues/3216): the PR [feat(stm): detect circuit modification #3225](https://github.com/input-output-hk/mithril/pull/3225) is being reviewed and pending update
+- [Extract Merkle tree modules in new crate #2897](https://github.com/input-output-hk/mithril/issues/2897): the PR [refactor: create internal crate for Merkle tree and map #3223](https://github.com/input-output-hk/mithril/pull/3223) has been approved and will be merged shortly
+- [Add data encoding and state transition tests for recursive SNARK circuit prototype #3191](https://github.com/input-output-hk/mithril/issues/3191): the PR [test(halo2_ivc): add Layer A encoding and state tests #3222](https://github.com/input-output-hk/mithril/pull/3222) has been approved and will be merged shortly, and the PR [test(halo2_ivc): add Layer B State tests #3229](https://github.com/input-output-hk/mithril/pull/3229) has been created and is pending review
+- [Refactor the crates publication #3230](https://github.com/input-output-hk/mithril/issues/3230): the issue has been created, and the PR [ci: publish crates all at once #3232](https://github.com/input-output-hk/mithril/pull/3232) has been created and is being reviewed. It will be merged shortly
+- [Circuit golden tests are flaky in STM #3231](https://github.com/input-output-hk/mithril/issues/3231): the issue has been created and groomed
+- [Test the ledger snapshot conversion in the e2e test #3213](https://github.com/input-output-hk/mithril/issues/3213): we have kept working on the issue
+- [Release `2617` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): we have kept working on the issue
+
 ## 2026-04-24
 
 - [Support multiple tiers for tests in CI #3206](https://github.com/input-output-hk/mithril/issues/3206): the PR [ci/test: multi speed tiers for tests #3221](https://github.com/input-output-hk/mithril/pull/3221) has been reviewed and merged, and the PR [ci: run rusts tests in nightly dispatcher #3226](https://github.com/input-output-hk/mithril/pull/3226) has been created and is pending review
