@@ -97,6 +97,15 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-28
+
+- [Release `2617` distribution #2967](https://github.com/input-output-hk/mithril/issues/2967): the distribution `2617.0` has been released and deployed on the `release-mainnet` and `release-preprod` networks. The issue is closed
+- [Extract Merkle tree modules in new crate #2897](https://github.com/input-output-hk/mithril/issues/2897): the PR [refactor: create internal crate for Merkle tree and map #3223](https://github.com/input-output-hk/mithril/pull/3223) has been reviewed and merged. The issue is closed
+- [Add data encoding and state transition tests for recursive SNARK circuit prototype #3191](https://github.com/input-output-hk/mithril/issues/3191): the PR [test(halo2_ivc): add Layer A encoding tests #3222](https://github.com/input-output-hk/mithril/pull/3222) has been reviewed and merged, the PR [fix(halo2_ivc): split slow MockProver tests into mod slow and registe… #3233](https://github.com/input-output-hk/mithril/pull/3233) has been reviewed and merged, and the PR [test(halo2_ivc): add Layer B State tests #3229](https://github.com/input-output-hk/mithril/pull/3229) has been approved and will be merged shortly
+- [Detect SNARK circuit modifications in STM #3216](https://github.com/input-output-hk/mithril/issues/3216): the PR [feat(stm): detect circuit modification #3225](https://github.com/input-output-hk/mithril/pull/3225) has been approved and will be merged shortly
+- [Accelerate SNARK circuit tests in CI #3162](https://github.com/input-output-hk/mithril/issues/3162): the PR [refactor(stm): Accelerate snark tests #3217](https://github.com/input-output-hk/mithril/pull/3217) has been approved and will be merged shortly
+- [Test the ledger snapshot conversion in the e2e test #3213](https://github.com/input-output-hk/mithril/issues/3213): the PR [Test the ledger snapshot conversion in the e2e test #3235](https://github.com/input-output-hk/mithril/pull/3235) has been created and is pending review
+
 ## 2026-04-27
 
 - [Signer version is not recorded in the aggregator monitoring store #3227](https://github.com/input-output-hk/mithril/issues/3227): the PR [fix: authorize headers in signer relay in infra #3228](https://github.com/input-output-hk/mithril/pull/3228) has been reviewed and merged. The issue is closed
