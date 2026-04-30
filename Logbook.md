@@ -97,6 +97,15 @@ try to fix all links in the wiki at least
 
 # April 2026
 
+## 2026-04-30
+
+- [Circuit golden tests are flaky in STM #3231](https://github.com/input-output-hk/mithril/issues/3231): the PR [fix(stm): Fixing the flakiness in the circuit tests #3236](https://github.com/input-output-hk/mithril/pull/3236) has been reviewed and merged. The issue is closed
+- [Add data encoding and state transition tests for recursive SNARK circuit prototype #3191](https://github.com/input-output-hk/mithril/issues/3191): the PR [test(halo2_ivc): add Layer B State tests #3229](https://github.com/input-output-hk/mithril/pull/3229) has been reviewed and merged. The issue is closed
+- [Detect SNARK circuit modifications in STM #3216](https://github.com/input-output-hk/mithril/issues/3216): the PR [feat(stm): detect circuit modification #3225](https://github.com/input-output-hk/mithril/pull/3225) has received its final approval and will be merged shortly
+- [Add in-circuit verification tests for recursive SNARK circuit prototype #3192](https://github.com/input-output-hk/mithril/issues/3192): we have kept working on the issue, and a detailed test plan covering the public inputs, genesis gating, certificate, IVC proof and accumulator verifications has been published
+- [Implement support for Schnorr signatures in STM #3136](https://github.com/input-output-hk/mithril/issues/3136): the draft PR [feat(stm): Non-unique Schnorr Signature support #3239](https://github.com/input-output-hk/mithril/pull/3239) has been created
+- [Implement SNARK-friendly protocol message](https://github.com/input-output-hk/mithril/issues/3146): we have kept working on the issue
+
 ## 2026-04-29
 
 - [Accelerate SNARK circuit tests in CI #3162](https://github.com/input-output-hk/mithril/issues/3162): the PR [refactor(stm): Accelerate snark tests #3217](https://github.com/input-output-hk/mithril/pull/3217) has been reviewed and merged. The issue is closed
