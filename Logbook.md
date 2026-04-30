@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [May 26](#may-2026)
 * [April 26](#april-2026)
 * [March 26](#march-2026)
 * [February 26](#february-2026)
@@ -94,6 +95,9 @@ try to fix all links in the wiki at least
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
 
 ## 
+
+# May 2026
+
 
 # April 2026
 
