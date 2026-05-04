@@ -98,6 +98,18 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-04
+
+- [Implement support for Schnorr signatures in STM #3136](https://github.com/input-output-hk/mithril/issues/3136): the PR [feat(stm): Non-unique Schnorr Signature support #3239](https://github.com/input-output-hk/mithril/pull/3239) has been approved and will be merged shortly
+- [Support for stable/unstable versions of Open API #3211](https://github.com/input-output-hk/mithril/issues/3211): the PR [Support 'current' and 'next' versions of open api #3247](https://github.com/input-output-hk/mithril/pull/3247) has been created and is pending review
+- [Nightly tests are flaky #3210](https://github.com/input-output-hk/mithril/issues/3210): we have kept working on the issue, and it has been assigned to a new owner. It appears that the flakiness could be due to a race condition between the stream downloader and the unpacker threads in the file uploader of the client
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): we have kept working on the issue, and the specification has been refined
+- [Trusted setup validation for SNARK circuit in STM #2944](https://github.com/input-output-hk/mithril/issues/2944): we have kept working on the issue, and the specification has been refined
+- [Prepare Ledger State certification PoC #3242](https://github.com/input-output-hk/mithril/issues/3242): the issue has been created and groomed
+- [Enhance synchronization of immutable files of Cardano database #3243](https://github.com/input-output-hk/mithril/issues/3243): the issue has been created and groomed
+- [Client retrieves an artifact which is not of the expected type #3244](https://github.com/input-output-hk/mithril/issues/3244): the issue has been created and groomed
+- [Enforce Mithril crates versions in downstream Mithril crates #3245](https://github.com/input-output-hk/mithril/issues/3245): the issue has been created and groomed
+- [Update all GitHub runners to Ubuntu `24.04` #3246](https://github.com/input-output-hk/mithril/issues/3246): the issue has been created and groomed
 
 # April 2026
 
