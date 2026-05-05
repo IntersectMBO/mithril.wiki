@@ -98,6 +98,19 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-05
+
+- [Support for stable/unstable versions of Open API #3211](https://github.com/input-output-hk/mithril/issues/3211): the PR [Support 'current' and 'next' versions of open api #3247](https://github.com/input-output-hk/mithril/pull/3247) has been reviewed and merged. The issue is closed
+- [Nightly tests are flaky #3210](https://github.com/input-output-hk/mithril/issues/3210): the fix applied is being monitored for the next days. In the mean time the issue has been closed
+- [Implement support for Schnorr signatures in STM #3136](https://github.com/input-output-hk/mithril/issues/3136): we have kept working on the issue, and the PR [feat(stm): Non-unique Schnorr Signature support #3239](https://github.com/input-output-hk/mithril/pull/3239) has been updated with the team suggestions
+- [Implement SNARK-friendly protocol message #3146](https://github.com/input-output-hk/mithril/issues/3146): the PR [feat: SNARK-friendly protocol message #3254](https://github.com/input-output-hk/mithril/pull/3254) has been created and is pending review
+- [Add in-circuit verification tests for recursive SNARK circuit prototype #3192](https://github.com/input-output-hk/mithril/issues/3192): we have kept working on the issue, and the PR [test(halo2_ivc): add Layer C1 in-circuit verification tests #3241](https://github.com/input-output-hk/mithril/pull/3241) has been approved. We still need to fix execution duration of slow tests which is too high before we can merge
+- [Trusted setup validation for SNARK circuit in STM #2944](https://github.com/input-output-hk/mithril/issues/2944): we have kept working on the issue, and the PR [feat(stm): Trusted setup validation #3249](https://github.com/input-output-hk/mithril/pull/3249) has been updated and is pending review
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): we have kept working on the issue, and the specification has been refined
+- [Client retrieves an artifact which is not of the expected type #3244](https://github.com/input-output-hk/mithril/issues/3244): the PR [Fix artifact retrieval by specifying signed entity type #3252](https://github.com/input-output-hk/mithril/pull/3252) has been created, reviewed and will be merged shortly
+- [Update all GitHub runners to Ubuntu `24.04` #3246](https://github.com/input-output-hk/mithril/issues/3246): we have started working on the issue
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): the issue has been created and groomed, we have started working on it
+
 ## 2026-05-04
 
 - [Implement support for Schnorr signatures in STM #3136](https://github.com/input-output-hk/mithril/issues/3136): the PR [feat(stm): Non-unique Schnorr Signature support #3239](https://github.com/input-output-hk/mithril/pull/3239) has been approved and will be merged shortly
