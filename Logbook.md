@@ -98,6 +98,19 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-06
+
+- [Implement support for Schnorr signatures in STM #3136](https://github.com/input-output-hk/mithril/issues/3136): the PR [feat(stm): Non-unique Schnorr Signature support #3239](https://github.com/input-output-hk/mithril/pull/3239) has been reviewed, approved and merged. The issue is closed
+- [Update all GitHub runners to Ubuntu `24.04` #3246](https://github.com/input-output-hk/mithril/issues/3246): the PR [Update Github runners to Ubuntu 24.04 #3255](https://github.com/input-output-hk/mithril/pull/3255) has been merged. The issue is closed
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): the PR [feat: enforce DMQ message id #3256](https://github.com/input-output-hk/mithril/pull/3256) has been reviewed, approved and merged. We have worked on the CIP update PR
+- [Upgrade to Cardano `11.0` #3257](https://github.com/input-output-hk/mithril/issues/3257): the issue has been created and the PR [feat: support for Cardano `11.0` configuration #3258](https://github.com/input-output-hk/mithril/pull/3258) has been created, reviewed, approved and merged
+- [Implement SNARK-friendly protocol message #3146](https://github.com/input-output-hk/mithril/issues/3146): we have kept working on the issue, and the PR [feat: SNARK-friendly protocol message #3254](https://github.com/input-output-hk/mithril/pull/3254) is being reviewed 
+- [Trusted setup validation for SNARK circuit in STM #2944](https://github.com/input-output-hk/mithril/issues/2944): we have kept working on the issue, and the PR [feat(stm): Trusted setup validation #3249](https://github.com/input-output-hk/mithril/pull/3249) has been updated and received review comments, it is pending further review
+- [Add in-circuit verification tests for recursive SNARK circuit prototype #3192](https://github.com/input-output-hk/mithril/issues/3192): we have kept working on the issue, the PR [test(halo2_ivc): add Layer C1 in-circuit verification tests #3241](https://github.com/input-output-hk/mithril/pull/3241) is approved and pending merge once the slow test execution duration is fixed
+- [Prepare implementation of the prover input in STM #3137](https://github.com/input-output-hk/mithril/issues/3137): we have kept working on the issue
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): we have kept working on the issue
+- [Rust doc.rs built targets breaking-change #3212](https://github.com/input-output-hk/mithril/issues/3212): we have started working on the issue
+
 ## 2026-05-05
 
 - [Support for stable/unstable versions of Open API #3211](https://github.com/input-output-hk/mithril/issues/3211): the PR [Support 'current' and 'next' versions of open api #3247](https://github.com/input-output-hk/mithril/pull/3247) has been reviewed and merged. The issue is closed
