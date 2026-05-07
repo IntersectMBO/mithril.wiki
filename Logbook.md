@@ -98,6 +98,18 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-07
+
+- [Add in-circuit verification tests for recursive SNARK circuit prototype #3192](https://github.com/input-output-hk/mithril/issues/3192): the PR [test(halo2_ivc): add Layer C1 in-circuit verification tests #3241](https://github.com/input-output-hk/mithril/pull/3241) has been reviewed, approved and merged. The issue is closed
+- [Trusted setup validation for SNARK circuit in STM #2944](https://github.com/input-output-hk/mithril/issues/2944): we have kept working on the issue, and the PR [feat(stm): Trusted setup validation #3249](https://github.com/input-output-hk/mithril/pull/3249) has been updated, received review comments and a first approval, it is pending further review
+- [Rust doc.rs built targets breaking-change #3212](https://github.com/input-output-hk/mithril/issues/3212): we have kept working on the issue, and confirmed that no OS-specific documentation will be impacted by the new `doc.rs` builds
+- [Implement SNARK-friendly protocol message #3146](https://github.com/input-output-hk/mithril/issues/3146): we have kept working on the issue
+- [Prepare implementation of the prover input in STM #3137](https://github.com/input-output-hk/mithril/issues/3137): we have kept working on the issue
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): we have kept working on the issue
+- [Prepare Ledger State certification PoC #3242](https://github.com/input-output-hk/mithril/issues/3242): we have kept working on the issue
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): we have kept working on the issue
+- [Upgrade to Cardano `11.0` #3257](https://github.com/input-output-hk/mithril/issues/3257): the issue is closed
+
 ## 2026-05-06
 
 - [Implement support for Schnorr signatures in STM #3136](https://github.com/input-output-hk/mithril/issues/3136): the PR [feat(stm): Non-unique Schnorr Signature support #3239](https://github.com/input-output-hk/mithril/pull/3239) has been reviewed, approved and merged. The issue is closed
