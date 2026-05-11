@@ -98,6 +98,17 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-11
+
+- [Implement SNARK-friendly protocol message #3146](https://github.com/input-output-hk/mithril/issues/3146): the PR [feat: SNARK-friendly protocol message #3254](https://github.com/input-output-hk/mithril/pull/3254) has been updated and it will be merged shortly
+- [Add off-circuit verification tests for recursive SNARK circuit prototype #3193](https://github.com/input-output-hk/mithril/issues/3193): the PR [test(halo2_ivc): add Layer C2 off-circuit verification tests #3259](https://github.com/input-output-hk/mithril/pull/3259) has been updated and received review comments, it is pending further review
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): the PR [feat: updated DMQ message id enforcement #3260](https://github.com/input-output-hk/mithril/pull/3260) has been created and is pending review
+- [Prepare implementation of the prover input in STM #3137](https://github.com/input-output-hk/mithril/issues/3137): we have kept working on the issue
+- [Circuit keys caching for SNARK circuit in STM #3043](https://github.com/input-output-hk/mithril/issues/3043): we have kept working on the issue
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): we have kept working on the issue
+- [Rust doc.rs built targets breaking-change #3212](https://github.com/input-output-hk/mithril/issues/3212): we have kept working on the issue
+- [Prepare Ledger State certification PoC #3242](https://github.com/input-output-hk/mithril/issues/3242): we have completed the preparation , the issue is closed
+
 ## 2026-05-07
 
 - [Add in-circuit verification tests for recursive SNARK circuit prototype #3192](https://github.com/input-output-hk/mithril/issues/3192): the PR [test(halo2_ivc): add Layer C1 in-circuit verification tests #3241](https://github.com/input-output-hk/mithril/pull/3241) has been reviewed, approved and merged. The issue is closed
