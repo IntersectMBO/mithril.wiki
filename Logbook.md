@@ -98,6 +98,17 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-12
+
+- [Implement SNARK-friendly protocol message #3146](https://github.com/input-output-hk/mithril/issues/3146): the PR [feat: SNARK-friendly protocol message #3254](https://github.com/input-output-hk/mithril/pull/3254) has been reviewed, approved and merged. The issue is closed
+- [Rust doc.rs built targets breaking-change #3212](https://github.com/input-output-hk/mithril/issues/3212): the issue is closed
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): the PR [feat: updated DMQ message id enforcement #3260](https://github.com/input-output-hk/mithril/pull/3260) has been reviewed and received a first approval, it is pending further review. The PR [refactor(network): update DMQ message structure #776](https://github.com/txpipe/pallas/pull/776) has been created, reviewed and merged. The PR [CIP-0137 | Message Submission V2 + message id enforcement #1185](https://github.com/cardano-foundation/CIPs/pull/1185) has been created and is pending review
+- [Enforce Mithril crates versions in downstream Mithril crates #3245](https://github.com/input-output-hk/mithril/issues/3245): the PR [Add a script to check dependency version consistency #3261](https://github.com/input-output-hk/mithril/pull/3261) has been created and is pending review
+- [Prepare implementation of the prover input in STM #3137](https://github.com/input-output-hk/mithril/issues/3137): we have kept working on the issue
+- [Add off-circuit verification tests for recursive SNARK circuit prototype #3193](https://github.com/input-output-hk/mithril/issues/3193): the PR [test(halo2_ivc): add Layer C2 off-circuit verification tests #3259](https://github.com/input-output-hk/mithril/pull/3259) has been created and is being reviewed
+- [Prepare the refactoring of the recursive circuit #3126](https://github.com/input-output-hk/mithril/issues/3126): we have kept working on the issue
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): we have kept working on the issue
+
 ## 2026-05-11
 
 - [Implement SNARK-friendly protocol message #3146](https://github.com/input-output-hk/mithril/issues/3146): the PR [feat: SNARK-friendly protocol message #3254](https://github.com/input-output-hk/mithril/pull/3254) has been updated and it will be merged shortly
