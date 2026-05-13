@@ -98,6 +98,18 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-13
+
+- [Add off-circuit verification tests for recursive SNARK circuit prototype #3193](https://github.com/input-output-hk/mithril/issues/3193): the PR [test(halo2_ivc): add Layer C2 off-circuit verification tests #3259](https://github.com/input-output-hk/mithril/pull/3259) has been reviewed, approved and merged. The issue is closed
+- [Enforce Mithril crates versions in downstream Mithril crates #3245](https://github.com/input-output-hk/mithril/issues/3245): the PR [Add a script to check dependency version consistency #3261](https://github.com/input-output-hk/mithril/pull/3261) has been reviewed, approved and merged. The issue is closed. The follow-up PRs [Update minor version of mithril-stm dependency
+ to 0.10.18 for consistency #3263](https://github.com/input-output-hk/mithril/pull/3263) and [refactor(ci): fix typo in log message of crate-version-checker script #3264](https://github.com/input-output-hk/mithril/pull/3264) have been created, reviewed, approved and merged the same day
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): the PR [feat: updated DMQ message id enforcement #3260](https://github.com/input-output-hk/mithril/pull/3260) has been updated and received review comments, it is pending pallas update
+- [Prepare SNARK-friendly genesis certificate implementation #3262](https://github.com/input-output-hk/mithril/issues/3262): the issue has been created and is pending review
+- [Prepare implementation of the prover input in STM #3137](https://github.com/input-output-hk/mithril/issues/3137): the issue has been reviewed and approved
+- [Enhance synchronization of immutable files of Cardano database #3243](https://github.com/input-output-hk/mithril/issues/3243): we have kept working on the issue
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): the pR [refactor: strengthen unknown and future signed entity support #3265](https://github.com/input-output-hk/mithril/pull/3265) has been created and is pending review
+- [Prepare the refactoring of the recursive circuit #3126](https://github.com/input-output-hk/mithril/issues/3126): we have kept working on the issue
+
 ## 2026-05-12
 
 - [Implement SNARK-friendly protocol message #3146](https://github.com/input-output-hk/mithril/issues/3146): the PR [feat: SNARK-friendly protocol message #3254](https://github.com/input-output-hk/mithril/pull/3254) has been reviewed, approved and merged. The issue is closed
