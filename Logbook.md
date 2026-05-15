@@ -98,6 +98,18 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-15
+
+- [Replace temporary certificate circuit with STM circuit #3195](https://github.com/input-output-hk/mithril/issues/3195): the PR [#3266](https://github.com/input-output-hk/mithril/pull/3266) has been reviewed and received a first approval, it is pending further review
+- [Prepare SNARK-friendly genesis certificate implementation #3262](https://github.com/input-output-hk/mithril/issues/3262): the plan is being reviewed
+- [Implement SNARK-friendly genesis certificate #3145](https://github.com/input-output-hk/mithril/issues/3145): we have started to work on the issue
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): we have kept working on the issue
+- [Enhance synchronization of immutable files of Cardano database #3243](https://github.com/input-output-hk/mithril/issues/3243): we have kept working on the issue
+- [Enhance protocol security page on website #2703](https://github.com/input-output-hk/mithril/issues/2703): we have kept working on the issue
+- [Prepare the refactoring of the recursive circuit #3126](https://github.com/input-output-hk/mithril/issues/3126): we have kept working on the issue
+- [Prepare implementation of the prover input in STM #3137](https://github.com/input-output-hk/mithril/issues/3137): we have kept working on the issue
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): we have kept working on the issue
+
 ## 2026-05-13
 
 - [Add off-circuit verification tests for recursive SNARK circuit prototype #3193](https://github.com/input-output-hk/mithril/issues/3193): the PR [test(halo2_ivc): add Layer C2 off-circuit verification tests #3259](https://github.com/input-output-hk/mithril/pull/3259) has been reviewed, approved and merged. The issue is closed
