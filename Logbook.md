@@ -98,6 +98,25 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-18
+
+- [ Replace temporary certificate circuit with STM circuit #3195](https://github.com/input-output-hk/mithril/issues/3195): the PR [refactor(halo2_ivc): replace temporary Certificate circuit with StmCertificateCircuit #3266](https://github.com/input-output-hk/mithril/pull/3266) has been reviewed, approved and merged. The issue is closed
+- [Prepare implementation of the prover input in STM #3137](https://github.com/input-output-hk/mithril/issues/3137): the issue is closed
+- [Recursive SNARK aggregation primitives: Prepare prover input #3138](https://github.com/input-output-hk/mithril/issues/3138): the PR [feat(stm): Prepare prover input - Phase 1 and Phase 2 #3267](https://github.com/input-output-hk/mithril/pull/3267) has been reviewed and received a first approval, it is pending further review
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): the PR [refactor: strengthen unknown and future signed entity support #3265](https://github.com/input-output-hk/mithril/pull/3265) has been reviewed and will be merged shortly
+- [Release `2623` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): the issue has been created
+- [Remove Cardano database `v1` backend #3268](https://github.com/input-output-hk/mithril/issues/3268): the issue has been created and groomed
+- [Prototype Cardano node ledger state certification #3269](https://github.com/input-output-hk/mithril/issues/3269): the issue has been created and groomed
+- [Enhance support of genesis verification key in explorer #3270](https://github.com/input-output-hk/mithril/issues/3270): the issue has been created and groomed
+- [Circuit keys caching for SNARK circuit in STM #3043](https://github.com/input-output-hk/mithril/issues/3043): we have kept working on the issue
+- [Enhance synchronization of immutable files of Cardano database #3243](https://github.com/input-output-hk/mithril/issues/3243): we have kept working on the issue
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): we have kept working on the issue
+- [Prepare SNARK-friendly genesis certificate implementation #3262](https://github.com/input-output-hk/mithril/issues/3262): we have kept working on the issue
+- [Prepare the refactoring of the recursive circuit #3126](https://github.com/input-output-hk/mithril/issues/3126): we have kept working on the issue
+- [Enhance protocol security page on website #2703](https://github.com/input-output-hk/mithril/issues/2703): we have kept working on the issue
+- [Implement SNARK-friendly genesis certificate #3145](https://github.com/input-output-hk/mithril/issues/3145): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+
 ## 2026-05-15
 
 - [Replace temporary certificate circuit with STM circuit #3195](https://github.com/input-output-hk/mithril/issues/3195): the PR [#3266](https://github.com/input-output-hk/mithril/pull/3266) has been reviewed and received a first approval, it is pending further review
