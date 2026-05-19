@@ -98,6 +98,20 @@ try to fix all links in the wiki at least
 
 # May 2026
 
+## 2026-05-19
+
+- [Recursive SNARK aggregation primitives: Prepare prover input #3138](https://github.com/input-output-hk/mithril/issues/3138): the PR [feat(stm): Prepare prover input - Phase 1 and Phase 2 #3267](https://github.com/input-output-hk/mithril/pull/3267) has been reviewed and received another approval, it will be merged shortly
+- [Add Certificate Circuit Benchmarks to answer Auditors questions #3274](https://github.com/input-output-hk/mithril/issues/3274): the PR [feat(mithril-stm): add reproducible benchmarks for StmCertificateCircuit #3275](https://github.com/input-output-hk/mithril/pull/3275) has been updated, reviewed, received a first approval and review comments, it is pending further review
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): the PR [feat: updated DMQ message id enforcement #3260](https://github.com/input-output-hk/mithril/pull/3260) has been updated and the PR [Backport DMQ message structure update to v0 #777](https://github.com/txpipe/pallas/pull/777) has been created and is pending review
+- [Transfer repository to `IntersectMBO` organization #3276](https://github.com/input-output-hk/mithril/issues/3276): the issue has been created and groomed
+- [Circuit keys caching for SNARK circuit in STM #3043](https://github.com/input-output-hk/mithril/issues/3043): we have kept working on the issue
+- [Enhance synchronization of immutable files of Cardano database #3243](https://github.com/input-output-hk/mithril/issues/3243): we have kept working on the issue
+- [Robust support for unknown and in progress signed entity types #3172](https://github.com/input-output-hk/mithril/issues/3172): the PR [refactor: strengthen unknown and future signed entity support #3265](https://github.com/input-output-hk/mithril/pull/3265) has been updated, reviewed and merged. The issue is closed
+- [Enhance protocol security page on website #2703](https://github.com/input-output-hk/mithril/issues/2703): we have kept working on the issue
+- [Prepare SNARK-friendly genesis certificate implementation #3262](https://github.com/input-output-hk/mithril/issues/3262): we have kept working on the issue
+- [Implement SNARK-friendly genesis certificate #3145](https://github.com/input-output-hk/mithril/issues/3145): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+
 ## 2026-05-18
 
 - [ Replace temporary certificate circuit with STM circuit #3195](https://github.com/input-output-hk/mithril/issues/3195): the PR [refactor(halo2_ivc): replace temporary Certificate circuit with StmCertificateCircuit #3266](https://github.com/input-output-hk/mithril/pull/3266) has been reviewed, approved and merged. The issue is closed
