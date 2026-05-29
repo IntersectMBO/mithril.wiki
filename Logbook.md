@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [June 26](#june-2026)
 * [May 26](#may-2026)
 * [April 26](#april-2026)
 * [March 26](#march-2026)
@@ -96,7 +97,20 @@ try to fix all links in the wiki at least
 
 ## 
 
+# June 2026
+
 # May 2026
+
+## 2026-05-29
+
+- [Circuit keys caching for SNARK circuit in STM #3043](https://github.com/input-output-hk/mithril/issues/3043): the [PR feat(stm): add disk-backed VK/PK caching with TrustedSetupProvider wiring #3282](https://github.com/input-output-hk/mithril/pull/3282) has been reviewed, approved and merged. The issue is closed
+- [Enhance support of genesis verification key in explorer #3270](https://github.com/input-output-hk/mithril/issues/3270): the [PR feature: custom genesis verification key support in explorer #3291](https://github.com/input-output-hk/mithril/pull/3291) has been updated, reviewed and received approvals it will be merged shortly
+- [Implement SNARK-friendly genesis certificate #3145](https://github.com/input-output-hk/mithril/issues/3145): we have kept working on the issue
+- [Recursive SNARK aggregation primitives: Prepare prover input #3138](https://github.com/input-output-hk/mithril/issues/3138): we have kept working on the issue
+- [Refactor SNARK recursive circuit - Type consistency #3128](https://github.com/input-output-hk/mithril/issues/3128): we have kept working on the issue
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+- [Prototype Cardano node ledger state certification #3269](https://github.com/input-output-hk/mithril/issues/3269): we have kept working on the issue
 
 ## 2026-05-28
 
