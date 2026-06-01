@@ -99,6 +99,22 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-01
+
+- [Enhance support of genesis verification key in explorer #3270](https://github.com/input-output-hk/mithril/issues/3270): the [PR feature: custom genesis verification key support in explorer #3291](https://github.com/input-output-hk/mithril/pull/3291) has been reviewed, approved and merged. The issue is closed
+- [Refactor SNARK recursive circuit - Type consistency #3128](https://github.com/input-output-hk/mithril/issues/3128): the [PR refactor(mithril-stm): type consistency for halo2 IVC #3293](https://github.com/input-output-hk/mithril/pull/3293) has been updated and received review comments, it is pending further review
+- [`fails_with_empty_signatures` flakes in CI due to concurrent SRS temp file collision #3292](https://github.com/input-output-hk/mithril/issues/3292): the [PR fix flaky test race on shared SRS temp file #3294](https://github.com/input-output-hk/mithril/pull/3294) has been updated and received review comments, it is pending further review
+- [Recursive SNARK aggregation primitives: Prepare prover input #3138](https://github.com/input-output-hk/mithril/issues/3138): we have kept working on the issue
+- [Implement SNARK-friendly genesis certificate #3145](https://github.com/input-output-hk/mithril/issues/3145): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+- [Prototype Cardano node ledger state certification #3269](https://github.com/input-output-hk/mithril/issues/3269): we have kept working on the issue
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): we have kept working on the issue
+- [Remove Mithril nodes support in `mithril-devnet` #3295](https://github.com/input-output-hk/mithril/issues/3295): the issue has been created and groomed
+- [Add integration tests for unknown signed entity type in signer and aggregator #3296](https://github.com/input-output-hk/mithril/issues/3296): the issue has been created and groomed
+- [Update ledger state snapshot selection in artifacts #3298](https://github.com/input-output-hk/mithril/issues/3298): the issue has been created and groomed
+- [Upgrade to Pallas `1.1.0` #3297](https://github.com/input-output-hk/mithril/issues/3297): the issue has been created and groomed
+- [Refactor unsafe SNARK setup #3300](https://github.com/input-output-hk/mithril/issues/3300): the issue has been created and groomed
+
 # May 2026
 
 ## 2026-05-29
