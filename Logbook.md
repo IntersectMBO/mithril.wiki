@@ -99,6 +99,20 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-02
+
+- [Implement SNARK-friendly genesis certificate #3145](https://github.com/input-output-hk/mithril/issues/3145): the draft [PR feat: SNARK-friendly genesis certificate #3304](https://github.com/input-output-hk/mithril/pull/3304) has been created
+- [`fails_with_empty_signatures` flakes in CI due to concurrent SRS temp file collision #3292](https://github.com/input-output-hk/mithril/issues/3292): the [PR fix flaky test race on shared SRS temp file #3294](https://github.com/input-output-hk/mithril/pull/3294) has been updated and is pending review
+- [Refactor SNARK recursive circuit - Type consistency #3128](https://github.com/input-output-hk/mithril/issues/3128): the [PR refactor(mithril-stm): type consistency for halo2 IVC #3293](https://github.com/input-output-hk/mithril/pull/3293) has been updated, it is pending further review. It will be merged shortly
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): the [PR feat: updated DMQ message id enforcement #3260](https://github.com/input-output-hk/mithril/pull/3260) has been updated
+- [Update DMQ node to `0.5.0.0` #3302](https://github.com/input-output-hk/mithril/issues/3302): the issue has been created and groomed
+- [Support for DMQ ledger peers #3303](https://github.com/input-output-hk/mithril/issues/3303): the issue has been created and groomed
+- [Prototype Cardano node ledger state certification #3269](https://github.com/input-output-hk/mithril/issues/3269): we have kept working on the issue, and the developments have been pushed to the branch [ctl/3269-prototype-Cardano-node-ledger-state-certification](https://github.com/input-output-hk/mithril/compare/main...ctl/3269-prototype-Cardano-node-ledger-state-certification)
+- [Recursive SNARK aggregation primitives: Prepare prover input #3138](https://github.com/input-output-hk/mithril/issues/3138): we have kept working on the issue
+- [Optimize e2e tests for SNARK #3151](https://github.com/input-output-hk/mithril/issues/3151): we have kept working on the issue
+- [Remove Mithril nodes support in `mithril-devnet` #3295](https://github.com/input-output-hk/mithril/issues/3295): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+
 ## 2026-06-01
 
 - [Enhance support of genesis verification key in explorer #3270](https://github.com/input-output-hk/mithril/issues/3270): the [PR feature: custom genesis verification key support in explorer #3291](https://github.com/input-output-hk/mithril/pull/3291) has been reviewed, approved and merged. The issue is closed
