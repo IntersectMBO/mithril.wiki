@@ -99,6 +99,20 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-05
+
+- [Remove Mithril nodes support in `mithril-devnet` #3295](https://github.com/input-output-hk/mithril/issues/3295): the [PR Remove mithril nodes supports in mithril devnet #3311](https://github.com/input-output-hk/mithril/pull/3311) has been reviewed, approved and merged. The issue is closed
+- [Refactor SNARK recursive circuit - Naming alignment #3130](https://github.com/input-output-hk/mithril/issues/3130): the [PR refactor(mithril-stm): align halo2 IVC naming #3309](https://github.com/input-output-hk/mithril/pull/3309) has been reviewed, approved and merged. The issue is closed
+- [Implement SNARK-friendly genesis certificate #3145](https://github.com/input-output-hk/mithril/issues/3145): the [PR feat: SNARK-friendly genesis certificate primitives #3304](https://github.com/input-output-hk/mithril/pull/3304) has been updated and is pending merge, and the [PR feat: dual-signature genesis certificate and wiring #3306](https://github.com/input-output-hk/mithril/pull/3306) has been updated and is pending merge
+- [Prototype Cardano node ledger state certification #3269](https://github.com/input-output-hk/mithril/issues/3269): the draft PR [feat: prototype Cardano node ledger state certification #3305](https://github.com/input-output-hk/mithril/pull/3305) is being reviewed
+- [Recursive SNARK aggregation primitives: Prepare prover input #3138](https://github.com/input-output-hk/mithril/issues/3138): we have kept working on the issue
+- [Recursive SNARK aggregation primitives: Verify SNARK proof #3140](https://github.com/input-output-hk/mithril/issues/3140): we have kept working on the issue
+- [Optimize e2e tests for SNARK #3151](https://github.com/input-output-hk/mithril/issues/3151): we have kept working on the issue
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): we have kept working on the issue
+- [Update DMQ node to `0.6.0.0` #3302](https://github.com/input-output-hk/mithril/issues/3302): we have kept working on the issue
+- [Adapt certificate chain to support recursive SNARK #3147](https://github.com/input-output-hk/mithril/issues/3147): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+
 ## 2026-06-04
 
 - [Formatted list of de-registered signersin explorer misses aliases #3310](https://github.com/input-output-hk/mithril/issues/3310): the issue has been created and the [PR fix: pools tickers missing in mithril-explorer #3312](https://github.com/input-output-hk/mithril/pull/3312) has been created, reviewed, approved and merged. The issue is closed
