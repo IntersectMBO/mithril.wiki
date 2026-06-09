@@ -99,6 +99,21 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-09
+
+- [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): the [PR feat: updated DMQ message id enforcement #3260](https://github.com/input-output-hk/mithril/pull/3260) has been reviewed, approved and merged. The issue is closed
+- [Update DMQ node to `0.6.0.0` #3302](https://github.com/input-output-hk/mithril/issues/3302): the [PR feat: updated DMQ message id enforcement #3260](https://github.com/input-output-hk/mithril/pull/3260) has been reviewed, approved and merged. The issue is closed
+- [Support for DMQ ledger peers #3303](https://github.com/input-output-hk/mithril/issues/3303): the [PR feat: ledger peers support for DMQ node #3318](https://github.com/input-output-hk/mithril/pull/3318) has been reviewed, approved and merged. The issue is closed
+- [Prototype Cardano node ledger state certification #3269](https://github.com/input-output-hk/mithril/issues/3269): we have concluded the work and the issue is closed
+- [Optimize e2e tests for SNARK #3151](https://github.com/input-output-hk/mithril/issues/3151): the [PR refactor(end-to-end): promote scenario to commands, switch epoch length based wait duration, rework and cleanup assertions #3316](https://github.com/input-output-hk/mithril/pull/3316) has been reviewed, approved and merged
+- [Update ledger state snapshot selection in artifacts #3298](https://github.com/input-output-hk/mithril/issues/3298): the [PR Package only one ledger state snapshot for Cardano node version above 10.4 #3317](https://github.com/input-output-hk/mithril/pull/3317) has been reviewed and approved. It will be merged once the new distribution has been cut
+- [Recursive SNARK aggregation primitives: Prepare prover input #3138](https://github.com/input-output-hk/mithril/issues/3138): the [PR feat(stm): Prepare prover input - Phase 4 #3313](https://github.com/input-output-hk/mithril/pull/3313) has been updated and received review comments, it is pending further review
+- [Recursive SNARK aggregation primitives: Verify SNARK proof #3140](https://github.com/input-output-hk/mithril/issues/3140): the [PR implement `verify` IVC proof over blake2b #3315](https://github.com/input-output-hk/mithril/pull/3315) has been updated and received review comments, it is pending further review
+- [Release `2624` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Adapt certificate chain to support recursive SNARK #3147](https://github.com/input-output-hk/mithril/issues/3147): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+- [Upgrade to Pallas `1.1.0` #3297](https://github.com/input-output-hk/mithril/issues/3297): we have started to work on the issue
+
 ## 2026-06-08
 
 - [Implement SNARK-friendly genesis certificate #3145](https://github.com/input-output-hk/mithril/issues/3145): the [PR feat: SNARK-friendly genesis certificate primitives #3304](https://github.com/input-output-hk/mithril/pull/3304) and the [PR feat: dual-signature genesis certificate and wiring #3306](https://github.com/input-output-hk/mithril/pull/3306) have been reviewed, approved and merged. The issue is closed
