@@ -99,6 +99,19 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-10
+
+- [Recursive SNARK aggregation primitives: Prepare prover input #3138](https://github.com/input-output-hk/mithril/issues/3138): the [PR feat(stm): Prepare prover input - Phase 4 #3313](https://github.com/input-output-hk/mithril/pull/3313) has been reviewed and received a first approval, it is pending further review
+- [Adapt certificate chain to support recursive SNARK #3147](https://github.com/input-output-hk/mithril/issues/3147): the [PR feat: certificate chain support for IVC SNARK #3322](https://github.com/input-output-hk/mithril/pull/3322) has been created and received review comments, it is pending further review
+- [Release `2624` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): the [PR docs: rotate documentation for `2624` distribution #3320](https://github.com/input-output-hk/mithril/pull/3320) and the [PR docs: update CHANGELOG with `2624.0` distribution 
+#3321](https://github.com/input-output-hk/mithril/pull/3321) have been created and received review comments, they are pending further review
+- [Recursive SNARK aggregation primitives: Verify SNARK proof #3140](https://github.com/input-output-hk/mithril/issues/3140): the [PR implement `verify` IVC proof over blake2b #3315](https://github.com/input-output-hk/mithril/pull/3315) has been updated and received review comments, it is pending further review
+- [Update ledger state snapshot selection in artifacts #3298](https://github.com/input-output-hk/mithril/issues/3298): we have kept working on the issue
+- [Optimize e2e tests for SNARK #3151](https://github.com/input-output-hk/mithril/issues/3151): we have kept working on the issue
+- [Upgrade to Pallas `1.1.0` #3297](https://github.com/input-output-hk/mithril/issues/3297): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): the issue has been created and groomed
+
 ## 2026-06-09
 
 - [Enforcement of DMQ message id format #3251](https://github.com/input-output-hk/mithril/issues/3251): the [PR feat: updated DMQ message id enforcement #3260](https://github.com/input-output-hk/mithril/pull/3260) has been reviewed, approved and merged. The issue is closed
