@@ -99,6 +99,21 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+  ## 2026-06-12
+
+  - [Recursive SNARK aggregation primitives: Verify SNARK proof #3140](https://github.com/input-output-hk/mithril/issues/3140): the [PR implement `verify` IVC proof over blake2b/poseidon #3315](https://github.com/input-output-hk/mithril/pull/3315) has been reviewed, approved and merged. The issue is closed
+  - [Update ledger state snapshot selection in artifacts #3298](https://github.com/input-output-hk/mithril/issues/3298): the [PR Package only one ledger state snapshot for Cardano node version above 10.4 #3317](https://github.com/input-output-hk/mithril/pull/3317) has been reviewed, approved and merged. The issue is closed
+  - [Optimize e2e tests for SNARK #3151](https://github.com/input-output-hk/mithril/issues/3151): the [PR feat(ci): e2e light scenario for snark running in nightly ci #3325](https://github.com/input-output-hk/mithril/pull/3325) has been reviewed, approved and merged, and the follow-up [PR chore(ci): extend timeout for e2e workflow to 120 minutes #3331](https://github.com/input-output-hk/mithril/pull/3331) has been created and approved, it is pending further review. The issue is closed
+  - [Recursive SNARK aggregation primitives: Create SNARK proof with circuit #3139](https://github.com/input-output-hk/mithril/issues/3139): the [PR feat(mithril-stm): implement `IvcProver::prove` #3327](https://github.com/input-output-hk/mithril/pull/3327) has been created and received review comments, it is pending further review
+  - [Adapt certificate chain to support recursive SNARK #3147](https://github.com/input-output-hk/mithril/issues/3147): the [PR feat: certificate chain support for IVC SNARK #3322](https://github.com/input-output-hk/mithril/pull/3322) has been reviewed and received a first approval, it is pending further review
+  - [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): the [PR frefactor(stm): Refactor prover input preparation #3326](https://github.com/input-output-hk/mithril/pull/3326) has been created and received review comments, it is pending further review
+  - [Test that SNARK circuits degree are unchanged #3330](https://github.com/input-output-hk/mithril/issues/3330): the issue has been created and groomed
+  - [Flaky CI on hydra run of `ci/hydra-build:x86_64-linux.mithril-common` #3329](https://github.com/input-output-hk/mithril/issues/3329): the issue has been created and groomed
+  - [Switch of aggregator does not work in explorer #3328](https://github.com/input-output-hk/mithril/issues/3328): the issue has been created and groomed
+  - [Release `2624` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+  - [Upgrade to Pallas `1.1.0` #3297](https://github.com/input-output-hk/mithril/issues/3297): we have kept working on the issue
+  - [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+
 ## 2026-06-11
 
 - [Recursive SNARK aggregation primitives: Prepare prover input #3138](https://github.com/input-output-hk/mithril/issues/3138): the [PR feat(stm):Prepare prover input - Phase 4 #3313](https://github.com/input-output-hk/mithril/pull/3313) has been reviewed, approved and merged. The issue is closed
