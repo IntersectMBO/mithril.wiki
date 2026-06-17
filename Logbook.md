@@ -99,6 +99,23 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-17
+
+- [Move slow tests to slow tier #3337](https://github.com/input-output-hk/mithril/issues/3337): the PR [feat(mithril-stm): implement `IvcProver::prove` #3327](https://github.com/input-output-hk/mithril/pull/3327) has been reviewed, approved and merged. The
+issue is closed
+- [Add missing ancillary data for IVC aggregate signature creation #3341](https://github.com/input-output-hk/mithril/issues/3341): the PR [feat: add missing ancillary data for IVC aggregate signature creation  #3340](https://github.com/input-output-hk/mithril/pull/3340) has been reviewed, approved and merged. The issue is closed
+- [Recursive SNARK aggregation primitives: Create SNARK proof with circuit #3139](https://github.com/input-output-hk/mithril/issues/3139): the PR [feat(mithril-stm): implement `IvcProver::prove` #3327](https://github.com/input-output-hk/mithril/pull/3327)
+has been reviewed, approved and merged. The issue is closed
+- [Recursive SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3141](https://github.com/input-output-hk/mithril/issues/3141): we have kept working on the issue
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): we have kept working on the issue
+- [Implement recursive SNARK proof generation and verification in end to end tests #3142](https://github.com/input-output-hk/mithril/issues/3142): we started to work on the issue
+- [Update Midnight ZK library audit status for SNARK #3122](https://github.com/input-output-hk/mithril/issues/3122): we have kept working on the issue
+- [Release `2625` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Upgrade to Pallas `1.1.0` #3297](https://github.com/input-output-hk/mithril/issues/3297): we have kept working on the issue
+- [Enhance support for discontinued signed entity types in aggregator #3332](https://github.com/input-output-hk/mithril/issues/3332): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+- [How to reduce the IVC tests duration #3343](https://github.com/input-output-hk/mithril/issues/3343): the issue has been created and groomed
+
 ## 2026-06-16
 
 - [Recursive SNARK aggregation primitives: Create SNARK proof with circuit #3139](https://github.com/input-output-hk/mithril/issues/3139): the PR [refactor: genesis preimage ancillary data #3335](https://github.com/input-output-hk/mithril/pull/3335) has been reviewed, approved and merged, and the PR [feat(mithril-stm): implement `IvcProver::prove` #3327](https://github.com/input-output-hk/mithril/pull/3327) has been reviewed and received a first approval, it is pending further review
