@@ -99,6 +99,18 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-18
+
+- [Update Midnight ZK library audit status for SNARK #3122](https://github.com/input-output-hk/mithril/issues/3122): we have concluded the work and the issue is closed
+- [How to reduce the IVC tests duration #3343](https://github.com/input-output-hk/mithril/issues/3343): the PR [Improve balance build/run time for future snark tests in CI #3342](https://github.com/input-output-hk/mithril/pull/3342) has been reviewed and merged
+- [Recursive SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3141](https://github.com/input-output-hk/mithril/issues/3141): we have kept working on the issue
+- [Implement recursive SNARK proof generation and verification in end to end tests #3142](https://github.com/input-output-hk/mithril/issues/3142): we have kept working on the issue, and we have been able to create the first recursive SNARK proof!
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): we have kept working on the issue
+- [Release `2626` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Upgrade to Pallas `1.1.0` #3297](https://github.com/input-output-hk/mithril/issues/3297): we have kept working on the issue
+- [Enhance support for discontinued signed entity types in aggregator #3332](https://github.com/input-output-hk/mithril/issues/3332): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+
 ## 2026-06-17
 
 - [Move slow tests to slow tier #3337](https://github.com/input-output-hk/mithril/issues/3337): the PR [feat(mithril-stm): implement `IvcProver::prove` #3327](https://github.com/input-output-hk/mithril/pull/3327) has been reviewed, approved and merged. The
