@@ -99,6 +99,20 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-19
+
+- [Enhance support for discontinued signed entity types in aggregator #3332](https://github.com/input-output-hk/mithril/issues/3332): the PR [refactor: enhanced support for unknown signed entity #3344](https://github.com/input-output-hk/mithril/pull/3344) has been reviewed and received a first approval, it will be merged shortly
+- [Implement recursive SNARK proof generation and verification in end to end tests #3142](https://github.com/input-output-hk/mithril/issues/3142): the draft PR [feat: support IVC SNARK prover in e2e tests #3347](https://github.com/input-output-hk/mithril/pull/3347) has been created
+- [How to reduce the IVC tests duration #3343](https://github.com/input-output-hk/mithril/issues/3343): the draft PR [DRAFT: reuse pre-computed data for 3343 #3345](https://github.com/input-output-hk/mithril/pull/3345) has been created
+- [Recursive SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3141](https://github.com/input-output-hk/mithril/issues/3141): we have kept working on the issue
+- [Activate recursive SNARK prover in dev network #3143](https://github.com/input-output-hk/mithril/issues/3143): we have started to work on the issue
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): we have kept working on the issue
+- [Refactor unsafe SNARK setup #3300](https://github.com/input-output-hk/mithril/issues/3300): we have kept working on the issue
+- [Release `2626` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Upgrade to Pallas `1.1.0` #3297](https://github.com/input-output-hk/mithril/issues/3297): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): the issue has been created and groomed, we have started to work on the issue
+
 ## 2026-06-18
 
 - [Update Midnight ZK library audit status for SNARK #3122](https://github.com/input-output-hk/mithril/issues/3122): we have concluded the work and the issue is closed
