@@ -99,6 +99,21 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-25
+
+- [Recursive SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3141](https://github.com/input-output-hk/mithril/issues/3141): the PR [feat(stm): wire IVC snark prover #3348](https://github.com/input-output-hk/mithril/pull/3348) has been reviewed, approved and merged. The issue is closed, the PR [refactor(stm):
+applying final comments of PR #3348 #3352](https://github.com/input-output-hk/mithril/pull/3352) has been created to apply the final review comments, it is pending review
+- [Flaky CI on hydra run of `ci/hydra-build:x86_64-linux.mithril-common` #3329](https://github.com/input-output-hk/mithril/issues/3329): the PR [Make kes_bytes file creation/write atomic for concurrent access #3353](https://github.com/input-output-hk/mithril/pull/3353) has been created, it is pending review
+- [Certification stopped on `ivc-snark-preview` network #3351](https://github.com/input-output-hk/mithril/issues/3351): the bug issue has been created and the problem has been identified and fixed. The neytwork should resume certification tomorrow
+- [Refactor unsafe SNARK setup #3300](https://github.com/input-output-hk/mithril/issues/3300): we have kept working on the issue
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): we have kept working on the issue
+- [Implement recursive SNARK proof generation and verification in end to end tests #3142](https://github.com/input-output-hk/mithril/issues/3142): we have kept working on the issue
+- [How to reduce the IVC tests duration #3343](https://github.com/input-output-hk/mithril/issues/3343): we have kept working on the issue
+- [Release `2626` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Ship Mithril signer node binary in Cardano node bundle in GitHub #3011](https://github.com/input-output-hk/mithril/issues/3011): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+- [Add integration tests for unknown signed entity type in signer and aggregator #3296](https://github.com/input-output-hk/mithril/issues/3296): we have kept working on the issue
+
 ## 2026-06-24
 
 - [Enhance versions bump script #3334](https://github.com/input-output-hk/mithril/issues/3334): the PR [Enhance versions bump script #3350](https://github.com/input-output-hk/mithril/pull/3350) has been reviewed, approved and merged. The issue is closed
