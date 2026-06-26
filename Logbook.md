@@ -99,6 +99,18 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-26
+
+- [Certification stopped on `ivc-snark-preview` network #3351](https://github.com/input-output-hk/mithril/issues/3351): the certification has resumed and the issue is closed
+- [Flaky CI on hydra run of `ci/hydra-build:x86_64-linux.mithril-common` #3329](https://github.com/input-output-hk/mithril/issues/3329): the PR [Make kes_bytes file creation/write atomic for concurrent access #3353](https://github.com/input-output-hk/mithril/pull/3353) has been reviewed and received a first approval, it is pending further review
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): the PR [refactor(stm): Refactor prover input preparation #3326](https://github.com/input-output-hk/mithril/pull/3326) has been updated and received review comments, it is pending further review
+- [Refactor unsafe SNARK setup #3300](https://github.com/input-output-hk/mithril/issues/3300): we have kept working on the issue
+- [Implement recursive SNARK proof generation and verification in end to end tests #3142](https://github.com/input-output-hk/mithril/issues/3142): we have kept working on the issue
+- [How to reduce the IVC tests duration #3343](https://github.com/input-output-hk/mithril/issues/3343): we have kept working on the issue
+- [Release `2626` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+- [Add integration tests for unknown signed entity type in signer and aggregator #3296](https://github.com/input-output-hk/mithril/issues/3296): we have kept working on the issue
+
 ## 2026-06-25
 
 - [Recursive SNARK aggregation primitives: Wire SNARK proof in aggregate signature #3141](https://github.com/input-output-hk/mithril/issues/3141): the PR [feat(stm): wire IVC snark prover #3348](https://github.com/input-output-hk/mithril/pull/3348) has been reviewed, approved and merged. The issue is closed, the PR [refactor(stm):
