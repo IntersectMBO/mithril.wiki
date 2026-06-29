@@ -99,6 +99,19 @@ try to fix all links in the wiki at least
 
 # June 2026
 
+## 2026-06-29
+
+- [Flaky CI on hydra run of `ci/hydra-build:x86_64-linux.mithril-common` #3329](https://github.com/input-output-hk/mithril/issues/3329): the PR [Make kes_bytes file creation/write atomic for concurrent access #3353](https://github.com/input-output-hk/mithril/pull/3353) has been reviewed, approved and merged. The issue is closed
+- [Implement recursive SNARK proof generation and verification in end to end tests #3142](https://github.com/input-output-hk/mithril/issues/3142): we have concluded the work and the issue is closed, and the follow-up PR [fix(aggregator): reject legacy Lagrange genesis key and fix epoch pruning order #3360](https://github.com/input-output-hk/mithril/pull/3360) has been created, it received review comments and is pending further review
+- [Add integration tests for unknown signed entity type in signer and aggregator #3296](https://github.com/input-output-hk/mithril/issues/3296): the PR [test: check unknown and discontinued signed entities in signers and aggregator integration tests #3355](https://github.com/input-output-hk/mithril/pull/3355) has been reviewed and received a first approval, it is pending further review
+- [Mark stale issues and PRs with GitHub workflow #3339](https://github.com/input-output-hk/mithril/issues/3339): the PR [Mark stale issues and PRs with GitHub workflow #3359](https://github.com/input-output-hk/mithril/pull/3359) has been reviewed and received a first approval, it is pending further review
+- [Refactor unsafe SNARK setup #3300](https://github.com/input-output-hk/mithril/issues/3300): the PR [refactor(mithril-stm): refactor and stabilize the SNARK setups #3349](https://github.com/input-output-hk/mithril/pull/3349) has been updated and received review comments, it is pending further review
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): the issue has been created and groomed
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): we have kept working on the issue
+- [How to reduce the IVC tests duration #3343](https://github.com/input-output-hk/mithril/issues/3343): we have kept working on the issue
+- [Release `2626` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+
 ## 2026-06-26
 
 - [Certification stopped on `ivc-snark-preview` network #3351](https://github.com/input-output-hk/mithril/issues/3351): the certification has resumed and the issue is closed
