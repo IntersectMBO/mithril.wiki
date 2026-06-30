@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [July 26](#july-2026)
 * [June 26](#june-2026)
 * [May 26](#may-2026)
 * [April 26](#april-2026)
@@ -97,7 +98,23 @@ try to fix all links in the wiki at least
 
 ## 
 
+# July
+
 # June 2026
+
+## 2026-06-30
+
+- [Add integration tests for unknown signed entity type in signer and aggregator #3296](https://github.com/input-output-hk/mithril/issues/3296): the PR [test: check unknown and discontinued signed entities in signers and aggregator integration tests #3355](https://github.com/input-output-hk/mithril/pull/3355) has been reviewed, approved and merged. The issue is closed
+- [Mark stale issues and PRs with GitHub workflow #3339](https://github.com/input-output-hk/mithril/issues/3339): the PR [Mark stale issues and PRs with GitHub workflow #3359](https://github.com/input-output-hk/mithril/pull/3359) and the PR [fix(ci): Fixing issue and PR labels exclusion of stale job #3363](https://github.com/input-output-hk/mithril/pull/3363) have been reviewed, approved and merged. The issue is closed
+- [Implement recursive SNARK proof generation and verification in end to end tests #3142](https://github.com/input-output-hk/mithril/issues/3142): the PR [fix(aggregator): reject legacy Lagrange genesis key and fix epoch pruning order #3360](https://github.com/input-output-hk/mithril/pull/3360) has been reviewed, approved and merged
+- [Refactor unsafe SNARK setup #3300](https://github.com/input-output-hk/mithril/issues/3300): the PR [refactor(mithril-stm): refactor and stabilize the SNARK setups #3349](https://github.com/input-output-hk/mithril/pull/3349) has been updated and received review comments, it is pending further review
+- [Capture e2e execution logs in artifacts #3362](https://github.com/input-output-hk/mithril/issues/3362): the issue has been created and groomed
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): we have kept working on the issue
+- [How to reduce the IVC tests duration #3343](https://github.com/input-output-hk/mithril/issues/3343): we have kept working on the issue
+- [Release `2626` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Enhance aggregator state machine to support `Blocked` state #3333](https://github.com/input-output-hk/mithril/issues/3333): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): we have kept working on the issue
 
 ## 2026-06-29
 
