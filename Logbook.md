@@ -16,6 +16,9 @@ try to fix all links in the wiki at least
 ## History
 
 * [July 26](#july-2026)
+
+### [2026-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2026-H1)
+
 * [June 26](#june-2026)
 * [May 26](#may-2026)
 * [April 26](#april-2026)
