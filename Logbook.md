@@ -16,6 +16,19 @@ try to fix all links in the wiki at least
 ## History
 
 * [July 26](#july-2026)
+* [2026-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2026-H1)
+* [2025-H2](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H2)
+* [2025-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H1)
+* [2024-H2](https://github.com/input-output-hk/mithril/wiki/Logbook-2024-H2)
+* [2024-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2024-H1)
+* [2023-H2](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H2)
+* [2023-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2023-H1)
+* [2022-H2](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H2)
+* [2022-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2022-H1)
+* [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+
+<details>
+<summary>Full history</summary>
 
 ### [2026-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2026-H1)
 
@@ -98,6 +111,7 @@ try to fix all links in the wiki at least
 
 ### 2021
 * [2021](https://github.com/input-output-hk/mithril/wiki/Logbook-2021#2021)
+</details>
 
 ## 
 
