@@ -117,6 +117,17 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-03
+
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): the PR [refactor(stm): Refactor prover input preparation #3326](https://github.com/input-output-hk/mithril/pull/3326) has been reviewed and approved. it will be merged shortly
+- [Implement recursive SNARK proof generation and verification in end to end tests #3142](https://github.com/input-output-hk/mithril/issues/3142): the PR [feat(e2e): support `IvcSnark` proofs and harden the e2e test suite waits #3365](https://github.com/input-output-hk/mithril/pull/3365) has been reviewed and approved. It will be merged shortly
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): the PR [feat: upgrade DMQ node to `0.7.0.0` #3361](https://github.com/input-output-hk/mithril/pull/3361) has been updated. Once the release `0.7.0.0` of DMQ node is available, it will be ready to be merged.
+- [Refactor SNARK recursive circuit - Midnight library decoupling #3129](https://github.com/input-output-hk/mithril/issues/3129): we have kept working on the issue
+- [Test that SNARK circuits degree are unchanged #3330](https://github.com/input-output-hk/mithril/issues/3330): we have kept working on the issue
+- [Release `2626` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Enhance aggregator state machine to support `Blocked` state #3333](https://github.com/input-output-hk/mithril/issues/3333): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+
 ## 2026-07-02
 
 - [Refactor unsafe SNARK setup #3300](https://github.com/input-output-hk/mithril/issues/3300): the PR [refactor(mithril-stm): refactor and stabilize the SNARK setups #3349](https://github.com/input-output-hk/mithril/pull/3349) has been reviewed, approved and merged. The issue is closed
