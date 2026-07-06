@@ -117,6 +117,18 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-06
+
+- [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): the PR [refactor(stm): Refactor prover input preparation #3326](https://github.com/input-output-hk/mithril/pull/3326) has been reviewed, approved and merged. The issue is closed
+- [Implement recursive SNARK proof generation and verification in end to end tests #3142](https://github.com/input-output-hk/mithril/issues/3142): the PR [feat(e2e): support `IvcSnark` proofs and harden the e2e test suite waits #3365](https://github.com/input-output-hk/mithril/pull/3365) has been reviewed, approved and merged
+- [Refactor SNARK recursive circuit - Midnight library decoupling #3129](https://github.com/input-output-hk/mithril/issues/3129): the PR [refactor(stm): rename recursive-circuit backend aliases to meaningful names #3368](https://github.com/input-output-hk/mithril/pull/3368) has been reviewed and approved. it will be merged shortly
+- [Test that SNARK circuits degree are unchanged #3330](https://github.com/input-output-hk/mithril/issues/3330): the PR [feat(stm): add tests to circuit degrees are unchanged #3370](https://github.com/input-output-hk/mithril/pull/3370) has been created, it is pending review
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): we have kept working on the issue
+- [Release `2626` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Enhance aggregator state machine to support `Blocked` state #3333](https://github.com/input-output-hk/mithril/issues/3333): we have kept working on the issue
+- [Capture e2e execution logs in artifacts #3362](https://github.com/input-output-hk/mithril/issues/3362): we have started to work on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+
 ## 2026-07-03
 
 - [Recursive SNARK aggregation primitives: Refactor preparation of prover input #3319](https://github.com/input-output-hk/mithril/issues/3319): the PR [refactor(stm): Refactor prover input preparation #3326](https://github.com/input-output-hk/mithril/pull/3326) has been reviewed and approved. it will be merged shortly
