@@ -117,6 +117,18 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-08
+
+- [Upgrade Rust to version `1.97` #3387](https://github.com/input-output-hk/mithril/issues/3387): the PR [fix: anticipate Rust `1.97` clippy warnings #3391](https://github.com/input-output-hk/mithril/pull/3391) has been reviewed, approved and merged. The issue is closed
+- [Mithril install script fails for `unstable` version #3386](https://github.com/input-output-hk/mithril/issues/3386): the bug issue has been created
+- [Release `2628` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Refactor SNARK recursive circuit - Modularity enhancement with gadgets #3131](https://github.com/input-output-hk/mithril/issues/3131): we have kept working on the issue
+- [Upgrade midnight-zk to `2.3.3` #3375](https://github.com/input-output-hk/mithril/issues/3375): we have kept working on the issue
+- [Enhance aggregator state machine to support `Blocked` state #3333](https://github.com/input-output-hk/mithril/issues/3333): we have kept working on the issue
+- [Capture e2e execution logs in artifacts #3362](https://github.com/input-output-hk/mithril/issues/3362): we have kept working on the issue
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+
 ## 2026-07-07
 
 - [Test that SNARK circuits degree are unchanged #3330](https://github.com/input-output-hk/mithril/issues/3330): the PR [feat(stm): add tests to circuit degrees are unchanged #3370](https://github.com/input-output-hk/mithril/pull/3370) has been reviewed, approved and merged. The issue is closed
