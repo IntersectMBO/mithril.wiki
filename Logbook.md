@@ -117,6 +117,17 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-09
+
+- [Mithril install script fails for `unstable` version #3386](https://github.com/input-output-hk/mithril/issues/3386): the PR [fix: harden the Mithril install script against GitHub API errors #3401](https://github.com/input-output-hk/mithril/pull/3401) has been reviewed, approved and merged. The issue is closed
+- [Enhance aggregator state machine to support `Blocked` state #3333](https://github.com/input-output-hk/mithril/issues/3333): the PR [feat(aggregator): add state machine `blocked` state #3372](https://github.com/input-output-hk/mithril/pull/3372) has been reviewed, approved and merged. The issue is closed
+- [Refactor SNARK recursive circuit - Modularity enhancement with gadgets #3131](https://github.com/input-output-hk/mithril/issues/3131): the PR [refactor(mithril-stm): enhance halo2_ivc modularity with gadgets #3402](https://github.com/input-output-hk/mithril/pull/3402) has been reviewed and received a first approval, it is pending further review
+- [Upgrade midnight-zk to `2.3.3` #3375](https://github.com/input-output-hk/mithril/issues/3375): the PR [feat(stm): DO NOT MERGE CIRCUIT KEYS UPDATED and upgrade midnight zk 2.3.3 #3400](https://github.com/input-output-hk/mithril/pull/3400) has been updated and received review comments, it is pending further review
+- [Capture e2e execution logs in artifacts #3362](https://github.com/input-output-hk/mithril/issues/3362): the PR [Capture e2e execution logs in artifacts #3404](https://github.com/input-output-hk/mithril/pull/3404) has been updated and received review comments, it is pending further review
+- [Release `2628` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+
 ## 2026-07-08
 
 - [Upgrade Rust to version `1.97` #3387](https://github.com/input-output-hk/mithril/issues/3387): the PR [fix: anticipate Rust `1.97` clippy warnings #3391](https://github.com/input-output-hk/mithril/pull/3391) has been reviewed, approved and merged. The issue is closed
