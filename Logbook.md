@@ -127,6 +127,7 @@ try to fix all links in the wiki at least
 - [Analyze and optimize the testing strategy of the STM SNARK modules #3405](https://github.com/input-output-hk/mithril/issues/3405): we have started to work on the issue
 - [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): we have kept working on the issue
 - [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+- We have also rotated the KES keys of the test SPOs we operate
 
 ## 2026-07-09
 
