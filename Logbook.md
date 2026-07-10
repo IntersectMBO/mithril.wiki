@@ -117,6 +117,17 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-10
+
+- [Refactor SNARK recursive circuit - Modularity enhancement with gadgets #3131](https://github.com/input-output-hk/mithril/issues/3131): the PR [refactor(mithril-stm): enhance halo2_ivc modularity with gadgets #3402](https://github.com/input-output-hk/mithril/pull/3402) has been reviewed, approved and merged. The issue is closed
+- [Capture e2e execution logs in artifacts #3362](https://github.com/input-output-hk/mithril/issues/3362): the PR [Capture e2e execution logs in artifacts #3404](https://github.com/input-output-hk/mithril/pull/3404) has been reviewed and approved. It will be merged shortly
+- [Remove `docker-build:` in make files #3406](https://github.com/input-output-hk/mithril/issues/3406): the issue has been created and the PR [Remove docker-build #3407](https://github.com/input-output-hk/mithril/pull/3407) has been created, reviewed and received a first approval, it is pending further review
+- [Upgrade midnight-zk to `2.3.3` #3375](https://github.com/input-output-hk/mithril/issues/3375): the PR [feat(stm): DO NOT MERGE CIRCUIT KEYS UPDATED and upgrade midnight zk 2.3.3 #3400](https://github.com/input-output-hk/mithril/pull/3400) has been updated and received review comments, it is pending further review
+- [Release `2628` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Analyze and optimize the testing strategy of the STM SNARK modules #3405](https://github.com/input-output-hk/mithril/issues/3405): we have started to work on the issue
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+
 ## 2026-07-09
 
 - [Mithril install script fails for `unstable` version #3386](https://github.com/input-output-hk/mithril/issues/3386): the PR [fix: harden the Mithril install script against GitHub API errors #3401](https://github.com/input-output-hk/mithril/pull/3401) has been reviewed, approved and merged. The issue is closed
