@@ -117,6 +117,20 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-15
+
+- [Capture e2e execution logs in artifacts #3362](https://github.com/input-output-hk/mithril/issues/3362): the PR [Capture e2e execution logs in artifacts #3404](https://github.com/input-output-hk/mithril/pull/3404) has been reviewed, approved and merged. The issue is closed
+- [Remove `docker-build:` in make files #3406](https://github.com/input-output-hk/mithril/issues/3406): the PR [Remove docker-build #3407](https://github.com/input-output-hk/mithril/pull/3407) has been reviewed, approved and merged. The issue is closed
+- [Refactor the non-recursive SNARK proof to not carry the circuit verification key #3380](https://github.com/input-output-hk/mithril/issues/3380): the PR [refactor(stm): carry the non-recursive SNARK verifying key in ancillary verifier data #3408](https://github.com/input-output-hk/mithril/pull/3408) has been reviewed and approved, it will be merged shortly
+- [Upgrade midnight-zk to `2.3.3` #3375](https://github.com/input-output-hk/mithril/issues/3375): the PR [feat(stm): upgrade midnight zk 2.3.3 and update the circuit keys #3400](https://github.com/input-output-hk/mithril/pull/3400) has been updated and approved. It will be merged shortly
+- [Enhance aggregator support for signatures when not ready #3409](https://github.com/input-output-hk/mithril/issues/3409): the issue has been created and groomed
+- [Simplify the `SignersRegistrationRetriever` trait #3410](https://github.com/input-output-hk/mithril/issues/3410): the issue has been created and groomed
+- [Release `2628` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/input-output-hk/mithril/issues/3392): we have kept working on the issue
+- [Analyze and optimize the testing strategy of the STM SNARK modules #3405](https://github.com/input-output-hk/mithril/issues/3405): we have kept working on the issue
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+
 ## 2026-07-10
 
 - [Refactor SNARK recursive circuit - Modularity enhancement with gadgets #3131](https://github.com/input-output-hk/mithril/issues/3131): the PR [refactor(mithril-stm): enhance halo2_ivc modularity with gadgets #3402](https://github.com/input-output-hk/mithril/pull/3402) has been reviewed, approved and merged. The issue is closed
