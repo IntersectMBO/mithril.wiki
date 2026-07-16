@@ -117,6 +117,22 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-16
+
+- [Refactor the non-recursive SNARK proof to not carry the circuit verification key #3380](https://github.com/input-output-hk/mithril/issues/3380): the PR [refactor(stm): carry the non-recursive SNARK verifying key in ancillary verifier data #3408](https://github.com/input-output-hk/mithril/pull/3408) has been reviewed, approved and merged. The issue is closed
+- [Upgrade midnight-zk to `2.3.3` #3375](https://github.com/input-output-hk/mithril/issues/3375): we have kept working on the issue
+- [Release `2628` distribution #3271](https://github.com/input-output-hk/mithril/issues/3271): we have kept working on the issue
+- [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/input-output-hk/mithril/issues/3392): we have kept working on the issue
+- [Analyze and optimize the testing strategy of the STM SNARK modules #3405](https://github.com/input-output-hk/mithril/issues/3405): we have kept working on the issue
+- [Refactor error handling from Midnight library #3382](https://github.com/input-output-hk/mithril/issues/3382): we have started to work on the issue
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/input-output-hk/mithril/issues/3358): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/input-output-hk/mithril/issues/3346): we have kept working on the issue
+- [Simplify the `SignersRegistrationRetriever` trait #3410](https://github.com/input-output-hk/mithril/issues/3410): we have kept working on the issue
+- [Prepare website to docusaurus v4 #3411](https://github.com/input-output-hk/mithril/issues/3411): the issue has been created and groomed
+- [Add benchmarks for the IVC SNARK recursive circuit #3412](https://github.com/input-output-hk/mithril/issues/3412): the issue has been created and groomed
+- [Update documentation website to `docusaurus` stable version `3.10.2` #3413](https://github.com/input-output-hk/mithril/issues/3413): the issue has been created and groomed
+- [Update documentation website to `tailwind` `v4` #3414](https://github.com/input-output-hk/mithril/issues/3414): the issue has been created and groomed
+
 ## 2026-07-15
 
 - [Capture e2e execution logs in artifacts #3362](https://github.com/input-output-hk/mithril/issues/3362): the PR [Capture e2e execution logs in artifacts #3404](https://github.com/input-output-hk/mithril/pull/3404) has been reviewed, approved and merged. The issue is closed
