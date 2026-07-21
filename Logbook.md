@@ -117,6 +117,19 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-21
+
+- [Prepare documentation website to `docusaurus` `v4` #3411](https://github.com/IntersectMBO/mithril/issues/3411): we have concluded the work and the issue is closed
+- [Release `2628` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): we have kept working on the issue
+- [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/IntersectMBO/mithril/issues/3392): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue
+- [Analyze and optimize the testing strategy of the STM SNARK modules #3405](https://github.com/IntersectMBO/mithril/issues/3405): we have kept working on the issue
+- [Transfer repository to `IntersectMBO` organization #3276](https://github.com/IntersectMBO/mithril/issues/3276): we have kept working on the issue
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/IntersectMBO/mithril/issues/3358): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Update documentation website to `docusaurus` stable version `3.10.2` #3413](https://github.com/IntersectMBO/mithril/issues/3413): we have kept working on the issue
+- [Update documentation website to `tailwind` `v4` #3414](https://github.com/IntersectMBO/mithril/issues/3414): we have kept working on the issue
+
 ## 2026-07-20
 
 - [Enable plutus friendly hash for IVC proving #3307](https://github.com/IntersectMBO/mithril/issues/3307): the PR [feat(stm): enable plutus friendly hash #3417](https://github.com/IntersectMBO/mithril/pull/3417) has been reviewed, approved and merged. The issue is closed
