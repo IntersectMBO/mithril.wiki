@@ -117,6 +117,18 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-28
+
+- [Release `2630` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/IntersectMBO/mithril/issues/3358): we have kept working on the issue
+- [Use bytes encoding for aggregate signature in certificate message #3379](https://github.com/IntersectMBO/mithril/issues/3379): we have kept working on the issue
+- [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/IntersectMBO/mithril/issues/3392): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue
+- [Update documentation website to `docusaurus` stable version `3.10.2` #3413](https://github.com/IntersectMBO/mithril/issues/3413): we have kept working on the issue
+- [Update documentation website to `tailwind` `v4` #3414](https://github.com/IntersectMBO/mithril/issues/3414): we have kept working on the issue
+- [Create a local IPFS network #3434](https://github.com/IntersectMBO/mithril/issues/3434): we have kept working on the issue
+
 ## 2026-07-27
 
 - [Add benchmarks for the IVC SNARK recursive circuit #3412](https://github.com/IntersectMBO/mithril/issues/3412): the PR [feat(stm): add recursive IVC circuit benchmarks #3432](https://github.com/IntersectMBO/mithril/pull/3432) has been reviewed, approved and merged. The issue is closed
