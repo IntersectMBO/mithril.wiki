@@ -117,6 +117,19 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-29
+
+- [Release `2630` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): the draft PR [chore(ci): deactivate DMQ node in release networks #3440](https://github.com/IntersectMBO/mithril/pull/3440) and the draft PR [docs: update CHANGELOG with `2630.0` distribution #3442](https://github.com/IntersectMBO/mithril/pull/3442) have been created, reviewed and received a first approval, and the draft PR [docs: rotate documentation for `2630` distribution #3320](https://github.com/IntersectMBO/mithril/pull/3320) has received a further approval, they are all pending further review
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): the draft PR [feat: support for upcoming Cardano `11.1` #3441](https://github.com/IntersectMBO/mithril/pull/3441) has been created, reviewed and received a first approval, it is pending further review
+- [Use bytes encoding for aggregate signature in certificate message #3379](https://github.com/IntersectMBO/mithril/issues/3379): the PR [feat(common): encode the SNARK aggregate signature as bytes in the certificate message #3437](https://github.com/IntersectMBO/mithril/pull/3437) has been reviewed and received a first approval, it is pending further review
+- [Stop forcing rustls in the `future_snark` feature of STM #3423](https://github.com/IntersectMBO/mithril/issues/3423): the PR [fix(stm): stop forcing `rustls` in the `future_snark` feature #3439](https://github.com/IntersectMBO/mithril/pull/3439) has been reviewed and received a first approval, it is pending further review
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/IntersectMBO/mithril/issues/3358): we have kept working on the issue
+- [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/IntersectMBO/mithril/issues/3392): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue
+- [Update documentation website to `docusaurus` stable version `3.10.2` #3413](https://github.com/IntersectMBO/mithril/issues/3413): we have kept working on the issue
+- [Update documentation website to `tailwind` `v4` #3414](https://github.com/IntersectMBO/mithril/issues/3414): we have kept working on the issue
+- [Create a local IPFS network #3434](https://github.com/IntersectMBO/mithril/issues/3434): we have kept working on the issue
+
 ## 2026-07-28
 
 - [Release `2630` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): we have kept working on the issue
