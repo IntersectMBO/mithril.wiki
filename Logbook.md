@@ -117,6 +117,20 @@ try to fix all links in the wiki at least
 
 # July
 
+## 2026-07-30
+
+- [Update documentation website to `docusaurus` stable version `3.10.2` #3413](https://github.com/IntersectMBO/mithril/issues/3413): the PR [Docs/update tailwind and docusaurus #3430](https://github.com/IntersectMBO/mithril/pull/3430) has been reviewed, approved and merged. The issue is closed
+- [Update documentation website to `tailwind` `v4` #3414](https://github.com/IntersectMBO/mithril/issues/3414): the PR [Docs/update tailwind and docusaurus #3430](https://github.com/IntersectMBO/mithril/pull/3430) has been reviewed, approved and merged. The issue is closed
+- [Release `2630` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): The [2630.0](https://github.com/IntersectMBO/mithril/releases/tag/2630.0) distribution has been pre-released and deployed to the `pre-release-preview` network. The PR [chore(ci): deactivate DMQ node in release networks #3440](https://github.com/IntersectMBO/mithril/pull/3440) and the PR [docs: update CHANGELOG with `2630.0` distribution #3442](https://github.com/IntersectMBO/mithril/pull/3442) have been reviewed, approved and merged, and the PR [fix(infra): avoid huge warp backtraces in aggregator and relay logs #3444](https://github.com/IntersectMBO/mithril/pull/3444) has been created and received review comments, it is pending further review
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): the PR [feat: support for upcoming Cardano `11.1` #3441](https://github.com/IntersectMBO/mithril/pull/3441) has been reviewed, approved and merged
+- [Stop forcing rustls in the `future_snark` feature of STM #3423](https://github.com/IntersectMBO/mithril/issues/3423): the PR [fix(stm): stop forcing `rustls` in the `future_snark` feature #3439](https://github.com/IntersectMBO/mithril/pull/3439) has received a further approval. It will be merged shortly
+- [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/IntersectMBO/mithril/issues/3392): the draft PR [Add aggregator CLI commands for configuration parameters #3438](https://github.com/IntersectMBO/mithril/pull/3438) has been updated and received review comments, it is pending further review
+- [Reuse the cached unsafe SRS in the SNARK test setups #3433](https://github.com/IntersectMBO/mithril/issues/3433): the draft PR [refactor(stm): Reuse the cached unsafe SRS in the SNARK test setups #3443](https://github.com/IntersectMBO/mithril/pull/3443) has been created
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/IntersectMBO/mithril/issues/3358): we have kept working on the issue
+- [Use bytes encoding for aggregate signature in certificate message #3379](https://github.com/IntersectMBO/mithril/issues/3379): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue
+- [Create a local IPFS network #3434](https://github.com/IntersectMBO/mithril/issues/3434): we have kept working on the issue
+
 ## 2026-07-29
 
 - [Release `2630` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): the draft PR [chore(ci): deactivate DMQ node in release networks #3440](https://github.com/IntersectMBO/mithril/pull/3440) and the draft PR [docs: update CHANGELOG with `2630.0` distribution #3442](https://github.com/IntersectMBO/mithril/pull/3442) have been created, reviewed and received a first approval, and the draft PR [docs: rotate documentation for `2630` distribution #3320](https://github.com/IntersectMBO/mithril/pull/3320) has received a further approval, they are all pending further review
