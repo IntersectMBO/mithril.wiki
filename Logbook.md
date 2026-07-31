@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [August 26](#august-2026)
 * [July 26](#july-2026)
 * [2026-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2026-H1)
 * [2025-H2](https://github.com/input-output-hk/mithril/wiki/Logbook-2025-H2)
@@ -115,7 +116,22 @@ try to fix all links in the wiki at least
 
 ## 
 
+# August
+
 # July
+
+## 2026-07-31
+
+- [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/IntersectMBO/mithril/issues/3392): the PR [Add aggregator CLI commands for configuration parameters #3438](https://github.com/IntersectMBO/mithril/pull/3438) has been updated and received review comments, it is pending further review
+- [Release `2630` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): we have kept monitoring the `pre-release-preview` network which is working as expected. Also the first certificates for the Cardano Blocks and Transactions have been produced :tada: 
+- [Use bytes encoding for aggregate signature in certificate message #3379](https://github.com/IntersectMBO/mithril/issues/3379): we have kept working on the issue
+- [Stop forcing rustls in the `future_snark` feature of STM #3423](https://github.com/IntersectMBO/mithril/issues/3423): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/IntersectMBO/mithril/issues/3358): we have kept working on the issue
+- [Assess catchup from genesis certificate for SNARK follower aggregator #3389](https://github.com/IntersectMBO/mithril/issues/3389): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue
+- [Reuse the cached unsafe SRS in the SNARK test setups #3433](https://github.com/IntersectMBO/mithril/issues/3433): we have kept working on the issue
+- [Create a local IPFS network #3434](https://github.com/IntersectMBO/mithril/issues/3434): we have kept working on the issue
 
 ## 2026-07-30
 
