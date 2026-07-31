@@ -124,13 +124,13 @@ try to fix all links in the wiki at least
 
 - [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/IntersectMBO/mithril/issues/3392): the PR [Add aggregator CLI commands for configuration parameters #3438](https://github.com/IntersectMBO/mithril/pull/3438) has been updated and received review comments, it is pending further review
 - [Release `2630` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): we have kept monitoring the `pre-release-preview` network which is working as expected. Also the first certificates for the Cardano Blocks and Transactions have been produced :tada: 
-- [Use bytes encoding for aggregate signature in certificate message #3379](https://github.com/IntersectMBO/mithril/issues/3379): we have kept working on the issue
-- [Stop forcing rustls in the `future_snark` feature of STM #3423](https://github.com/IntersectMBO/mithril/issues/3423): we have kept working on the issue
+- [Use bytes encoding for aggregate signature in certificate message #3379](https://github.com/IntersectMBO/mithril/issues/3379): we have kept working on the issue, the PR [feat(common): encode the SNARK aggregate signature as bytes in the certificate message #3437](https://github.com/IntersectMBO/mithril/pull/3437) has received a first approval, it is pending further review
+- [Stop forcing rustls in the `future_snark` feature of STM #3423](https://github.com/IntersectMBO/mithril/issues/3423): we have kept working on the issue, the PR [fix(stm): stop forcing `rustls` in the `future_snark` feature #3439](https://github.com/IntersectMBO/mithril/pull/3439) has been approved, it is ready to be merged
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/IntersectMBO/mithril/issues/3358): we have kept working on the issue, the draft PR [feat: upgrade DMQ node to `0.7.0.0` #3361](https://github.com/IntersectMBO/mithril/pull/3361) has been approved, it is ready to be merged
+- [Reuse the cached unsafe SRS in the SNARK test setups #3433](https://github.com/IntersectMBO/mithril/issues/3433): we have kept working on the issue, the draft PR [refactor(stm): Reuse the cached unsafe SRS in the SNARK test setups #3443](https://github.com/IntersectMBO/mithril/pull/3443) is pending review
 - [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
-- [Update DMQ node to `0.7.0.0` #3358](https://github.com/IntersectMBO/mithril/issues/3358): we have kept working on the issue
-- [Assess catchup from genesis certificate for SNARK follower aggregator #3389](https://github.com/IntersectMBO/mithril/issues/3389): we have kept working on the issue
+- [Assess catchup from genesis certificate for SNARK follower aggregator #3389](https://github.com/IntersectMBO/mithril/issues/3389): we have completed the inestigations, we will close the issue shortly
 - [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue
-- [Reuse the cached unsafe SRS in the SNARK test setups #3433](https://github.com/IntersectMBO/mithril/issues/3433): we have kept working on the issue
 - [Create a local IPFS network #3434](https://github.com/IntersectMBO/mithril/issues/3434): we have kept working on the issue
 
 ## 2026-07-30
