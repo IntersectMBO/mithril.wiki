@@ -118,8 +118,24 @@ try to fix all links in the wiki at least
 
 # August
 
-## 2026-08-03
+## 2026-08-04
 
+- [Update DMQ node to `0.7.0.0` #3358](https://github.com/IntersectMBO/mithril/issues/3358): the DMQ node has been activated on the `release-mainnet` and `release-preprod` networks :tada:. The PR [feat: upgrade DMQ node to `0.7.0.0` #3361](https://github.com/IntersectMBO/mithril/pull/3361) has been reviewed, approved and merged. The issue is closed
+- [Release `2630` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): we have concluded the work and the issue is closed
+- [Remove plausible from documentation website #3447](https://github.com/IntersectMBO/mithril/issues/3447): the PR [removed plausible script #3450](https://github.com/IntersectMBO/mithril/pull/3450) has been reviewed, approved and merged. The issue is closed
+- [Admonitions are broken in blog posts #3455](https://github.com/IntersectMBO/mithril/issues/3455): the issue has been created and the PR [fix admonitions on blog entries #3458](https://github.com/IntersectMBO/mithril/pull/3458) has been created, reviewed and approved, it is ready to be merged
+- [Fix flakiness of e2e tests in the CI #3452](https://github.com/IntersectMBO/mithril/issues/3452): the PR [fix(e2e): remove epoch gap flakiness #3445](https://github.com/IntersectMBO/mithril/pull/3445) has been reviewed and approved, it is ready to be merged
+- [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/IntersectMBO/mithril/issues/3392): the PR [Add aggregator CLI commands for configuration parameters #3438](https://github.com/IntersectMBO/mithril/pull/3438) has been updated and received review comments, it is pending update
+- [Create a local IPFS network #3434](https://github.com/IntersectMBO/mithril/issues/3434): the PR [feat(test-lab): add IPFS devnet #3453](https://github.com/IntersectMBO/mithril/pull/3453) has been updated and received review comments, it is pending review
+- [Reuse the cached unsafe SRS in the SNARK test setups #3433](https://github.com/IntersectMBO/mithril/issues/3433): the PR [refactor(stm): Reuse the cached unsafe SRS in the SNARK test setups #3443](https://github.com/IntersectMBO/mithril/pull/3443) has been updated and received review comments, it is pending update
+- [Combine the dual MSM and accumulator pairing checks in IVC proof verification #3420](https://github.com/IntersectMBO/mithril/issues/3420): the draft PR [refactor(stm): combine pairing checks ivc verify #3454](https://github.com/IntersectMBO/mithril/pull/3454) has been created
+- [Use bytes encoding for aggregate signature in certificate message #3379](https://github.com/IntersectMBO/mithril/issues/3379): we have kept working on the issue and the PR [feat(common): encode the SNARK aggregate signature as bytes in the certificate message #3437](https://github.com/IntersectMBO/mithril/pull/3437) is pending review
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue and the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending update
+- [Assess catchup from genesis certificate for SNARK follower aggregator #3389](https://github.com/IntersectMBO/mithril/issues/3389): we have kept working on the issue
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+
+## 2026-08-03
 
 - [Release `2630` distribution #3271](https://github.com/IntersectMBO/mithril/issues/3271): the distribution [`2630.0`](https://github.com/IntersectMBO/mithril/releases/tag/2630.0) has been released and deployed on the `release-mainnet` and `release-preprod` networks
 - [Stop forcing rustls in the `future_snark` feature of STM #3423](https://github.com/IntersectMBO/mithril/issues/3423): the PR [fix(stm): stop forcing `rustls` in the `future_snark` feature #3439](https://github.com/IntersectMBO/mithril/pull/3439) has been reviewed, approved and merged. The issue is closed
