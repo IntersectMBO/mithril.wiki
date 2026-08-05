@@ -118,6 +118,21 @@ try to fix all links in the wiki at least
 
 # August
 
+## 2026-08-05
+
+- [Create a local IPFS network #3434](https://github.com/IntersectMBO/mithril/issues/3434): the PR [feat(test-lab): add IPFS devnet #3453](https://github.com/IntersectMBO/mithril/pull/3453) has been reviewed, approved and merged. The issue is closed
+- [Fix flakiness of e2e tests in the CI #3452](https://github.com/IntersectMBO/mithril/issues/3452): the PR [fix(e2e): remove epoch gap flakiness #3445](https://github.com/IntersectMBO/mithril/pull/3445) has been reviewed, approved and merged. The issue is closed
+- [Use bytes encoding for aggregate signature in certificate message #3379](https://github.com/IntersectMBO/mithril/issues/3379): the PR [feat(common): encode the SNARK aggregate signature as bytes in the certificate message #3437](https://github.com/IntersectMBO/mithril/pull/3437) has been reviewed, approved and merged. The issue is closed
+- [Reuse the cached unsafe SRS in the SNARK test setups #3433](https://github.com/IntersectMBO/mithril/issues/3433): the PR [refactor(stm): Reuse the cached unsafe SRS in the SNARK test setups #3443](https://github.com/IntersectMBO/mithril/pull/3443) has been reviewed and received a first approval, it will be merged shortly
+- [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/IntersectMBO/mithril/issues/3392): the PR [Add aggregator CLI commands for configuration parameters #3438](https://github.com/IntersectMBO/mithril/pull/3438) has been updated and received review comments, it is pending review
+- [Combine the dual MSM and accumulator pairing checks in IVC proof verification #3420](https://github.com/IntersectMBO/mithril/issues/3420): the draft PR [refactor(stm): combine pairing checks ivc verify #3454](https://github.com/IntersectMBO/mithril/pull/3454) has been updated and received review comments, it is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): the draft PR [feat(infra): deploy protocol configuration reader on-chain parameters #3472](https://github.com/IntersectMBO/mithril/pull/3472) has been created
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): we have kept working on the issue
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have started to work on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): the issue has been created and groomed
+
 ## 2026-08-04
 
 - [Update DMQ node to `0.7.0.0` #3358](https://github.com/IntersectMBO/mithril/issues/3358): the DMQ node has been activated on the `release-mainnet` and `release-preprod` networks :tada:. The PR [feat: upgrade DMQ node to `0.7.0.0` #3361](https://github.com/IntersectMBO/mithril/pull/3361) has been reviewed, approved and merged. The issue is closed
