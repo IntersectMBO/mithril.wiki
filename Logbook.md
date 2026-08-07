@@ -118,6 +118,16 @@ try to fix all links in the wiki at least
 
 # August
 
+## 2026-08-07
+
+- [Combine the dual MSM and accumulator pairing checks in IVC proof verification #3420](https://github.com/IntersectMBO/mithril/issues/3420): the PR [refactor(stm): combine pairing checks ivc verify #3454](https://github.com/IntersectMBO/mithril/pull/3454) has been reviewed, approved and merged. The issue is closed
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): the PR [feat(infra): deploy protocol configuration reader on-chain parameters #3472](https://github.com/IntersectMBO/mithril/pull/3472) has been reviewed, approved and merged
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): we have kept working on the issue
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): we have kept working on the issue
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue
+
 ## 2026-08-06
 
 - [Implement aggregator CLI commands for configuration parameters #3392](https://github.com/IntersectMBO/mithril/issues/3392): the PR [Add aggregator CLI commands for configuration parameters #3438](https://github.com/IntersectMBO/mithril/pull/3438) has been reviewed, approved and merged. The issue is closed
