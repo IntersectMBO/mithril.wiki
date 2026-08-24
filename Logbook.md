@@ -118,6 +118,121 @@ try to fix all links in the wiki at least
 
 # August
 
+## 2026-08-24
+
+- [Fix admonitions in website and update Footer Discord info #3491](https://github.com/IntersectMBO/mithril/issues/3491): the issue has been created and the PR [fix admonitions and update footer discord #3492](https://github.com/IntersectMBO/mithril/pull/3492) has been created, reviewed, approved and merged the same day. The issue is closed
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): the PR [chore(infra): update configurations for Cardano `11.1.0` #3488](https://github.com/IntersectMBO/mithril/pull/3488) has been reviewed, approved and merged, the PR [fix(infra): build wrapper Docker image with Cardano node `11.1.0` #3493](https://github.com/IntersectMBO/mithril/pull/3493) has been reviewed and approved, it is ready to be merged
+- [Adapt end-to-end test for on-chain configuration parameters #3396](https://github.com/IntersectMBO/mithril/issues/3396): the PR [Adapt end-to-end test for on-chain configuration parameters #3489](https://github.com/IntersectMBO/mithril/pull/3489) has been reviewed and received a first approval, it is pending further review
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): the PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) has been reviewed and approved, it is ready to be merged
+- [Add documentation for recursive SNARK #3144](https://github.com/IntersectMBO/mithril/issues/3144): the draft PR [feat(stm): added pages for aggregation method in website #3490](https://github.com/IntersectMBO/mithril/pull/3490) has been created, it is pending review
+- [Add documentation for non recursive SNARK #3155](https://github.com/IntersectMBO/mithril/issues/3155): the draft PR [feat(stm): added pages for aggregation method in website #3490](https://github.com/IntersectMBO/mithril/pull/3490) has been created, it is pending review
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): the PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) has been updated and received review comments, it is pending further review
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) has been updated, it is pending review, the PR [Implement chain adapter to read on chain protocol configurations #3482](https://github.com/IntersectMBO/mithril/pull/3482) is pending review
+- [Consolidate the recursive circuit MockProver tests #3464](https://github.com/IntersectMBO/mithril/issues/3464): the PR [test(stm): consolidate the recursive circuit MockProver tests #3486](https://github.com/IntersectMBO/mithril/pull/3486) has been created, it is pending review
+- [Add documentation for concatenation aggregation #3487](https://github.com/IntersectMBO/mithril/issues/3487): the issue has been created and the draft PR [feat(stm): added pages for aggregation method in website #3490](https://github.com/IntersectMBO/mithril/pull/3490) has been created, it is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue, the PR [refactor(aggregator): deterministic snapshots archives #3479](https://github.com/IntersectMBO/mithril/pull/3479) has received a first approval, it is pending further review
+- [Implement an `IpfsFileUploader` in the aggregator #3457](https://github.com/IntersectMBO/mithril/issues/3457): we have kept working on the issue
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-21
+
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): the PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) has been reviewed and received a first approval, it is pending further review
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): we have kept working on the issue, the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) is pending review and the PR [Implement chain adapter to read on chain protocol configurations #3482](https://github.com/IntersectMBO/mithril/pull/3482) is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue, the PR [refactor(aggregator): deterministic snapshots archives #3479](https://github.com/IntersectMBO/mithril/pull/3479) has received a first approval, it is pending further review
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-20
+
+- [Extend the on-disk test cache to the recursive circuit test fixtures #3462](https://github.com/IntersectMBO/mithril/issues/3462): the PR [refactor(stm): cache the circuit test fixtures on disk #3481](https://github.com/IntersectMBO/mithril/pull/3481) has been reviewed, approved and merged. The issue is closed
+- [Consolidate the `halo2_snark` slow proof tests around shared and golden proofs #3463](https://github.com/IntersectMBO/mithril/issues/3463): the PR [test(stm): consolidate the certificate proof tests around the golden proof #3483](https://github.com/IntersectMBO/mithril/pull/3483) has been reviewed, approved and merged. The issue is closed
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): the PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) has been updated and received review comments, it is pending review
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): the PR [Implement chain adapter to read on chain protocol configurations #3482](https://github.com/IntersectMBO/mithril/pull/3482) has been updated and received review comments, it is pending review, the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue, the PR [refactor(aggregator): deterministic snapshots archives #3479](https://github.com/IntersectMBO/mithril/pull/3479) has received a first approval, it is pending further review
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-19
+
+- [Upgrade Rust to version `1.98` #3484](https://github.com/IntersectMBO/mithril/issues/3484): the issue has been created and the PR [fix: anticipate Rust `1.98` clippy warnings #3485](https://github.com/IntersectMBO/mithril/pull/3485) has been created, reviewed, approved and merged the same day. The issue is closed
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): the PR [refactor(aggregator): deterministic snapshots archives #3479](https://github.com/IntersectMBO/mithril/pull/3479) has been reviewed and received a first approval, it is pending further review
+- [Consolidate the `halo2_snark` slow proof tests around shared and golden proofs #3463](https://github.com/IntersectMBO/mithril/issues/3463): the PR [test(stm): consolidate the certificate proof tests around the golden proof #3483](https://github.com/IntersectMBO/mithril/pull/3483) has been reviewed and received a first approval, it is pending further review
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): the PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) has been updated and received review comments, it is pending review
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): the PR [Implement chain adapter to read on chain protocol configurations #3482](https://github.com/IntersectMBO/mithril/pull/3482) has been updated, it is pending review, the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) is pending review
+- [Extend the on-disk test cache to the recursive circuit test fixtures #3462](https://github.com/IntersectMBO/mithril/issues/3462): the PR [refactor(stm): cache the circuit test fixtures on disk #3481](https://github.com/IntersectMBO/mithril/pull/3481) has been updated and received review comments, it is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-18
+
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): we have kept working on the issue, the PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) is pending review
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): we have kept working on the issue, the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) is pending review and the draft PR [Implement chain adapter to read on chain protocol configurations #3482](https://github.com/IntersectMBO/mithril/pull/3482) is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue, the PR [refactor(aggregator): deterministic snapshots archives #3479](https://github.com/IntersectMBO/mithril/pull/3479) is pending review
+- [Extend the on-disk test cache to the recursive circuit test fixtures #3462](https://github.com/IntersectMBO/mithril/issues/3462): we have kept working on the issue, the PR [refactor(stm): cache the circuit test fixtures on disk #3481](https://github.com/IntersectMBO/mithril/pull/3481) is pending review
+- [Consolidate the `halo2_snark` slow proof tests around shared and golden proofs #3463](https://github.com/IntersectMBO/mithril/issues/3463): we have kept working on the issue
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-17
+
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): the PR [refactor(aggregator): deterministic snapshots archives #3479](https://github.com/IntersectMBO/mithril/pull/3479) has been updated, it is pending review
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): the draft PR [Implement chain adapter to read on chain protocol configurations #3482](https://github.com/IntersectMBO/mithril/pull/3482) has been created, it is pending review, the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) is pending review
+- [Extend the on-disk test cache to the recursive circuit test fixtures #3462](https://github.com/IntersectMBO/mithril/issues/3462): the PR [refactor(stm): cache the circuit test fixtures on disk #3481](https://github.com/IntersectMBO/mithril/pull/3481) has been created, it is pending review
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): we have kept working on the issue, the PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-14
+
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): we have kept working on the issue, the PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) is pending review
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): we have kept working on the issue, the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue, the PR [refactor(aggregator): deterministic snapshots archives #3479](https://github.com/IntersectMBO/mithril/pull/3479) is pending review
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-13
+
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): the draft PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) has been created, it is pending review
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): the PR [refactor(aggregator): deterministic snapshots archives #3479](https://github.com/IntersectMBO/mithril/pull/3479) has been created, it is pending review
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): we have kept working on the issue, the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-12
+
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): we have kept working on the issue
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): we have kept working on the issue, the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) is pending review
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-11
+
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): the draft PR [Replace protocol-config placeholders by newly generated verification key and address #3478](https://github.com/IntersectMBO/mithril/pull/3478) has been created, it is pending review
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): we have kept working on the issue
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
+## 2026-08-10
+
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): we have kept working on the issue
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): we have kept working on the issue
+- [Adapt infrastructure for on-chain configuration parameters #3397](https://github.com/IntersectMBO/mithril/issues/3397): we have kept working on the issue
+- [Create runbook for on-chain configuration parameters #3399](https://github.com/IntersectMBO/mithril/issues/3399): we have kept working on the issue, the draft PR [Add a new protocol configuration markers runbook #3451](https://github.com/IntersectMBO/mithril/pull/3451) is pending review
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
 ## 2026-08-07
 
 - [Combine the dual MSM and accumulator pairing checks in IVC proof verification #3420](https://github.com/IntersectMBO/mithril/issues/3420): the PR [refactor(stm): combine pairing checks ivc verify #3454](https://github.com/IntersectMBO/mithril/pull/3454) has been reviewed, approved and merged. The issue is closed
