@@ -118,6 +118,22 @@ try to fix all links in the wiki at least
 
 # August
 
+## 2026-08-28
+
+- [Implement an `IpfsFileUploader` in the aggregator #3457](https://github.com/IntersectMBO/mithril/issues/3457): the PR [feat(aggregator): ipfs file uploader #3495](https://github.com/IntersectMBO/mithril/pull/3495) has been reviewed, approved and merged. The issue is closed
+- [Recover the ignored IVC prover input preparation tests #3466](https://github.com/IntersectMBO/mithril/issues/3466): the PR [test(stm): recover the ignored IVC prover input preparation tests #3502](https://github.com/IntersectMBO/mithril/pull/3502) has been reviewed, approved and merged. The issue is closed
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): the PR [fix: adapt the UTxO-HD ledger flavors to Cardano node `11.1` #3501](https://github.com/IntersectMBO/mithril/pull/3501) has been reviewed, approved and merged
+- [Enhancements protocol configuration markers #3503](https://github.com/IntersectMBO/mithril/issues/3503): the issue has been created and groomed. We have started to work on it
+- [Create deterministic immutable compressed archives #3435](https://github.com/IntersectMBO/mithril/issues/3435): we have kept working on the issue
+- [Create new chain adapter to read on-chain configuration parameters #3393](https://github.com/IntersectMBO/mithril/issues/3393): the issue is closed
+- [Implement an `IpfsFileDownloader` in the client #3459](https://github.com/IntersectMBO/mithril/issues/3459): we have kept working on the issue
+- [Adapt documentation for on-chain configuration parameters #3398](https://github.com/IntersectMBO/mithril/issues/3398): we have kept working on the issue
+- [Replace `prove_all_scenarios` monolith with separated tests #3468](https://github.com/IntersectMBO/mithril/issues/3468): we have kept working on the issue
+- [Add behavior tests for the IVC wiring #3465](https://github.com/IntersectMBO/mithril/issues/3465): we have kept working on the issue
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): we have kept working on the issue, the PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) has received a first approval, it is pending further review
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
+
 ## 2026-08-27
 
 - [Add documentation for concatenation aggregation #3487](https://github.com/IntersectMBO/mithril/issues/3487): the PR [feat(doc): added pages for aggregation method in website #3490](https://github.com/IntersectMBO/mithril/pull/3490) has been reviewed, approved and merged. The issue is closed
