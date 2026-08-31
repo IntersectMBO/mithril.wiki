@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [September 26](#september-2026)
 * [August 26](#august-2026)
 * [July 26](#july-2026)
 * [2026-H1](https://github.com/input-output-hk/mithril/wiki/Logbook-2026-H1)
@@ -116,9 +117,25 @@ try to fix all links in the wiki at least
 
 ## 
 
+# September
+
 # August
 
+## 2026-08-31
 
+- [Enhancements protocol configuration markers #3503](https://github.com/IntersectMBO/mithril/issues/3503): the PR [Enhancements protocol configuration markers #3504](https://github.com/IntersectMBO/mithril/pull/3504) has been reviewed, approved, and merged. The issue is closed
+- [Replace `prove_all_scenarios` monolith with separated tests #3468](https://github.com/IntersectMBO/mithril/issues/3468): the PR [test(stm): split the IVC prover monolith into separated tests #3505](https://github.com/IntersectMBO/mithril/pull/3505) has been reviewed and approved, it is ready to be merged
+- [Adapt infrastructure for on-chain configuration parameters - Phase 2 #3497](https://github.com/IntersectMBO/mithril/issues/3497): the draft PR [chore(infra): remove the aggregator protocol configuration parameters #3508](https://github.com/IntersectMBO/mithril/pull/3508) has been created, reviewed and approved
+- [Publication to doc.rs failed for distribution `2630` #3507](https://github.com/IntersectMBO/mithril/issues/3507): the issue has been created and groomed
+- [Implement an `IpfsFileDownloader` in the client #3459](https://github.com/IntersectMBO/mithril/issues/3459): we have kept working on the issue
+- [Adapt legacy diffusion in aggregator with on-chain configuration parameters #3394](https://github.com/IntersectMBO/mithril/issues/3394): the issue is closed
+- [Add behavior tests for the IVC wiring #3465](https://github.com/IntersectMBO/mithril/issues/3465): we have kept working on the issue
+- [Harmonize the recursive and non-recursive SNARK implementations in STM #3421](https://github.com/IntersectMBO/mithril/issues/3421): we have kept working on the issue
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue
+- [Remove the protocol configuration parameters in aggregator configuration #3395](https://github.com/IntersectMBO/mithril/issues/3395): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): we have kept working on the issue, the PR [feat(stm): add missing off circuit checks #3480](https://github.com/IntersectMBO/mithril/pull/3480) has received a first approval, it is pending further review
+- [Update `ed25519-dalek` dependency #3471](https://github.com/IntersectMBO/mithril/issues/3471): we have kept working on the issue, the draft PR [feat(common): updated the ed25519 dalek crate #3473](https://github.com/IntersectMBO/mithril/pull/3473) is pending review
 
 ## 2026-08-28
 
