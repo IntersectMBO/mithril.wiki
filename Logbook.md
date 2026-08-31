@@ -118,6 +118,8 @@ try to fix all links in the wiki at least
 
 # August
 
+
+
 ## 2026-08-28
 
 - [Implement an `IpfsFileUploader` in the aggregator #3457](https://github.com/IntersectMBO/mithril/issues/3457): the PR [feat(aggregator): ipfs file uploader #3495](https://github.com/IntersectMBO/mithril/pull/3495) has been reviewed, approved and merged. The issue is closed
