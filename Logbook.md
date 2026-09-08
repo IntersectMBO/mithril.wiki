@@ -119,6 +119,20 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-08
+
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): the bug issue has been created. We have investigated the source of the problem and we have applied a manual fix to the aggregator database. We will keep working on the issue
+- [Implement an `IpfsFileDownloader` in the client #3459](https://github.com/IntersectMBO/mithril/issues/3459): the PR [feat(client, client-cli): IPFS file downloader #3512](https://github.com/IntersectMBO/mithril/pull/3512) has been reviewed, approved and merged. The issue is closed
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): the PR [feat(stm): add off circuit checks #3516](https://github.com/IntersectMBO/mithril/pull/3516) has been reviewed and approved, it is ready to be merged
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): the PR [feat: introduce the circuit verification key registry #3513](https://github.com/IntersectMBO/mithril/pull/3513) has been updated and received review comments, it is pending further review and the draft PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) is pending review
+- [Update STM README with recursive/non-recursive examples #3385](https://github.com/IntersectMBO/mithril/issues/3385): the PR [docs(stm): add runnable examples for the three paths #3517](https://github.com/IntersectMBO/mithril/pull/3517) has been updated and received review comments, it is pending update. It will be merged shortly
+- [Add a certificate chain cache committed after chain verification in the client library #3520](https://github.com/IntersectMBO/mithril/issues/3520): the issue has been created and groomed
+- [Leverage the certificate chain cache with the `EarlyStopVerification` mode #3521](https://github.com/IntersectMBO/mithril/issues/3521): the issue has been created and groomed
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Publication to doc.rs failed for distribution `2630` #3507](https://github.com/IntersectMBO/mithril/issues/3507): we have kept working on the issue
+- [Implement IPFS in the end to end tests #3460](https://github.com/IntersectMBO/mithril/issues/3460): we have kept working on the issue
+
 ## 2026-09-07
 
 - [Adapt documentation for on-chain configuration parameters #3398](https://github.com/IntersectMBO/mithril/issues/3398): the PR [docs: adapt documentation for on chain configuration parameters #3511](https://github.com/IntersectMBO/mithril/pull/3511) has been reviewed, approved and merged. The issue is closed
