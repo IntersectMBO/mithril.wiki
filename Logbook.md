@@ -119,6 +119,21 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-09
+
+- [Implement IPFS in the end to end tests #3460](https://github.com/IntersectMBO/mithril/issues/3460): the PR [test(e2e): IPFS support #3528](https://github.com/IntersectMBO/mithril/pull/3528) has been reviewed, approved and merged. The issue is closed
+- [Update STM README with recursive/non-recursive examples #3385](https://github.com/IntersectMBO/mithril/issues/3385): the PR [docs(stm): add runnable examples for the three paths #3517](https://github.com/IntersectMBO/mithril/pull/3517) has been reviewed, approved and merged. The issue is closed
+- [Add missing IVC off-circuit checks #3381](https://github.com/IntersectMBO/mithril/issues/3381): the PR [feat(stm): add off circuit checks #3516](https://github.com/IntersectMBO/mithril/pull/3516) has been reviewed, approved and merged. The issue is closed
+- [Publication to doc.rs failed for distribution `2630` #3507](https://github.com/IntersectMBO/mithril/issues/3507): the PR [refactor(stm, client, ci): add missing binaries in mithril-stm, improve verifications in Nightly Dispatcher #3529](https://github.com/IntersectMBO/mithril/pull/3529) has been reviewed, approved and merged. The issue is closed
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): the PR [feat: introduce the circuit verification key registry #3513](https://github.com/IntersectMBO/mithril/pull/3513) has been reviewed and approved, it is ready to be merged and the draft PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) is pending review
+- [Enhance clippy warning detection in nightly tests #3530](https://github.com/IntersectMBO/mithril/issues/3530): the issue has been created and groomed
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue
+- [Add property-based tests for the IVC pure helpers #3469](https://github.com/IntersectMBO/mithril/issues/3469): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Enhance end-to-end tests for IVC SNARK #3390](https://github.com/IntersectMBO/mithril/issues/3390): we have kept working on the issue
+- [Prepare summary for IPFS PoC #3519](https://github.com/IntersectMBO/mithril/issues/3519): we have kept working on the issue
+
 ## 2026-09-08
 
 - [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): the bug issue has been created. We have investigated the source of the problem and we have applied a manual fix to the aggregator database. We will keep working on the issue
