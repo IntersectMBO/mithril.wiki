@@ -131,8 +131,8 @@ try to fix all links in the wiki at least
 - [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue
 - [Add property-based tests for the IVC pure helpers #3469](https://github.com/IntersectMBO/mithril/issues/3469): we have kept working on the issue
 - [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
-- [Enhance end-to-end tests for IVC SNARK #3390](https://github.com/IntersectMBO/mithril/issues/3390): we have kept working on the issue
-- [Prepare summary for IPFS PoC #3519](https://github.com/IntersectMBO/mithril/issues/3519): we have kept working on the issue
+- [Enhance end-to-end tests for IVC SNARK #3390](https://github.com/IntersectMBO/mithril/issues/3390): we have started to work on the issue
+- [Prepare summary for IPFS PoC #3519](https://github.com/IntersectMBO/mithril/issues/3519): we have started to work on the issue
 
 ## 2026-09-08
 
