@@ -119,6 +119,17 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-10
+
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): the PR [better ipfs urls + small fixes #3531](https://github.com/IntersectMBO/mithril/pull/3531) has been reviewed and received a first approval, it is pending further review
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): we have kept working on the issue, the draft PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) is pending review
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue
+- [Add property-based tests for the IVC pure helpers #3469](https://github.com/IntersectMBO/mithril/issues/3469): we have kept working on the issue
+- [Enhance end-to-end tests for IVC SNARK #3390](https://github.com/IntersectMBO/mithril/issues/3390): we have kept working on the issue
+- [Warm up the SRS and circuit key caches in the end to end tests #3424](https://github.com/IntersectMBO/mithril/issues/3424): we have kept working on the issue
+- [Prepare summary for IPFS PoC #3519](https://github.com/IntersectMBO/mithril/issues/3519): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+
 ## 2026-09-09
 
 - [Implement IPFS in the end to end tests #3460](https://github.com/IntersectMBO/mithril/issues/3460): the PR [test(e2e): IPFS support #3528](https://github.com/IntersectMBO/mithril/pull/3528) has been reviewed, approved and merged. The issue is closed
