@@ -119,6 +119,18 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-11
+
+- [Cache the circuit keys and reuse the SNARK prover setups #3424](https://github.com/IntersectMBO/mithril/issues/3424): the PR [feat(stm): cache the circuit keys and reuse the prover setups #3532](https://github.com/IntersectMBO/mithril/pull/3532) has been reviewed, approved and merged. The issue is closed
+- [Add property-based tests for the IVC pure helpers #3469](https://github.com/IntersectMBO/mithril/issues/3469): the draft PR [test(stm): add property tests for the IVC pure helpers #3535](https://github.com/IntersectMBO/mithril/pull/3535) has been created, it is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue, the PR [better ipfs urls + small fixes #3531](https://github.com/IntersectMBO/mithril/pull/3531) has received a first approval, it is pending further review
+- [Enhance end-to-end tests for IVC SNARK #3390](https://github.com/IntersectMBO/mithril/issues/3390): we have kept working on the issue, the draft PR [feat(e2e): enhance the SNARK test with a prover warmup #3533](https://github.com/IntersectMBO/mithril/pull/3533) is pending review
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): we have kept working on the issue, the draft PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) is pending review
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue
+- [Prepare summary for IPFS PoC #3519](https://github.com/IntersectMBO/mithril/issues/3519): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Implement test infrastructure for IPFS nodes #3461](https://github.com/IntersectMBO/mithril/issues/3461): we have kept working on the issue
+
 ## 2026-09-10
 
 - [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): the PR [better ipfs urls + small fixes #3531](https://github.com/IntersectMBO/mithril/pull/3531) has been reviewed and received a first approval, it is pending further review
