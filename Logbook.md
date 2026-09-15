@@ -119,6 +119,18 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-15
+
+- [Add property-based tests for the IVC pure helpers #3469](https://github.com/IntersectMBO/mithril/issues/3469): the PR [test(stm): add property tests for the IVC pure helpers #3535](https://github.com/IntersectMBO/mithril/pull/3535) has been reviewed, approved and merged. The issue is closed
+- [Enhance end-to-end tests for IVC SNARK #3390](https://github.com/IntersectMBO/mithril/issues/3390): the PR [feat(e2e): enhance the SNARK test with a prover warmup #3533](https://github.com/IntersectMBO/mithril/pull/3533) has been reviewed, approved and merged. The issue is closed
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): the PR [feat: add the circuit verification key registry crate and tools #3541](https://github.com/IntersectMBO/mithril/pull/3541) has been created, it is pending review and the draft PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) is pending review
+- [Add a SNARK verification key Proof of Bound Possession #3537](https://github.com/IntersectMBO/mithril/issues/3537): we have kept working on the issue, the draft PR [feat(common): add proof bound possession for Schnorr signing key #3539](https://github.com/IntersectMBO/mithril/pull/3539) is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue
+- [Implement `Relation` trait for the IVC circuit #3428](https://github.com/IntersectMBO/mithril/issues/3428): we have started to work on the issue
+- [Add a certificate chain cache committed after chain verification in the client library #3520](https://github.com/IntersectMBO/mithril/issues/3520): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+
 ## 2026-09-14
 
 - [Reduce the aggregator compile time #3538](https://github.com/IntersectMBO/mithril/issues/3538): the issue has been created and the PR [refactor(aggregator): accelerate build times #3536](https://github.com/IntersectMBO/mithril/pull/3536) has been
