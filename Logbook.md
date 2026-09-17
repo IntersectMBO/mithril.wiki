@@ -119,6 +119,18 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-17
+
+- [Stack overflow in aggregator and signer on `release-preprod` when decoding a block #3549](https://github.com/IntersectMBO/mithril/issues/3549): the issue has been created and the PR [fix: update Pallas to `1.3.0` #3548](https://github.com/IntersectMBO/mithril/pull/3548) and the PR [docs: add dev blog post for distribution `2630.1` hotfix #3550](https://github.com/IntersectMBO/mithril/pull/3550) have been created, reviewed, approved and merged
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): the PR [feat: support for Cardano `11.1.2` configuration #3545](https://github.com/IntersectMBO/mithril/pull/3545) has been reviewed, approved and merged
+- [Add a SNARK verification key Proof of Bound Possession #3537](https://github.com/IntersectMBO/mithril/issues/3537): the PR [feat(common): add proof bound possession for Schnorr signing key #3539](https://github.com/IntersectMBO/mithril/pull/3539) has been updated and received review comments, and it is pending further review
+- [Implement `Relation` trait for the IVC circuit #3428](https://github.com/IntersectMBO/mithril/issues/3428): the PR [refactor(stm): move the IVC circuit onto the Relation trait #3547](https://github.com/IntersectMBO/mithril/pull/3547) has been updated and received review comments, it is pending review
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): we have kept working on the issue, the PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) is pending review and the PR [feat: add the circuit verification key registry crate and tools #3541](https://github.com/IntersectMBO/mithril/pull/3541) is pending review
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue, the PR [feat: support an IVC follower aggregator joining the network at any time #3543](https://github.com/IntersectMBO/mithril/pull/3543) is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Activate `future_snark` feature by default #2814](https://github.com/IntersectMBO/mithril/issues/2814): we have kept working on the issue
+- [Add a certificate chain cache committed after chain verification in the client library #3520](https://github.com/IntersectMBO/mithril/issues/3520): we have kept working on the issue
+
 ## 2026-09-16
 
 - [Add a SNARK verification key Proof of Bound Possession #3537](https://github.com/IntersectMBO/mithril/issues/3537): the PR [feat(common): add proof bound possession for Schnorr signing key #3539](https://github.com/IntersectMBO/mithril/pull/3539) has been reviewed and received a first approval, it is pending further review
