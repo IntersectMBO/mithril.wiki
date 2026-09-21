@@ -119,6 +119,22 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-21
+
+- [Add a certificate chain cache committed after chain verification in the client library #3520](https://github.com/IntersectMBO/mithril/issues/3520): the PR [refactor(client): new certificate verifier cache api #3554](https://github.com/IntersectMBO/mithril/pull/3554) has been reviewed, approved and merged. The issue is closed
+- [Implement `Relation` trait for the IVC circuit #3428](https://github.com/IntersectMBO/mithril/issues/3428): the PR [refactor(stm): move the IVC circuit onto the Relation trait #3547](https://github.com/IntersectMBO/mithril/pull/3547) has been reviewed, approved and merged. The issue is closed
+- [Add a SNARK verification key Proof of Bound Possession #3537](https://github.com/IntersectMBO/mithril/issues/3537): the PR [feat(common): add proof bound possession for Schnorr signing key #3539](https://github.com/IntersectMBO/mithril/pull/3539) has been updated and received review comments, it is pending further review
+- [Activate `future_snark` feature by default #2814](https://github.com/IntersectMBO/mithril/issues/2814): the draft PR [feat: activate future snark feature by default #3555](https://github.com/IntersectMBO/mithril/pull/3555) has been created, it is pending review
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue, the PR [feat: support an IVC follower aggregator joining the network at any time #3543](https://github.com/IntersectMBO/mithril/pull/3543) has been approved, it is ready to be merged
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): we have kept working on the issue, the PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) is pending review and the PR [feat: add the circuit verification key registry crate and tools #3541](https://github.com/IntersectMBO/mithril/pull/3541) is pending review
+- [Identify circuit verification keys by transcript representation instead of bytes #3556](https://github.com/IntersectMBO/mithril/issues/3556): the issue has been created and groomed
+- [SNARK primitives hardening #3557](https://github.com/IntersectMBO/mithril/issues/3557): the issue has been created and groomed
+- [Remove the HTTP client and TLS features from STM #3558](https://github.com/IntersectMBO/mithril/issues/3558): the issue has been created and groomed
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Finalize the Mithril SNARK Book #3383](https://github.com/IntersectMBO/mithril/issues/3383): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Test scaling SNARK infrastructure to full security parameters #3153](https://github.com/IntersectMBO/mithril/issues/3153): we have kept working on the issue
+
 ## 2026-09-18
 
 - [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): the PR [feat: support an IVC follower aggregator joining the network at any time #3543](https://github.com/IntersectMBO/mithril/pull/3543) has been updated, reviewed and approved, it is ready to be merged
