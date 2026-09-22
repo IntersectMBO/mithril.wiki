@@ -119,6 +119,20 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-22
+
+- [Remove the HTTP client and TLS features from STM #3558](https://github.com/IntersectMBO/mithril/issues/3558): the PR [refactor: remove the HTTP client and TLS features from STM #3559](https://github.com/IntersectMBO/mithril/pull/3559) has been reviewed and approved, it is ready to be merged
+- [Activate dual genesis keys #3388](https://github.com/IntersectMBO/mithril/issues/3388): the PR [chore: publish the dual genesis verification keys of the Mithril networks #3560](https://github.com/IntersectMBO/mithril/pull/3560) has been created and received review comments, it is pending review
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): the PR [feat: add the circuit verification key registry crate and tools #3541](https://github.com/IntersectMBO/mithril/pull/3541) has been updated and received review comments, it is pending review and the PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) is pending review
+- [Add a SNARK verification key Proof of Bound Possession #3537](https://github.com/IntersectMBO/mithril/issues/3537): the PR [feat(common): add proof bound possession for Schnorr signing key #3539](https://github.com/IntersectMBO/mithril/pull/3539) has been updated and received review comments, it has received a first approval and is pending further review
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue and the PR [feat: support an IVC follower aggregator joining the network at any time #3543](https://github.com/IntersectMBO/mithril/pull/3543) 
+- [Activate `future_snark` feature by default #2814](https://github.com/IntersectMBO/mithril/issues/2814): we have kept working on the issue and the draft PR [feat: activate future snark feature by default #3555](https://github.com/IntersectMBO/mithril/pull/3555) is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Finalize the Mithril SNARK Book #3383](https://github.com/IntersectMBO/mithril/issues/3383): we have kept working on the issue
+- [Upgrade to Cardano `11.1` #3346](https://github.com/IntersectMBO/mithril/issues/3346): we have kept working on the issue
+- [Test scaling SNARK infrastructure to full security parameters #3153](https://github.com/IntersectMBO/mithril/issues/3153): we have kept working on the issue
+- [Leverage the certificate chain cache with the `EarlyStopVerification` mode #3521](https://github.com/IntersectMBO/mithril/issues/3521): we have startewd to work on the issue
+
 ## 2026-09-21
 
 - [Add a certificate chain cache committed after chain verification in the client library #3520](https://github.com/IntersectMBO/mithril/issues/3520): the PR [refactor(client): new certificate verifier cache api #3554](https://github.com/IntersectMBO/mithril/pull/3554) has been reviewed, approved and merged. The issue is closed
