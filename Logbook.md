@@ -119,6 +119,22 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-25
+
+- [Rename the `.bin` circuit test assets and production keys #3552](https://github.com/IntersectMBO/mithril/issues/3552): the PR [refactor(stm): rename the circuit test assets and production keys #3565](https://github.com/IntersectMBO/mithril/pull/3565) has been reviewed, approved and merged. The issue is closed
+- [Activate dual genesis keys #3388](https://github.com/IntersectMBO/mithril/issues/3388): we have kept working on the issue, the PR [chore: publish the dual genesis verification keys of the Mithril networks #3560](https://github.com/IntersectMBO/mithril/pull/3560) has received a first approval, it is pending further review
+- [Leverage the certificate chain cache with the `EarlyStopVerification` mode #3521](https://github.com/IntersectMBO/mithril/issues/3521): we have kept working on the issue, the PR [feat(client): add the `EarlyStopVerification` certificate chain cache mode #3561](https://github.com/IntersectMBO/mithril/pull/3561) is pending review
+- [Add a file-system backend for the certificate chain cache #3522](https://github.com/IntersectMBO/mithril/issues/3522): we have kept working on the issue, the PR [feat(client): add a file system backend for the certificate chain cache #3562](https://github.com/IntersectMBO/mithril/pull/3562) is pending review
+- [Enable the certificate chain cache in the client CLI #3523](https://github.com/IntersectMBO/mithril/issues/3523): we have kept working on the issue, the PR [feat(client-cli): enable the certificate chain cache #3564](https://github.com/IntersectMBO/mithril/pull/3564) is pending review
+- [Add an IndexedDB backend for the certificate chain cache in the WASM client #3524](https://github.com/IntersectMBO/mithril/issues/3524): we have kept working on the issue
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): we have kept working on the issue, the PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) has received a first approval, it is pending further review and the PR [feat: add the circuit verification key registry crate and tools #3541](https://github.com/IntersectMBO/mithril/pull/3541) has received a first approval, it is pending further review
+- [Add a SNARK verification key Proof of Bound Possession #3537](https://github.com/IntersectMBO/mithril/issues/3537): we have kept working on the issue, the PR [feat(common): add proof bound possession for Schnorr signing key #3539](https://github.com/IntersectMBO/mithril/pull/3539) is pendign update
+- [Support an IVC follower aggregator joining the network at any time #3446](https://github.com/IntersectMBO/mithril/issues/3446): we have kept working on the issue, the PR [feat: support an IVC follower aggregator joining the network at any time #3543](https://github.com/IntersectMBO/mithril/pull/3543) has been approved, it is ready to be merged
+- [Activate `future_snark` feature by default #2814](https://github.com/IntersectMBO/mithril/issues/2814): we have kept working on the issue, the draft PR [feat: activate future snark feature by default #3555](https://github.com/IntersectMBO/mithril/pull/3555) is pending review
+- [Finalize the Mithril SNARK Book #3383](https://github.com/IntersectMBO/mithril/issues/3383): we have kept working on the issue
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Test scaling SNARK infrastructure to full security parameters #3153](https://github.com/IntersectMBO/mithril/issues/3153): we have kept working on the issue
+
 ## 2026-09-24
 
 - [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): the PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) has been reviewed and received a first approval, it is pending further review and the PR [feat: add the circuit verification key registry crate and tools #3541](https://github.com/IntersectMBO/mithril/pull/3541) has received a first approval, it is pending further review
