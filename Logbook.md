@@ -119,6 +119,20 @@ try to fix all links in the wiki at least
 
 # September
 
+## 2026-09-29
+
+- [Enable the certificate chain cache in the client CLI #3523](https://github.com/IntersectMBO/mithril/issues/3523): the PR [feat(client-cli): enable the certificate chain cache #3564](https://github.com/IntersectMBO/mithril/pull/3564) has been reviewed, approved and merged. The issue is closed
+- [Finalize the Mithril SNARK Book #3383](https://github.com/IntersectMBO/mithril/issues/3383): the PR [docs(stm): add the SNARK book #3567](https://github.com/IntersectMBO/mithril/pull/3567) has been reviewed, approved and merged. The issue is closed
+- [Test scaling SNARK infrastructure to full security parameters #3153](https://github.com/IntersectMBO/mithril/issues/3153): we have concluded the work and the issue is closed
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): the PR [feat: add the circuit verification key registry crate and tools #3541](https://github.com/IntersectMBO/mithril/pull/3541) has been reviewed, approved and merged and the PR [feat: enforce the circuit verification key registry #3514](https://github.com/IntersectMBO/mithril/pull/3514) has received a first approval, it is pending further review
+- [Identify circuit verification keys by transcript representation instead of bytes #3556](https://github.com/IntersectMBO/mithril/issues/3556): the PR [fix(stm): identify circuit verification keys by digest #3569](https://github.com/IntersectMBO/mithril/pull/3569) has been created, reviewed and approved, it is ready to be merged
+- [Add an IndexedDB backend for the certificate chain cache in the WASM client #3524](https://github.com/IntersectMBO/mithril/issues/3524): the PR [feat(client-wasm): add an IndexedDB backend for the certificate chain cache #3571](https://github.com/IntersectMBO/mithril/pull/3571) has been created and received review comments, it is pending review
+- [Add the missing conversion and error-path tests in `ivc_halo2_snark` #3470](https://github.com/IntersectMBO/mithril/issues/3470): the PR [test(stm): cover ivc_halo2_snark conversions #3566](https://github.com/IntersectMBO/mithril/pull/3566) has been updated and received review comments, it is pending review
+- [Add a SNARK verification key Proof of Bound Possession #3537](https://github.com/IntersectMBO/mithril/issues/3537): we have kept working on the issue, the PR [feat(common): add proof bound possession for Schnorr signing key #3539](https://github.com/IntersectMBO/mithril/pull/3539) has received a first approval, it is pending further review
+- [Activate `future_snark` feature by default #2814](https://github.com/IntersectMBO/mithril/issues/2814): we have kept working on the issue, the draft PR [feat: activate future snark feature by default #3555](https://github.com/IntersectMBO/mithril/pull/3555) is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Document the certificate chain cache #3525](https://github.com/IntersectMBO/mithril/issues/3525): we have started working on the issue
+
 ## 2026-09-28
 
 - [Activate dual genesis keys #3388](https://github.com/IntersectMBO/mithril/issues/3388): the PR [chore: publish the dual genesis verification keys of the Mithril networks #3560](https://github.com/IntersectMBO/mithril/pull/3560) has been reviewed, approved and merged. The issue is closed
