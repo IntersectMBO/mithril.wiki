@@ -5,7 +5,7 @@ that every Core team member is expected to follow.
 
 ---
 
-## The 10 Rules
+## The 12 Rules
 
 1. **Name your branch `<github_handle>/<ticket-number>-description-name-for-pr`** — always include the ticket number for traceability
 2. **Only open a pull request when it is ready for review** — the only exceptions are when CI testing is needed or during a pairing session
@@ -17,6 +17,8 @@ that every Core team member is expected to follow.
 8. **Be polite, comment only when necessary, and escalate disagreements to a call** — no comment is better than a useless one
 9. **Review pull requests daily as a high priority** — prompt reviewing is a matter of reciprocity and team spirit
 10. **Ask for help on chat channels, not through a review request** — share the branch and ask specific questions instead of submitting incomplete work for formal review
+11. **Keep every message short and reply in the comment thread**: state what changed in one or two sentences, reviewer time is the scarcest resource of the project
+12. **Own every line you submit**: be transparent about AI assistance, and never let an autonomous agent open a pull request or post comments on your behalf
 
 ---
 
@@ -35,6 +37,7 @@ that every Core team member is expected to follow.
 - [Review Priority](#review-priority)
 - [Review Approvals](#review-approvals)
 - [External Contributors](#external-contributors)
+- [AI-Assisted Contributions](#ai-assisted-contributions)
 - [Asking for Help](#asking-for-help)
 
 ---
@@ -81,6 +84,11 @@ Before opening a pull request for review (or converting a draft to ready), the d
    circumstances
 3. **Address Copilot feedback** — Copilot performs the first round of review and handles minor nitpicks, freeing human
    reviewers to focus on what matters most
+4. **Fill the pull request template truthfully**: tick a checklist item only when it holds for the current head commit,
+   for example the CI box only once the CI is green on that commit
+5. **Keep the description, the commit titles and the diff consistent**: a pull request described as test only must not
+   modify production code, and every temporary change (debug code, mutation used to validate a test) must be removed
+   before pushing
 
 ## Pull Request Description
 
@@ -129,6 +137,9 @@ Never close Copilot comments without acknowledgment — doing so removes context
 
 ## Code Review Conduct
 
+Using [Conventional Comments](https://conventionalcomments.org/) (for example `**issue (blocking):**` or
+`**suggestion (non-blocking):**`) is welcome for both reviewers and authors, it makes the intent of each comment explicit.
+
 ### For reviewers
 
 - **Be polite and kind** — even when frustrated, maintain a constructive tone
@@ -140,6 +151,12 @@ Never close Copilot comments without acknowledgment — doing so removes context
 ### For authors
 
 - Respond to every comment, even if just to acknowledge it
+- Reply **in the thread of the comment**, not with a separate top level comment on the pull request
+- Keep replies **short**: one or two sentences stating what changed, with the commit if relevant
+- Do not post status updates or corrections of previous comments: edit the original comment instead
+- Do not post a comment describing what each new commit includes: the commits and their messages already show it
+- Keep the scope of the pull request stable during the review: new work goes to a follow-up pull request
+- Push fixes as new commits during the review, and squash only when the reviewers ask for it
 - Do not take feedback personally — reviews are about the code, not the person
 
 ## Resolving Conversations
@@ -183,6 +200,33 @@ In larger teams, limiting approvals to two or three individuals would be appropr
 
 **Avoid using "Request Changes"** unless something is critically wrong — requesting changes blocks the pull request
 from merging if the reviewer becomes unavailable.
+
+## External Contributors
+
+External contributors follow the
+[External Contributor Process](https://github.com/IntersectMBO/mithril/wiki/Project-Charter#external-contributor-process)
+and all the rules of this document, with the following additions:
+
+- **One issue, one contributor**: work only on an issue that a Core team member has assigned to you
+- **One issue, one pull request**: keep the pull request scoped to the issue, and discuss any scope change on the issue first
+- **Follow the conventions of the repository**: pull request template, commit message format with the crate scope
+  (for example `test(stm): ...`), crate version bump and `CHANGELOG` entry when a crate is modified
+- **Be concise**: verbose descriptions, replies or code comments slow down the review and are a blocker for merging
+- **Respect the reviewers' time**: a pull request that repeatedly ignores these rules may be closed without review
+
+## AI-Assisted Contributions
+
+Using AI tools to write code, tests or text is allowed, under the following rules:
+
+- **Be transparent and accountable**: mention in the pull request description when the pull request was mostly
+  prepared with an AI tool if you are not a developer able to review and explain every line of the diff and
+  every comment posted yourself, so that reviewers can adapt their review
+- **No autonomous agents**: an agent must not open pull requests, push commits or post comments without a human
+  reviewing each action beforehand
+- **Edit the output**: AI generated text must be trimmed to what a reviewer needs, the conciseness rules of this
+  document apply to it as to any other text
+
+A pull request that appears to be driven by an undisclosed autonomous agent may be closed without review.
 
 ## Asking for Help
 
