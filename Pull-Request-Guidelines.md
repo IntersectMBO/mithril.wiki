@@ -18,7 +18,7 @@ that every Core team member is expected to follow.
 9. **Review pull requests daily as a high priority** — prompt reviewing is a matter of reciprocity and team spirit
 10. **Ask for help on chat channels, not through a review request** — share the branch and ask specific questions instead of submitting incomplete work for formal review
 11. **Keep every message short and reply in the comment thread**: state what changed in one or two sentences, reviewer time is the scarcest resource of the project
-12. **Own every line you submit**: be transparent about AI assistance, and never let an autonomous agent open a pull request or post comments on your behalf
+12. **Own every line you submit**: you are accountable for every line of the diff and every comment posted, never let an autonomous agent open a pull request, push commits or post comments without human intervention
 
 ---
 
@@ -218,9 +218,6 @@ and all the rules of this document, with the following additions:
 
 Using AI tools to write code, tests or text is allowed, under the following rules:
 
-- **Be transparent and accountable**: mention in the pull request description when the pull request was mostly
-  prepared with an AI tool if you are not a developer able to review and explain every line of the diff and
-  every comment posted yourself, so that reviewers can adapt their review
 - **No autonomous agents**: an agent must not open pull requests, push commits or post comments without a human
   reviewing each action beforehand
 - **Edit the output**: AI generated text must be trimmed to what a reviewer needs, the conciseness rules of this
