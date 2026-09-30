@@ -8,26 +8,31 @@ This file contains the **Mithril Project Charter**, including but not limited to
 1. Merging code is  **not allowed** from **Monday to Thursday after 5pm CET, on Friday after 12pm CET and during the week-end**.
 1. When merging a PR, a teammate must make sure that the merge is successfully deployed, and escalate with other teammates if needed.
 1. Teammates should be able to connect to the Mithril networks machines and operate runbooks processes.
-1. Apply the following [Pull Request Guidelines](https://github.com/input-output-hk/mithril/wiki/Pull-Request-Guidelines)
+1. Apply the following [Pull Request Guidelines](https://github.com/IntersectMBO/mithril/wiki/Pull-Request-Guidelines)
 
 # External Contributor Process
-1. Express your interest in contributing by commenting on an issue labeled [good first issue](https://github.com/input-output-hk/mithril/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue+%3Awave%3A%22). A core team member will then assign you to the ticket.
-2. Create **your fork** of the **main repository** [here](https://github.com/input-output-hk/mithril/fork).
-3. Setup **your fork** to run the CI workflow:
+1. Express your interest in contributing by commenting on an issue labeled [good first issue](https://github.com/IntersectMBO/mithril/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue+%3Awave%3A%22). A core team member will then assign you to the ticket.
+2. **Wait until you are assigned** before starting to work on the issue. Do not open a Pull Request for an issue that is assigned to someone else.
+3. Create **your fork** of the **main repository** [here](https://github.com/IntersectMBO/mithril/fork).
+4. Setup **your fork** to run the CI workflow:
 >  - Configure GitHub Actions: 
 >    - Enable `Allow all actions and reusable workflows` in **your fork** `Settings / Actions / General / Actions permissions`.
 >    - Enable `Read and write permissions` in **your fork** `Settings / Actions / General / Workflow permissions`.
 >  - Configure Code Security: 
 >    - Enable `Dependency graph` in **your fork** `Settings / Security / Code security and analysis`.
-4. Create and push a new branch in **your fork** with your code proposal.
-5. Create a draft Pull Request in **your fork** from your branch.
-6. This will trigger the run of the CI workflows in the GitHub Actions of **your fork**:
+5. Create and push a new branch in **your fork** with your code proposal.
+6. Create a draft Pull Request in **your fork** from your branch.
+7. This will trigger the run of the CI workflows in the GitHub Actions of **your fork**:
 >  - You have complete control on the jobs run in **your fork** (e.g. restart them if they fail, ...).
 >  - You don't need to wait for approval from the Core team to run the CI.
-7. Enrich your Pull Request until it is ready to be reviewed by the Core Team. On new pushes to your branch, new run of the CI workflows. will be triggered automatically. Make sure that the CI is all green before moving to the next step.
-8. Create a Pull Request on the **main repository** from your branch.
-9. Wait for a member of the Core Team to run the CI for your PR.
-10. If the CI is all green, your PR will be reviewed and eventually merged.
+8. Enrich your Pull Request until it is ready to be reviewed by the Core Team. On new pushes to your branch, new runs of the CI workflows will be triggered automatically. Make sure that the CI is all green before moving to the next step.
+9. Create a Pull Request on the **main repository** from your branch, following the [Pull Request Guidelines](https://github.com/IntersectMBO/mithril/wiki/Pull-Request-Guidelines) and the Pull Request template.
+10. Wait for a member of the Core Team to run the CI for your PR.
+11. If the CI is all green, your PR will be reviewed and eventually merged.
+
+> [!IMPORTANT]
+> External contributions must also follow the [External Contributors](https://github.com/IntersectMBO/mithril/wiki/Pull-Request-Guidelines#external-contributors) and [AI-Assisted Contributions](https://github.com/IntersectMBO/mithril/wiki/Pull-Request-Guidelines#ai-assisted-contributions) rules.
+> A Pull Request that does not follow them may be closed without review.
 
 # Coding Standards
 
@@ -35,7 +40,7 @@ This file contains the **Mithril Project Charter**, including but not limited to
 
 * Use [rustfmt](https://github.com/rust-lang/rustfmt) to format the code before submitting a commit.
 
-* Use [clippy](https://github.com/rust-lang/rust-clippy) to format the code before submitting a commit.
+* Use [clippy](https://github.com/rust-lang/rust-clippy) to lint the code before submitting a commit, with no warnings for all the features of the modified crates.
 
 > Why
 >
@@ -68,6 +73,8 @@ Here are seven rules for great git commit messages:
 _Thanks to the Hydra team for these Git guidelines! [Hydra Wiki](https://github.com/input-output-hk/hydra-poc/wiki/Coding-Standards)_
 
 ## Pull Request
+
+The complete conventions are described in the [Pull Request Guidelines](https://github.com/IntersectMBO/mithril/wiki/Pull-Request-Guidelines).
 
 Here are the rules we tend to apply when using PR:
 
