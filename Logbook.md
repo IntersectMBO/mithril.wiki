@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [October 26](#october-2026)
 * [September 26](#september-2026)
 * [August 26](#august-2026)
 * [July 26](#july-2026)
@@ -117,7 +118,20 @@ try to fix all links in the wiki at least
 
 ## 
 
+# October
+
 # September
+
+## 2026-09-30
+
+- [Rename `future_snark` feature to `snark` #2814](https://github.com/IntersectMBO/mithril/issues/2814): the PR [refactor: rename the `future_snark` feature to `snark` #3574](https://github.com/IntersectMBO/mithril/pull/3574) has been reviewed, approved and merged. The issue is closed
+- [Identify circuit verification keys by transcript representation instead of bytes #3556](https://github.com/IntersectMBO/mithril/issues/3556): the PR [fix(stm): identify circuit verification keys by digest #3569](https://github.com/IntersectMBO/mithril/pull/3569) has been reviewed, approved and merged. The issue is closed
+- [Add an IndexedDB backend for the certificate chain cache in the WASM client #3524](https://github.com/IntersectMBO/mithril/issues/3524): the PR [feat(client-wasm): add an IndexedDB backend for the certificate chain cache #3571](https://github.com/IntersectMBO/mithril/pull/3571) has been reviewed and approved, it is ready to be merged
+- [Document the certificate chain cache #3525](https://github.com/IntersectMBO/mithril/issues/3525): the PR [docs: document the certificate chain cache #3575](https://github.com/IntersectMBO/mithril/pull/3575) has been created and received review comments, it is pending review
+- [Add a SNARK verification key Proof of Bound Possession #3537](https://github.com/IntersectMBO/mithril/issues/3537): the PR [feat: add proof bound possession for Schnorr signing key #3539](https://github.com/IntersectMBO/mithril/pull/3539) has been updated and received review comments, it has received a first approval, it is pending further review
+- [Add the missing conversion and error-path tests in `ivc_halo2_snark` #3470](https://github.com/IntersectMBO/mithril/issues/3470): the PR [test(stm): cover ivc_halo2_snark conversions #3566](https://github.com/IntersectMBO/mithril/pull/3566) has been updated and received review comments, it has received a first approval, it is pending further review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [SNARK primitives hardening #3557](https://github.com/IntersectMBO/mithril/issues/3557): we have kept working on the issue
 
 ## 2026-09-29
 
