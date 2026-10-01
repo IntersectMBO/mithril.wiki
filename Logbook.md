@@ -120,6 +120,17 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-01
+
+- [Document the certificate chain cache #3525](https://github.com/IntersectMBO/mithril/issues/3525): the PR [docs: document the certificate chain cache #3575](https://github.com/IntersectMBO/mithril/pull/3575) has been reviewed, approved and merged. The issue is closed
+- [Upgrade Rust to version `1.99` #3578](https://github.com/IntersectMBO/mithril/issues/3578): the issue has been created and the PR [fix: Rust `1.99` clippy warnings #3579](https://github.com/IntersectMBO/mithril/pull/3579) has been created, reviewed, approved and merged the same day. The issue is closed
+- [Add a SNARK verification key Proof of Bound Possession #3537](https://github.com/IntersectMBO/mithril/issues/3537): the PR [feat: add proof bound possession for Schnorr signing key #3539](https://github.com/IntersectMBO/mithril/pull/3539) has been reviewed and approved, it is ready to be merged
+- [Add the missing conversion and error-path tests in `ivc_halo2_snark` #3470](https://github.com/IntersectMBO/mithril/issues/3470): the PR [test(stm): cover ivc_halo2_snark conversions #3566](https://github.com/IntersectMBO/mithril/pull/3566) has been reviewed and approved, it is ready to be merged
+- [Implement circuit verification key whitelist/revoke mechanism #3148](https://github.com/IntersectMBO/mithril/issues/3148): the PR [fix: derive the registry IVC circuit key from the protocol parameters #3577](https://github.com/IntersectMBO/mithril/pull/3577) has been created and received review comments, it is pending review
+- [Finalize the Mithril SNARK Book #3383](https://github.com/IntersectMBO/mithril/issues/3383): the draft PR [docs(stm): update the SNARK book to the current main #3576](https://github.com/IntersectMBO/mithril/pull/3576) has been created, it is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [SNARK primitives hardening #3557](https://github.com/IntersectMBO/mithril/issues/3557): we have kept working on the issue
+
 # September
 
 ## 2026-09-30
