@@ -120,6 +120,26 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-02
+
+- [Crates publication dry run fails in the nightly since `mithril-common` `0.8.0` #3581](https://github.com/IntersectMBO/mithril/issues/3581): the issue has been created and the PR [fix: restore crates publication after `mithril-common` minor bump #3580](https://github.com/IntersectMBO/mithril/pull/3580) has been created, reviewed, approved and merged the same day. The issue is closed
+- [IPFS e2e tests fail when `dist.ipfs.tech` is unreachable #3582](https://github.com/IntersectMBO/mithril/issues/3582): the issue has been created and the PR [fix: strengthen the Kubo download of the IPFS devnet #3583](https://github.com/IntersectMBO/mithril/pull/3583) has been created, reviewed, approved and merged the same day. The issue is closed
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Same SPO alias are missing in the explorer #3518](https://github.com/IntersectMBO/mithril/issues/3518): we have concluded that this is not as bug but the expected behaviour. The issue is closed
+- [SNARK primitives hardening #3557](https://github.com/IntersectMBO/mithril/issues/3557): we have kept working on the issue
+- [Add generate keypair tool in aggregator CLI #3584](https://github.com/IntersectMBO/mithril/issues/3584): the issue has been created and groomed. We haev started to work on it
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): the issue has been created and groomed
+- [Avoid client errors when a new variant of `MultiFilesUri` is added #3587](https://github.com/IntersectMBO/mithril/issues/3587): the issue has been created and groomed
+- [Support the certificate chain cache modes in the explorer #3588](https://github.com/IntersectMBO/mithril/issues/3588): the issue has been created and groomed
+- [Detect yanked crates in the CI #3589](https://github.com/IntersectMBO/mithril/issues/3589): the issue has been created and groomed
+- [Fix `make -C mithril-client-wasm test` which terminates itself #3590](https://github.com/IntersectMBO/mithril/issues/3590): the issue has been created and groomed
+- [Resolve SNARK verification key collisions deterministically in the key registration #3591](https://github.com/IntersectMBO/mithril/issues/3591): the issue has been created and groomed
+- [Refactor IVC circuit error handling from Midnight library #3592](https://github.com/IntersectMBO/mithril/issues/3592): the issue has been created and groomed
+- [Test SNARK infrastructure to full security parameters with the Midnight fix #3593](https://github.com/IntersectMBO/mithril/issues/3593): the issue has been created and groomed
+- [Fix the cloud uploader cache which only holds the first 1000 files #3594](https://github.com/IntersectMBO/mithril/issues/3594): the issue has been created and groomed
+- [Clean the `mithril-test-lab` directory #3595](https://github.com/IntersectMBO/mithril/issues/3595): the issue has been created and groomed
+- [Fix flakiness of the end to end tests in the CI caused by the devnet scripts #3596](https://github.com/IntersectMBO/mithril/issues/3596): the issue has been created and groomed
+
 ## 2026-10-01
 
 - [Document the certificate chain cache #3525](https://github.com/IntersectMBO/mithril/issues/3525): the PR [docs: document the certificate chain cache #3575](https://github.com/IntersectMBO/mithril/pull/3575) has been reviewed, approved and merged. The issue is closed
