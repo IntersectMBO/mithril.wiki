@@ -120,6 +120,17 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-05
+
+- [Fix flakiness of the end to end tests in the CI caused by the devnet scripts #3596](https://github.com/IntersectMBO/mithril/issues/3596): the PR [fix(devnet): fix flakiness of the end to end tests in the CI #3597](https://github.com/IntersectMBO/mithril/pull/3597) has been reviewed, approved and merged. The issue is closed
+- [Test SNARK infrastructure to full security parameters with the Midnight fix #3593](https://github.com/IntersectMBO/mithril/issues/3593): the PR [chore(stm): upgrade `midnight-proofs` to `0.8.3` #3598](https://github.com/IntersectMBO/mithril/pull/3598) has been created and received review comments, it is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Add generate keypair tool in aggregator CLI #3584](https://github.com/IntersectMBO/mithril/issues/3584): we have kept working on the issue
+- [Release `26XX` distribution #3498](https://github.com/IntersectMBO/mithril/issues/3498): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+- [SNARK primitives hardening #3557](https://github.com/IntersectMBO/mithril/issues/3557): we have kept working on the issue
+- [Fix the cloud uploader cache which only holds the first 1000 files #3594](https://github.com/IntersectMBO/mithril/issues/3594): we have kept working on the issue
+
 ## 2026-10-02
 
 - [Crates publication dry run fails in the nightly since `mithril-common` `0.8.0` #3581](https://github.com/IntersectMBO/mithril/issues/3581): the issue has been created and the PR [fix: restore crates publication after `mithril-common` minor bump #3580](https://github.com/IntersectMBO/mithril/pull/3580) has been created, reviewed, approved and merged the same day. The issue is closed
