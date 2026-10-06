@@ -120,6 +120,19 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-06
+
+- [Fix the cloud uploader cache which only holds the first 1000 files #3594](https://github.com/IntersectMBO/mithril/issues/3594): the PR [fix(aggregator): GCP uploader only caching the first 1000 files #3599](https://github.com/IntersectMBO/mithril/pull/3599) has been reviewed, approved and merged. The issue is closed
+- [Test SNARK infrastructure to full security parameters with the Midnight fix #3593](https://github.com/IntersectMBO/mithril/issues/3593): the PR [chore(stm): upgrade `midnight-proofs` to `0.8.3` #3598](https://github.com/IntersectMBO/mithril/pull/3598) has been reviewed, approved and merged. The issue is closed
+- [Add generate keypair tool in aggregator CLI #3584](https://github.com/IntersectMBO/mithril/issues/3584): the PR [refactor(aggregator, docs): add generate keypair tool in aggregator CLI #3600](https://github.com/IntersectMBO/mithril/pull/3600) has been updated and received review comments, it is pending review
+- [Upgrade to Cardano `11.1.3` #3601](https://github.com/IntersectMBO/mithril/issues/3601): the issue has been created and groomed
+- [Update DMQ node to `0.7.2.0` #3602](https://github.com/IntersectMBO/mithril/issues/3602): the issue has been created and groomed
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Fix `make -C mithril-client-wasm test` which terminates itself #3590](https://github.com/IntersectMBO/mithril/issues/3590): we have kept working on the issue
+- [Release `26XX` distribution #3498](https://github.com/IntersectMBO/mithril/issues/3498): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+- [SNARK primitives hardening #3557](https://github.com/IntersectMBO/mithril/issues/3557): we have kept working on the issue
+
 ## 2026-10-05
 
 - [Fix flakiness of the end to end tests in the CI caused by the devnet scripts #3596](https://github.com/IntersectMBO/mithril/issues/3596): the PR [fix(devnet): fix flakiness of the end to end tests in the CI #3597](https://github.com/IntersectMBO/mithril/pull/3597) has been reviewed, approved and merged. The issue is closed
