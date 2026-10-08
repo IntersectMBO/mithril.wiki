@@ -120,6 +120,21 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-08
+
+- [Fix `make -C mithril-client-wasm test` which terminates itself #3590](https://github.com/IntersectMBO/mithril/issues/3590): the PR [test(client-wasm): fix and enhance `make test` #3609](https://github.com/IntersectMBO/mithril/pull/3609) has been reviewed, approved and merged. The issue is closed
+- [Add generate keypair tool in aggregator CLI #3584](https://github.com/IntersectMBO/mithril/issues/3584): the PR [refactor(aggregator, docs): add generate keypair tool in aggregator CLI #3600](https://github.com/IntersectMBO/mithril/pull/3600) has been reviewed, approved and merged. The issue is closed
+- [Upgrade to Cardano `11.1.3` #3601](https://github.com/IntersectMBO/mithril/issues/3601): the PR [feat: upgrade Cardano default to `11.1.3` #3604](https://github.com/IntersectMBO/mithril/pull/3604) has been reviewed, approved and merged. The issue is closed
+- [Release `2642` distribution #3498](https://github.com/IntersectMBO/mithril/issues/3498): the PR [chore: update dependencies for distribution `2642` #3610](https://github.com/IntersectMBO/mithril/pull/3610) has been reviewed, approved and merged
+- [Firewall opens unused Mithril relay ports when the real DMQ node is used #3611](https://github.com/IntersectMBO/mithril/issues/3611): the issue has been created and the PR [fix(infra): firewall P2P ports and monitoring redeployment. #3612](https://github.com/IntersectMBO/mithril/pull/3612) has been created and received review comments, it is pending review
+- [SNARK primitives hardening #3557](https://github.com/IntersectMBO/mithril/issues/3557): the PR [feat(stm): hardening stm library #3603](https://github.com/IntersectMBO/mithril/pull/3603) has been updated and received review comments, it is pending review
+- [Update DMQ node to `0.7.2.0` #3602](https://github.com/IntersectMBO/mithril/issues/3602): we have kept working on the issue, the draft PR [chore: update DMQ node to `0.7.2.0` #3605](https://github.com/IntersectMBO/mithril/pull/3605) has been approved, it is ready to be merged
+- [Resolve SNARK verification key collisions deterministically in the key registration #3591](https://github.com/IntersectMBO/mithril/issues/3591): we have kept working on the issue
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue
+- [Publish the immutable archives directory under an IPNS name in the aggregator #3606](https://github.com/IntersectMBO/mithril/issues/3606): we have kept working on the issue
+- [Detect yanked crates in the CI #3589](https://github.com/IntersectMBO/mithril/issues/3589): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-10-07
 
 - [Add generate keypair tool in aggregator CLI #3584](https://github.com/IntersectMBO/mithril/issues/3584): the PR [refactor(aggregator, docs): add generate keypair tool in aggregator CLI #3600](https://github.com/IntersectMBO/mithril/pull/3600) has been reviewed and approved, it is ready to be merged
