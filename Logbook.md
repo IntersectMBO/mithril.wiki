@@ -120,6 +120,8 @@ try to fix all links in the wiki at least
 
 # October
 
+
+
 ## 2026-10-09
 
 - [SNARK primitives hardening #3557](https://github.com/IntersectMBO/mithril/issues/3557): the PR [feat(stm): hardening stm library #3603](https://github.com/IntersectMBO/mithril/pull/3603) has been reviewed, approved and merged. The issue is closed
