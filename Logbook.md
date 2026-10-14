@@ -120,6 +120,16 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-14
+
+- [Publish the immutable archives directory under an IPNS name in the aggregator #3606](https://github.com/IntersectMBO/mithril/issues/3606): the PR [feat(infra): import the IPNS signing key in the aggregator IPFS node #3621](https://github.com/IntersectMBO/mithril/pull/3621) has been reviewed, approved and merged and the PR [feat(aggregator): publish snapshot dir to IPNS #3622](https://github.com/IntersectMBO/mithril/pull/3622) has received review comments, it is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue, the PR [fix: handle the Cardano chain missed rollbacks #3623](https://github.com/IntersectMBO/mithril/pull/3623) is pending review
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue, the draft PR [feat: support for upcoming Cardano `11.2` #3614](https://github.com/IntersectMBO/mithril/pull/3614) is pending review
+- [Update DMQ node to `0.7.2.0` #3602](https://github.com/IntersectMBO/mithril/issues/3602): we have kept working on the issue, the draft PR [chore: update DMQ node to `0.7.2.0` #3605](https://github.com/IntersectMBO/mithril/pull/3605) has been approved, it is ready to be merged
+- [Resolve SNARK verification key collisions deterministically in the key registration #3591](https://github.com/IntersectMBO/mithril/issues/3591): we have kept working on the issue
+- [Release `2642` distribution #3498](https://github.com/IntersectMBO/mithril/issues/3498): we have kept working on the issue
+- [Identify a crate to use for the user interaction (TUI) of the setup command #3618](https://github.com/IntersectMBO/mithril/issues/3618): we have kept working on the issue
+
 ## 2026-10-13
 
 - [Distinguish canonical bytes encoding in the STM library #3572](https://github.com/IntersectMBO/mithril/issues/3572): the PR [refactor(stm): distinguish canonical bytes encoding #3615](https://github.com/IntersectMBO/mithril/pull/3615) has been reviewed, approved and merged. The issue is closed
