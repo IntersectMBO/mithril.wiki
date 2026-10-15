@@ -120,6 +120,18 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-15
+
+- [Update DMQ node to `0.7.2.0` #3602](https://github.com/IntersectMBO/mithril/issues/3602): the PR [chore: update DMQ node to `0.7.2.0` #3605](https://github.com/IntersectMBO/mithril/pull/3605) has been reviewed, approved and merged. The issue is closed
+- [Release `2642` distribution #3498](https://github.com/IntersectMBO/mithril/issues/3498): the PR [refactor: remove deprecated features of the client library and CLI #3627](https://github.com/IntersectMBO/mithril/pull/3627) has been reviewed, approved and merged, the PR [chore: upgrade `rustls` to `0.23.46` #3630](https://github.com/IntersectMBO/mithril/pull/3630) has been created, reviewed, approved and merged the same day, the PR [feat(infra): add on-chain protocol configuration of the release networks #3633](https://github.com/IntersectMBO/mithril/pull/3633) has been created, reviewed and approved, it is ready to be merged, the draft PR [docs: rotate documentation for `2642` distribution #3628](https://github.com/IntersectMBO/mithril/pull/3628) has been approved, it is ready to be merged and the draft PR [docs: update CHANGELOG with `2642.0` distribution #3629](https://github.com/IntersectMBO/mithril/pull/3629) has been approved, it is ready to be merged
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): the PR [feat: support for upcoming Cardano `11.2` #3614](https://github.com/IntersectMBO/mithril/pull/3614) has been reviewed, approved and merged
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): the PR [fix: handle the Cardano chain missed rollbacks #3623](https://github.com/IntersectMBO/mithril/pull/3623) has been reviewed and approved, it is ready to be merged
+- [Publish the immutable archives directory under an IPNS name in the aggregator #3606](https://github.com/IntersectMBO/mithril/issues/3606): the PR [feat(aggregator): publish snapshot dir to IPNS #3622](https://github.com/IntersectMBO/mithril/pull/3622) has been reviewed and approved, it is ready to be merged
+- [Identify a crate to use for the user interaction (TUI) of the setup command #3618](https://github.com/IntersectMBO/mithril/issues/3618): the PR [docs: add new ADR identifying a new TUI crate for setup command #3631](https://github.com/IntersectMBO/mithril/pull/3631) has been created and received a first approval, it is pending further review
+- [Resolve SNARK verification key collisions deterministically in the key registration #3591](https://github.com/IntersectMBO/mithril/issues/3591): we have kept working on the issue
+- [Define the progressive rollout strategy of the IPFS distribution #3607](https://github.com/IntersectMBO/mithril/issues/3607): we have started to work on the issue
+- [Create a new `mithril-setup` crate #3616](https://github.com/IntersectMBO/mithril/issues/3616): we have started to work on the issue
+
 ## 2026-10-14
 
 - [Publish the immutable archives directory under an IPNS name in the aggregator #3606](https://github.com/IntersectMBO/mithril/issues/3606): the PR [feat(infra): import the IPNS signing key in the aggregator IPFS node #3621](https://github.com/IntersectMBO/mithril/pull/3621) has been reviewed, approved and merged and the PR [feat(aggregator): publish snapshot dir to IPNS #3622](https://github.com/IntersectMBO/mithril/pull/3622) has received review comments, it is pending review
