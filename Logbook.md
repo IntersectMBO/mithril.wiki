@@ -120,6 +120,17 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-19
+
+- [Identify a crate to use for the user interaction (TUI) of the setup command #3618](https://github.com/IntersectMBO/mithril/issues/3618): the PR [docs: add new ADR identifying a new TUI crate for setup command #3631](https://github.com/IntersectMBO/mithril/pull/3631) has been updated and received review comments, it has been approved, it is ready to be merged
+- [Release `2642` distribution #3498](https://github.com/IntersectMBO/mithril/issues/3498): we expect to release the [2642.0](https://github.com/IntersectMBO/mithril/releases/tag/2642.0) distribution tomorrow. The draft PR [docs: final CHANGELOG for `2642.0` distribution #3637](https://github.com/IntersectMBO/mithril/pull/3637) has been updated and received review comments, it is pending review, the draft PR [docs: rotate documentation for `2642` distribution #3628](https://github.com/IntersectMBO/mithril/pull/3628) has been approved, it is ready to be merged and the draft PR [docs(website): add dev blog posts for distribution '2642' #3634](https://github.com/IntersectMBO/mithril/pull/3634) is pending review
+- [Create a new `mithril-setup` crate #3616](https://github.com/IntersectMBO/mithril/issues/3616): the draft PR [feature(setup): create a new mithril setup crate #3636](https://github.com/IntersectMBO/mithril/pull/3636) has been created, it is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue, the PR [fix: handle the Cardano chain missed rollbacks #3623](https://github.com/IntersectMBO/mithril/pull/3623) has been approved, it is ready to be merged
+- [Resolve SNARK verification key collisions deterministically in the key registration #3591](https://github.com/IntersectMBO/mithril/issues/3591): we have kept working on the issue
+- [Define the progressive rollout strategy of the IPFS distribution #3607](https://github.com/IntersectMBO/mithril/issues/3607): we have kept working on the issue
+- [Address the findings of the M1.1 milestone audit #3635](https://github.com/IntersectMBO/mithril/issues/3635): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-10-16
 
 - [Release `2642` distribution #3498](https://github.com/IntersectMBO/mithril/issues/3498): the [`2642.0`](https://github.com/IntersectMBO/mithril/releases/tag/2642.0) distribution pre-release has been created and deployed to the `pre-release-preview`. We expect to release early next week. The PR [docs: update CHANGELOG with `2642.0` distribution #3629](https://github.com/IntersectMBO/mithril/pull/3629) has been reviewed, approved and merged, the draft PR [docs: rotate documentation for `2642` distribution #3628](https://github.com/IntersectMBO/mithril/pull/3628) has been approved, it is ready to be merged and the draft PR [docs(website): add dev blog posts for distribution '2642' #3634](https://github.com/IntersectMBO/mithril/pull/3634) is pending review
