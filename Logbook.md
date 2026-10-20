@@ -120,6 +120,19 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-20
+
+- [Identify a crate to use for the user interaction (TUI) of the setup command #3618](https://github.com/IntersectMBO/mithril/issues/3618): the PR [docs: add new ADR identifying a new TUI crate for setup command #3631](https://github.com/IntersectMBO/mithril/pull/3631) has been reviewed, approved and merged. The issue is closed
+- [Release `2642` distribution #3498](https://github.com/IntersectMBO/mithril/issues/3498): the [2642.0](https://github.com/IntersectMBO/mithril/releases/tag/2642.0) distribution has been released and deployed on the `release-mainnet` and `release-preprod` networks :tada: 
+- [Resolve SNARK verification key collisions deterministically in the key registration #3591](https://github.com/IntersectMBO/mithril/issues/3591): the draft PR [feat(stm): deduplication of the verification keys during registration #3638](https://github.com/IntersectMBO/mithril/pull/3638) has been updated and received review comments, it is pending review
+- [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): we have kept working on the issue, the PR [fix: handle the Cardano chain missed rollbacks #3623](https://github.com/IntersectMBO/mithril/pull/3623) has been approved, it is ready to be merged
+- [Create a new `mithril-setup` crate #3616](https://github.com/IntersectMBO/mithril/issues/3616): we have kept working on the issue, the draft PR [feature(setup): create a new mithril setup crate #3636](https://github.com/IntersectMBO/mithril/pull/3636) is pending review
+- [Clean the `mithril-test-lab` directory #3595](https://github.com/IntersectMBO/mithril/issues/3595): we have started to work on the issue
+- [Rename `DeprecatedCommand` to `RemovedCommand` in the client CLI #3626](https://github.com/IntersectMBO/mithril/issues/3626): we have started to work on the issue
+- [Define the progressive rollout strategy of the IPFS distribution #3607](https://github.com/IntersectMBO/mithril/issues/3607): we have kept working on the issue
+- [Address the findings of the M1.1 milestone audit #3635](https://github.com/IntersectMBO/mithril/issues/3635): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-10-19
 
 - [Identify a crate to use for the user interaction (TUI) of the setup command #3618](https://github.com/IntersectMBO/mithril/issues/3618): the PR [docs: add new ADR identifying a new TUI crate for setup command #3631](https://github.com/IntersectMBO/mithril/pull/3631) has been updated and received review comments, it has been approved, it is ready to be merged
