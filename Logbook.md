@@ -120,6 +120,15 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-22
+
+- [Clean the `mithril-test-lab` directory #3595](https://github.com/IntersectMBO/mithril/issues/3595): the PR [chore: clean test lab #3640](https://github.com/IntersectMBO/mithril/pull/3640) has been reviewed, approved and merged. The issue is closed
+- [Create a new `mithril-setup` crate #3616](https://github.com/IntersectMBO/mithril/issues/3616): the PR [feature(setup): create a new mithril setup crate #3636](https://github.com/IntersectMBO/mithril/pull/3636) has been reviewed, approved and merged. The issue is closed
+- [Resolve SNARK verification key collisions deterministically in the key registration #3591](https://github.com/IntersectMBO/mithril/issues/3591): the PR [feat(stm): deduplication of the verification keys during registration #3638](https://github.com/IntersectMBO/mithril/pull/3638) has been updated and received review comments, it is pending review
+- [Activate `snark` feature by default #3573](https://github.com/IntersectMBO/mithril/issues/3573): we have started to work on the issue
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): we have started to work on the issue
+- [Implement a ratio for IPFS downloads in the client #3641](https://github.com/IntersectMBO/mithril/issues/3641): we have kept working on the issue
+
 ## 2026-10-21
 
 - [Blocks and transaction verification fails on `testing-preview` #3526](https://github.com/IntersectMBO/mithril/issues/3526): the PR [fix: handle the Cardano chain missed rollbacks #3623](https://github.com/IntersectMBO/mithril/pull/3623) has been reviewed, approved and merged. The issue is closed
