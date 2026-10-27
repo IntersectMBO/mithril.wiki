@@ -120,6 +120,18 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-27
+
+- [Document the replication of the immutable archives with a Kubo node #3625](https://github.com/IntersectMBO/mithril/issues/3625): the PR [docs: add IPFS replica guide #3643](https://github.com/IntersectMBO/mithril/pull/3643) has been reviewed, approved and merged. The issue is closed
+- [Address the findings of the M1.1 milestone audit #3635](https://github.com/IntersectMBO/mithril/issues/3635): the PR [fix: address the findings of the M1.1 milestone audit #3644](https://github.com/IntersectMBO/mithril/pull/3644) has been reviewed, approved and merged. The issue is closed
+- [Address the findings of the M1.2 milestone audit #3646](https://github.com/IntersectMBO/mithril/issues/3646): the PR [fix: address the findings of the M1.2 milestone audit #3647](https://github.com/IntersectMBO/mithril/pull/3647) has been reviewed, approved and merged. The issue is closed
+- [Fix the dependencies with security advisories reported by the weekly check #3649](https://github.com/IntersectMBO/mithril/issues/3649): the PR [fix: dependencies with security advisories #3648](https://github.com/IntersectMBO/mithril/pull/3648) has been reviewed, approved and merged. The issue is closed
+- [Activate `snark` feature by default #3573](https://github.com/IntersectMBO/mithril/issues/3573): we have kept working on the issue, the draft PR [feat: activate snark by default #3650](https://github.com/IntersectMBO/mithril/pull/3650) is pending review
+- [Resolve SNARK verification key collisions deterministically in the key registration #3591](https://github.com/IntersectMBO/mithril/issues/3591): we have kept working on the issue, the PR [feat(stm): deduplication of the verification keys during registration #3638](https://github.com/IntersectMBO/mithril/pull/3638) is pending review
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): we have kept working on the issue
+- [Implement a ratio for IPFS downloads in the client #3641](https://github.com/IntersectMBO/mithril/issues/3641): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-10-26
 
 - [Fix the dependencies with security advisories reported by the weekly check #3649](https://github.com/IntersectMBO/mithril/issues/3649): the issue has been created and the PR [fix: dependencies with security advisories #3648](https://github.com/IntersectMBO/mithril/pull/3648) has been created, reviewed and received a first approval, it is pending further review
