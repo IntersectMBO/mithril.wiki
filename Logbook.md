@@ -120,6 +120,19 @@ try to fix all links in the wiki at least
 
 # October
 
+## 2026-10-28
+
+- [Rename `DeprecatedCommand` to `RemovedCommand` in the client CLI #3626](https://github.com/IntersectMBO/mithril/issues/3626): the PR [refactor(client-cli): Rename `DeprecatedCommand` to `RemovedCommand` #3660](https://github.com/IntersectMBO/mithril/pull/3660) has been reviewed and received a first approval, it is pending further review
+- [Replace the retired `macos-14` runner in the CI workflows #3645](https://github.com/IntersectMBO/mithril/issues/3645): the PR [chore(ci): update macOS target versions to macOS 15 in workflows #3659](https://github.com/IntersectMBO/mithril/pull/3659) has been reviewed and received a first approval, it is pending further review
+- [Implement a ratio for IPFS downloads in the client #3641](https://github.com/IntersectMBO/mithril/issues/3641): the PR [feat: use an aggregator controlled, but overridable, ratio for immutables IPFS download #3652](https://github.com/IntersectMBO/mithril/pull/3652) has been reviewed and received a first approval, it is pending further review
+- [Define the progressive rollout strategy of the IPFS distribution #3607](https://github.com/IntersectMBO/mithril/issues/3607): the PR [feat: use an aggregator controlled, but overridable, ratio for immutables IPFS download #3652](https://github.com/IntersectMBO/mithril/pull/3652) has been reviewed and received a first approval, it is pending further review
+- [Define the migration of the existing immutable archives to the deterministic format #3653](https://github.com/IntersectMBO/mithril/issues/3653): the issue has been created and groomed
+- [Measure the download time of a mainnet Cardano database with IPFS on `dev-mainnet` #3608](https://github.com/IntersectMBO/mithril/issues/3608): we have started to work on the issue
+- [Activate `snark` feature by default #3573](https://github.com/IntersectMBO/mithril/issues/3573): we have kept working on the issue, the draft PR [feat: activate snark by default #3650](https://github.com/IntersectMBO/mithril/pull/3650) is pending review
+- [Resolve SNARK verification key collisions deterministically in the key registration #3591](https://github.com/IntersectMBO/mithril/issues/3591): we have kept working on the issue, the PR [feat(stm): deduplication of the verification keys during registration #3638](https://github.com/IntersectMBO/mithril/pull/3638) is pending review
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-10-27
 
 - [Document the replication of the immutable archives with a Kubo node #3625](https://github.com/IntersectMBO/mithril/issues/3625): the PR [docs: add IPFS replica guide #3643](https://github.com/IntersectMBO/mithril/pull/3643) has been reviewed, approved and merged. The issue is closed
