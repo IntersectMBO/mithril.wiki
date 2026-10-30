@@ -15,6 +15,7 @@ try to fix all links in the wiki at least
 
 ## History
 
+* [November 26](#november-2026)
 * [October 26](#october-2026)
 * [September 26](#september-2026)
 * [August 26](#august-2026)
@@ -118,7 +119,18 @@ try to fix all links in the wiki at least
 
 ## 
 
+# November
+
 # October
+
+## 2026-10-30
+
+- [Measure the download time of a mainnet Cardano database with IPFS on `dev-mainnet` #3608](https://github.com/IntersectMBO/mithril/issues/3608): the PR [feat(infra): tune the Bitswap server of the IPFS nodes #3664](https://github.com/IntersectMBO/mithril/pull/3664) has been reviewed, approved and merged. The issue is closed
+- [Implement a ratio for IPFS downloads in the client #3641](https://github.com/IntersectMBO/mithril/issues/3641): the PR [feat: use an aggregator controlled, but overridable, ratio for immutables IPFS download #3652](https://github.com/IntersectMBO/mithril/pull/3652) has been updated and received review comments, it has been approved, it is ready to be merged
+- [Activate `snark` feature by default #3573](https://github.com/IntersectMBO/mithril/issues/3573): the draft PR [feat: activate snark by default #3650](https://github.com/IntersectMBO/mithril/pull/3650) has been updated and received review comments, it is pending review
+- [Define the migration of the existing immutable archives to the deterministic format #3653](https://github.com/IntersectMBO/mithril/issues/3653): we have started to work on the issue
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
 
 ## 2026-10-29
 
