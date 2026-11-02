@@ -121,6 +121,17 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-02
+
+- [Upgrade the websites JavaScript dependencies to fix security vulnerabilities #3669](https://github.com/IntersectMBO/mithril/issues/3669): the PR [chore: upgrade website dependencies to fix security vulnerabilities #3668](https://github.com/IntersectMBO/mithril/pull/3668) has been reviewed, approved and merged. The issue is closed
+- [Implement a ratio for IPFS downloads in the client #3641](https://github.com/IntersectMBO/mithril/issues/3641): the PR [feat: use an aggregator controlled, but overridable, ratio for immutables IPFS download #3652](https://github.com/IntersectMBO/mithril/pull/3652) has been reviewed, approved and merged. The issue is closed
+- [Fill the fake protocol configuration reader from a JSON hex encoded marker configuration #3670](https://github.com/IntersectMBO/mithril/issues/3670): the PR [feat(protocol-config): fill the fake protocol configuration reader from a JSON hex value #3671](https://github.com/IntersectMBO/mithril/pull/3671) has been created, it is pending review
+- [Activate `snark` feature by default #3573](https://github.com/IntersectMBO/mithril/issues/3573): we have kept working on the issue, the draft PR [feat: activate snark by default #3650](https://github.com/IntersectMBO/mithril/pull/3650) is pending review
+- [Keep the signature messages below the maximum size accepted by the DMQ node in `testing-preview` #3667](https://github.com/IntersectMBO/mithril/issues/3667): we have kept working on the issue
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): we have kept working on the issue
+- [Define the migration of the existing immutable archives to the deterministic format #3653](https://github.com/IntersectMBO/mithril/issues/3653): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 # October
 
 ## 2026-10-30
