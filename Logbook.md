@@ -121,6 +121,15 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-03
+
+- [Fill the fake protocol configuration reader from a JSON hex encoded marker configuration #3670](https://github.com/IntersectMBO/mithril/issues/3670): the PR [feat(protocol-config): fill the fake protocol configuration reader from a JSON hex value #3671](https://github.com/IntersectMBO/mithril/pull/3671) has been reviewed, approved and merged. The issue is closed
+- [Define the migration of the existing immutable archives to the deterministic format #3653](https://github.com/IntersectMBO/mithril/issues/3653): the PR [feat(aggregator): new `tools clear-immutables-archives-cache` command #3674](https://github.com/IntersectMBO/mithril/pull/3674) has been reviewed and approved, it is ready to be merged
+- [Keep the signature messages below the maximum size accepted by the DMQ node in `testing-preview` #3667](https://github.com/IntersectMBO/mithril/issues/3667): the PR [fix(infra): add DMQ block producer to DMQ relay topology #3675](https://github.com/IntersectMBO/mithril/pull/3675) has been created and received review comments, it is pending review
+- [Activate `snark` feature by default #3573](https://github.com/IntersectMBO/mithril/issues/3573): we have kept working on the issue, the draft PR [feat: activate snark by default #3650](https://github.com/IntersectMBO/mithril/pull/3650) is pending review
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-11-02
 
 - [Upgrade the websites JavaScript dependencies to fix security vulnerabilities #3669](https://github.com/IntersectMBO/mithril/issues/3669): the PR [chore: upgrade website dependencies to fix security vulnerabilities #3668](https://github.com/IntersectMBO/mithril/pull/3668) has been reviewed, approved and merged. The issue is closed
