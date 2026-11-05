@@ -121,6 +121,15 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-05
+
+- [Stabilize the certificate chain cache in the client library and CLI #3658](https://github.com/IntersectMBO/mithril/issues/3658): the PR [feat: stabilize certificate chain cache in the client library, CLI and wasm #3676](https://github.com/IntersectMBO/mithril/pull/3676) has been updated and received review comments, it is ready to be merged
+- [Define the migration of the existing immutable archives to the deterministic format #3653](https://github.com/IntersectMBO/mithril/issues/3653): the PR [feat(aggregator): add a warmup job for immutable archives #3683](https://github.com/IntersectMBO/mithril/pull/3683) has been updated and received review comments, it is pending review
+- [Activate `snark` feature by default #3573](https://github.com/IntersectMBO/mithril/issues/3573): we have kept working on the issue, the PR [feat: activate snark by default #3650](https://github.com/IntersectMBO/mithril/pull/3650) has received a first approval, it is pending further review
+- [Update the guild-operators scripts to use the on-chain protocol configuration #3661](https://github.com/IntersectMBO/mithril/issues/3661): we have kept working on the issue
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-11-04
 
 - [Keep the signature messages below the maximum size accepted by the DMQ node in `testing-preview` #3667](https://github.com/IntersectMBO/mithril/issues/3667): the PR [fix(infra): add DMQ block producer to DMQ relay topology #3675](https://github.com/IntersectMBO/mithril/pull/3675) has been reviewed, approved and merged. The issue is closed
