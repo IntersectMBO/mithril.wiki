@@ -121,6 +121,16 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-06
+
+- [Stabilize the certificate chain cache in the client library and CLI #3658](https://github.com/IntersectMBO/mithril/issues/3658): the PR [feat: stabilize certificate chain cache in the client library, CLI and wasm #3676](https://github.com/IntersectMBO/mithril/pull/3676) has been reviewed, approved and merged. The issue is closed
+- [Define the migration of the existing immutable archives to the deterministic format #3653](https://github.com/IntersectMBO/mithril/issues/3653): the PR [feat(aggregator): add a warmup job for immutable archives #3683](https://github.com/IntersectMBO/mithril/pull/3683) has been reviewed and approved, it is ready to be merged
+- [Activate `snark` feature by default #3573](https://github.com/IntersectMBO/mithril/issues/3573): the PR [feat: activate snark by default #3650](https://github.com/IntersectMBO/mithril/pull/3650) has been reviewed and approved, it is ready to be merged
+- [Update the guild-operators scripts to use the on-chain protocol configuration #3661](https://github.com/IntersectMBO/mithril/issues/3661): the draft PR [docs: add guild-operators protocol configuration tip in signer guide #3686](https://github.com/IntersectMBO/mithril/pull/3686) has been created, it is pending review
+- [Upgrade Rust to version `1.100` #3685](https://github.com/IntersectMBO/mithril/issues/3685): the issue has been created and groomed
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-11-05
 
 - [Stabilize the certificate chain cache in the client library and CLI #3658](https://github.com/IntersectMBO/mithril/issues/3658): the PR [feat: stabilize certificate chain cache in the client library, CLI and wasm #3676](https://github.com/IntersectMBO/mithril/pull/3676) has been updated and received review comments, it is ready to be merged
