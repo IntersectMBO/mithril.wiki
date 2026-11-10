@@ -121,6 +121,16 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-10
+
+- [Upgrade Rust to version `1.100` #3685](https://github.com/IntersectMBO/mithril/issues/3685): the PR [fix: Rust `1.100` clippy warnings #3695](https://github.com/IntersectMBO/mithril/pull/3695) has been reviewed, approved and merged. The issue is closed
+- [Activate `snark` feature by default #3573](https://github.com/IntersectMBO/mithril/issues/3573): the PR [feat: activate snark by default #3650](https://github.com/IntersectMBO/mithril/pull/3650) has been reviewed, approved and merged, and the draft PR [feat: adding more test optimization (follow up to `snark` feature by default) #3696](https://github.com/IntersectMBO/mithril/pull/3696) is pending review
+- [Define the migration of the existing immutable archives to the deterministic format #3653](https://github.com/IntersectMBO/mithril/issues/3653): the PR [feat(aggregator): add a warmup job for immutable archives #3683](https://github.com/IntersectMBO/mithril/pull/3683) has been reviewed, approved and merged
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): the draft PR [feature(setup): prototype mithril setup orchestrator #3694](https://github.com/IntersectMBO/mithril/pull/3694) has been created, it is pending review
+- [Update the guild-operators scripts to use the on-chain protocol configuration #3661](https://github.com/IntersectMBO/mithril/issues/3661): we have kept working on the issue, the draft PR [docs: add guild-operators protocol configuration tip in signer guide #3686](https://github.com/IntersectMBO/mithril/pull/3686) is pending review
+- [Prototype the certification adaptation in the Dijkstra era (before Leios) #3687](https://github.com/IntersectMBO/mithril/issues/3687): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-11-09
 
 - [Define the migration of the existing immutable archives to the deterministic format #3653](https://github.com/IntersectMBO/mithril/issues/3653): the PR [feat(aggregator): add a warmup job for immutable archives #3683](https://github.com/IntersectMBO/mithril/pull/3683) has been reviewed and approved, it is ready to be merged
