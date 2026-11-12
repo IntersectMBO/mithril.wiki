@@ -121,6 +121,17 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-12
+
+- [Define the migration of the existing immutable archives to the deterministic format #3653](https://github.com/IntersectMBO/mithril/issues/3653): the PR [doc: add migrate immutable archives runbook #3697](https://github.com/IntersectMBO/mithril/pull/3697) has been reviewed, approved and merged. The issue is closed
+- [Implement a managed Kubo node download mode in the client #3655](https://github.com/IntersectMBO/mithril/issues/3655): we have started to work on the issue
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): we have kept working on the issue, the PR [feature(setup): prototype mithril setup orchestrator #3694](https://github.com/IntersectMBO/mithril/pull/3694) is pending review
+- [Discover the facts of the Cardano node for the setup command #3677](https://github.com/IntersectMBO/mithril/issues/3677): we have kept working on the issue
+- [Update the guild-operators scripts to use the on-chain protocol configuration #3661](https://github.com/IntersectMBO/mithril/issues/3661): we have kept working on the issue, the draft PR [docs: add guild-operators protocol configuration tip in signer guide #3686](https://github.com/IntersectMBO/mithril/pull/3686) is pending review
+- [Prototype the certification adaptation in the Dijkstra era (before Leios) #3687](https://github.com/IntersectMBO/mithril/issues/3687): we have kept working on the issue
+- [Support the Kubo RPC API authentication in the aggregator #3657](https://github.com/IntersectMBO/mithril/issues/3657): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-11-10
 
 - [Upgrade Rust to version `1.100` #3685](https://github.com/IntersectMBO/mithril/issues/3685): the PR [fix: Rust `1.100` clippy warnings #3695](https://github.com/IntersectMBO/mithril/pull/3695) has been reviewed, approved and merged. The issue is closed
