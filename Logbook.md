@@ -121,6 +121,18 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-16
+
+- [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): the PR [feature(setup): prototype mithril setup orchestrator #3694](https://github.com/IntersectMBO/mithril/pull/3694) has been reviewed, approved and merged. The issue is closed
+- [Publish a DNSLink record of the immutable archives IPNS name in the Mithril networks DNS zones #3700](https://github.com/IntersectMBO/mithril/issues/3700): the PR [feat(infra): publish the IPNS name of the immutable archives as a DNSLink record #3705](https://github.com/IntersectMBO/mithril/pull/3705) has been reviewed, approved and merged. The issue is closed
+- [Support the Kubo RPC API authentication in the aggregator #3657](https://github.com/IntersectMBO/mithril/issues/3657): the PR [feat: support kubo rpc auth aggregator #3703](https://github.com/IntersectMBO/mithril/pull/3703) has been reviewed, approved and merged. The issue is closed
+- [Remove the unused IPFS storage max setting from the infrastructure #3662](https://github.com/IntersectMBO/mithril/issues/3662): the PR [refactor(infra): removed unused IPFS_STORAGE_MAX variable #3709](https://github.com/IntersectMBO/mithril/pull/3709) has been reviewed, approved and merged. The issue is closed
+- [Prototype the certification adaptation in the Dijkstra era (before Leios) #3687](https://github.com/IntersectMBO/mithril/issues/3687): we have kept working on the issue, the draft PR [feat: support the Dijkstra era (before Leios) #3702](https://github.com/IntersectMBO/mithril/pull/3702) is pending review
+- [Deploy a `dev-dijkstranet` Mithril network #3689](https://github.com/IntersectMBO/mithril/issues/3689): we have kept working on the issue, the draft PR [feat: deploy a `dev-dijkstranet` Mithril network #3707](https://github.com/IntersectMBO/mithril/pull/3707) is pending review
+- [Update the guild-operators scripts to use the on-chain protocol configuration #3661](https://github.com/IntersectMBO/mithril/issues/3661): we have kept working on the issue, the draft PR [docs: add guild-operators protocol configuration tip in signer guide #3686](https://github.com/IntersectMBO/mithril/pull/3686) is pending review
+- [Implement a managed Kubo node download mode in the client #3655](https://github.com/IntersectMBO/mithril/issues/3655): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-11-13
 
 - [Skip the `PhantomData` marker in the serialization of `IvcProof` #3704](https://github.com/IntersectMBO/mithril/issues/3704): the issue has been created and the PR [fix(stm, common): encoding of `IvcProof` skips `hash` field #3706](https://github.com/IntersectMBO/mithril/pull/3706) has been created, reviewed, approved and merged the same day. The issue is closed
