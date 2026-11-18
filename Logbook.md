@@ -121,6 +121,19 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-18
+
+- [Support the Kubo RPC API authentication in the client #3656](https://github.com/IntersectMBO/mithril/issues/3656): the PR [feat: support kubo rpc auth in the client #3715](https://github.com/IntersectMBO/mithril/pull/3715) has been updated and received review comments, it is pending review
+- [Some Cardano database artifacts don't have IPFS locations for immutables #3712](https://github.com/IntersectMBO/mithril/issues/3712): the issue has been created and groomed
+- [Upload the recomputed immutable archives to IPFS instead of keeping the previous ones #3713](https://github.com/IntersectMBO/mithril/issues/3713): the issue has been created and groomed
+- [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): we have started to work on the issue
+- [Prototype the certification adaptation in the Dijkstra era (before Leios) #3687](https://github.com/IntersectMBO/mithril/issues/3687): we have kept working on the issue, the draft PR [feat: support the Dijkstra era (before Leios) #3702](https://github.com/IntersectMBO/mithril/pull/3702) is pending review
+- [Deploy a `dev-dijkstranet` Mithril network #3689](https://github.com/IntersectMBO/mithril/issues/3689): we have kept working on the issue, the draft PR [feat: deploy a `dev-dijkstranet` Mithril network #3707](https://github.com/IntersectMBO/mithril/pull/3707) is pending review
+- [Update the guild-operators scripts to use the on-chain protocol configuration #3661](https://github.com/IntersectMBO/mithril/issues/3661): we have kept working on the issue, the draft PR [docs: add guild-operators protocol configuration tip in signer guide #3686](https://github.com/IntersectMBO/mithril/pull/3686) is pending review
+- [Discover the facts of the Cardano node for the setup command #3677](https://github.com/IntersectMBO/mithril/issues/3677): we have kept working on the issue
+- [Implement a managed Kubo node download mode in the client #3655](https://github.com/IntersectMBO/mithril/issues/3655): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-11-16
 
 - [Prototype the orchestrator of the `mithril-setup` command #3642](https://github.com/IntersectMBO/mithril/issues/3642): the PR [feature(setup): prototype mithril setup orchestrator #3694](https://github.com/IntersectMBO/mithril/pull/3694) has been reviewed, approved and merged. The issue is closed
