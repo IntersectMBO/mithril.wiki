@@ -121,6 +121,21 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-24
+
+- [Implement a managed Kubo node download mode in the client #3655](https://github.com/IntersectMBO/mithril/issues/3655): the PR [feat(client): managed kubo node for database download #3717](https://github.com/IntersectMBO/mithril/pull/3717) has been reviewed, approved and merged. The issue is closed
+- [Update the guild-operators scripts to use the on-chain protocol configuration #3661](https://github.com/IntersectMBO/mithril/issues/3661): the draft PR [docs: add guild-operators protocol configuration tip in signer guide #3686](https://github.com/IntersectMBO/mithril/pull/3686) has been updated and received review comments, it is ready to be merged. The issue is closed
+- [Prototype the certification adaptation in the Dijkstra era (before Leios) #3687](https://github.com/IntersectMBO/mithril/issues/3687): the draft PR [feat: support the Dijkstra era (before Leios) #3702](https://github.com/IntersectMBO/mithril/pull/3702) has been reviewed and approved, it is ready to be merged
+- [Discover the facts of the Cardano node for the setup command #3677](https://github.com/IntersectMBO/mithril/issues/3677): the PR [feat(setup): discover the facts of the cardano node #3716](https://github.com/IntersectMBO/mithril/pull/3716) has been reviewed and approved, it is ready to be merged
+- [Implement the terminal user interface of the `mithril-setup signer` command #3699](https://github.com/IntersectMBO/mithril/issues/3699): we have started to work on the issue
+- [Migrate the npm packages publication to trusted publishing #3654](https://github.com/IntersectMBO/mithril/issues/3654): we have started to work on the issue
+- [Guess the Mithril signer and DMQ node parameters for the `mithril-setup` command #3678](https://github.com/IntersectMBO/mithril/issues/3678): we have kept working on the issue
+- [Deploy a `dev-dijkstranet` Mithril network #3689](https://github.com/IntersectMBO/mithril/issues/3689): we have kept working on the issue, the draft PR [feat: deploy a `dev-dijkstranet` Mithril network #3707](https://github.com/IntersectMBO/mithril/pull/3707) has received a first approval, it is pending further review
+- [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): we have kept working on the issue, the draft PR [feat: prototype the Cardano database snapshot with the Leios database #3719](https://github.com/IntersectMBO/mithril/pull/3719) is pending review
+- [Deploy a `dev-musashinet` Mithril network #3690](https://github.com/IntersectMBO/mithril/issues/3690): we have kept working on the issue, the draft PR [feat(infra): deploy a `dev-musashinet` Mithril network #3721](https://github.com/IntersectMBO/mithril/pull/3721) has received a first approval, it is pending further review
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-11-23
 
 - [Support the Kubo RPC API authentication in the client #3656](https://github.com/IntersectMBO/mithril/issues/3656): the PR [feat: support kubo rpc auth in the client #3715](https://github.com/IntersectMBO/mithril/pull/3715) has been reviewed, approved and merged. The issue is closed
