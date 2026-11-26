@@ -121,6 +121,19 @@ try to fix all links in the wiki at least
 
 # November
 
+## 2026-11-26
+
+- [Migrate the npm packages publication to trusted publishing #3654](https://github.com/IntersectMBO/mithril/issues/3654): the PR [chore(ci): uses trusted publisher for npm package publication #3730](https://github.com/IntersectMBO/mithril/pull/3730) has been reviewed, approved and merged
+- [Upload the recomputed immutable archives to IPFS instead of keeping the previous ones #3713](https://github.com/IntersectMBO/mithril/issues/3713): we have started to work on the issue
+- [Prototype the certification adaptation in the Dijkstra era (before Leios) #3687](https://github.com/IntersectMBO/mithril/issues/3687): we have kept working on the issue, the draft PR [feat: support the Dijkstra era (before Leios) #3702](https://github.com/IntersectMBO/mithril/pull/3702) has been approved, it is ready to be merged
+- [Deploy a `dev-musashinet` Mithril network #3690](https://github.com/IntersectMBO/mithril/issues/3690): we have kept working on the issue, the draft PR [feat(infra): deploy a `dev-musashinet` Mithril network #3721](https://github.com/IntersectMBO/mithril/pull/3721) has received a first approval, it is pending further review
+- [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): we have kept working on the issue, the draft PR [feat: prototype the Cardano database snapshot with the Leios database #3719](https://github.com/IntersectMBO/mithril/pull/3719) is pending review
+- [Release `2650` distribution #3651](https://github.com/IntersectMBO/mithril/issues/3651): we have kept working on the issue
+- [Guess the Mithril signer and DMQ node parameters for the `mithril-setup` command #3678](https://github.com/IntersectMBO/mithril/issues/3678): we have kept working on the issue
+- [Implement the terminal user interface of the `mithril-setup signer` command #3699](https://github.com/IntersectMBO/mithril/issues/3699): we have kept working on the issue
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-11-24
 
 - [Implement a managed Kubo node download mode in the client #3655](https://github.com/IntersectMBO/mithril/issues/3655): the PR [feat(client): managed kubo node for database download #3717](https://github.com/IntersectMBO/mithril/pull/3717) has been reviewed, approved and merged. The issue is closed
