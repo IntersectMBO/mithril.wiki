@@ -122,6 +122,25 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-02
+
+- [Guess the Mithril signer and DMQ node parameters for the `mithril-setup` command #3678](https://github.com/IntersectMBO/mithril/issues/3678): the PR [feat(setup): guess mithril signer and dmq params for mithril setup command #3738](https://github.com/IntersectMBO/mithril/pull/3738) has been reviewed and approved, it is ready to be merged
+- [Implement the terminal user interface of the `mithril-setup signer` command #3699](https://github.com/IntersectMBO/mithril/issues/3699): the PR [feat(setup): implement tui for mithril setup signer command #3732](https://github.com/IntersectMBO/mithril/pull/3732) has been updated and received review comments, it is ready to be merged
+- [Trip the IPFS circuit breaker only when the Kubo node is unreachable in the client #3680](https://github.com/IntersectMBO/mithril/issues/3680): we have kept working on the issue, the PR [feat(clients): better IPFS timeout handling #3745](https://github.com/IntersectMBO/mithril/pull/3745) has been created, it is pending review
+- [Load test and tune the IPFS serving nodes for many concurrent clients #3739](https://github.com/IntersectMBO/mithril/issues/3739): the issue has been created and groomed
+- [Add the block producer to the Cardano relay topology of the signers in `mithril-infra` #3740](https://github.com/IntersectMBO/mithril/issues/3740): the issue has been created and groomed
+- [Reduce the build and test times of the aggregator #3741](https://github.com/IntersectMBO/mithril/issues/3741): the issue has been created and groomed
+- [Add a sub-command to prune the certificates of an aggregator database #3742](https://github.com/IntersectMBO/mithril/issues/3742): the issue has been created and groomed
+- [Automatic pruning of the eligible certificates in the aggregator #3743](https://github.com/IntersectMBO/mithril/issues/3743): the issue has been created and groomed
+- [Update DMQ node to `0.8.0.0` #3744](https://github.com/IntersectMBO/mithril/issues/3744): the issue has been created and groomed
+- [Implement the discovery and guessing effects of the `mithril-setup` command #3698](https://github.com/IntersectMBO/mithril/issues/3698): we have started to work on the issue
+- [Investigate the stalled reprovides of the `dev-mainnet` aggregator Kubo node #3728](https://github.com/IntersectMBO/mithril/issues/3728): we have started to work on the issue
+- [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): we have kept working on the issue, the draft PR [feat: prototype the Cardano database snapshot with the Leios database #3719](https://github.com/IntersectMBO/mithril/pull/3719) is pending review
+- [Release `2650` distribution #3651](https://github.com/IntersectMBO/mithril/issues/3651): we have kept working on the issue
+- [Upload the recomputed immutable archives to IPFS instead of keeping the previous ones #3713](https://github.com/IntersectMBO/mithril/issues/3713): we have kept working on the issue
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-12-01
 
 - [Refactor IVC circuit error handling from Midnight library #3592](https://github.com/IntersectMBO/mithril/issues/3592): the PR [refactor(stm): update the ivc circuit errors #3736](https://github.com/IntersectMBO/mithril/pull/3736) has been reviewed, approved and merged. The issue is closed
