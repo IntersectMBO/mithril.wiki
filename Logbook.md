@@ -122,6 +122,34 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-04
+
+- [Some Cardano database artifacts don't have IPFS locations for immutables #3712](https://github.com/IntersectMBO/mithril/issues/3712): the PR [feat(aggregator): better ipfs timeouts handling #3746](https://github.com/IntersectMBO/mithril/pull/3746) has been reviewed, approved and merged. The issue is closed
+- [Trip the IPFS circuit breaker only when the Kubo node is unreachable in the client #3680](https://github.com/IntersectMBO/mithril/issues/3680): the PR [feat(clients): better IPFS timeout handling #3745](https://github.com/IntersectMBO/mithril/pull/3745) has been reviewed, approved and merged. The issue is closed
+- [Guess the Mithril signer and DMQ node parameters for the `mithril-setup` command #3678](https://github.com/IntersectMBO/mithril/issues/3678): we have concluded the work and the issue is closed
+- [Update DMQ node to `0.8.0.0` #3744](https://github.com/IntersectMBO/mithril/issues/3744): the PR [chore: update DMQ node to '0.8.0.0' #3747](https://github.com/IntersectMBO/mithril/pull/3747) has been reviewed, approved and merged
+- [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): we have kept working on the issue, the draft PR [feat: prototype the Cardano database snapshot with the Leios database #3719](https://github.com/IntersectMBO/mithril/pull/3719) is pending review
+- [Release `2650` distribution #3651](https://github.com/IntersectMBO/mithril/issues/3651): we have kept working on the issue
+- [Implement the discovery and guessing effects of the `mithril-setup` command #3698](https://github.com/IntersectMBO/mithril/issues/3698): we have kept working on the issue
+- [Upload the recomputed immutable archives to IPFS instead of keeping the previous ones #3713](https://github.com/IntersectMBO/mithril/issues/3713): we have kept working on the issue
+- [Investigate the stalled reprovides of the `dev-mainnet` aggregator Kubo node #3728](https://github.com/IntersectMBO/mithril/issues/3728): we have kept working on the issue
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
+## 2026-12-03
+
+- [Guess the Mithril signer and DMQ node parameters for the `mithril-setup` command #3678](https://github.com/IntersectMBO/mithril/issues/3678): the PR [feat(setup): guess mithril signer and dmq params for mithril setup command #3738](https://github.com/IntersectMBO/mithril/pull/3738) has been reviewed, approved and merged
+- [Trip the IPFS circuit breaker only when the Kubo node is unreachable in the client #3680](https://github.com/IntersectMBO/mithril/issues/3680): the PR [feat(clients): better IPFS timeout handling #3745](https://github.com/IntersectMBO/mithril/pull/3745) has been reviewed and approved, it is ready to be merged
+- [Some Cardano database artifacts don't have IPFS locations for immutables #3712](https://github.com/IntersectMBO/mithril/issues/3712): we have started to work on the issue
+- [Implement the terminal user interface of the `mithril-setup signer` command #3699](https://github.com/IntersectMBO/mithril/issues/3699): we have kept working on the issue, the PR [feat(setup): implement tui for mithril setup signer command #3732](https://github.com/IntersectMBO/mithril/pull/3732) has been approved, it is ready to be merged
+- [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): we have kept working on the issue, the draft PR [feat: prototype the Cardano database snapshot with the Leios database #3719](https://github.com/IntersectMBO/mithril/pull/3719) is pending review
+- [Release `2650` distribution #3651](https://github.com/IntersectMBO/mithril/issues/3651): we have kept working on the issue
+- [Implement the discovery and guessing effects of the `mithril-setup` command #3698](https://github.com/IntersectMBO/mithril/issues/3698): we have kept working on the issue
+- [Upload the recomputed immutable archives to IPFS instead of keeping the previous ones #3713](https://github.com/IntersectMBO/mithril/issues/3713): we have kept working on the issue
+- [Investigate the stalled reprovides of the `dev-mainnet` aggregator Kubo node #3728](https://github.com/IntersectMBO/mithril/issues/3728): we have kept working on the issue
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-12-02
 
 - [Guess the Mithril signer and DMQ node parameters for the `mithril-setup` command #3678](https://github.com/IntersectMBO/mithril/issues/3678): the PR [feat(setup): guess mithril signer and dmq params for mithril setup command #3738](https://github.com/IntersectMBO/mithril/pull/3738) has been reviewed and approved, it is ready to be merged
