@@ -122,6 +122,17 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-07
+
+- [Deploy a `dev-musashinet` Mithril network #3690](https://github.com/IntersectMBO/mithril/issues/3690): the PR [chore(infra): upgrade the Musashinet Cardano node configuration to `rc-2026w49` #3750](https://github.com/IntersectMBO/mithril/pull/3750) has been created, it is pending review
+- [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): we have kept working on the issue, the draft PR [feat(e2e): support a Leios devnet in the end to end tests #3751](https://github.com/IntersectMBO/mithril/pull/3751) has been created, it is pending review and the draft PR [feat: prototype the Cardano database snapshot with the Leios database #3719](https://github.com/IntersectMBO/mithril/pull/3719) is pending review
+- [Release `2650` distribution #3651](https://github.com/IntersectMBO/mithril/issues/3651): we have kept working on the issue
+- [Implement the discovery and guessing effects of the `mithril-setup` command #3698](https://github.com/IntersectMBO/mithril/issues/3698): we have kept working on the issue
+- [Upload the recomputed immutable archives to IPFS instead of keeping the previous ones #3713](https://github.com/IntersectMBO/mithril/issues/3713): we have kept working on the issue
+- [Investigate the stalled reprovides of the `dev-mainnet` aggregator Kubo node #3728](https://github.com/IntersectMBO/mithril/issues/3728): we have kept working on the issue
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-12-04
 
 - [Some Cardano database artifacts don't have IPFS locations for immutables #3712](https://github.com/IntersectMBO/mithril/issues/3712): the PR [feat(aggregator): better ipfs timeouts handling #3746](https://github.com/IntersectMBO/mithril/pull/3746) has been reviewed, approved and merged. The issue is closed
