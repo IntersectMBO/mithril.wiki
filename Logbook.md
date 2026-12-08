@@ -122,6 +122,17 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-08
+
+- [Deploy a `dev-musashinet` Mithril network #3690](https://github.com/IntersectMBO/mithril/issues/3690): the PR [chore(infra): upgrade the Musashinet Cardano node configuration to `rc-2026w49` #3750](https://github.com/IntersectMBO/mithril/pull/3750) has been reviewed, approved and merged
+- [Investigate the stalled reprovides of the `dev-mainnet` aggregator Kubo node #3728](https://github.com/IntersectMBO/mithril/issues/3728): the PR [fix(infra): stalled ipfs reprovide #3753](https://github.com/IntersectMBO/mithril/pull/3753) has been reviewed and approved, it is ready to be merged
+- [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): the PR [feat(e2e): support a Leios devnet in the end to end tests #3751](https://github.com/IntersectMBO/mithril/pull/3751) has been reviewed and received a first approval, it is pending further review and the draft PR [feat: prototype the Cardano database snapshot with the Leios database #3719](https://github.com/IntersectMBO/mithril/pull/3719) is pending review
+- [Implement the discovery and guessing effects of the `mithril-setup` command #3698](https://github.com/IntersectMBO/mithril/issues/3698): the PR [Ctl/3698 implement the discovery and guessing effects of mithril setup #3754](https://github.com/IntersectMBO/mithril/pull/3754) has been updated and received review comments, it is pending review
+- [Support the Leios endorser block closures of each immutable file in the Cardano database snapshots #3724](https://github.com/IntersectMBO/mithril/issues/3724): we have started to work on the issue
+- [Release `2650` distribution #3651](https://github.com/IntersectMBO/mithril/issues/3651): we have kept working on the issue
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-12-07
 
 - [Deploy a `dev-musashinet` Mithril network #3690](https://github.com/IntersectMBO/mithril/issues/3690): the PR [chore(infra): upgrade the Musashinet Cardano node configuration to `rc-2026w49` #3750](https://github.com/IntersectMBO/mithril/pull/3750) has been created, it is pending review
