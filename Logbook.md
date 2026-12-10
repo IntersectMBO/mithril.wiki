@@ -122,6 +122,17 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-10
+
+- [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): we have concluded the work and the issue is closed, the draft PR [feat: prototype the Cardano database snapshot with the Leios database #3719](https://github.com/IntersectMBO/mithril/pull/3719) is pending review and the PR [feat(e2e): support a Leios devnet in the end to end tests #3751](https://github.com/IntersectMBO/mithril/pull/3751) has been approved, it is ready to be merged
+- [Implement the discovery and guessing effects of the `mithril-setup` command #3698](https://github.com/IntersectMBO/mithril/issues/3698): the PR [feat(setup): implement the discovery and guessing effects of mithril setup #3754](https://github.com/IntersectMBO/mithril/pull/3754) has been reviewed and approved, it is ready to be merged
+- [Release `2650` distribution #3651](https://github.com/IntersectMBO/mithril/issues/3651): we have pre-released the [`2650.0`](https://github.com/IntersectMBO/mithril/releases/tag/2650.0) distribution and it has been deployed on the `pre-release-preview` network. We expect the release of the distribution early next week
+- [Support the Leios endorser block closures of each immutable file in the Cardano database snapshots #3724](https://github.com/IntersectMBO/mithril/issues/3724): we have kept working on the issue
+- [Implement the generation engine of the `mithril-setup` setup artifacts #3725](https://github.com/IntersectMBO/mithril/issues/3725): we have kept working on the issue
+- [Investigate the stalled reprovides of the `dev-mainnet` aggregator Kubo node #3728](https://github.com/IntersectMBO/mithril/issues/3728): we have kept working on the issue
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-12-09
 
 - [Add the block producer to the Cardano relay topology of the signers in `mithril-infra` #3740](https://github.com/IntersectMBO/mithril/issues/3740): the PR [fix(infra): add block producer to relay topology #3761](https://github.com/IntersectMBO/mithril/pull/3761) has been reviewed, approved and merged. The issue is closed
