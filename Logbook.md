@@ -122,6 +122,18 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-11
+
+- [Implement the discovery and guessing effects of the `mithril-setup` command #3698](https://github.com/IntersectMBO/mithril/issues/3698): we have kept working on the issue, the PR [feat(setup): implement the discovery and guessing effects of mithril setup #3754](https://github.com/IntersectMBO/mithril/pull/3754) has been approved, it is ready to be merged
+- [Release `2650` distribution #3651](https://github.com/IntersectMBO/mithril/issues/3651): we have kept working on the issue, the draft PR [docs: rotate documentation for `2650` distribution #3766](https://github.com/IntersectMBO/mithril/pull/3766) has been approved, it is ready to be merged and the draft PR [docs(website): add dev blog posts for distribution `2650` #3767](https://github.com/IntersectMBO/mithril/pull/3767) has received a first approval, it is pending further review
+- [Support the Leios endorser block closures of each immutable file in the Cardano database snapshots #3724](https://github.com/IntersectMBO/mithril/issues/3724): we have kept working on the issue
+- [Implement the generation engine of the `mithril-setup` setup artifacts #3725](https://github.com/IntersectMBO/mithril/issues/3725): we have kept working on the issue
+- [Define the retention rules of the certificates in the aggregator #3727](https://github.com/IntersectMBO/mithril/issues/3727): we have kept working on the issue
+- [Investigate the stalled reprovides of the `dev-mainnet` aggregator Kubo node #3728](https://github.com/IntersectMBO/mithril/issues/3728): we have kept working on the issue
+- [Load test and tune the IPFS serving nodes for many concurrent clients #3739](https://github.com/IntersectMBO/mithril/issues/3739): we have kept working on the issue
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-12-10
 
 - [Prototype the Cardano database snapshot and restoration with the Leios database #3691](https://github.com/IntersectMBO/mithril/issues/3691): we have concluded the work and the issue is closed, the draft PR [feat: prototype the Cardano database snapshot with the Leios database #3719](https://github.com/IntersectMBO/mithril/pull/3719) is pending review and the PR [feat(e2e): support a Leios devnet in the end to end tests #3751](https://github.com/IntersectMBO/mithril/pull/3751) has been approved, it is ready to be merged
