@@ -122,6 +122,19 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-14
+
+- [Implement the discovery and guessing effects of the `mithril-setup` command #3698](https://github.com/IntersectMBO/mithril/issues/3698): the PR [feat(setup): implement the discovery and guessing effects of mithril setup #3754](https://github.com/IntersectMBO/mithril/pull/3754) has been reviewed, approved and merged. The issue is closed
+- [Release `2650` distribution #3651](https://github.com/IntersectMBO/mithril/issues/3651): the [2650.0](https://github.com/IntersectMBO/mithril/releases/tag/2650.0) distribution has been released and deployed on the `release-mainnet` and `release-preprod` networks. The issue is closed
+- [Add a minimum signing window and report late signatures #3757](https://github.com/IntersectMBO/mithril/issues/3757): we have started to work on the issue, the PR [feat: add minimum signing window and report late signatures #3778](https://github.com/IntersectMBO/mithril/pull/3778) has been created, it is pending review
+- [Support the Leios endorser block closures of each immutable file in the Cardano database snapshots #3724](https://github.com/IntersectMBO/mithril/issues/3724): we have kept working on the issue
+- [Implement the generation engine of the `mithril-setup` setup artifacts #3725](https://github.com/IntersectMBO/mithril/issues/3725): we have kept working on the issue
+- [Define the retention rules of the certificates in the aggregator #3727](https://github.com/IntersectMBO/mithril/issues/3727): we have kept working on the issue
+- [Investigate the stalled reprovides of the `dev-mainnet` aggregator Kubo node #3728](https://github.com/IntersectMBO/mithril/issues/3728): we have kept working on the issue
+- [Load test and tune the IPFS serving nodes for many concurrent clients #3739](https://github.com/IntersectMBO/mithril/issues/3739): we have kept working on the issue
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have kept working on the issue
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue
+
 ## 2026-12-11
 
 - [Implement the discovery and guessing effects of the `mithril-setup` command #3698](https://github.com/IntersectMBO/mithril/issues/3698): we have kept working on the issue, the PR [feat(setup): implement the discovery and guessing effects of mithril setup #3754](https://github.com/IntersectMBO/mithril/pull/3754) has been approved, it is ready to be merged
