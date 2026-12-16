@@ -122,6 +122,18 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-16
+
+- [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have concluded the work and the issue is closed
+- [Investigate the stalled reprovides of the `dev-mainnet` aggregator Kubo node #3728](https://github.com/IntersectMBO/mithril/issues/3728): we have concluded the work and the issue is closed
+- [Load test and tune the IPFS serving nodes for many concurrent clients #3739](https://github.com/IntersectMBO/mithril/issues/3739): we have concluded the work and the issue is closed
+- [Measure the footprint of the managed Kubo node on a restoration #3756](https://github.com/IntersectMBO/mithril/issues/3756): we have concluded the work and the issue is closed
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): we have kept working on the issue, the draft PR [feat: upgrade Cardano to `11.2.4` #3781](https://github.com/IntersectMBO/mithril/pull/3781) has been created and received a first approval, it is pending further review
+- [Add a minimum signing window and report late signatures #3757](https://github.com/IntersectMBO/mithril/issues/3757): we have kept working on the issue, the PR [feat: add minimum signing window and report late signatures #3778](https://github.com/IntersectMBO/mithril/pull/3778) is pending review
+- [Support the Leios endorser block closures of each immutable file in the Cardano database snapshots #3724](https://github.com/IntersectMBO/mithril/issues/3724): we have kept working on the issue
+- [Implement the generation engine of the `mithril-setup` setup artifacts #3725](https://github.com/IntersectMBO/mithril/issues/3725): we have kept working on the issue
+- [Add a sub-command to prune the certificates of an aggregator database #3742](https://github.com/IntersectMBO/mithril/issues/3742): we have kept working on the issue
+
 ## 2026-12-15
 
 - [Define the retention rules of the certificates in the aggregator #3727](https://github.com/IntersectMBO/mithril/issues/3727): we have concluded the work and the issue is closed
