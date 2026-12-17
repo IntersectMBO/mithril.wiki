@@ -122,6 +122,16 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-17
+
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): the PR [feat: upgrade Cardano to `11.2.4` #3781](https://github.com/IntersectMBO/mithril/pull/3781) has been reviewed, approved and merged. The issue is closed
+- [Add a minimum signing window and report late signatures #3757](https://github.com/IntersectMBO/mithril/issues/3757): we have kept working on the issue, the PR [feat: add minimum signing window and report late signatures #3778](https://github.com/IntersectMBO/mithril/pull/3778) has received a first approval, it is pending further review
+- [Implement the artifacts generation effects of the `mithril-setup` command #3726](https://github.com/IntersectMBO/mithril/issues/3726): we have started to work on the issue
+- [Upgrade Rust to version `1.101` #3782](https://github.com/IntersectMBO/mithril/issues/3782): we have started to work on the issue
+- [Support the Leios endorser block closures of each immutable file in the Cardano database snapshots #3724](https://github.com/IntersectMBO/mithril/issues/3724): we have kept working on the issue
+- [Implement the generation engine of the `mithril-setup` setup artifacts #3725](https://github.com/IntersectMBO/mithril/issues/3725): we have kept working on the issue
+- [Add a sub-command to prune the certificates of an aggregator database #3742](https://github.com/IntersectMBO/mithril/issues/3742): we have kept working on the issue
+
 ## 2026-12-16
 
 - [Assess the impact of the client Kubo node acting as a peer #3701](https://github.com/IntersectMBO/mithril/issues/3701): we have concluded the work and the issue is closed
