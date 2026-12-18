@@ -122,6 +122,17 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-18
+
+- [Upgrade Rust to version `1.101` #3782](https://github.com/IntersectMBO/mithril/issues/3782): we have concluded the work and the issue is closed
+- [Add a sub-command to prune the certificates of an aggregator database #3742](https://github.com/IntersectMBO/mithril/issues/3742): the PR [feat(aggregator): new `tools prune-certificates` command #3784](https://github.com/IntersectMBO/mithril/pull/3784) has been reviewed and approved, it is ready to be merged
+- [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): the PR [fix(client-cli): start the Cardano node `11.2` with the LSM backend #3786](https://github.com/IntersectMBO/mithril/pull/3786) has been created, reviewed and approved, it is ready to be merged
+- [Add a minimum signing window and report late signatures #3757](https://github.com/IntersectMBO/mithril/issues/3757): we have kept working on the issue, the PR [feat: add minimum signing window and report late signatures #3778](https://github.com/IntersectMBO/mithril/pull/3778) has received a first approval, it is pending further review
+- [Fix the `LSM` backend ignored by the Cardano node `11.2` in the Docker command of the client CLI #3785](https://github.com/IntersectMBO/mithril/issues/3785): the bug issue has been created and groomed
+- [Implement the generation engine of the `mithril-setup` setup artifacts #3725](https://github.com/IntersectMBO/mithril/issues/3725): we have kept working on the issue, the draft PR [feat(setup): implement generation engine for mithril setup signer, add missing DMQ attributes #3783](https://github.com/IntersectMBO/mithril/pull/3783) is pending review
+- [Support the Leios endorser block closures of each immutable file in the Cardano database snapshots #3724](https://github.com/IntersectMBO/mithril/issues/3724): we have kept working on the issue
+- [Implement the artifacts generation effects of the `mithril-setup` command #3726](https://github.com/IntersectMBO/mithril/issues/3726): we have kept working on the issue
+
 ## 2026-12-17
 
 - [Upgrade to Cardano `11.2` #3585](https://github.com/IntersectMBO/mithril/issues/3585): the PR [feat: upgrade Cardano to `11.2.4` #3781](https://github.com/IntersectMBO/mithril/pull/3781) has been reviewed, approved and merged. The issue is closed
