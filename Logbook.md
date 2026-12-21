@@ -122,6 +122,15 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-21
+
+- [Add a sub-command to prune the certificates of an aggregator database #3742](https://github.com/IntersectMBO/mithril/issues/3742): the PR [feat(aggregator): new `tools prune-certificates` command #3784](https://github.com/IntersectMBO/mithril/pull/3784) has been reviewed, approved and merged. The issue is closed
+- [Add a minimum signing window and report late signatures #3757](https://github.com/IntersectMBO/mithril/issues/3757): the PR [feat: add minimum signing window and report late signatures #3778](https://github.com/IntersectMBO/mithril/pull/3778) has been reviewed, approved and merged
+- [Implement the generation engine of the `mithril-setup` setup artifacts #3725](https://github.com/IntersectMBO/mithril/issues/3725): the PR [feat(setup): implement generation engine for mithril setup signer, add missing DMQ attributes #3783](https://github.com/IntersectMBO/mithril/pull/3783) has been updated and received review comments, it is pending further review
+- [Automatic pruning of the eligible certificates in the aggregator #3743](https://github.com/IntersectMBO/mithril/issues/3743): we have started to work on the issue, the PR [feat(aggregator): prune stalled certificates automatically #3787](https://github.com/IntersectMBO/mithril/pull/3787) has been created, it is pending review
+- [Support the Leios endorser block closures of each immutable file in the Cardano database snapshots #3724](https://github.com/IntersectMBO/mithril/issues/3724): we have kept working on the issue
+- [Implement the artifacts generation effects of the `mithril-setup` command #3726](https://github.com/IntersectMBO/mithril/issues/3726): we have kept working on the issue
+
 ## 2026-12-18
 
 - [Upgrade Rust to version `1.101` #3782](https://github.com/IntersectMBO/mithril/issues/3782): we have concluded the work and the issue is closed
