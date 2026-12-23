@@ -122,6 +122,13 @@ try to fix all links in the wiki at least
 
 # December
 
+## 2026-12-23
+
+- [Implement the generation engine of the `mithril-setup` setup artifacts #3725](https://github.com/IntersectMBO/mithril/issues/3725): the PR [feat(setup): implement generation engine for mithril setup signer, add missing DMQ attributes #3783](https://github.com/IntersectMBO/mithril/pull/3783) has been reviewed, approved and merged. The issue is closed
+- [Propose the `mithril-setup signer` command in the signer setup guide #3759](https://github.com/IntersectMBO/mithril/issues/3759): the PR [docs(website): new Run a Mithril signer node section in the signer guide #3789](https://github.com/IntersectMBO/mithril/pull/3789) has been reviewed, approved and merged. The issue is closed
+- [Implement the artifacts generation effects of the `mithril-setup` command #3726](https://github.com/IntersectMBO/mithril/issues/3726): we have concluded the work and the issue is closed
+- [Support the Leios endorser block closures of each immutable file in the Cardano database snapshots #3724](https://github.com/IntersectMBO/mithril/issues/3724): we have kept working on the issue
+
 ## 2026-12-22
 
 - [Automatic pruning of the eligible certificates in the aggregator #3743](https://github.com/IntersectMBO/mithril/issues/3743): the PR [feat(aggregator): prune stalled certificates automatically #3787](https://github.com/IntersectMBO/mithril/pull/3787) has been reviewed, approved and merged. The issue is closed
